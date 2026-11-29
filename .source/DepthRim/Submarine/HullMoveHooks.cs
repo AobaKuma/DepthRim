@@ -20,6 +20,29 @@ namespace DepthRim
         {
             ShipSeparationUtility.HullPlaced -= OnHullPlaced;
             ShipSeparationUtility.HullPlaced += OnHullPlaced;
+            ShipRotationUtility.HullRotated -= OnHullRotated;
+            ShipRotationUtility.HullRotated += OnHullRotated;
+        }
+
+        /// <summary>
+        /// FFF 原地旋轉船體（靠岸、轉移艦降落時旋轉；2026-11-30 起 DepthRim 的 HullRotator 移到 FFF）：
+        /// 艙室水位與艙壓照對應的格子搬，再通知積水重算。
+        /// </summary>
+        private static void OnHullRotated(ShipRotationUtility.HullRotation rotation)
+        {
+            Map map = rotation.map;
+            if (map == null || rotation.mapping == null)
+            {
+                return;
+            }
+            System.Collections.Generic.Dictionary<IntVec3, IntVec3> mapping = new System.Collections.Generic.Dictionary<IntVec3, IntVec3>();
+            foreach (System.Collections.Generic.KeyValuePair<IntVec3, IntVec3> kv in rotation.mapping)
+            {
+                mapping[kv.Key] = kv.Value;
+            }
+            map.GetComponent<MapComponent_Flooding>()?.RemapLevels(mapping);
+            map.GetComponent<MapComponent_PressureChambers>()?.RemapCells(mapping);
+            FloodingUtility.WaterChanged(map);
         }
 
         /// <summary>給測試：最近一次搬到潛艇地圖的位移（出港時 DMSE 把船體置中，見海洋層的 centerHullOnShipMap）。</summary>

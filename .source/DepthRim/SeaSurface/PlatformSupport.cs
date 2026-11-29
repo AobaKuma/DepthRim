@@ -563,11 +563,7 @@ namespace DepthRim
     /// <summary>海上平台只能鋪在某座已完工基座的支撐範圍內；放置時畫出所有基座的範圍。</summary>
     public class PlaceWorker_PlatformSupported : PlaceWorker
     {
-        /// <summary>建築分頁只在平台層（海上平台地圖）顯示海上平台；開發者模式（god mode）照原版一律顯示。</summary>
-        public override bool IsBuildDesignatorVisible(BuildableDef def)
-        {
-            return SeaLevels.IsPlatformLevel(Find.CurrentMap);
-        }
+        // 建築分頁只在平台層顯示：2026-11-30 改用 FFF 的 BuildVisibleOnMapsExtension（SeaSurface.xml），這裡不再判斷
 
         public override AcceptanceReport AllowsPlacing(BuildableDef checkingDef, IntVec3 loc, Rot4 rot, Map map, Thing thingToIgnore = null, Thing thing = null)
         {

@@ -116,8 +116,15 @@
     <!-- 只能鋪在平台層、平台支柱的支撐範圍內 -->
     <placeWorkers>
       <li>DepthRim.PlaceWorker_PlatformSupported</li>
+      <li>Fortified.PlaceWorker_VisibleOnMaps</li>
     </placeWorkers>
     <modExtensions>
+      <!-- 建築面板只在平台層顯示（FFF 的 BuildVisibleOnMapsExtension，2026-11-30；原本寫在 PlaceWorker_PlatformSupported） -->
+      <li Class="Fortified.BuildVisibleOnMapsExtension">
+        <mapGenerators>
+          <li>DepthRim_PlatformLevel</li>
+        </mapGenerators>
+      </li>
       <li Class="DepthRim.HullPlatformPropsExtension">
         <oShapeTexPath>Thing/DR_OceanPlatform/BorderInside_OShape</oShapeTexPath>
         <uShapeTexPath>Thing/DR_OceanPlatform/BorderInside_UShape</uShapeTexPath>
@@ -184,6 +191,7 @@
       <li>DepthRim.PlaceWorker_PillarRange</li>
       <!-- 上下檢查：水面層要緊貼浮船（升降點），平台層支柱頂（3×3）的位置不能有建築 -->
       <li>DepthRim.PlaceWorker_PillarFoot</li>
+      <li>Fortified.PlaceWorker_VisibleOnMaps</li>
     </placeWorkers>
     <building>
       <isEdifice>true</isEdifice>
@@ -209,6 +217,12 @@
       <exitDef>DepthRim_PlatformPillarTop</exitDef>
     </portal>
     <modExtensions>
+      <!-- 建築面板只在水面層顯示（FFF 的 BuildVisibleOnMapsExtension，2026-11-30） -->
+      <li Class="Fortified.BuildVisibleOnMapsExtension">
+        <mapParentClasses>
+          <li>DepthRim.WorldObject_SeaSurfaceSite</li>
+        </mapParentClasses>
+      </li>
       <li Class="DepthRim.PlatformPillarExtension">
         <pillarTexPath>Thing/DR_PlatformPillar</pillarTexPath>
         <pillarDrawSize>(11,18.333)</pillarDrawSize>

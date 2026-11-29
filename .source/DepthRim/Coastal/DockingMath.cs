@@ -6,84 +6,12 @@ using Verse;
 namespace DepthRim
 {
     /// <summary>
-    /// 靠岸（M3，Docs/海岸船舶與潛水鐘_機制設計.md §5）的純計算：旋轉船體格、建築旋轉後的位置、進場路線。全部可單元測試。
+    /// 靠岸（M3，Docs/海岸船舶與潛水鐘_機制設計.md §5）的純計算：進場路線（旋轉用 FFF 的 ShipRotationMath）。全部可單元測試。
     /// <para>座標：x 往東、z 往北；「轉一次」= 順時針 90°（北 → 東）。</para>
     /// </summary>
     public static class DockingMath
     {
-        // ── 旋轉 ──
-
-        /// <summary>以 <paramref name="pivot"/> 為中心把格子順時針轉 <paramref name="turns"/> 次 90°。</summary>
-        public static IntVec3 RotateCell(IntVec3 c, IntVec3 pivot, int turns)
-        {
-            int dx = c.x - pivot.x;
-            int dz = c.z - pivot.z;
-            switch (((turns % 4) + 4) % 4)
-            {
-                case 1: return new IntVec3(pivot.x + dz, 0, pivot.z - dx);
-                case 2: return new IntVec3(pivot.x - dx, 0, pivot.z - dz);
-                case 3: return new IntVec3(pivot.x - dz, 0, pivot.z + dx);
-                default: return c;
-            }
-        }
-
-        public static Rot4 RotateRot(Rot4 rot, int turns)
-        {
-            return new Rot4((rot.AsInt + ((turns % 4) + 4) % 4) % 4);
-        }
-
-        /// <summary>一組格子轉完後的位置（順序對應）。</summary>
-        public static List<IntVec3> RotateCells(IEnumerable<IntVec3> cells, IntVec3 pivot, int turns)
-        {
-            List<IntVec3> list = new List<IntVec3>();
-            foreach (IntVec3 c in cells)
-            {
-                list.Add(RotateCell(c, pivot, turns));
-            }
-            return list;
-        }
-
-        /// <summary>船體的旋轉中心：外框的中心格（設計器的錨點與實際旋轉用同一個）。</summary>
-        public static IntVec3 Pivot(IEnumerable<IntVec3> cells) => CellRect.FromCellList(cells).CenterCell;
-
-        /// <summary>
-        /// 多格東西旋轉後的新位置：原本佔的矩形整塊轉過去，再找出新朝向下佔同一塊矩形的位置。
-        /// 非方形而且不能轉（<paramref name="rotatable"/> = false）的東西轉奇數次時沒有解（回傳 false），180° 則照樣（形狀不變）。
-        /// </summary>
-        public static bool RotatedPlacement(IntVec3 pos, Rot4 rot, IntVec2 size, bool rotatable, IntVec3 pivot, int turns, out IntVec3 newPos, out Rot4 newRot)
-        {
-            turns = ((turns % 4) + 4) % 4;
-            newPos = pos;
-            newRot = rot;
-            if (turns == 0)
-            {
-                return true;
-            }
-            bool square = size.x == size.z;
-            if (!rotatable && !square && turns % 2 == 1)
-            {
-                return false;
-            }
-            newRot = rotatable ? RotateRot(rot, turns) : rot;
-            CellRect before = GenAdj.OccupiedRect(pos, rot, size);
-            IntVec3 a = RotateCell(new IntVec3(before.minX, 0, before.minZ), pivot, turns);
-            IntVec3 b = RotateCell(new IntVec3(before.maxX, 0, before.maxZ), pivot, turns);
-            CellRect target = CellRect.FromLimits(Mathf.Min(a.x, b.x), Mathf.Min(a.z, b.z), Mathf.Max(a.x, b.x), Mathf.Max(a.z, b.z));
-            IntVec3 guess = RotateCell(pos, pivot, turns);
-            for (int dx = -2; dx <= 2; dx++)
-            {
-                for (int dz = -2; dz <= 2; dz++)
-                {
-                    IntVec3 p = new IntVec3(guess.x + dx, 0, guess.z + dz);
-                    if (GenAdj.OccupiedRect(p, newRot, size).Equals(target))
-                    {
-                        newPos = p;
-                        return true;
-                    }
-                }
-            }
-            return false;
-        }
+        // 旋轉（RotateCell、RotatedPlacement 等）2026-11-30 移到 FFF：Fortified.ShipRotationMath
 
         // ── 進場路線 ──
 

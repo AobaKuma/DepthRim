@@ -17,7 +17,7 @@ namespace DepthRim
     /// <item>能靠岸：船停在海面上（沒在航行）、在龍骨網路上、艦橋有電、兩艘船的龍骨沒連在一起、有能運作的水面推進器、
     /// 船上的舷梯已收起、旁邊一格是玩家的原版地表殖民地。</item>
     /// <item>搬法：船不在自己的船地圖上（例如和平台共用一個海面地點）時，先搬到同一格的一張新船地圖；在那裡原地旋轉
-    /// （<see cref="HullRotator"/>：開放海面上只有這具船體，不會撞到東西），再用 <see cref="ShipSeparationUtility.RelocateHull"/> 平移進殖民地。
+    /// （<see cref="ShipRotationUtility"/>：開放海面上只有這具船體，不會撞到東西），再用 <see cref="ShipSeparationUtility.RelocateHull"/> 平移進殖民地。
     /// 不在船體上的人（海裡游的）一起放到甲板上。船地圖與船物件移除。</item>
     /// <item>泊位存在殖民地地圖上（<see cref="MapComponent_Berths"/>，以船名為鍵）：位置、轉了幾次、從哪一格海來（出港時優先從那一格出去）。</item>
     /// <item>靠好後，船上的舷梯接得到岸的自動伸出。</item>
@@ -287,8 +287,8 @@ namespace DepthRim
                     ShipSeparationUtility.RelocateHull(origin, shipMap, cells, IntVec3.Zero);
                 }
                 // 2. 原地旋轉
-                IntVec3 pivot = DockingMath.Pivot(cells);
-                HashSet<IntVec3> rotated = HullRotator.Rotate(shipMap, cells, pivot, turns);
+                IntVec3 pivot = ShipRotationMath.Pivot(cells);
+                HashSet<IntVec3> rotated = ShipRotationUtility.Rotate(shipMap, cells, pivot, turns);
                 if (rotated == null)
                 {
                     Messages.Message("DepthRim.Dock.CannotRotate".Translate(), MessageTypeDefOf.RejectInput, historical: false);
@@ -528,7 +528,7 @@ namespace DepthRim
             this.helm = helm;
             this.colony = colony;
             this.cells = cells;
-            pivot = DockingMath.Pivot(cells);
+            pivot = ShipRotationMath.Pivot(cells);
             MapComponent_Berths.Berth last = colony.GetComponent<MapComponent_Berths>()?.For(SurfaceVoyage.ShipNameFor(helm));
             turns = last?.turns ?? 0;
             defaultLabel = "DepthRim.Dock.Label".Translate();
@@ -573,7 +573,7 @@ namespace DepthRim
         /// <summary>轉 <paramref name="t"/> 次後、外框中心在 <paramref name="center"/> 的泊位格。</summary>
         public List<IntVec3> BerthCells(IntVec3 center, int t)
         {
-            List<IntVec3> rotated = DockingMath.RotateCells(cells, pivot, t);
+            List<IntVec3> rotated = ShipRotationMath.RotateCells(cells, pivot, t);
             IntVec3 anchor = CellRect.FromCellList(rotated).CenterCell;
             IntVec3 offset = center - anchor;
             return rotated.Select(c => c + offset).ToList();
@@ -613,7 +613,7 @@ namespace DepthRim
             {
                 return result;
             }
-            Thing blocker = helm.Spawned ? HullRotator.Blocker(helm.Map, cells, t) : null;
+            Thing blocker = helm.Spawned ? ShipRotationUtility.Blocker(helm.Map, cells, t) : null;
             if (blocker != null)
             {
                 invalid.AddRange(valid);
