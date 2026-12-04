@@ -45,4 +45,14 @@
   <!-- EN: Freshly harvested kelp. Salty and chewy, but edible raw and better cooked. -->
   <DepthRim_RawKelp.description>剛採收的海藻。又鹹又有嚼勁，生吃可以，煮過更好。</DepthRim_RawKelp.description>
   
+  <!-- EN: sea grapes -->
+  <DepthRim_Plant_SeaGrapes.label>海葡萄</DepthRim_Plant_SeaGrapes.label>
+  <!-- EN: A seaweed that grows clusters of small, bead-like bubbles along its runners. It can be sown on fertile seabed and needs no sunlight, but grows only under water. -->
+  <DepthRim_Plant_SeaGrapes.description>沿著匍匐莖長出一串串小珠般氣泡的海藻。可以播種在肥沃的海床上，不需要日光，但只能在水下生長。</DepthRim_Plant_SeaGrapes.description>
+  
+  <!-- EN: sea grapes -->
+  <DepthRim_RawSeaGrapes.label>海葡萄</DepthRim_RawSeaGrapes.label>
+  <!-- EN: Freshly picked sea grapes. The tiny beads pop with a salty burst; edible raw. -->
+  <DepthRim_RawSeaGrapes.description>剛採下的海葡萄。小小的珠粒一咬就迸出鹹味，可以生吃。</DepthRim_RawSeaGrapes.description>
+  
 </LanguageData>

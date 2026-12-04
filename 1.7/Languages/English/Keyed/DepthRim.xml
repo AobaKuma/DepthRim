@@ -323,4 +323,7 @@ Hull rating: {1}</DepthRim.Nav.Desc>
   <DepthRim.WindTurbine.NoWindUnderwater>Cannot be built under water: there is no wind down here.</DepthRim.WindTurbine.NoWindUnderwater>
   <DepthRim.WindTurbine.NoWindUnderwaterInspect>No wind under water: this turbine cannot generate power here.</DepthRim.WindTurbine.NoWindUnderwaterInspect>
 
+  <DepthRim.Planting.NotUnderwater>Land crops cannot grow under water.</DepthRim.Planting.NotUnderwater>
+  <DepthRim.Planting.NeedsSeabed>Aquatic plants only grow on an underwater seabed.</DepthRim.Planting.NeedsSeabed>
+
 </LanguageData>

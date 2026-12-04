@@ -27,6 +27,9 @@ namespace DepthRim
 
         public static StatDef DepthRim_PressureResistance;
 
+        /// <summary>水下種植區的預設作物（<see cref="Patch_Zone_Growing_PlantDefToGrow"/>）。</summary>
+        public static ThingDef DepthRim_Plant_SeaGrapes;
+
         // ── 基因（基因設計稿；hediff 與統計放主資料夾，沒有 Biotech 也會載入） ──
         /// <summary>鰓乾燥：有鰓的人離水太久（<see cref="Gene_DepthRim"/>）。</summary>
         public static HediffDef DepthRim_GillDrying;

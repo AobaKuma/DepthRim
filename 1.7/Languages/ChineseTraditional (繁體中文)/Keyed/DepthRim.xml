@@ -605,4 +605,9 @@ Hull rating: {1} -->
   <!-- EN: No wind under water: this turbine cannot generate power here. -->
   <DepthRim.WindTurbine.NoWindUnderwaterInspect>水下沒有風：這台風力發電機在這裡無法發電。</DepthRim.WindTurbine.NoWindUnderwaterInspect>
 
+  <!-- EN: Land crops cannot grow under water. -->
+  <DepthRim.Planting.NotUnderwater>陸生作物無法在水下生長。</DepthRim.Planting.NotUnderwater>
+  <!-- EN: Aquatic plants only grow on an underwater seabed. -->
+  <DepthRim.Planting.NeedsSeabed>水生植物只能長在水下的海床上。</DepthRim.Planting.NeedsSeabed>
+
 </LanguageData>

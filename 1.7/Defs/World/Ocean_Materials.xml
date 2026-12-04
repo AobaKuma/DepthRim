@@ -218,6 +218,80 @@
       <maxGrowthTemperature>40</maxGrowthTemperature>
       <purpose>Food</purpose>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.AquaticPlantExtension" />
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ================ 海葡萄（可播種的水生作物範例） ================ -->
+  <!-- AquaticPlantExtension：只能種在水下地圖的地面；sowTags DepthRim_Seabed：水下種植區的作物清單才列得到（UnderwaterPlanting.cs）。 -->
+
+  <ThingDef ParentName="PlantBase">
+    <defName>DepthRim_Plant_SeaGrapes</defName>
+    <label>sea grapes</label>
+    <description>A seaweed that grows clusters of small, bead-like bubbles along its runners. It can be sown on fertile seabed and needs no sunlight, but grows only under water.</description>
+    <statBases>
+      <MaxHitPoints>85</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Nutrition>0.2</Nutrition>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/Grass</texPath>
+      <graphicClass>Graphic_Random</graphicClass>
+      <color>(70,150,110)</color>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <ingestible />
+    <plant>
+      <sowTags>
+        <li>DepthRim_Seabed</li>
+      </sowTags>
+      <sowWork>200</sowWork>
+      <sowMinSkill>0</sowMinSkill>
+      <fertilityMin>0.3</fertilityMin>
+      <fertilitySensitivity>0.8</fertilitySensitivity>
+      <growDays>5</growDays>
+      <growMinGlow>0</growMinGlow>
+      <growOptimalGlow>0</growOptimalGlow>
+      <dieIfLeafless>true</dieIfLeafless>
+      <neverBlightable>true</neverBlightable>
+      <harvestWork>200</harvestWork>
+      <harvestYield>9</harvestYield>
+      <harvestTag>Standard</harvestTag>
+      <harvestedThingDef>DepthRim_RawSeaGrapes</harvestedThingDef>
+      <maxMeshCount>4</maxMeshCount>
+      <visualSizeRange>0.6~0.9</visualSizeRange>
+      <topWindExposure>0.1</topWindExposure>
+      <minGrowthTemperature>2</minGrowthTemperature>
+      <maxGrowthTemperature>40</maxGrowthTemperature>
+      <purpose>Food</purpose>
+    </plant>
+    <modExtensions>
+      <li Class="DepthRim.AquaticPlantExtension" />
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="PlantFoodRawBase">
+    <defName>DepthRim_RawSeaGrapes</defName>
+    <label>sea grapes</label>
+    <description>Freshly picked sea grapes. The tiny beads pop with a salty burst; edible raw.</description>
+    <possessionCount>10</possessionCount>
+    <graphicData>
+      <texPath>Things/Item/Resource/PlantFoodRaw/RawFungus</texPath>
+      <color>(90,170,120)</color>
+    </graphicData>
+    <statBases>
+      <MarketValue>1.1</MarketValue>
+    </statBases>
+    <ingestible>
+      <foodType>VegetableOrFruit</foodType>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>6</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
   </ThingDef>
 
   <ThingDef ParentName="PlantFoodRawBase">
