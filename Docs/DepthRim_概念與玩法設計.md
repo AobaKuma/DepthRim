@@ -322,7 +322,7 @@
 - **落海**（`VoyageOverboard`）：船在推進時，待在艙外（開放水域，包括沒蓋屋頂的甲板）的我方人員每 250 ticks 檢查一次，跟不上船就失蹤（比照 DMSE 被擊落載具的乘員），寄一封信。停船、漂流、下錨、上浮後不觸發。
 - **水下沒有天空**（`UnderwaterSkyfallerBlock`）：海洋層地圖上原版會從天上掉東西的事件（隕石、空投、飛船殘骸、空投襲擊等）在 `CanFireNow` 最後一關擋掉，forced 也擋。DepthRim 自己的突擊艇不受影響。
 - **觸底揚塵**（`MapComponent_TouchdownDust`）：船體停到海床地圖時揚起沉積物。
-- **抗壓水密牆的斜角**（`SectionLayer_ShipHullCorners`）：外殼轉角補斜角貼圖。
+- **抗壓水密牆的斜角**（FFF 的 `SectionLayer_AngledHull`，牆掛 `Fortified.AngledHullExtension`）：外殼轉角補斜角貼圖。
 - **待機耗電**（`IdlePowerUtility`）：排水泵、加壓機沒事做時只吃 XML 的 `idlePowerDraw`。
 
 **還沒做**：見 [待補內容清單.md](待補內容清單.md)。

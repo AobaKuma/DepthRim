@@ -184,7 +184,6 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Dock.RotateHint>{0} / {1}: turn the ship</DepthRim.Dock.RotateHint>
   <DepthRim.Dock.OutOfBounds>Outside the map.</DepthRim.Dock.OutOfBounds>
   <DepthRim.Dock.NotWater>Not open water the hull can float on.</DepthRim.Dock.NotWater>
-  <DepthRim.Dock.CannotTurn>{0} ({1}x{2}) cannot be turned a quarter turn.</DepthRim.Dock.CannotTurn>
   <DepthRim.Dock.NoTurningRoom>No room near the berth to turn the ship.</DepthRim.Dock.NoTurningRoom>
   <DepthRim.Dock.NoRoute>No water route wide enough for the ship from the open sea.</DepthRim.Dock.NoRoute>
   <DepthRim.Dock.GangwayWontReach>No gangway will reach the shore from here: nobody can walk on or off.</DepthRim.Dock.GangwayWontReach>

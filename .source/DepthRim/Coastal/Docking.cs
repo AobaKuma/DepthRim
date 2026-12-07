@@ -613,13 +613,6 @@ namespace DepthRim
             {
                 return result;
             }
-            Thing blocker = helm.Spawned ? ShipRotationUtility.Blocker(helm.Map, cells, t) : null;
-            if (blocker != null)
-            {
-                invalid.AddRange(valid);
-                valid.Clear();
-                return "DepthRim.Dock.CannotTurn".Translate(blocker.LabelCap, blocker.def.size.x, blocker.def.size.z);
-            }
             CellRect box = CellRect.FromCellList(berth);
             HashSet<IntVec3> berthSet = new HashSet<IntVec3>(berth);
             int w = colony.Size.x;

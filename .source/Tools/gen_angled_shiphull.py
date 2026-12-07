@@ -1,5 +1,5 @@
 """
-產生抗壓水密牆（Textures/Thing/ShipHull.png）風格的斜角貼圖，給 DepthRim.SectionLayer_ShipHullCorners 用。
+產生抗壓水密牆（Textures/Thing/ShipHull.png）風格的斜角貼圖，給 FFF 的 Fortified.SectionLayer_AngledHull 用。
 
 做法比照原版重力船斜角船體（SectionLayer_GravshipHull）：每張圖覆蓋 2×2 格，貼在缺口格旁邊，蓋過相鄰兩段船體的端點。
 貼圖不是手繪，而是用 ShipHull 圖集的「偽 3D」量測重畫：
@@ -270,7 +270,7 @@ def generate():
     return result
 
 
-# ---------- 預覽：用圖集與斜角貼圖拼出一小塊船體，照 SectionLayer_ShipHullCorners 的規則放斜角 ----------
+# ---------- 預覽：用圖集與斜角貼圖拼出一小塊船體，照 SectionLayer_AngledHull 的規則放斜角 ----------
 
 def atlas_tile(atlas, n, e, s, w):
     idx = (1 if n else 0) | (2 if e else 0) | (4 if s else 0) | (8 if w else 0)

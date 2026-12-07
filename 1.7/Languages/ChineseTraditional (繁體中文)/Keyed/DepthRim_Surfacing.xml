@@ -351,7 +351,6 @@ Dive anyway? -->
   <!-- EN: Not open water the hull can float on. -->
   <DepthRim.Dock.NotWater>不是船體能浮的水面。</DepthRim.Dock.NotWater>
   <!-- EN: {0} ({1}x{2}) cannot be turned a quarter turn. -->
-  <DepthRim.Dock.CannotTurn>{0}（{1}×{2}）不能轉 90°。</DepthRim.Dock.CannotTurn>
   <!-- EN: No room near the berth to turn the ship. -->
   <DepthRim.Dock.NoTurningRoom>泊位旁沒有讓船迴轉的空間。</DepthRim.Dock.NoTurningRoom>
   <!-- EN: No water route wide enough for the ship from the open sea. -->
