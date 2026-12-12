@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- 舰桥查看分页（ITab_Vessel） -->
+  <!-- 舰桥查看页签（ITab_Vessel） -->
   <DepthRim.VesselTab.InPort>停泊在港 · {0}</DepthRim.VesselTab.InPort>
   <DepthRim.VesselTab.Surfaced>浮在海面</DepthRim.VesselTab.Surfaced>
   <DepthRim.VesselTab.SailingSurface>水面航行中</DepthRim.VesselTab.SailingSurface>

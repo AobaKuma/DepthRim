@@ -7,7 +7,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Cod</defName>
     <label>cod</label>
-    <description>The beginner's fish: hardy, cold-water, forgiving.</description>
+    <description>A common food fish with fine white flesh, a mild taste and plenty of good protein. Hardy and easy to keep alive, it is the mainstay of cold-water aquaculture.</description>
     <variant>DepthRim_FishVariant_MediumCod</variant>
     <netLayers>
       <li>Shallow</li>
@@ -26,7 +26,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Salmon</defName>
     <label>salmon</label>
-    <description>Valuable, but it jumps the net when it gets the chance.</description>
+    <description>A migratory food fish with rich, orange-red flesh and a high market value. In aquaculture it is a strong jumper that leaps out of the net whenever it gets the chance, so its nets need closer management.</description>
     <variant>DepthRim_FishVariant_MediumSalmon</variant>
     <netLayers>
       <li>Shallow</li>
@@ -46,7 +46,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Bluefish</defName>
     <label>bluefish</label>
-    <description>A fast warm-water turnover fish; it turns on its own kind when underfed.</description>
+    <description>A fierce predatory fish with firm, strongly flavored flesh that does not keep long. Fast-growing, it is raised as a quick-turnover warm-water fish, but it turns on its own kind when underfed.</description>
     <variant>DepthRim_FishVariant_Bluefish</variant>
     <netLayers>
       <li>Shallow</li>
@@ -65,7 +65,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Flounder</defName>
     <label>flounder</label>
-    <description>Slow growing, tolerant of low oxygen, and pricey.</description>
+    <description>A bottom-dwelling fish with both eyes on one side of its body, prized for its tender, smooth flesh. In aquaculture it grows slowly but tolerates low oxygen and rarely falls ill, making it a steady, high-value species.</description>
     <variant>DepthRim_FishVariant_Flounder</variant>
     <netLayers>
       <li>Shallow</li>
@@ -84,7 +84,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Tuna</defName>
     <label>tuna</label>
-    <description>Huge, hungry for oxygen, and very valuable. Open sea only.</description>
+    <description>A huge ocean-going fish with rich red flesh, one of the most prized delicacies. In aquaculture it needs a great deal of oxygen and open water, so it can only be raised in cages on the open sea.</description>
     <variant>DepthRim_FishVariant_Tuna</variant>
     <netLayers>
       <li>Shallow</li>
@@ -104,7 +104,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Hake</defName>
     <label>hake</label>
-    <description>The first deep-water fish: steady in the cold below the thermocline.</description>
+    <description>A deep-water relative of the cod with soft white flesh and a mild flavor, a common and affordable food fish. It grows steadily in the cold water below the thermocline, making it the entry species for deep-water aquaculture.</description>
     <variant>DepthRim_FishVariant_Hake</variant>
     <netLayers>
       <li>Midwater</li>
@@ -125,7 +125,7 @@
   <DepthRim.AquacultureSpeciesDef>
     <defName>DepthRim_Aquaculture_Frostfish</defName>
     <label>frostfish</label>
-    <description>The most valuable catch, and the fussiest about water temperature. Deep nets only.</description>
+    <description>A rare fish of the frigid deep with glistening, fine-grained flesh and a clean, sweet taste, one of the most expensive catches. In aquaculture it is extremely fussy about water temperature and can only be raised in deep nets.</description>
     <variant>DepthRim_FishVariant_Frostfish</variant>
     <netLayers>
       <li>Deep</li>

@@ -2,10 +2,14 @@
 <LanguageData>
 
   <DepthRim_SeaSurface.label>海面</DepthRim_SeaSurface.label>
-  <DepthRim_PlatformLevel.label>平台层</DepthRim_PlatformLevel.label>
+  <DepthRim_PlatformLevel.label>海洋平台</DepthRim_PlatformLevel.label>
 
   <DepthRim_IceFloe.label>浮冰</DepthRim_IceFloe.label>
   <DepthRim_OceanStart.label>海洋（潜艇开局）</DepthRim_OceanStart.label>
   <DepthRim_WreckedPlatform.label>平台残骸</DepthRim_WreckedPlatform.label>
+
+  <DepthRim_Ocean.label>海洋</DepthRim_Ocean.label>
+  <DepthRim_OceanMidwater.label>开放深水</DepthRim_OceanMidwater.label>
+  <DepthRim_SubmarineHull.label>潜艇</DepthRim_SubmarineHull.label>
 
 </LanguageData>

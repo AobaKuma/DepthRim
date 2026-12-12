@@ -54,8 +54,11 @@ namespace DepthRim
             return -(seafloorDepth.min + (seafloorDepth.max - seafloorDepth.min) * t);
         }
 
-        /// <summary>升降井能不能通到這個生態區：只有淺海與變溫層（鑽探深度上限；更深的海域靠潛艇）。</summary>
-        public bool ShaftAccessible => depthTier <= DepthTier.Thermocline;
+        /// <summary>
+        /// 升降井到不到得了海床：只有淺海與變溫層。深海與海床的升降井停在中層水域（<see cref="Building_IceShaft"/>
+        /// 生成整片深淵的地圖，井底著陸點放在一塊生成的船體平台上）。
+        /// </summary>
+        public bool ShaftReachesSeafloor => depthTier <= DepthTier.Thermocline;
     }
 
     /// <summary><see cref="WaterMapExtension.seafloorFeatures"/> 的一項：要散佈的物件與數量。</summary>

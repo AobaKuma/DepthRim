@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 信息卡统计列（CompProperties_InfoNotes）：描述保持简短，规则细节放在这里，滑过去才看到。 -->
+  <!-- 信息卡统计行（CompProperties_InfoNotes）：描述保持简短，规则细节放在这里，鼠标悬停才看得到。 -->
   <DepthRim.Info.CageDepth.Label>水深</DepthRim.Info.CageDepth.Label>
   <DepthRim.Info.CageDepth.Value>10 m 以上</DepthRim.Info.CageDepth.Value>
   <DepthRim.Info.CageDepth.Desc>必须浮在至少 10 m 深的海水上，旁边要有岸、甲板或桥可以作业。</DepthRim.Info.CageDepth.Desc>

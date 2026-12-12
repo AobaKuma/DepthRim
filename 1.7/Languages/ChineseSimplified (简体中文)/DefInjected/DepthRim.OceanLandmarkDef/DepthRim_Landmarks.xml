@@ -7,31 +7,31 @@
   <DR_Landmark_SupplyPod.options.0.label>撬开舱门</DR_Landmark_SupplyPod.options.0.label>
   <DR_Landmark_SupplyPod.options.0.criticalText>{PAWN_nameDef}抵住舱壳一使力，舱门干净俐落地开了。里面的货物一滴水都没沾到。</DR_Landmark_SupplyPod.options.0.criticalText>
   <DR_Landmark_SupplyPod.options.0.successText>{PAWN_nameDef}扳松了拉杆。海水涌了进去，但大部分货物还能用。</DR_Landmark_SupplyPod.options.0.successText>
-  <DR_Landmark_SupplyPod.options.0.failureText>拉杆断了。{PAWN_nameDef}最后还是把舱门切开，但海水先灌了进去，货物几乎全毁。</DR_Landmark_SupplyPod.options.0.failureText>
+  <DR_Landmark_SupplyPod.options.0.failureText>拉杆断了。{PAWN_nameDef}最后还是把舱门切开，但海水先灌了进去，导致货物几乎全毁。</DR_Landmark_SupplyPod.options.0.failureText>
   <DR_Landmark_SupplyPod.options.1.label>破解电子锁</DR_Landmark_SupplyPod.options.1.label>
-  <DR_Landmark_SupplyPod.options.1.criticalText>{PAWN_nameDef}找到维修用的强制打开进程。舱门打开，货单上还列着一个密封的太空零部件箱。</DR_Landmark_SupplyPod.options.1.criticalText>
+  <DR_Landmark_SupplyPod.options.1.criticalText>{PAWN_nameDef}找到维修用的强制开启程序。舱门打开，货架上还有一箱密封的高级零部件。</DR_Landmark_SupplyPod.options.1.criticalText>
   <DR_Landmark_SupplyPod.options.1.successText>{PAWN_nameDef}绕过了电子锁，舱门打开时没有让海水灌进去。</DR_Landmark_SupplyPod.options.1.successText>
-  <DR_Landmark_SupplyPod.options.1.failureText>{PAWN_nameDef}弄到一半，电子锁自己烧毁了。这具补给舱再也打不开。</DR_Landmark_SupplyPod.options.1.failureText>
+  <DR_Landmark_SupplyPod.options.1.failureText>{PAWN_nameDef}弄到一半，电子锁自己烧毁了。</DR_Landmark_SupplyPod.options.1.failureText>
 
   <!-- 求救信标 -->
   <DR_Landmark_DistressBeacon.label>求救信标</DR_Landmark_DistressBeacon.label>
-  <DR_Landmark_DistressBeacon.description>紧急频道上不断重播一段求救信号，来源是一具系在海床上的小型逃生舱。里面有东西还在敲着舱壁，除非那敲击声本来就是为了引你过去。</DR_Landmark_DistressBeacon.description>
+  <DR_Landmark_DistressBeacon.description>紧急频道上不断重播一段求救信号，来源是一架小型逃生舱。</DR_Landmark_DistressBeacon.description>
   <DR_Landmark_DistressBeacon.options.0.label>对接并说服对方出来</DR_Landmark_DistressBeacon.options.0.label>
   <DR_Landmark_DistressBeacon.options.0.criticalText>{PAWN_nameDef}一步步引导幸存者完成对接。对方冷静地登艇，还把自己的紧急物资一起带了过来。</DR_Landmark_DistressBeacon.options.0.criticalText>
-  <DR_Landmark_DistressBeacon.options.0.successText>{PAWN_nameDef}安抚住惊慌的幸存者，撑到对接完成，把人接上艇。</DR_Landmark_DistressBeacon.options.0.successText>
-  <DR_Landmark_DistressBeacon.options.0.failureText>幸存者一慌，弄得逃生舱进水。{PAWN_nameDef}撤离时，声呐捕捉到一艘早就埋伏在附近的艇。这个信标是诱饵。</DR_Landmark_DistressBeacon.options.0.failureText>
+  <DR_Landmark_DistressBeacon.options.0.successText>{PAWN_nameDef}安抚住惊慌的幸存者撑到对接完成，把人接上艇。</DR_Landmark_DistressBeacon.options.0.successText>
+  <DR_Landmark_DistressBeacon.options.0.failureText>幸存者一慌，弄得逃生舱进水，{PAWN_nameDef}只能撤离。</DR_Landmark_DistressBeacon.options.0.failureText>
   <DR_Landmark_DistressBeacon.options.1.label>对接前先扫描逃生舱</DR_Landmark_DistressBeacon.options.1.label>
-  <DR_Landmark_DistressBeacon.options.1.criticalText>{PAWN_nameDef}的扫描确认里面只有一名幸存者、附近没有埋伏，还发现旁边有一节脱落的货舱。</DR_Landmark_DistressBeacon.options.1.criticalText>
+  <DR_Landmark_DistressBeacon.options.1.criticalText>{PAWN_nameDef}的扫描确认里面只有一名幸存者、附近没有埋伏，还发现旁边有脱落的货舱。</DR_Landmark_DistressBeacon.options.1.criticalText>
   <DR_Landmark_DistressBeacon.options.1.successText>{PAWN_nameDef}的扫描只找到一名幸存者，附近没有其他东西。对接很顺利。</DR_Landmark_DistressBeacon.options.1.successText>
   <DR_Landmark_DistressBeacon.options.1.failureText>{PAWN_nameDef}判读数据花了太久。等扫描结束，信标已经没有声音了。</DR_Landmark_DistressBeacon.options.1.failureText>
 
-  <!-- 古代声学数组 -->
+  <!-- 古代声学阵列 -->
   <DR_Landmark_AcousticArray.label>古代声学数组</DR_Landmark_AcousticArray.label>
-  <DR_Landmark_AcousticArray.description>一圈大如建筑的水听器数组，比这颗星球上的任何殖民地都还古老。内核仍在低鸣，用缓慢而耐心的节奏回应你的声呐。</DR_Landmark_AcousticArray.description>
+  <DR_Landmark_AcousticArray.description>一处古人建造的水下探测阵列，其基本功能已经完全失效了。</DR_Landmark_AcousticArray.description>
   <DR_Landmark_AcousticArray.options.0.label>下载它的纪录</DR_Landmark_AcousticArray.options.0.label>
   <DR_Landmark_AcousticArray.options.0.criticalText>{PAWN_nameDef}解开了数组的文档库：数百年份的海床测绘数据，完整无缺。</DR_Landmark_AcousticArray.options.0.criticalText>
   <DR_Landmark_AcousticArray.options.0.successText>{PAWN_nameDef}在内核切断连接前，抓下了大部分的文档。</DR_Landmark_AcousticArray.options.0.successText>
-  <DR_Landmark_AcousticArray.options.0.failureText>{PAWN_nameDef}触发了数组的防御机制。它朝整片海域发出一记震耳欲聋的声波，所有在听的人现在都知道你的殖民地在哪里了。</DR_Landmark_AcousticArray.options.0.failureText>
+  <DR_Landmark_AcousticArray.options.0.failureText>{PAWN_nameDef}触发了阵列的防御机制。它朝整片海域发出一记震耳欲聋的声波。</DR_Landmark_AcousticArray.options.0.failureText>
   <DR_Landmark_AcousticArray.options.1.label>拆零部件</DR_Landmark_AcousticArray.options.1.label>
   <DR_Landmark_AcousticArray.options.1.criticalText>{PAWN_nameDef}把一整个处理模块完整拆了下来。</DR_Landmark_AcousticArray.options.1.criticalText>
   <DR_Landmark_AcousticArray.options.1.successText>{PAWN_nameDef}从外环拆下了一批先进零部件。</DR_Landmark_AcousticArray.options.1.successText>
@@ -39,6 +39,6 @@
 
   <!-- 沉船 -->
   <DR_Landmark_Shipwreck.label>沉船</DR_Landmark_Shipwreck.label>
-  <DR_Landmark_Shipwreck.description>声呐传回一道又长又硬的轮廓：一艘断成几截的钢壳船躺在海床上。派突击艇过去，乘员就能穿着潜水装备搜索进水的货舱。</DR_Landmark_Shipwreck.description>
+  <DR_Landmark_Shipwreck.description>一艘断成几截的船体残骸躺在海床上。</DR_Landmark_Shipwreck.description>
 
 </LanguageData>

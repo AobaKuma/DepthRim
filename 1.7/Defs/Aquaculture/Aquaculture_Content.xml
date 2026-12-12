@@ -6,7 +6,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_Aquaculture</defName>
     <label>net cage aquaculture</label>
-    <description>Hanging a net bag from a floating frame in a bay or on the open sea and raising fish in it: stocking, feeding with kibble, and harvesting before the weather or the water turns.\n\nUnlocks the surface net cage and a fish-only kibble recipe at the butcher table.</description>
+    <description>A fixed method of fish farming: hang a net bag from a floating frame in a bay or on the open sea, stock it with fish, feed them, and harvest before the weather or the water turns.</description>
     <baseCost>800</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -21,7 +21,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_WaterQuality</defName>
     <label>water quality management</label>
-    <description>Watching the dissolved oxygen in the cages and keeping it up when the water is warm, crowded or blooming.\n\nUnlocks the aerator.</description>
+    <description>Watching the dissolved oxygen in the cages, so you can step in when the water is warm, crowded or blooming and keep more of the fish alive.</description>
     <baseCost>1000</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -53,7 +53,7 @@
   <RecipeDef>
     <defName>DepthRim_MakeFishKibble</defName>
     <label>make fish kibble</label>
-    <description>Grind trash fish and spoiling catch into animal kibble. Fish only; yields a little less than ordinary kibble.</description>
+    <description>Grind trash fish and spoiling catch into animal kibble. Yields a little less than the ordinary recipe.</description>
     <jobString>Making fish kibble.</jobString>
     <workAmount>450</workAmount>
     <workSpeedStat>CookSpeed</workSpeedStat>

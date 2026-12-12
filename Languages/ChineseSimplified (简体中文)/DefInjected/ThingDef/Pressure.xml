@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: pressuriser -->
-  <DepthRim_Pressurizer.label>加压机</DepthRim_Pressurizer.label>
-  <!-- EN: A compressor that sets the pressure of the sealed chamber it stands in, so the people inside can adapt in steps before or after a dive. Requires power. -->
-  <DepthRim_Pressurizer.description>把所在的密闭舱室推到指定压力等级的压缩机，让里面的人照舱内的压力适应，不受外面影响。可以让从深处上来的人分段减压，也可以在下潜前先加压。\n\n舱室必须有屋顶而且密闭，地板全部是耐压甲板或船体平台，所有的门都是水密门。一台加压机最多控制 80 格的舱室。密闭的舱室在加压机关掉或断电后仍会保持原有的压力；不符合条件的房间则会慢慢泄压。\n\n墙和门必须撑得住压差，否则会慢慢被压坏，和对着海水时一样：单层一般墙撑得住浅海、水密门撑得住变温层、水密隔墙不限。开门会泄掉一些压力。走过水密门会不适的人不会自己通过。需要电力。</DepthRim_Pressurizer.description>
-  
-</LanguageData>

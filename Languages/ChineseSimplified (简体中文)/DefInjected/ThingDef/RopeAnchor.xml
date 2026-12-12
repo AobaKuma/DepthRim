@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: safety rope anchor -->
-  <DR_RopeAnchor.label>安全绳锚点</DR_RopeAnchor.label>
-  <!-- EN: A steel deck anchor with a coil of safety line. While under way or in rough seas, people working outside nearby are clipped on automatically so they are not swept overboard. -->
-  <DR_RopeAnchor.description>甲板上的钢制锚点，附两个扣环和一卷安全绳。潜艇航行中、或水面海况恶劣时，9 格内在舱外工作的人会自动扣上（最多两人），绳子能防止他们被冲走。墙会挡住绳子，门不会。\n\n锚点被摧毁或拆除时，绳子会立刻断开。</DR_RopeAnchor.description>
-  
-</LanguageData>

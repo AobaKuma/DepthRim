@@ -2,10 +2,10 @@
 <LanguageData>
   <!-- EN: ruin signal -->
   <DR_Landmark_AncientRuin.label>遗迹信号</DR_Landmark_AncientRuin.label>
-  <!-- EN: Beneath the noise of the abyss, the active sonar picks out a faint, perfectly regular echo: a structure on the deep seabed, older than any colony on this planet. This is what the research mission came here to find.\n\nSend a boarding craft. The chambers inside may still hold air, and whatever built them may still be waiting. -->
-  <DR_Landmark_AncientRuin.description>在深渊的杂音底下，主动声呐挑出了一道微弱却规律得过分的回声：深海海床上有一座建筑，比这颗星球上任何一个殖民地都古老。科研任务要找的就是它。\n\n派突击艇过去。里面的舱室也许还有空气，建造它的东西也许还在里面等着。</DR_Landmark_AncientRuin.description>
+  <!-- EN: A faint, perfectly regular echo: there is a structure on the deep seabed, perhaps an undersea facility or an ancient ruin. -->
+  <DR_Landmark_AncientRuin.description>一道微弱却规律得过分的回声，代表深海海床上有建筑，可能是海底设施或者古代遗迹。</DR_Landmark_AncientRuin.description>
   <!-- EN: crashed mechanoid ship -->
   <DR_Landmark_CrashedMechShip.label>坠毁的机械船</DR_Landmark_CrashedMechShip.label>
-  <!-- EN: The ruin data led here: a mechanoid ship broken apart on the shallow seabed. Among the wreckage, something still hums with gravitic power.\n\nSend a boarding craft. Inspect the grav engine, and it can lift a ship of your own into orbit. -->
-  <DR_Landmark_CrashedMechShip.description>遗迹数据指向这里：一艘机械船在浅海海床上摔成了好几截。残骸之间，还有什么东西在发出逆重引擎的嗡鸣。\n\n派突击艇过去。检查那台逆重引擎，它就能把你们自己的船送上轨道。</DR_Landmark_CrashedMechShip.description>
+  <!-- EN: A crashed gravship broken into pieces on the seabed. Among the wreckage, something is still causing a faint gravitational anomaly. -->
+  <DR_Landmark_CrashedMechShip.description>一艘坠毁的逆重飞船在海床上摔成了好几截。残骸之间，还有什么东西在造成微弱的重力异常。</DR_Landmark_CrashedMechShip.description>
 </LanguageData>

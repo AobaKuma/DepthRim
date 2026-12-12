@@ -28,7 +28,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_IceBreakerFrame</defName>
     <label>ice-breaker frame</label>
-    <description>Reinforcing ribs and hydraulic jacks that let a submarine under sea ice blow its ballast and punch up through the ice. Its upward sonar measures the ice above.\n\nMust be built inside a roofed cabin on a hull platform.</description>
+    <description>A heavy structure of reinforcing ribs and hydraulic jacks that lets a submarine under sea ice break through and surface.\n\nMust be built inside a roofed cabin on a hull platform.</description>
     <graphicData>
       <texPath>Thing/DR_Keel/Keel</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -98,7 +98,7 @@
   <TerrainDef ParentName="DepthRim_SeaIceBase">
     <defName>DepthRim_SeaIceSheet</defName>
     <label>sea ice</label>
-    <description>Floating sea ice, thick enough to walk and build on.</description>
+    <description>Floating sea ice, thick enough to walk and build on safely.</description>
     <renderPrecedence>352</renderPrecedence>
     <affordances>
       <li>Light</li>

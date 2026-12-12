@@ -62,7 +62,7 @@
     </researchPrerequisites>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <label>watertight door</label>
-    <description>A heavy, gasketed steel door. When one side is flooded deeper than a person's head, colonists without a working diving suit will not walk through it on their own. A damaged watertight door leaks far less than an ordinary wall.</description>
+    <description>A heavy, gasketed door. When one side is flooded deeper than a person's head, colonists without a working diving suit will not walk through it on their own.</description>
     <thingClass>DepthRim.Building_WatertightDoor</thingClass>
     <graphicData>
       <texPath>Things/Building/Door/Autodoor_Mover</texPath>
@@ -148,7 +148,7 @@
     </researchPrerequisites>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <label>pressure hull wall</label>
-    <description>A thick, ribbed wall of steel and plasteel built to hold back the sea. It barely leaks even when damaged, and can take a great deal of punishment.</description>
+    <description>A thick, ribbed wall of steel and plasteel, extremely pressure-resistant and durable, built to hold back the sea. It barely leaks even when damaged.</description>
     <graphicData>
       <texPath>Thing/ShipHull</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -200,7 +200,7 @@
   <ThingDef ParentName="ApparelBase">
     <defName>DepthRim_DivingSuit</defName>
     <label>diving suit</label>
-    <description>A sealed, insulated diving suit with an integrated air tank. It keeps the wearer alive under the ice, but it is heavy and clumsy. The tank refills automatically whenever the wearer is out of the water.</description>
+    <description>A heavy, sealed and insulated diving suit with an integrated air tank. It keeps the wearer alive in hostile water, but it is cumbersome and slow. The tank refills automatically whenever the wearer is out of the water.</description>
     <techLevel>Industrial</techLevel>
     <graphicData>
       <texPath>Thing/DiveSuit/DiveSuit_south</texPath>

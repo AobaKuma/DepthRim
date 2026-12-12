@@ -32,7 +32,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_PolarIceCap</defName>
     <label>subglacial ocean (shallows)</label>
-    <description>A dark, cold ocean sealed under the frozen sea, shallow here over the continental shelf. Mineral-rich, and within reach of an ice shaft dug through the sea ice.</description>
+    <description>A dark, cold ocean sealed under the frozen sea, still over the continental shelf here. The thick ice blocks out the sunlight, so life here depends on cracks in the ice and the lingering warmth of ocean currents to survive and breed.</description>
     <texture>World/Biomes/DepthRim/PolarIceCap</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.6</animalDensity>
@@ -85,7 +85,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_SubglacialThermocline</defName>
     <label>subglacial ocean (thermocline)</label>
-    <description>Cold, dark water under the sea ice, a few hundred meters to two kilometers deep over the continental slope. An ice shaft can still reach it.</description>
+    <description>Cold, dark water under the sea ice, a few hundred meters to two kilometers deep over the continental slope.</description>
     <texture>World/Biomes/DepthRim/PolarIceCap</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.4</animalDensity>
@@ -138,7 +138,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_SubglacialDeep</defName>
     <label>subglacial ocean (deep sea)</label>
-    <description>The deep polar basin beneath the sea ice: kilometers of black, near-freezing water over a quiet sea floor. Too deep for an ice shaft.</description>
+    <description>The deep polar basin beneath the sea ice: kilometers of black, near-freezing water over a quiet sea floor.</description>
     <texture>World/Biomes/DepthRim/PolarIceCap</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.2</animalDensity>
@@ -182,7 +182,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_SubglacialSeabed</defName>
     <label>subglacial ocean (abyssal seabed)</label>
-    <description>A trench beneath the sea ice, where the polar sea floor plunges under a continent. Crushing pressure, total darkness, and ice overhead.</description>
+    <description>A trench beneath the sea ice, where the polar sea floor plunges under a continent.</description>
     <texture>World/Biomes/DepthRim/PolarIceCap</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.1</animalDensity>
@@ -327,7 +327,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_DeepReef</defName>
     <label>deep coral reef</label>
-    <description>Cold, dim water on the continental slope or atop a seamount, where dark coral grows in slow, massive mounds below the reach of sunlight.</description>
+    <description>Cold, dim water on the continental slope or atop a seamount, below the reach of sunlight. Shaped by slow geological activity, dark coral grows here into massive mounds and prisms.</description>
     <texture>World/Biomes/DepthRim/DeepReef</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.8</animalDensity>
@@ -374,7 +374,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_SeabedPlain</defName>
     <label>seabed plain</label>
-    <description>A vast, flat expanse of sediment on the deep sea floor. Few rocks break the silence.</description>
+    <description>A vast, flat expanse of sediment on the deep sea floor, with almost no landmarks to take your bearings from.</description>
     <texture>World/Biomes/DepthRim/SeabedPlain</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.4</animalDensity>
@@ -470,7 +470,7 @@
   <BiomeDef ParentName="DepthRim_OceanBiomeBase">
     <defName>DepthRim_AbyssalTrench</defName>
     <label>abyssal trench</label>
-    <description>The edge of an ocean trench, where the sea floor plunges beneath a continent along a subduction fault. Sheer cliffs fall away into bottomless dark.</description>
+    <description>The edge of a subduction trench, where the sea floor plunges beneath a continent along a fault. Sheer cliffs fall away into bottomless dark, down to where the plates meet.</description>
     <texture>World/Biomes/DepthRim/AbyssalTrench</texture>
     <!-- 魚（Fish_Races.xml）：體型決定魚的生成比例，品種由水溫與生態區決定 -->
     <animalDensity>0.1</animalDensity>

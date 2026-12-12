@@ -9,7 +9,7 @@
   <DepthRim.OceanLandmarkDef MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>DR_Landmark_CrashedMechShip</defName>
     <label>crashed mechanoid ship</label>
-    <description>The ruin data led here: a mechanoid ship broken apart on the shallow seabed. Among the wreckage, something still hums with gravitic power.\n\nSend a boarding craft. Inspect the grav engine, and it can lift a ship of your own into orbit.</description>
+    <description>A crashed gravship broken into pieces on the seabed. Among the wreckage, something is still causing a faint gravitational anomaly.</description>
     <kind>Site</kind>
     <worldObjectDef>DR_LandmarkSite_CrashedMechShip</worldObjectDef>
     <commonality>0</commonality>
@@ -19,8 +19,8 @@
 
   <WorldObjectDef MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>DR_LandmarkSite_CrashedMechShip</defName>
-    <label>crashed mechanoid ship</label>
-    <description>A mechanoid ship wrecked on the shallow seabed.</description>
+    <label>crashed gravship</label>
+    <description>A gravship wrecked on the shallow seabed.</description>
     <worldObjectClass>DepthRim.WorldObject_LandmarkSite</worldObjectClass>
     <mapGenerator>DR_CrashedMechShipSite</mapGenerator>
     <canBePlayerHome>false</canBePlayerHome>

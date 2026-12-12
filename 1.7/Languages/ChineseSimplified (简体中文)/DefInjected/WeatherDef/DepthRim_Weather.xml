@@ -2,15 +2,15 @@
 <LanguageData>
 
   <DepthRim_Undersea.label>海底</DepthRim_Undersea.label>
-  <DepthRim_Undersea.description>海床上没有天气，只有冰冷黑暗的海水。</DepthRim_Undersea.description>
+  <DepthRim_Undersea.description>海床上没有天气可言，只有冰冷黑暗的海水。</DepthRim_Undersea.description>
 
   <DepthRim_UnderIce.label>冰下</DepthRim_UnderIce.label>
   <DepthRim_UnderIce.description>头顶被海冰封住，几乎透不进日光；没有灯就近乎伸手不见五指。</DepthRim_UnderIce.description>
 
   <DepthRim_RoughSea.label>恶劣海况</DepthRim_RoughSea.label>
-  <DepthRim_RoughSea.description>强风把海面推成又陡又碎的大浪，浪花漫过低矮的甲板：户外存放的东西会被卷走，海边的建筑被浪拍打受损，舱外没扣安全绳的人可能被冲进海里。</DepthRim_RoughSea.description>
+  <DepthRim_RoughSea.description>强风把海面推成又陡又碎的大浪，浪花漫过低矮的甲板：户外存放的东西会被卷走，海边的建筑被浪拍打受损，没有佩挂安全绳的人在外面作业，有可能被拍进海里失踪。</DepthRim_RoughSea.description>
 
   <DepthRim_RoughSeaStorm.label>海上暴风雨</DepthRim_RoughSeaStorm.label>
-  <DepthRim_RoughSeaStorm.description>开放海面上的暴风雨：倾盆大雨、雷电，巨浪打过甲板。在外面的东西都有危险，没有安全绳的人不该出去。</DepthRim_RoughSeaStorm.description>
+  <DepthRim_RoughSeaStorm.description>开放海面上的暴风雨：倾盆大雨、雷电，巨浪打过甲板。在外面的东西都有危险，没有佩挂安全绳的人在外面作业，有可能被拍进海里失踪。</DepthRim_RoughSeaStorm.description>
 
 </LanguageData>

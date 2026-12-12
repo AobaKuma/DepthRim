@@ -29,7 +29,7 @@
   <ThingDef ParentName="DepthRim_SonarBase">
     <defName>DepthRim_ActiveSonar</defName>
     <label>active sonar</label>
-    <description>A hull-mounted array that sends out sound pulses and listens for the echoes. It sees far, but every ping gives away your position to passive homing torpedoes.</description>
+    <description>A detector array mounted on an underwater platform or submarine that actively sends out sound pulses and listens for the echoes. It sees far and clearly, but gives away its own position.</description>
     <graphicData>
       <texPath>Thing/DR_Sonar/ActiveSonar</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -73,7 +73,7 @@
   <ThingDef ParentName="DepthRim_SonarBase">
     <defName>DepthRim_PassiveSonar</defName>
     <label>passive sonar</label>
-    <description>A hydrophone array that only listens. It emits nothing, so homing torpedoes cannot find it, but it only hears what is close and loud, such as thrusters and incoming torpedoes.\n\nThe thermocline bends sound for passive sonar too.</description>
+    <description>A hydrophone array that passively listens to the noise of the sea and picks out anything unusual. It can analyze nearby sounds, such as thrusters and incoming torpedoes, without giving itself away.</description>
     <graphicData>
       <texPath>Thing/DR_Sonar/PassiveSonar</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -113,7 +113,7 @@
   <ThingDef ParentName="DepthRim_SonarBase">
     <defName>DepthRim_FireControlSonar</defName>
     <label>fire-control sonar</label>
-    <description>A narrow-beam sonar that tracks an incoming torpedo closely enough to steer an anti-torpedo torpedo onto it, two at a time. It needs anti-torpedo torpedoes loaded in a torpedo tube, and a search sonar on the same map to hear the torpedo coming.</description>
+    <description>A narrow-beam sonar that pins down the exact position of an incoming torpedo and can guide anti-torpedo interceptors onto it.</description>
     <graphicData>
       <texPath>Thing/DR_Sonar/PassiveSonar</texPath>
       <graphicClass>Graphic_Single</graphicClass>

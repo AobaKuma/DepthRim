@@ -2,7 +2,7 @@
 <LanguageData>
 
   <DepthRim_SeaIceSheet.label>海冰</DepthRim_SeaIceSheet.label>
-  <DepthRim_SeaIceSheet.description>浮在海上的冰，厚到可以行走、建造。</DepthRim_SeaIceSheet.description>
+  <DepthRim_SeaIceSheet.description>海上浮冰，厚到可以安全行走与建造建筑。</DepthRim_SeaIceSheet.description>
   <DepthRim_IceCracked.label>裂开的海冰</DepthRim_IceCracked.label>
   <DepthRim_IceCracked.description>被浮上来的船体顶裂的海冰。结冻几天之后裂缝会重新冻合。</DepthRim_IceCracked.description>
   <DepthRim_IceRubble.label>碎冰堆</DepthRim_IceRubble.label>

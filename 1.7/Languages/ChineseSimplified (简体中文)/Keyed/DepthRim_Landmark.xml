@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
-  <!-- 声呐地标（Docs/声呐地标与穿梭艇探索_机制设计.md） -->
+  <!-- 声呐地标（Docs/聲納地標與穿梭艇探索_機制設計.md） -->
   <!-- EN: Sonar picked up a new contact worth investigating. -->
   <DepthRim.Landmark.Discovered>声呐捕捉到一个值得调查的新接触。</DepthRim.Landmark.Discovered>
   <!-- EN: Too far away to tell what it is. Get it within half the sonar's range. -->

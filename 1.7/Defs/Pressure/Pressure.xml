@@ -88,7 +88,7 @@
       <li>DepthRim_PressureEngineering</li>
     </researchPrerequisites>
     <label>pressure deck</label>
-    <description>Hull platform plating laid on solid ground as a floor. A room floored entirely with it, closed with watertight doors, can be held at pressure by a pressurizer.</description>
+    <description>A floor made for pressure compartments. A room floored entirely with it and closed with watertight doors can be held at a set pressure by a pressurizer.</description>
     <texturePath>Thing/DR_LightPlatform/Platform</texturePath>
     <edgeType>Hard</edgeType>
     <renderPrecedence>240</renderPrecedence>

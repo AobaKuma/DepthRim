@@ -115,7 +115,7 @@
   <WorldObjectDef>
     <defName>DepthRim_WreckedPlatformSite</defName>
     <label>platform wreck</label>
-    <description>The wreck of your crew's sea platform, still smoldering on the waves.</description>
+    <description>The wreck of your crew's sea platform.</description>
     <worldObjectClass>DepthRim.WorldObject_SeaSurfaceSite</worldObjectClass>
     <mapGenerator>DepthRim_WreckedPlatform</mapGenerator>
     <canBePlayerHome>true</canBePlayerHome>
@@ -172,9 +172,9 @@
     <layerWhitelist>
       <li>DepthRim_Ocean</li>
     </layerWhitelist>
-    <textEnemy>Mechanoid pods have sunk to the seabed at the edge of the area. A group of {0} from {1} is walking in!</textEnemy>
-    <textFriendly>Pods carrying friendly {0} from {1} have sunk to the seabed nearby.</textFriendly>
-    <textWillArrive>{0_pawnsPluralDef} will arrive in pods sinking to the seabed.</textWillArrive>
+    <textEnemy>Drop pods have sunk to the seabed at the edge of the area. A group of {0} from {1} is walking in!</textEnemy>
+    <textFriendly>Drop pods carrying friendly {0} from {1} have sunk to the seabed nearby.</textFriendly>
+    <textWillArrive>{0_pawnsPluralDef} will arrive in drop pods sinking to the seabed.</textWillArrive>
   </PawnsArrivalModeDef>
 
   <!-- 把追兵帶進友善據點、據點被機械摧毀（§3.6.1）：好感變化的原因 -->

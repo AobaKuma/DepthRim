@@ -15,7 +15,7 @@
   <WeatherDef>
     <defName>DepthRim_RoughSea</defName>
     <label>rough sea</label>
-    <description>A hard wind is driving the sea into steep, breaking waves. Spray washes over low decks: things stored outside can be carried off, structures at the water's edge take a pounding, and anyone outside without a safety line can be swept away.</description>
+    <description>A hard wind is driving the sea into steep, breaking waves. Spray washes over low decks: things stored outside can be carried off, structures at the water's edge take a pounding, and anyone working outside without a safety line can be swept into the sea and lost.</description>
     <isBad>true</isBad>
     <temperatureRange>-999~999</temperatureRange>
     <windSpeedFactor>1.6</windSpeedFactor>
@@ -67,7 +67,7 @@
   <WeatherDef>
     <defName>DepthRim_RoughSeaStorm</defName>
     <label>storm at sea</label>
-    <description>A full storm over open water: driving rain, lightning and waves breaking across the decks. Anything outside is at risk, and nobody should be out without a safety line.</description>
+    <description>A full storm over open water: driving rain, lightning and waves breaking across the decks. Anything outside is at risk, and anyone working outside without a safety line can be swept into the sea and lost.</description>
     <isBad>true</isBad>
     <temperatureRange>0~999</temperatureRange>
     <windSpeedFactor>2.0</windSpeedFactor>

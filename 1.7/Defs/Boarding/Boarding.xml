@@ -9,7 +9,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_BoardingCraft</defName>
     <label>boarding craft</label>
-    <description>A squat assault craft that cuts its way into a hull without breaking the seal, then lets its boarding party out. It waits for them; when the raid falls back, the survivors climb back aboard and it leaves.\n\nDestroy it and the boarders have no way home.</description>
+    <description>A fast assault craft for boarding underwater facilities and submarines. It cuts into a hull without breaking the seal and lets out the crew it carries.</description>
     <thingClass>DepthRim.Building_BoardingCraft</thingClass>
     <graphicData>
       <texPath>Thing/DR_Boarding/BoardingCraft</texPath>
@@ -213,7 +213,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_MoonPool</defName>
     <label>moon pool</label>
-    <description>A sealed well in the deck, open to the sea below, where a boarding craft can be built, docked and launched. Build a boarding craft on top of it.</description>
+    <description>A well in the hull open to the sea below, so underwater craft can be launched from calmer water. Work boats or a diving bell can be built, docked and launched here.</description>
     <graphicData>
       <texPath>Thing/DR_MoonPool</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -249,7 +249,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_PlayerBoardingCraft</defName>
     <label>boarding craft</label>
-    <description>Your own boarding craft. It carries a boarding party to a nearby vessel and cuts into its sealed compartments without breaking the seal.
+    <description>A fast assault craft for boarding underwater facilities and submarines. It cuts into a hull without breaking the seal and lets out the crew it carries.
 
 Must be built on a moon pool.</description>
     <thingClass>DepthRim.Building_BoardingCraft</thingClass>

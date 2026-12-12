@@ -1,17 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DepthRim_Torpedo_Warhead_HE.label>鱼雷高爆战斗部</DepthRim_Torpedo_Warhead_HE.label>
-  <DepthRim_Torpedo_Warhead_HE.description>重型高爆装药。在水下，爆炸会撕开船壳板，被打穿的地方就开始进水。</DepthRim_Torpedo_Warhead_HE.description>
+  <DepthRim_Torpedo_Warhead_HE.description>重型高爆装药。水下爆炸会撕开船壳板，被打穿的地方就开始进水。</DepthRim_Torpedo_Warhead_HE.description>
   <DepthRim_Torpedo_Guidance_Straight.label>直航陀螺仪</DepthRim_Torpedo_Guidance_Straight.label>
-  <DepthRim_Torpedo_Guidance_Straight.description>让鱼雷保持航向的陀螺仪。没有导引头：抵达目标区中央附近，打到什么算什么。</DepthRim_Torpedo_Guidance_Straight.description>
+  <DepthRim_Torpedo_Guidance_Straight.description>让鱼雷保持航向的陀螺仪。只能保证抵达目标区域的中央附近。</DepthRim_Torpedo_Guidance_Straight.description>
   <DepthRim_Torpedo_Guidance_PassiveHoming.label>被动寻的导引头</DepthRim_Torpedo_Guidance_PassiveHoming.label>
-  <DepthRim_Torpedo_Guidance_PassiveHoming.description>朝最吵的敌方主动声呐制导的水听器导引头。听不到主动声呐时，会打耗电最多的建筑。</DepthRim_Torpedo_Guidance_PassiveHoming.description>
+  <DepthRim_Torpedo_Guidance_PassiveHoming.description>朝最大声源航行的水听器导引头。</DepthRim_Torpedo_Guidance_PassiveHoming.description>
   <DepthRim_Torpedo_Guidance_Wire.label>线导</DepthRim_Torpedo_Guidance_Wire.label>
-  <DepthRim_Torpedo_Guidance_Wire.description>拉着导线连回发射艇，乘员能在发射后操纵鱼雷追击移动中的潜艇。瞄准船上最坚固的敌方结构，其次是最大的生物。</DepthRim_Torpedo_Guidance_Wire.description>
+  <DepthRim_Torpedo_Guidance_Wire.description>通过导线连回发射艇，乘员能在发射后操纵鱼雷追击移动中的潜艇。</DepthRim_Torpedo_Guidance_Wire.description>
   <DepthRim_Torpedo_Payload_None.label>无载荷</DepthRim_Torpedo_Payload_None.label>
   <DepthRim_Torpedo_Payload_None.description>没有次级装药。</DepthRim_Torpedo_Payload_None.description>
   <DepthRim_Torpedo_Payload_Noisemaker.label>声学诱饵</DepthRim_Torpedo_Payload_Noisemaker.label>
-  <DepthRim_Torpedo_Payload_Noisemaker.description>被敌方锁定时放出的噪音弹。这阵声响可以打断一次火控锁定，之后就用完了。</DepthRim_Torpedo_Payload_Noisemaker.description>
+  <DepthRim_Torpedo_Payload_Noisemaker.description>一种一次性干扰装置，能在被锁定时放出噪音诱饵，干扰对方的锁定。</DepthRim_Torpedo_Payload_Noisemaker.description>
   <DepthRim_AntiTorpedo_Warhead_Proximity.label>声学近炸装药</DepthRim_AntiTorpedo_Warhead_Proximity.label>
   <DepthRim_AntiTorpedo_Warhead_Proximity.description>小型装药，配声学近炸引信：听到目标鱼雷从近处经过就引爆。</DepthRim_AntiTorpedo_Warhead_Proximity.description>
+
+  <DepthRim_Torpedo_Warhead_HE.designWord>高爆</DepthRim_Torpedo_Warhead_HE.designWord>
+  <DepthRim_Torpedo_Guidance_PassiveHoming.designWord>被动寻的</DepthRim_Torpedo_Guidance_PassiveHoming.designWord>
+  <DepthRim_Torpedo_Guidance_Wire.designWord>线导</DepthRim_Torpedo_Guidance_Wire.designWord>
+  <DepthRim_Torpedo_Payload_Noisemaker.designWord>诱饵</DepthRim_Torpedo_Payload_Noisemaker.designWord>
+
 </LanguageData>

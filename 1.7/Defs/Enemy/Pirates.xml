@@ -10,7 +10,7 @@
   <WorldObjectDef>
     <defName>DepthRim_PirateSubmarine</defName>
     <label>pirate submarine</label>
-    <description>A pirate attack submarine prowling the sea lanes. It fires torpedoes at your ocean maps and shoots down incoming torpedoes with its own interceptors. Wear its hull down with torpedoes until it sinks, or send a boarding craft to take it.</description>
+    <description>A pirate attack submarine prowling the sea lanes. Until it moves on, it keeps firing torpedoes at your ocean maps.</description>
     <worldObjectClass>DepthRim.WorldObject_PirateSubmarine</worldObjectClass>
     <mapGenerator>DepthRim_PirateSubHull</mapGenerator>
     <useDynamicDrawer>true</useDynamicDrawer>
@@ -93,7 +93,7 @@
     <baseChance>0.5</baseChance>
     <minRefireDays>12</minRefireDays>
     <letterLabel>Pirate submarine</letterLabel>
-    <letterText>Your sonar operators report a pirate submarine prowling the sea lanes near {0}. It will fire torpedoes at your ocean maps.\n\nIt carries anti-torpedo torpedoes of its own. Wear its hull down with a few torpedo hits until it sinks, or send a boarding craft from a moon pool to storm it.</letterText>
+    <letterText>Your sonar operators report a pirate submarine prowling the sea lanes near {0}. It will keep firing torpedoes.\n\nFight back with torpedoes, or send a shuttle boat to board it.</letterText>
     <letterDef>ThreatBig</letterDef>
     <modExtensions>
       <li Class="DepthRim.PirateSubmarineIncidentExtension">

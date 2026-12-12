@@ -2,25 +2,25 @@
 <LanguageData>
 
   <DepthRim_IceShaft.label>升降井</DepthRim_IceShaft.label>
-  <DepthRim_IceShaft.description>裝有貨運升降機的深井，通往地表之下的海洋。只能通到淺海或變溫層。</DepthRim_IceShaft.description>
+  <DepthRim_IceShaft.description>一個裝有貨運升降機的深井，能直接通往海冰之下的地下海洋。下方是深海或深海海床時鑽不到海底，升降機會停在開放水域中央的一塊小平台上。</DepthRim_IceShaft.description>
 
   <DepthRim_IceShaftBottom.label>井底著陸點</DepthRim_IceShaftBottom.label>
-  <DepthRim_IceShaftBottom.description>升降井的井底平台。籠子會升回地表基地。</DepthRim_IceShaftBottom.description>
+  <DepthRim_IceShaftBottom.description>升降井的井底平台。</DepthRim_IceShaftBottom.description>
 
   <DepthRim_WatertightDoor.label>水密門</DepthRim_WatertightDoor.label>
-  <DepthRim_WatertightDoor.description>加了密封墊的厚重鋼門。門的任一側水深超過頭頂時，沒有可用潛水服的殖民者不會自己走過去。受損的水密門滲水量遠低於一般牆。</DepthRim_WatertightDoor.description>
+  <DepthRim_WatertightDoor.description>加了密封墊的厚重艙門。門的任一側水深超過頭頂時，沒有可用潛水服的殖民者不會自己走過去。</DepthRim_WatertightDoor.description>
   <DepthRim_PressureHatch.label>耐壓艙門</DepthRim_PressureHatch.label>
-  <DepthRim_PressureHatch.description>可承受海床水壓的厚重塑鋼艙門。要潛到變溫層以下，所有朝外的門都必須是耐壓艙門。</DepthRim_PressureHatch.description>
+  <DepthRim_PressureHatch.description>可承受海床水壓的厚重塑鋼艙門。如果要潛到變溫層之下那麼所有對外的門都必須是耐壓艙門。</DepthRim_PressureHatch.description>
   <DepthRim_BilgePump.label>艙底排水泵</DepthRim_BilgePump.label>
-  <DepthRim_BilgePump.description>把所在密閉艙室的積水抽出去的電動泵。抽不了和外海相通的開放水域。</DepthRim_BilgePump.description>
+  <DepthRim_BilgePump.description>將所在密閉艙室的積水抽出去的電動泵。抽不了和外海相通的開放水域。</DepthRim_BilgePump.description>
 
   <DepthRim_DivingSuit.label>潛水服</DepthRim_DivingSuit.label>
-  <DepthRim_DivingSuit.description>密封隔熱的潛水服，附整合式氧氣瓶。讓穿著者在冰層下活下來，但笨重遲緩。離開水面時氧氣瓶會自動回充。</DepthRim_DivingSuit.description>
+  <DepthRim_DivingSuit.description>密封隔熱的重型潛水服，附整合式氧氣瓶。讓穿著者能夠在惡劣的水下環境活下來，但笨重遲緩。離開水面時氧氣瓶會自動回充。</DepthRim_DivingSuit.description>
 
   <DepthRim_PressureHullWall.label>抗壓水密牆</DepthRim_PressureHullWall.label>
-  <DepthRim_PressureHullWall.description>鋼與塑鋼構成的厚實肋牆，專門用來擋住海水。即使受損也幾乎不滲水，而且非常耐打。</DepthRim_PressureHullWall.description>
+  <DepthRim_PressureHullWall.description>由鋼鐵與塑鋼構成的厚實肋牆，具有極高的抗壓性與耐久用來擋住海水。即使受損也幾乎不滲水。</DepthRim_PressureHullWall.description>
   <DepthRim_CoralRock.label>珊瑚岩</DepthRim_CoralRock.label>
-  <DepthRim_CoralRock.description>淺色礁珊瑚經過數百年長成的堅硬岩脊。可以開採並切成輕巧、好看的石磚。</DepthRim_CoralRock.description>
+  <DepthRim_CoralRock.description>淺色礁珊瑚經過數百年長成的堅硬岩脊。可以開採並切成輕巧好看的石磚。</DepthRim_CoralRock.description>
   <DepthRim_ChunkCoral.label>珊瑚石塊</DepthRim_ChunkCoral.label>
   <DepthRim_ChunkCoral.description>一塊礁珊瑚。可以切成珊瑚磚。</DepthRim_ChunkCoral.description>
   <DepthRim_BlocksCoral.label>珊瑚磚</DepthRim_BlocksCoral.label>
@@ -34,19 +34,19 @@
   <DepthRim_BlocksDarkCoral.description>緻密冷水珊瑚切成的石磚。很重，也非常堅固。</DepthRim_BlocksDarkCoral.description>
   <DepthRim_BlocksDarkCoral.stuffProps.stuffAdjective>深色珊瑚</DepthRim_BlocksDarkCoral.stuffProps.stuffAdjective>
   <DepthRim_Kelp.label>海藻</DepthRim_Kelp.label>
-  <DepthRim_Kelp.description>扎根在淤泥裡、隨水擺動的高大海藻。不需要日光也能在冰冷的近岸海水裡生長，可以採收當作食物。</DepthRim_Kelp.description>
+  <DepthRim_Kelp.description>扎根在淤泥裡、隨水擺動的高大海藻。不需要日光也能在冰冷的近岸海水裡生長，可以採收作為食物。</DepthRim_Kelp.description>
   <DepthRim_RawKelp.label>生海藻</DepthRim_RawKelp.label>
   <DepthRim_RawKelp.description>剛採收的海藻。又鹹又有嚼勁，生吃可以，煮過更好。</DepthRim_RawKelp.description>
 
   <!-- 潛艇 -->
   <DepthRim_Keel.label>龍骨框架</DepthRim_Keel.label>
-  <DepthRim_Keel.description>把船體平台結成一體的巨大耐壓框架。以鋼樑相連的龍骨架組成一艘潛艇，範圍內的一切都會跟著它走。\n\n只能蓋在船體平台上。</DepthRim_Keel.description>
+  <DepthRim_Keel.description>把船體平台結成一體的巨大耐壓框架。以鋼樑相連的龍骨架組成一艘潛艇。\n\n只能蓋在船體平台上。</DepthRim_Keel.description>
   <DepthRim_KeelSmall.label>小型龍骨框架</DepthRim_KeelSmall.label>
   <DepthRim_KeelSmall.description>用於較小一段船體平台的輕型耐壓框架。本身沒有連結範圍：必須蓋在龍骨框架的連結範圍內，也只能連到龍骨框架。\n\n只能蓋在船體平台上。</DepthRim_KeelSmall.description>
   <DepthRim_BallastTank.label>壓載水艙</DepthRim_BallastTank.label>
-  <DepthRim_BallastTank.description>耐壓的水艙：灌水讓船體下沉、吹氣讓它上浮。船體上至少要有一座才能下潛。</DepthRim_BallastTank.description>
+  <DepthRim_BallastTank.description>用於控制潛艇整體浮力來進行上浮及下潛的封閉水艙，在船體上至少要有一座才能下潛。</DepthRim_BallastTank.description>
   <DepthRim_Helm.label>潛艇艦橋</DepthRim_Helm.label>
-  <DepthRim_Helm.description>所在潛艇的航行與下潛控制台。在這裡規劃航程、確認電池存量與整備狀態、設定巡航深度，並下令離港。</DepthRim_Helm.description>
+  <DepthRim_Helm.description>用於控制潛艇航行與下潛的控制台。船員能在這裡規劃航程、確認電池存量與整備狀態、設定巡航深度以及下令離港。</DepthRim_Helm.description>
   <DepthRim_Thruster.label>水下推進器</DepthRim_Thruster.label>
   <DepthRim_Thruster.description>裝在潛艇船體上的電動螺旋槳推進器。推力不大，但構造簡單、容易維修。只有潛艇航行時才從船上的電池全速取電，運轉時的噪音會被被動聲納聽見。</DepthRim_Thruster.description>
   <DepthRim_AdvancedThruster.label>先進水下推進器</DepthRim_AdvancedThruster.label>
@@ -59,34 +59,34 @@
   <DepthRim_SurfaceThruster.description>讓船在水面上航行的柴電螺旋槳推進器。只有船在航行時才從船上的電池取電。在水下沒有作用：潛艇下潛之後要靠水下推進器移動。</DepthRim_SurfaceThruster.description>
 
   <DepthRim_ActiveSonar.label>主動聲納</DepthRim_ActiveSonar.label>
-  <DepthRim_ActiveSonar.description>裝在船體上、發出聲波脈衝並接收回聲的陣列。看得遠，但每一次發聲都會向被動歸向魚雷暴露位置。</DepthRim_ActiveSonar.description>
+  <DepthRim_ActiveSonar.description>裝在水下平台或潛艇上主動發出聲波脈衝並接收回聲的探測器陣列。探測距離遠且清晰但會暴露自身位置。</DepthRim_ActiveSonar.description>
   <DepthRim_PassiveSonar.label>被動聲納</DepthRim_PassiveSonar.label>
-  <DepthRim_PassiveSonar.description>只聽不發的水聽器陣列。不發出任何聲音，歸向魚雷找不到它，但只聽得到近處的響亮聲音，例如推進器與來襲的魚雷。\n\n溫躍層對被動聲納一樣有遮蔽效果。</DepthRim_PassiveSonar.description>
+  <DepthRim_PassiveSonar.description>一種被動收聽海洋噪音並過濾出異常聲響的水聽器陣列。能在不暴露自身的前提下分析近處的聲音，例如推進器與來襲的魚雷。</DepthRim_PassiveSonar.description>
 
   <DepthRim_Torpedo.label>魚雷</DepthRim_Torpedo.label>
   <DepthRim_Torpedo.description>重型魚雷，裝進魚雷發射管後射向地圖外的目標。只能走海路。戰鬥部、導引與酬載可以在裝配分頁更換。</DepthRim_Torpedo.description>
   <DepthRim_TorpedoTube.label>魚雷發射管</DepthRim_TorpedoTube.label>
-  <DepthRim_TorpedoTube.description>一對耐壓發射管，對地圖外、走海路到得了的目標發射魚雷。裝在這裡的反魚雷魚雷由射控聲納發射。\n\n需要電力。</DepthRim_TorpedoTube.description>
+  <DepthRim_TorpedoTube.description>一對耐壓發射管，對遠距離的目標發射重型魚雷。或者由射控聲納發射反魚雷攔截彈。</DepthRim_TorpedoTube.description>
   <DepthRim_AntiTorpedo.label>反魚雷魚雷</DepthRim_AntiTorpedo.label>
-  <DepthRim_AntiTorpedo.description>短而快的攔截魚雷。裝進魚雷發射管後，火控聲納會自動把它射向朝這張地圖來的魚雷。只打魚雷。</DepthRim_AntiTorpedo.description>
+  <DepthRim_AntiTorpedo.description>短而快的攔截魚雷。裝進魚雷發射管後，射控聲納會自動把它射向朝這張地圖來的魚雷。只打魚雷。</DepthRim_AntiTorpedo.description>
   <DepthRim_SupercavitatingGun.label>超空泡近防砲</DepthRim_SupercavitatingGun.label>
-  <DepthRim_SupercavitatingGun.description>鏢彈在水中也不減速的速射砲。會擊落這張地圖上聲納聽得到的來襲魚雷。\n\n需要電力與鋼製鏢彈。</DepthRim_SupercavitatingGun.description>
-  <DepthRim_FireControlSonar.label>火控聲納</DepthRim_FireControlSonar.label>
-  <DepthRim_FireControlSonar.description>窄波束聲納，能把來襲的魚雷追得夠緊，引導反魚雷魚雷撞上去，一次兩枚。需要魚雷發射管裡裝著反魚雷魚雷，同一張地圖上也要有搜索聲納先聽到魚雷。</DepthRim_FireControlSonar.description>
+  <DepthRim_SupercavitatingGun.description>在水中也不減速的速射鏢彈發射器。能夠攔截來襲的魚雷以及靠近的水下突擊隊。\n\n需要鋼製鏢彈作為彈藥。</DepthRim_SupercavitatingGun.description>
+  <DepthRim_FireControlSonar.label>射控聲納</DepthRim_FireControlSonar.label>
+  <DepthRim_FireControlSonar.description>一種能夠鎖定來襲魚雷精確位置的窄波束聲納，同時具備引導反魚雷攔截彈的能力。</DepthRim_FireControlSonar.description>
   <DepthRim_BoardingCraft.label>跳幫突擊艇</DepthRim_BoardingCraft.label>
-  <DepthRim_BoardingCraft.description>矮胖的突擊艇，切穿船殼時不會破壞密閉，然後放出跳幫小隊。它會等他們回來；襲擊撤退時，存活的人爬回艇上，艇就離開。\n\n摧毀它，跳幫的人就回不了家。</DepthRim_BoardingCraft.description>
+  <DepthRim_BoardingCraft.description>一種用於水下設施與潛艇跳幫的高速突擊艇，切穿船殼時能在不破壞密閉的狀況下釋放搭載的乘員。</DepthRim_BoardingCraft.description>
   <DepthRim_BoardingCraftIncoming.label>跳幫突擊艇（來襲中）</DepthRim_BoardingCraftIncoming.label>
   <DepthRim_BoardingCraftLeaving.label>跳幫突擊艇（離開中）</DepthRim_BoardingCraftLeaving.label>
   <DepthRim_MoonPool.label>月池</DepthRim_MoonPool.label>
-  <DepthRim_MoonPool.description>甲板上一口密封的井，底下直通大海，可以在這裡建造、停靠與放出突擊艇。在上面建一艘突擊艇吧。</DepthRim_MoonPool.description>
+  <DepthRim_MoonPool.description>船體內直通大海的井口，能夠讓水下作業在更平穩的環境下釋放載具，可以在這裡建造、停靠與放出各式水下作業艇或者潛水鐘。</DepthRim_MoonPool.description>
   <DepthRim_PlayerBoardingCraft.label>突擊艇</DepthRim_PlayerBoardingCraft.label>
-  <DepthRim_PlayerBoardingCraft.description>我方的跳幫突擊艇。載著登艦隊前往附近的船艦，切開對方的密封艙而不破壞密封。\n\n必須蓋在月池上。</DepthRim_PlayerBoardingCraft.description>
+  <DepthRim_PlayerBoardingCraft.description>一種用於水下設施與潛艇跳幫的高速突擊艇，切穿船殼時能在不破壞密閉的狀況下釋放搭載的乘員。\n\n必須蓋在月池上。</DepthRim_PlayerBoardingCraft.description>
 
   <DepthRim_PlatformPillar.label>平台支柱</DepthRim_PlatformPillar.label>
   <DepthRim_PlatformPillar.description>打進海床的巨大支柱，撐起浪頭之上的海上平台。柱內的升降機連接下方的水面與上方的平台。\n\n蓋在浮船旁邊的開放海面上。</DepthRim_PlatformPillar.description>
 
   <DepthRim_Pressurizer.label>加壓機</DepthRim_Pressurizer.label>
-  <DepthRim_Pressurizer.description>設定所在密閉艙室壓力的壓縮機，讓裡面的人在下潛前後分段適應。需要電力。</DepthRim_Pressurizer.description>
+  <DepthRim_Pressurizer.description>設定所在密閉艙室壓力的壓縮機，讓裡面的人能夠在下潛作業前後進行分段適應。需要電力。</DepthRim_Pressurizer.description>
   <DepthRim_PlatformPillarTop.label>平台支柱頂</DepthRim_PlatformPillarTop.label>
   <DepthRim_PlatformPillarTop.description>平台支柱的頂端，裡面有通往水面的升降梯。</DepthRim_PlatformPillarTop.description>
 
@@ -96,7 +96,7 @@
   <DR_UnderwaterVolcano.description>黑色火山岩堆成的煙囪，由噴湧而出、富含礦物的熱水一層層堆積而成，從不停止冒煙。如果被圍在房間裡，會讓房間迅速升溫。</DR_UnderwaterVolcano.description>
 
   <DR_RopeAnchor.label>安全繩錨點</DR_RopeAnchor.label>
-  <DR_RopeAnchor.description>附有安全繩的鋼製甲板錨點。航行中或海況惡劣時，附近在艙外工作的人會自動扣上，不會被沖走。</DR_RopeAnchor.description>
+  <DR_RopeAnchor.description>附有安全繩的鋼製甲板錨點。航行中或海況惡劣時，附近在艙外工作的人會自動扣上來防止被海浪沖走。</DR_RopeAnchor.description>
 
   <DR_ColdSeep.label>冷泉</DR_ColdSeep.label>
   <DR_ColdSeep.description>海床上的裂縫，甲烷與硫化氫從沉積物裡慢慢滲出。以這些氣體維生的細菌在周圍長成灰白色的菌墊，奇特的生物聚集在菌墊上。在旁邊架設海底採樣器就能研究它。</DR_ColdSeep.description>
@@ -111,6 +111,17 @@
   <DR_OceanCurrentTurbine.description>固定在海床上、由洋流推動的導管渦輪機。必須完全沒入水中，水流路徑也要暢通。淺海的洋流最強。</DR_OceanCurrentTurbine.description>
 
   <DepthRim_ShuttleBoat.label>交通艇</DepthRim_ShuttleBoat.label>
-  <DepthRim_ShuttleBoat.description>往返船艦、平台與岸邊或逃生用的小型封閉式船隻。燒化學燃料；在水下放開時會自己浮上海面。</DepthRim_ShuttleBoat.description>
+  <DepthRim_ShuttleBoat.description>一種用於往返船艦、平台與岸邊或緊急逃生的小型封閉式船隻。消耗化學燃料驅動；在水下釋放時能夠透過浮力來自行浮上海面。</DepthRim_ShuttleBoat.description>
+
+  <DepthRim_Plant_SeaGrapes.description>沿著匍匐莖長出一串串小珠般氣泡的海藻。可以播種在肥沃的海床上，不需要日光，但只能在水下生長。</DepthRim_Plant_SeaGrapes.description>
+  <DepthRim_Plant_SeaGrapes.label>海葡萄</DepthRim_Plant_SeaGrapes.label>
+  <DepthRim_RawSeaGrapes.description>剛採下的海葡萄。小小的珠粒一咬就迸出鹹味，可以生吃。</DepthRim_RawSeaGrapes.description>
+  <DepthRim_RawSeaGrapes.label>海葡萄</DepthRim_RawSeaGrapes.label>
+
+  <DepthRim_IceShaft.portal.enteredLetterLabel>冰層之下</DepthRim_IceShaft.portal.enteredLetterLabel>
+  <DepthRim_IceShaft.portal.enteredLetterText>{PAWN_nameDef}搭著升降機下到了冰下海洋。\n\n這裡的海水漆黑又冰冷。先圍出一塊區域、把水抽乾並維持維生系統運作，再讓更多殖民者下來。</DepthRim_IceShaft.portal.enteredLetterText>
+  <DepthRim_SupercavitatingGun.comps.CompRefuelable.fuelLabel>鏢彈</DepthRim_SupercavitatingGun.comps.CompRefuelable.fuelLabel>
+  <DepthRim_SupercavitatingGun.comps.CompRefuelable.fuelGizmoLabel>鏢彈</DepthRim_SupercavitatingGun.comps.CompRefuelable.fuelGizmoLabel>
+  <DepthRim_SupercavitatingGun.comps.CompRefuelable.outOfFuelMessage>無法射擊：沒有鏢彈。</DepthRim_SupercavitatingGun.comps.CompRefuelable.outOfFuelMessage>
 
 </LanguageData>

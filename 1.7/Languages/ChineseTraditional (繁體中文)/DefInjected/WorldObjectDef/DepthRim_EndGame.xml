@@ -3,9 +3,9 @@
   <!-- EN: ancient facility -->
   <DR_LandmarkSite_AncientFacility.label>古代設施</DR_LandmarkSite_AncientFacility.label>
   <!-- EN: An ancient sealed facility on the deep seabed. -->
-  <DR_LandmarkSite_AncientFacility.description>深海海床上一座密封的古代設施。</DR_LandmarkSite_AncientFacility.description>
+  <DR_LandmarkSite_AncientFacility.description>深海海床上的一座密封古代設施。</DR_LandmarkSite_AncientFacility.description>
   <!-- EN: sleeping starship -->
   <DR_LandmarkSite_SeabedStarship.label>沉睡的星艦</DR_LandmarkSite_SeabedStarship.label>
-  <!-- EN: An ancient hangar on the seabed, with a starship asleep inside. -->
-  <DR_LandmarkSite_SeabedStarship.description>海床上的一座古代機庫，裡面沉睡著一艘星艦。</DR_LandmarkSite_SeabedStarship.description>
+  <!-- EN: An ancient hangar on the deep seabed, and a starship asleep within. -->
+  <DR_LandmarkSite_SeabedStarship.description>深海海床上的一座古代機庫，以及一艘沉睡著的星艦。</DR_LandmarkSite_SeabedStarship.description>
 </LanguageData>

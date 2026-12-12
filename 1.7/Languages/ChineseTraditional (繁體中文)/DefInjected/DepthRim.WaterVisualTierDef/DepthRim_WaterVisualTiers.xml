@@ -8,9 +8,9 @@
   <DepthRim_WaterTier_Thermocline.description>冷水與暖水交會的地方：水面像在搖晃，隱約有漂浮物的微光。</DepthRim_WaterTier_Thermocline.description>
 
   <DepthRim_WaterTier_Deep.label>深海</DepthRim_WaterTier_Deep.label>
-  <DepthRim_WaterTier_Deep.description>日光完全到不了。開燈照得到飄落的海洋雪；不開燈只剩稀疏的生物光。</DepthRim_WaterTier_Deep.description>
+  <DepthRim_WaterTier_Deep.description>日光完全到不了的地方。在這裡生物變得稀疏且警惕好能在這裡生存。</DepthRim_WaterTier_Deep.description>
 
   <DepthRim_WaterTier_Seabed.label>深海海床</DepthRim_WaterTier_Seabed.label>
-  <DepthRim_WaterTier_Seabed.description>海的最底部：細沉積物懸在水裡、幾乎看不到地面，只有幾點漂動的冷光。</DepthRim_WaterTier_Seabed.description>
+  <DepthRim_WaterTier_Seabed.description>海洋的底部，在這裡細沉積物懸在水裡化為海床上萬年不變的白色荒漠。</DepthRim_WaterTier_Seabed.description>
 
 </LanguageData>

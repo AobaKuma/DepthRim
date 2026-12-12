@@ -64,7 +64,7 @@
   <DepthRim.WaterVisualTierDef>
     <defName>DepthRim_WaterTier_Deep</defName>
     <label>deep sea</label>
-    <description>No daylight at all. A lamp lights up drifting marine snow; without one, only sparse bioluminescence remains.</description>
+    <description>No daylight reaches here at all. To survive, life grows sparse and wary.</description>
     <tier>Deep</tier>
     <waterColor>(0.02, 0.07, 0.15)</waterColor>
     <deepColor>(0.01, 0.035, 0.08)</deepColor>
@@ -89,7 +89,7 @@
   <DepthRim.WaterVisualTierDef>
     <defName>DepthRim_WaterTier_Seabed</defName>
     <label>abyssal seabed</label>
-    <description>The bottom of the ocean: fine sediment hangs in the water and hides the ground, lit only by drifting sparks of light.</description>
+    <description>The bottom of the ocean, where fine sediment hangs in the water and settles into a white desert unchanged for ten thousand years.</description>
     <tier>Seabed</tier>
     <waterColor>(0.02, 0.07, 0.08)</waterColor>
     <deepColor>(0.01, 0.035, 0.04)</deepColor>

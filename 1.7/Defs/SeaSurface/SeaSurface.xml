@@ -81,7 +81,7 @@
       <li>DepthRim_PressureEngineering</li>
     </researchPrerequisites>
     <label>ocean platform</label>
-    <description>A steel deck raised high above the waves on pillars. It collapses into the sea if no platform pillar supports it.</description>
+    <description>A steel deck raised above the water on pillars, the foundation of every offshore platform and base. It collapses into the sea if no platform pillar supports it.</description>
     <texturePath>Thing/DR_OceanPlatform/Platform</texturePath>
     <renderPrecedence>241</renderPrecedence>
     <preventCraters>true</preventCraters>
@@ -516,7 +516,7 @@ Build it on open sea beside a floating platform.</description>
        溫度跟水面層（DepthRim.Patch_PlatformLevelTemperature），口袋地圖的地點設在水面層的格子上，所以天空與日照一致。 -->
   <MapGeneratorDef>
     <defName>DepthRim_PlatformLevel</defName>
-    <label>platform level</label>
+    <label>ocean platform</label>
     <isUnderground>false</isUnderground>
     <disableCallAid>true</disableCallAid>
     <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>

@@ -62,8 +62,12 @@
   <DepthRim.WatertightDoor.Sealed>淹水侧：{0}。没有潜水服的殖民者不会通过</DepthRim.WatertightDoor.Sealed>
   <!-- EN: Both sides passable, deepest {0} -->
   <DepthRim.WatertightDoor.Open>两侧都可通行，最深 {0}</DepthRim.WatertightDoor.Open>
-  <!-- EN: The ocean below is {0}, {1}: too deep for an ice shaft. Ice shafts only reach shallow and mid-depth water; deeper seas need a submarine. -->
-  <DepthRim.IceShaft.TooDeep>下方的海洋是{0}，{1}：升降井只通得到浅海与变温层，更深的海域要靠潜艇。</DepthRim.IceShaft.TooDeep>
+  <!-- EN: Too deep to reach the sea floor ({0}). The shaft will stop in empty open water, on a small platform built around the landing. -->
+  <DepthRim.IceShaft.MidwaterWarning>下方是{0}，钻不到海底：升降井会停在空无一物的开放水域中央，井底着陆点放在一块生成的小平台上。</DepthRim.IceShaft.MidwaterWarning>
+  <!-- EN: Shaft in open water -->
+  <DepthRim.IceShaft.MidwaterLetterLabel>升降井停在开放水域</DepthRim.IceShaft.MidwaterLetterLabel>
+  <!-- EN: The ocean below is too deep for the shaft to reach the sea floor. The elevator stops in the middle of empty, bottomless water.\n\nA small hull platform has been built around the shaft landing. Lay more hull platform outward to expand the base (requires coastal shipbuilding). -->
+  <DepthRim.IceShaft.MidwaterLetterText>下方的海洋太深，升降井钻不到海底，升降机停在空无一物、深不见底的水域中央。\n\n井底着陆点周围已铺好一小块船体平台。往外铺更多船体平台就能扩建基地（需要「海岸造船」研究）。</DepthRim.IceShaft.MidwaterLetterText>
   <!-- EN: There is no ocean under land. An ice shaft has to be dug through sea ice. -->
   <DepthRim.IceShaft.NoOcean>陆地正下方没有海洋。升降井只能挖穿海冰。</DepthRim.IceShaft.NoOcean>
   <!-- EN: Ocean below: {0} -->

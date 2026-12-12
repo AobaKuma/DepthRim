@@ -41,7 +41,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_UnderwaterSurvival</defName>
     <label>underwater survival</label>
-    <description>Drilling rigs to bore through sea ice, and the basic life support that lets colonists work underwater.</description>
+    <description>Build ice shafts to drill through the sea ice, and make diving suits, watertight doors, bilge pumps and the other basic equipment colonists need to work underwater. Build seafloor samplers to gather the seafloor research points needed for further research.</description>
     <baseCost>500</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -57,7 +57,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_CoastalShipbuilding</defName>
     <label>coastal shipbuilding</label>
-    <description>Laying steel decks over the sea and fitting them with a helm and propellers: a ship built in the bay that can sail onto the open sea.</description>
+    <description>Laying hull platform out from the shore and fitting it with a helm and propellers to build a ship in the bay that can sail onto the open sea. Also allows building a crane to lower and raise a diving bell.</description>
     <baseCost>600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -71,7 +71,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_PressureEngineering</defName>
     <label>pressure engineering</label>
-    <description>Thick-walled structures that hold back the water pressure below the thermocline, and platforms raised over the open sea.</description>
+    <description>Build pressure hull walls and pressure decks that hold back the water pressure below the thermocline, and sea platforms raised over the open sea. Ordinary walls are slowly crushed at that depth.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>800</knowledgeCost>
     <techLevel>Industrial</techLevel>
@@ -86,7 +86,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_SubmarineConstruction</defName>
     <label>submarine construction</label>
-    <description>Assembling pressure compartments into a submarine that can leave the ice shaft behind and travel the ocean on its own.</description>
+    <description>Build ballast tanks and underwater thrusters, and assemble pressure compartments into a submarine that can leave the ice shaft behind and travel the ocean on its own.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>1200</knowledgeCost>
     <techLevel>Industrial</techLevel>
@@ -102,7 +102,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_AbyssalNavigation</defName>
     <label>abyssal navigation</label>
-    <description>The limits of what a hull and a crew can endure in the deep: near-silent magnetohydrodynamic propulsion and hard suits for leaving the hull at depth.</description>
+    <description>Build near-silent magnetohydrodynamic thrusters, and pressure hatches that let colonists leave the hull in the deep sea.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>3000</knowledgeCost>
     <techLevel>Spacer</techLevel>
@@ -117,7 +117,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_UnderwaterCombat</defName>
     <label>underwater combat</label>
-    <description>Finding and fighting other vessels in the dark: sonar, torpedoes, and the tactics of hiding behind the thermocline.</description>
+    <description>Build sonar and torpedo tubes to find and attack other vessels in the dark sea, and make weapons that work underwater, such as underwater rifles and harpoon guns.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>2000</knowledgeCost>
     <techLevel>Industrial</techLevel>

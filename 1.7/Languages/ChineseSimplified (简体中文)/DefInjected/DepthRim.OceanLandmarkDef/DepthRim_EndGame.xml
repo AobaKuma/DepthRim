@@ -2,10 +2,10 @@
 <LanguageData>
   <!-- EN: ancient facility -->
   <DR_Landmark_AncientFacility.label>古代设施</DR_Landmark_AncientFacility.label>
-  <!-- EN: The sonar picks out straight lines on the deep seabed, too regular to be rock: an ancient sealed facility. Something inside is still transmitting, very faintly, on a frequency nobody has used in centuries.\n\nSend a boarding craft. The chambers may still hold air, and whatever guards them may still be waiting. -->
-  <DR_Landmark_AncientFacility.description>声呐在深海海床上扫到一排排直线，规整得不可能是岩石：一座密封的古代设施。里面有什么还在发送信号，非常微弱，用的是几百年来没人用过的频段。\n\n派突击艇过去。舱室里也许还有空气，看守它们的东西也许还在等。</DR_Landmark_AncientFacility.description>
+  <!-- EN: A regular structure picked out by the sonar on the deep seabed. Something inside is still transmitting a very faint signal.\n\nWhatever is in there, the team exploring it should go fully armed and ready for a fight. -->
+  <DR_Landmark_AncientFacility.description>声呐在深海海床上扫描到的规则结构，里面还在发送非常微弱的信号。\n\n无论里面情况如何，探索人员都需要全副武装、积极应对。</DR_Landmark_AncientFacility.description>
   <!-- EN: sleeping starship -->
   <DR_Landmark_SeabedStarship.label>沉睡的星舰</DR_Landmark_SeabedStarship.label>
-  <!-- EN: The signal leads here: an ancient hangar on the seabed, and inside it a starship in deep hibernation.\n\nAnchor on the seabed and go inside. Install the navigation core, start the reactor, and hold the hangar until the startup is complete. -->
-  <DR_Landmark_SeabedStarship.description>信号指向这里：海床上的一座古代机库，里面停着一艘深度休眠中的星舰。\n\n在海床下锚、进入机库。装上导航核心、启动反应堆，守住机库直到启动完成。</DR_Landmark_SeabedStarship.description>
+  <!-- EN: An ancient hangar on the abyssal seabed, with a starship in deep hibernation inside. -->
+  <DR_Landmark_SeabedStarship.description>坐落在深渊海床上的一座古代机库，里面停着一艘深度休眠中的星舰。</DR_Landmark_SeabedStarship.description>
 </LanguageData>

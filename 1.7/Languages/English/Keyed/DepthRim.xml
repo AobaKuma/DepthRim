@@ -33,7 +33,9 @@
   <DepthRim.Settings.HullCreak>Hull creak frequency: {0}</DepthRim.Settings.HullCreak>
   <DepthRim.WatertightDoor.Sealed>Flooded side: {0}. Colonists without a diving suit will not pass</DepthRim.WatertightDoor.Sealed>
   <DepthRim.WatertightDoor.Open>Both sides passable, deepest {0}</DepthRim.WatertightDoor.Open>
-  <DepthRim.IceShaft.TooDeep>The ocean below is {0}, {1}: too deep for an ice shaft. Ice shafts only reach shallow and mid-depth water; deeper seas need a submarine.</DepthRim.IceShaft.TooDeep>
+  <DepthRim.IceShaft.MidwaterWarning>Too deep to reach the sea floor ({0}). The shaft will stop in empty open water, on a small platform built around the landing.</DepthRim.IceShaft.MidwaterWarning>
+  <DepthRim.IceShaft.MidwaterLetterLabel>Shaft in open water</DepthRim.IceShaft.MidwaterLetterLabel>
+  <DepthRim.IceShaft.MidwaterLetterText>The ocean below is too deep for the shaft to reach the sea floor. The elevator stops in the middle of empty, bottomless water.\n\nA small hull platform has been built around the shaft landing. Lay more hull platform outward to expand the base (requires coastal shipbuilding).</DepthRim.IceShaft.MidwaterLetterText>
   <DepthRim.IceShaft.NoOcean>There is no ocean under land. An ice shaft has to be dug through sea ice.</DepthRim.IceShaft.NoOcean>
   <DepthRim.IceShaft.Below>Ocean below: {0}</DepthRim.IceShaft.Below>
   <DepthRim.Readout.WaterLevel>Water level: {0}</DepthRim.Readout.WaterLevel>

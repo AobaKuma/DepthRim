@@ -19,13 +19,13 @@
 
 
   <DepthRim_OpenSea.label>开放海面</DepthRim_OpenSea.label>
-  <DepthRim_OpenSea.description>一望无际的海。水面上站不了任何东西，但可以在上面搭建平台、支柱与桥。</DepthRim_OpenSea.description>
+  <DepthRim_OpenSea.description>一望无际的海。水面上站不了任何东西，可以在上面搭建平台、支柱与桥。</DepthRim_OpenSea.description>
 
   <DepthRim_OceanPlatform.label>海上平台</DepthRim_OceanPlatform.label>
-  <DepthRim_OceanPlatform.description>由支柱架在浪头之上的钢制甲板。失去平台支柱的支撑就会崩塌入海。</DepthRim_OceanPlatform.description>
+  <DepthRim_OceanPlatform.description>由支柱架在水面之上的钢制甲板平台，是海上作业平台与基地最重要的基础。失去平台支柱的支撑就会崩塌入海。</DepthRim_OceanPlatform.description>
 
   <DepthRim_PressureDeck.label>耐压甲板</DepthRim_PressureDeck.label>
-  <DepthRim_PressureDeck.description>把船体平台的甲板铺在实地上当地板。整间房间都铺上它、再用水密门封起来，加压机就能让房间维持在指定的压力。</DepthRim_PressureDeck.description>
+  <DepthRim_PressureDeck.description>一种耐压舱专用的地板。整间房间都铺满，再用水密门封起来，加压机就能让房间维持在指定的压力。</DepthRim_PressureDeck.description>
   <DepthRim_OpenAir.label>高空</DepthRim_OpenAir.label>
   <DepthRim_OpenAir.description>远高于海面的半空中。在平台支柱的支撑范围内可以铺海上平台。</DepthRim_OpenAir.description>
 

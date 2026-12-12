@@ -57,6 +57,18 @@
     </genSteps>
   </MapGeneratorDef>
 
+  <!-- 升降井下方是深海或海床時：井到不了海底，停在中層水域。整張地圖都是深淵（沒有岩體、沒有迷霧），
+       井底著陸點與周圍的船體平台由 Building_IceShaft 鋪設，玩家從那裡往外擴建。 -->
+  <MapGeneratorDef>
+    <defName>DepthRim_OceanMidwater</defName>
+    <label>open deep water</label>
+    <disableCallAid>true</disableCallAid>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>DepthRim_FillAbyss</li>
+    </genSteps>
+  </MapGeneratorDef>
+
   <!-- 深淵區域（二期 P2-10）：順序排在岩石之後、迷霧之前，這樣迷霧是照「挖完之後」的地形揭開的。
        只在深海／海床層級的地圖作用。 -->
   <GenStepDef>

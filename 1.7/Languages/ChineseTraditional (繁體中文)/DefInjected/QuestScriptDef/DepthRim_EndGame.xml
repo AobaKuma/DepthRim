@@ -6,7 +6,7 @@
   </DepthRim_EndGame_SeabedStarship.questNameRules.rulesStrings>
   <!-- EN: questDescription->The signal has been decoded. ... (see Defs) -->
   <DepthRim_EndGame_SeabedStarship.questDescriptionRules.rulesStrings>
-    <li>questDescription->訊號解讀出來了。它來自海床上的一座古代機庫，裡面停著一艘深度休眠中的星艦。位置已經標在世界地圖上。\n\n只有耐壓到海床的船殼才到得了那裡。在那裡下錨、進入機庫，把導航核心裝進星艦的電腦核心。然後啟動反應爐：啟動要好幾天，它的訊號會把襲擊者一路引下海底、找上機庫。守住機庫，直到啟動完成。\n\n只要星艦發射成功，你們就能離開這顆邊緣世界，飛向群星。</li>
+    <li>questDescription->訊號解讀出來並探明了其位置。它來自海床上的一座古代機庫，而裡面停著一艘深度休眠中的星艦。\n\n要抵達這個深度需要一艘足夠耐壓的潛艇，並尋找一顆可用的導航核心裝進星艦的電腦核心來完成啟動反應堆前的最後準備。\n\n只要星艦發射成功，你們就能離開這顆邊緣世界，飛向群星。</li>
   </DepthRim_EndGame_SeabedStarship.questDescriptionRules.rulesStrings>
   <!-- EN: Starship located -->
   <DepthRim_EndGame_SeabedStarship.questAvailableLetterLabel>找到星艦</DepthRim_EndGame_SeabedStarship.questAvailableLetterLabel>

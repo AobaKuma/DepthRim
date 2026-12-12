@@ -65,7 +65,7 @@
   <DepthRim.Submarine.Letter.Destroyed>在船體邊緣被摧毀：</DepthRim.Submarine.Letter.Destroyed>
   <!-- EN: Left behind at the shipyard: -->
   <DepthRim.Submarine.Letter.LeftBehind>留在船塢的：</DepthRim.Submarine.Letter.LeftBehind>
-  <!-- EN: Keel beams broken: {0}. Construction orders cancelled: {1}. -->
+  <!-- EN: Keel beams broken: {0}. Construction orders canceled: {1}. -->
   <DepthRim.Submarine.Letter.BrokenLinks>斷裂的龍骨樑：{0}。取消的施工單：{1}。</DepthRim.Submarine.Letter.BrokenLinks>
   <!-- EN: The shipyard has been abandoned. -->
   <DepthRim.Submarine.Letter.OriginAbandoned>船塢已棄置。</DepthRim.Submarine.Letter.OriginAbandoned>
@@ -226,7 +226,7 @@
   <DepthRim.Submarine.Land.GizmoDesc>在{0}選擇停泊位置。</DepthRim.Submarine.Land.GizmoDesc>
   <!-- EN: Dock automatically -->
   <DepthRim.Submarine.Land.Auto>自動停泊</DepthRim.Submarine.Land.Auto>
-  <!-- EN: Dock at the free spot closest to the map centre. -->
+  <!-- EN: Dock at the free spot closest to the map center. -->
   <DepthRim.Submarine.Land.AutoDesc>停泊在最接近地圖中央的空位。</DepthRim.Submarine.Land.AutoDesc>
   <!-- EN: Cancel docking -->
   <DepthRim.Submarine.Land.Cancel>取消停泊</DepthRim.Submarine.Land.Cancel>

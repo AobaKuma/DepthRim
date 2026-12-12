@@ -2,8 +2,8 @@
 <LanguageData>
   <!-- EN: ruin data core -->
   <DepthRim_RuinDataCore.label>遺跡資料核心</DepthRim_RuinDataCore.label>
-  <!-- EN: A memory core pulled from the heart of the seabed ruin. It is still warm. Decoding it will tell the crew what the ruin was built to hide, and where the way off this planet lies. -->
-  <DepthRim_RuinDataCore.description>從海床遺跡深處拔出來的記憶核心，摸起來還是溫的。解讀之後，船員就會知道這座遺跡是為了藏什麼而建的，以及離開這顆星球的路在哪裡。</DepthRim_RuinDataCore.description>
+  <!-- EN: A memory core pulled from the heart of the seabed ruin, recording coordinates that point to a signal on a particular band. Decoding it will let you trace where the signal comes from. -->
+  <DepthRim_RuinDataCore.description>從海床遺跡深處拔出來的記憶核心，記錄著一段指向特定頻段訊號的座標。解讀之後就能夠分析訊號的來源。</DepthRim_RuinDataCore.description>
   <!-- EN: Decode the ruin data -->
   <DepthRim_RuinDataCore.comps.0.useLabel>解讀遺跡資料</DepthRim_RuinDataCore.comps.0.useLabel>
 </LanguageData>

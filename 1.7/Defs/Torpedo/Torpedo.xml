@@ -14,7 +14,7 @@
     <expandingIconPath>UI/DMSE/TravelingMissile_Expanding_Ballistic</expandingIconPath>
     <designWord>Torpedo</designWord>
     <namer>DMSE_Namer_Light</namer>
-    <description>A heavyweight torpedo hull with an electric motor. Slow, so the target has time to hear it coming, but it only travels by sea and keeps to the depth it was fired at.\n\nHas slots for a warhead, guidance and payload.</description>
+    <description>A heavyweight torpedo driven by an electric motor. It is slow compared to a missile, but powerful enough in underwater combat to do serious damage to submerged structures.\n\nHas slots for a warhead, guidance and payload.</description>
     <sizeClass>Light</sizeClass>
     <launchMode>Tilt</launchMode>
     <customizeLocation>Item</customizeLocation>
@@ -76,7 +76,7 @@
     <defName>DepthRim_Torpedo_Guidance_Straight</defName>
     <label>straight-running gyro</label>
     <omitFromDesignName>true</omitFromDesignName>
-    <description>A gyroscope that holds the torpedo on its course. No seeker: it arrives near the middle of the target area and hits whatever is there.</description>
+    <description>A gyroscope that holds the torpedo on its course. It only guarantees arrival near the middle of the target area.</description>
     <category>Guidance</category>
     <compatibleBodies><li>DepthRim_TorpedoBody</li></compatibleBodies>
     <guidanceType Class="Fortified.GuidanceType_Inertial" />
@@ -87,7 +87,7 @@
     <defName>DepthRim_Torpedo_Guidance_PassiveHoming</defName>
     <label>passive homing seeker</label>
     <designWord>Homing</designWord>
-    <description>A hydrophone seeker that steers for the loudest enemy active sonar. Without one, it hits the building drawing the most power.</description>
+    <description>A hydrophone seeker that steers for the loudest source of sound.</description>
     <category>Guidance</category>
     <compatibleBodies><li>DepthRim_TorpedoBody</li></compatibleBodies>
     <guidanceType Class="Fortified.GuidanceType_AntiRadiation" />
@@ -101,7 +101,7 @@
     <defName>DepthRim_Torpedo_Guidance_Wire</defName>
     <label>wire guidance</label>
     <designWord>Wire</designWord>
-    <description>A spool of guidance wire back to the launching boat, so the crew can steer the torpedo after a moving submarine. It aims for the sturdiest enemy structure aboard, then the largest creature.</description>
+    <description>A guidance wire back to the launching boat lets the crew steer the torpedo after a moving submarine.</description>
     <category>Guidance</category>
     <compatibleBodies><li>DepthRim_TorpedoBody</li></compatibleBodies>
     <guidanceType Class="Fortified.GuidanceType_AntiShip" />
@@ -126,7 +126,7 @@
     <defName>DepthRim_Torpedo_Payload_Noisemaker</defName>
     <label>acoustic decoy</label>
     <designWord>Decoy</designWord>
-    <description>A noisemaker that the torpedo releases when an enemy locks on to it. The burst of sound can break one fire-control lock, then it is spent.</description>
+    <description>A one-shot jamming device that releases a noise decoy when the torpedo is locked onto, to break the enemy's lock.</description>
     <category>Payload</category>
     <compatibleBodies><li>DepthRim_TorpedoBody</li></compatibleBodies>
     <payloadEffect Class="Fortified.PayloadEffect_None" />
@@ -231,7 +231,7 @@
   <ThingDef ParentName="DMSE_TiltLauncherBase">
     <defName>DepthRim_TorpedoTube</defName>
     <label>torpedo tube</label>
-    <description>A pair of pressure-rated tubes that fire torpedoes at targets beyond the map that can be reached by sea. A fire-control sonar fires anti-torpedo torpedoes loaded here.\n\nRequires power.</description>
+    <description>A pair of pressure-rated tubes that fire heavyweight torpedoes at distant targets, or anti-torpedo interceptors launched by a fire-control sonar.</description>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <thingClass>Fortified.Building_MissileRack</thingClass>
     <graphicData>
@@ -318,11 +318,11 @@
        彈體是水下領域（DMSE 的 CombatDomain）：只打魚雷與突擊艇，DMSE 的防空攔截彈也不打魚雷。 -->
   <Fortified.MissileBodyDef>
     <defName>DepthRim_AntiTorpedoBody</defName>
-    <label>anti-torpedo torpedo body</label>
+    <label>anti-torpedo interceptor body</label>
     <expandingIconPath>UI/DMSE/TravelingMissile_Expanding_Ballistic</expandingIconPath>
     <designWord>ATT</designWord>
     <namer>DMSE_Namer_Light</namer>
-    <description>A short, fast torpedo built to meet an incoming torpedo and detonate beside it. It cannot hit anything else.\n\nHas a slot for a warhead.</description>
+    <description>A short, fast torpedo. A bubble generator on top wraps it in a supercavitation layer that cuts drag underwater. It is built to meet incoming torpedoes and set them off early.\n\nHas a slot for a warhead.</description>
     <sizeClass>Light</sizeClass>
     <launchMode>Tilt</launchMode>
     <customizeLocation>Item</customizeLocation>
@@ -430,7 +430,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_SupercavitatingGun</defName>
     <label>supercavitating point-defense gun</label>
-    <description>A rapid-fire gun whose darts keep their speed underwater. It shoots down incoming torpedoes that a sonar on this map can hear.\n\nRequires power and steel darts.</description>
+    <description>A rapid-fire launcher whose darts keep their speed underwater. It can intercept incoming torpedoes and approaching underwater assault teams.\n\nUses steel darts as ammunition.</description>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <graphicData>
       <texPath>Things/Building/AA_Gun/AntiAirGun_Base</texPath>
@@ -546,7 +546,7 @@
     <baseChance>0.6</baseChance>
     <minRefireDays>10</minRefireDays>
     <letterLabel>Enemy torpedo boat</letterLabel>
-    <letterText>{0} has sent an attack boat to within torpedo range of {1}, {2} tiles away by sea. It will fire torpedoes at your ocean maps until it moves on.\n\nTorpedoes are slow and only travel by sea. Sonar hears them coming; a fire-control sonar guiding anti-torpedo torpedoes from a tube, or a supercavitating gun, can stop them.</letterText>
+    <letterText>{0} has sent an attack boat to within torpedo range of {1}, {2} tiles away by sea. It will keep firing torpedoes until it moves on.\n\nTorpedoes are slow but hit hard. Sonar can warn of incoming torpedoes in time to evade or intercept them.</letterText>
     <letterDef>ThreatBig</letterDef>
     <modExtensions>
       <li Class="DepthRim.EnemyTorpedoBoatIncidentExtension">

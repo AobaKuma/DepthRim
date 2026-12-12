@@ -69,7 +69,7 @@
   <HediffDef>
     <defName>DepthRim_TetheredInCurrent</defName>
     <label>tethered in the current</label>
-    <description>Hanging on a safety line against the current of a submarine under way. Moving and working with the hands is hard.</description>
+    <description>Hanging on a safety line while the submarine is under way keeps you from being swept away and lost, but moving and working with the hands is harder.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(0.7, 0.85, 1)</defaultLabelColor>
     <isBad>false</isBad>

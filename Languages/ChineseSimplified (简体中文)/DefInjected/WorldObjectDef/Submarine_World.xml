@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: submarine -->
-  <DepthRim_Submarine.label>潜艇</DepthRim_Submarine.label>
-  <!-- EN: A submarine: a pressure hull carried off the shipyard platform by its keel network. -->
-  <DepthRim_Submarine.description>潜艇：由龙骨网络从船坞平台上带走的耐压船体。</DepthRim_Submarine.description>
-  
-</LanguageData>

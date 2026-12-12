@@ -9,7 +9,7 @@
   <DepthRim.OceanLandmarkDef>
     <defName>DR_Landmark_AncientRuin</defName>
     <label>ruin signal</label>
-    <description>Beneath the noise of the abyss, the active sonar picks out a faint, perfectly regular echo: a structure on the deep seabed, older than any colony on this planet. This is what the research mission came here to find.\n\nSend a boarding craft. The chambers inside may still hold air, and whatever built them may still be waiting.</description>
+    <description>A faint, perfectly regular echo: there is a structure on the deep seabed, perhaps an undersea facility or an ancient ruin.</description>
     <kind>Site</kind>
     <worldObjectDef>DR_LandmarkSite_AncientRuin</worldObjectDef>
     <depthTiers>
@@ -84,7 +84,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>DepthRim_RuinDataCore</defName>
     <label>ruin data core</label>
-    <description>A memory core pulled from the heart of the seabed ruin. It is still warm. Decoding it will tell the crew what the ruin was built to hide, and where the way off this planet lies.</description>
+    <description>A memory core pulled from the heart of the seabed ruin, recording coordinates that point to a signal on a particular band. Decoding it will let you trace where the signal comes from.</description>
     <thingClass>ThingWithComps</thingClass>
     <graphicData>
       <texPath>Things/Item/Special/AIPersonaCore</texPath>

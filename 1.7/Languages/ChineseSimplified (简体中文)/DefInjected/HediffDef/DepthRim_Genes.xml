@@ -8,12 +8,12 @@
   <DepthRim_Seasick.stages.3.label>严重晕船</DepthRim_Seasick.stages.3.label>
 
   <DepthRim_GillDrying.label>鳃干燥</DepthRim_GillDrying.label>
-  <DepthRim_GillDrying.description>离水太久的鳃。几天内会干掉，炎热时更快，呼吸也跟着变差。泡在及腰以上的水里或站在雨中，鳃会立刻湿回来。</DepthRim_GillDrying.description>
+  <DepthRim_GillDrying.description>离水太久的鳃。几天内会干掉，呼吸也跟着变差。泡在及腰以上的水里或站在雨中能让鳃重新湿润。</DepthRim_GillDrying.description>
   <DepthRim_GillDrying.stages.1.label>干燥</DepthRim_GillDrying.stages.1.label>
   <DepthRim_GillDrying.stages.2.label>干裂</DepthRim_GillDrying.stages.2.label>
   <DepthRim_GillDrying.stages.3.label>龟裂</DepthRim_GillDrying.stages.3.label>
 
   <DepthRim_Dazzled.label>眩光</DepthRim_Dazzled.label>
-  <DepthRim_Dazzled.description>为黑暗而生的眼睛承受不了光。光一消失，视力就会恢复。</DepthRim_Dazzled.description>
+  <DepthRim_Dazzled.description>为黑暗而生的眼睛承受不了光。在光照消失后视力就会恢复。</DepthRim_Dazzled.description>
 
 </LanguageData>

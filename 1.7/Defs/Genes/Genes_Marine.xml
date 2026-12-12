@@ -149,7 +149,7 @@
     <defName>DepthRim_PressureFragile</defName>
     <label>pressure-fragile</label>
     <labelShortAdj>pressure-fragile</labelShortAdj>
-    <description>Carriers of this gene have stiff blood vessels and joints that cope badly with pressure changes. They feel even small changes in pressure, adapt at half the normal speed, and can never fully adapt to the abyssal seabed. Water pressure hurts them more.</description>
+    <description>Carriers of this gene have stiff blood vessels and joints that cope badly with pressure changes. Water pressure hurts them more.</description>
     <iconPath>UI/Icons/Genes/Gene_MildCellInstability</iconPath>
     <displayOrderInCategory>50</displayOrderInCategory>
     <exclusionTags>
@@ -232,7 +232,7 @@
     <defName>DepthRim_PressureImmune</defName>
     <label>abyssal body</label>
     <labelShortAdj>abyssal</labelShortAdj>
-    <description>Carriers of this gene have archites woven through every tissue that hold the body's shape against any pressure. They can swim the abyssal seabed unprotected and never suffer from pressure changes.</description>
+    <description>Carriers of this gene have every cell filled with a cellular scaffold that conventional science cannot explain, holding the body's shape against any pressure. They can swim the abyssal seabed unprotected and never suffer from pressure changes.</description>
     <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
     <displayOrderInCategory>53</displayOrderInCategory>
     <exclusionTags>
@@ -262,7 +262,7 @@
     <defName>DepthRim_Photophobia</defName>
     <label>photophobic</label>
     <labelShortAdj>photophobic</labelShortAdj>
-    <description>Carriers of this gene have wide pupils that cannot close fully. Daylight and very bright lamps sting their eyes, making them less accurate and slower to work, but they feel at ease in the dark.\n\nTheir diving suit lamp switches to a dim red light by default.</description>
+    <description>Carriers of this gene have wide pupils that cannot close fully. Daylight and bright lamps sting their eyes.</description>
     <iconPath>UI/Icons/Genes/Gene_MildUVSensitivity</iconPath>
     <displayOrderInCategory>60</displayOrderInCategory>
     <exclusionTags>
@@ -297,7 +297,7 @@
     <geneClass>DepthRim.Gene_DepthRim</geneClass>
     <label>light-blind</label>
     <labelShortAdj>light-blind</labelShortAdj>
-    <description>Carriers of this gene have eyes made only for the deep. Any ordinary lamp dazzles them, reducing their sight, accuracy and work speed, and direct sunlight slows them down. In the dark they are at ease.\n\nTheir diving suit lamp is switched off by default.</description>
+    <description>Carriers of this gene have eyes made only for the deep. Any ordinary lamp dazzles them.</description>
     <iconPath>UI/Icons/Genes/Gene_IntenseUVSensitivity</iconPath>
     <displayOrderInCategory>61</displayOrderInCategory>
     <exclusionTags>
@@ -347,7 +347,7 @@
     <defName>DepthRim_RawSeafood</defName>
     <label>seafood digester</label>
     <labelShortAdj>seafood-eating</labelShortAdj>
-    <description>Carriers of this gene have a gut adapted to raw fish and kelp. They don't mind eating raw food and get food poisoning half as often.</description>
+    <description>Carriers of this gene have a gut adapted to raw fish and kelp. They don't mind eating raw food.</description>
     <iconPath>UI/Icons/Genes/Gene_RobustDigestion</iconPath>
     <displayOrderInCategory>110</displayOrderInCategory>
     <dontMindRawFood>true</dontMindRawFood>
@@ -360,7 +360,7 @@
     <defName>DepthRim_Waterproof</defName>
     <label>waterproof skin</label>
     <labelShortAdj>waterproof</labelShortAdj>
-    <description>Carriers of this gene have oily skin that sheds water. Being soaking wet doesn't bother them.</description>
+    <description>Carriers of this gene have a water-repellent layer on their skin, so being soaking wet doesn't bother them.</description>
     <iconPath>UI/Icons/Genes/Gene_FoamSpray</iconPath>
     <displayOrderInCategory>120</displayOrderInCategory>
     <customEffectDescriptions>
@@ -374,7 +374,7 @@
     <defName>DepthRim_ConcussionResistant</defName>
     <label>concussion-resistant</label>
     <labelShortAdj>blast-hardened</labelShortAdj>
-    <description>Carriers of this gene have a dense, fluid-cushioned body like that of a deep-diving whale. Explosions hurt them less.</description>
+    <description>Carriers of this gene have dense fluid cushioning inside the body, like a deep-diving whale. Explosions hurt them less.</description>
     <iconPath>UI/Icons/Genes/Gene_PainReduced</iconPath>
     <displayOrderInCategory>130</displayOrderInCategory>
     <damageFactors>
@@ -404,7 +404,7 @@
     <defName>DepthRim_ColdWaterBody</defName>
     <label>cold-water body</label>
     <labelShortAdj>cold-water</labelShortAdj>
-    <description>Carriers of this gene have a thick insulating layer of fat and a slowed blood flow to the skin, like polar seals. They are comfortable in polar cold, but heat bothers them sooner.</description>
+    <description>Carriers of this gene have a thick insulating layer of fat and a slowed blood flow to the skin, like polar seals. They are comfortable in polar cold, but tolerate heat poorly.</description>
     <iconPath>UI/Icons/Genes/Gene_MinTemperatureLargeDecrease</iconPath>
     <displayOrderInCategory>150</displayOrderInCategory>
     <statOffsets>
@@ -439,7 +439,7 @@
     <defName>DepthRim_Skin_Pearl</defName>
     <label>pearl skin</label>
     <labelShortAdj>pearl</labelShortAdj>
-    <description>Carriers of this gene have pale, faintly lustrous skin that has never seen the sun.</description>
+    <description>Carriers of this gene have pale, faintly lustrous skin.</description>
     <skinColorOverride>(226, 228, 232)</skinColorOverride>
     <displayOrderInCategory>201</displayOrderInCategory>
   </GeneDef>
@@ -565,7 +565,7 @@
     <geneClass>DepthRim.Gene_Bioluminescent</geneClass>
     <label>bioluminescent</label>
     <labelShortAdj>glowing</labelShortAdj>
-    <description>Carriers of this gene have patterns of light-producing cells under the skin. Underwater and at night they give off a soft blue-green glow that lights a small area around them. Many people find it beautiful.</description>
+    <description>Carriers of this gene have patterns of light-producing cells under the skin. Underwater and at night they give off a soft blue-green glow that lights up their surroundings.</description>
     <iconPath>UI/Icons/Genes/Gene_RedEyes</iconPath>
     <displayOrderInCategory>400</displayOrderInCategory>
     <customEffectDescriptions>

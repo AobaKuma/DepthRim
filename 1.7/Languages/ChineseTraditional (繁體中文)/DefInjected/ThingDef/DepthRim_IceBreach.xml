@@ -2,7 +2,7 @@
 <LanguageData>
 
   <DepthRim_IceBreakerFrame.label>破冰結構</DepthRim_IceBreakerFrame.label>
-  <DepthRim_IceBreakerFrame.description>加強肋與液壓頂桿，讓海冰下的潛艇能吹除壓載、把冰頂破。內建的上視聲納可以量測上方的冰。\n\n必須蓋在船體平台上有屋頂的艙室裡。</DepthRim_IceBreakerFrame.description>
+  <DepthRim_IceBreakerFrame.description>一種由加強肋與液壓頂桿組成的重型結構，讓海冰下的潛艇能夠破冰上浮到水面上。\n\n必須蓋在船體平台上有屋頂的艙室裡。</DepthRim_IceBreakerFrame.description>
   <DepthRim_Filth_IceChunks.label>碎冰</DepthRim_Filth_IceChunks.label>
 
 </LanguageData>

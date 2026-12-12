@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: polar navigation -->
-  <DepthRim_PolarNavigation.label>极地潜航</DepthRim_PolarNavigation.label>
-  <!-- EN: Reinforced crowns and jacking frames that let a submarine punch up through sea ice by blowing its main ballast, and the upward sonar to measure the ice first.\n\nUnlocks the ice-breaker frame. -->
-  <DepthRim_PolarNavigation.description>加强的舱顶与千斤顶框架，让停在海冰下的潜艇能紧急吹除主压载、把冰顶破；还有先量冰厚的上视声呐。\n\n解锁破冰结构。</DepthRim_PolarNavigation.description>
-  
-</LanguageData>

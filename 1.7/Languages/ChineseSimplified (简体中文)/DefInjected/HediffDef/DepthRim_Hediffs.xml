@@ -8,7 +8,7 @@
   <DepthRim_Wading.stages.2.label>游泳</DepthRim_Wading.stages.2.label>
 
   <DepthRim_Drowning.label>溺水</DepthRim_Drowning.label>
-  <DepthRim_Drowning.description>在水下无法呼吸。快离开水面或穿上潜水服，否则就来不及了。</DepthRim_Drowning.description>
+  <DepthRim_Drowning.description>在水下无法呼吸产生的急性症状。需要尽快离开水面或穿上潜水服，否则就会窒息而死。</DepthRim_Drowning.description>
   <DepthRim_Drowning.stages.0.label>憋气</DepthRim_Drowning.stages.0.label>
   <DepthRim_Drowning.stages.1.label>呛水</DepthRim_Drowning.stages.1.label>
   <DepthRim_Drowning.stages.2.label>溺水</DepthRim_Drowning.stages.2.label>
@@ -20,12 +20,12 @@
   <DepthRim_Barotrauma.stages.2.label>危急</DepthRim_Barotrauma.stages.2.label>
 
   <DepthRim_PressureAdaptation.label>压力适应</DepthRim_PressureAdaptation.label>
-  <DepthRim_PressureAdaptation.description>这个身体对周围压力的适应程度。相差超过一级时会不舒服，直到身体跟上为止。\n\n适应了深度的身体，离开船体时也能承受那么多的水压。</DepthRim_PressureAdaptation.description>
+  <DepthRim_PressureAdaptation.description>这个身体对周围压力的适应程度。相差超过一级时会不舒服，直到身体跟上为止。\n\n适应了深度的身体，离开船体时也能承受相同的水压。</DepthRim_PressureAdaptation.description>
   <DepthRim_PressureAdaptation.stages.1.label>轻微不适</DepthRim_PressureAdaptation.stages.1.label>
   <DepthRim_PressureAdaptation.stages.2.label>压力不适</DepthRim_PressureAdaptation.stages.2.label>
   <DepthRim_PressureAdaptation.stages.3.label>严重压力不适</DepthRim_PressureAdaptation.stages.3.label>
 
   <DepthRim_TetheredInCurrent.label>挂在安全绳上</DepthRim_TetheredInCurrent.label>
-  <DepthRim_TetheredInCurrent.description>潜艇航行时挂在安全绳上，被海流拖着。行动与手上的工作都很吃力。</DepthRim_TetheredInCurrent.description>
+  <DepthRim_TetheredInCurrent.description>潜艇航行时挂在安全绳上能防止被水冲走而失踪，但行动与手上的工作都会更加吃力。</DepthRim_TetheredInCurrent.description>
 
 </LanguageData>

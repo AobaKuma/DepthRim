@@ -46,7 +46,7 @@
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
     <label>keel frame</label>
-    <description>A massive pressure frame that binds hull platform into one rigid body. Keel frames joined by girders form a submarine, and everything within their reach leaves with it.\n\nCan only be built on a hull platform.</description>
+    <description>A massive pressure frame that binds hull platform into one rigid body. Keel frames joined by girders form a submarine.\n\nCan only be built on a hull platform.</description>
     <graphicData>
       <texPath>Thing/DR_Keel/Keel</texPath>
       <drawSize>(5,5)</drawSize>
@@ -141,7 +141,7 @@
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
     <label>submarine helm</label>
-    <description>Navigation and dive controls for the submarine it stands on. Plan a voyage, check battery charge and readiness, set the cruising depth, and give the order to cast off.</description>
+    <description>A console for the submarine's navigation and diving. Here the crew can plan a voyage, check battery charge and readiness, set the cruising depth, and give the order to cast off.</description>
     <graphicData>
       <texPath>Thing/DR_Helm/Helm</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

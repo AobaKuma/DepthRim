@@ -62,8 +62,12 @@
   <DepthRim.WatertightDoor.Sealed>淹水側：{0}。沒有潛水服的殖民者不會通過</DepthRim.WatertightDoor.Sealed>
   <!-- EN: Both sides passable, deepest {0} -->
   <DepthRim.WatertightDoor.Open>兩側都可通行，最深 {0}</DepthRim.WatertightDoor.Open>
-  <!-- EN: The ocean below is {0}, {1}: too deep for an ice shaft. Ice shafts only reach shallow and mid-depth water; deeper seas need a submarine. -->
-  <DepthRim.IceShaft.TooDeep>下方的海洋是{0}，{1}：升降井只通得到淺海與變溫層，更深的海域要靠潛艇。</DepthRim.IceShaft.TooDeep>
+  <!-- EN: Too deep to reach the sea floor ({0}). The shaft will stop in empty open water, on a small platform built around the landing. -->
+  <DepthRim.IceShaft.MidwaterWarning>下方是{0}，鑽不到海底：升降井會停在空無一物的開放水域中央，井底著陸點放在一塊生成的小平台上。</DepthRim.IceShaft.MidwaterWarning>
+  <!-- EN: Shaft in open water -->
+  <DepthRim.IceShaft.MidwaterLetterLabel>升降井停在開放水域</DepthRim.IceShaft.MidwaterLetterLabel>
+  <!-- EN: The ocean below is too deep for the shaft to reach the sea floor. The elevator stops in the middle of empty, bottomless water.\n\nA small hull platform has been built around the shaft landing. Lay more hull platform outward to expand the base (requires coastal shipbuilding). -->
+  <DepthRim.IceShaft.MidwaterLetterText>下方的海洋太深，升降井鑽不到海底，升降機停在空無一物、深不見底的水域中央。\n\n井底著陸點周圍已鋪好一小塊船體平台。往外鋪更多船體平台就能擴建基地（需要「海岸造船」研究）。</DepthRim.IceShaft.MidwaterLetterText>
   <!-- EN: There is no ocean under land. An ice shaft has to be dug through sea ice. -->
   <DepthRim.IceShaft.NoOcean>陸地正下方沒有海洋。升降井只能挖穿海冰。</DepthRim.IceShaft.NoOcean>
   <!-- EN: Ocean below: {0} -->
@@ -536,13 +540,13 @@ Dive below the thermocline to break the lock. -->
   <!-- EN: Ruin data decoded -->
   <DepthRim.HuntedCrew.RuinDecodedLabel>遺跡資料解讀完成</DepthRim.HuntedCrew.RuinDecodedLabel>
   <!-- EN: {0} has decoded the ruin data core. The ruin was a listening post, built by the same ancient mechanoid legion that hunts you from orbit. The data holds two ways off this planet:\n\nDown: an escape starship sleeps on the seabed, and its navigation core is sealed in this ruin's vault. Survive the seabed's pressure, install the core, hold the ship until its startup is complete, and you can leave this world behind.\n\nUp: a mechanoid ship crashed in the shallows, and its grav engine still works. Build a gravship, fly to orbit, and shut down the legion's mechhive at its heart.\n\nBoth roads are long, and the hunters will not wait. -->
-  <DepthRim.HuntedCrew.RuinDecodedText>{0}解讀了遺跡資料核心。這座遺跡是一座監聽站，建造它的就是軌道上那支遠古機械軍團。資料裡藏著兩條離開這顆星球的路：\n\n往下：海床上沉睡著一艘逃脫用的星艦，導航核心就封存在這座遺跡的資料庫裡。只要撐得住海床的水壓、裝上導航核心、守住它直到啟動完成，就能離開這顆星球。\n\n往上：一艘機械船墜毀在淺海，船上的重力引擎還能用。造一艘重力船飛上軌道，就能直接關掉軍團的中樞機巢。\n\n兩條路都很遠，追兵不會等你們。</DepthRim.HuntedCrew.RuinDecodedText>
+  <DepthRim.HuntedCrew.RuinDecodedText>{0}解讀了遺跡資料核心。這座遺跡是一座監聽站，建造它的就是軌道上那支遠古機械軍團。資料裡藏著兩條離開這顆星球的路：\n\n往下：海床上沉睡著一艘逃脫用的星艦，導航核心就封存在這座遺跡的資料庫裡。只要撐得住海床的水壓、裝上導航核心、守住它直到啟動完成，就能離開這顆星球。\n\n往上：一艘機械船墜毀在淺海，船上的重力引擎還能用。造一艘逆重飛船飛上軌道，就能直接關掉軍團的中樞機巢。\n\n兩條路都很遠，追兵不會等你們。</DepthRim.HuntedCrew.RuinDecodedText>
   <!-- EN: {0} has decoded the ruin data core. The ruin was a listening post, built by the same ancient mechanoid legion that hunts you from orbit. The data holds one way off this planet:\n\nAn escape starship sleeps on the seabed, and its navigation core is sealed in this ruin's vault. Survive the seabed's pressure, install the core, hold the ship until its startup is complete, and you can leave this world behind.\n\nThe road is long, and the hunters will not wait. -->
   <DepthRim.HuntedCrew.RuinDecodedTextNoOdyssey>{0}解讀了遺跡資料核心。這座遺跡是一座監聽站，建造它的就是軌道上那支遠古機械軍團。資料裡藏著一條離開這顆星球的路：\n\n海床上沉睡著一艘逃脫用的星艦，導航核心就封存在這座遺跡的資料庫裡。只要撐得住海床的水壓、裝上導航核心、守住它直到啟動完成，就能離開這顆星球。\n\n路很遠，追兵不會等你們。</DepthRim.HuntedCrew.RuinDecodedTextNoOdyssey>
   <!-- EN: Crashed mechanoid ship -->
   <DepthRim.HuntedCrew.CrashSiteLabel>墜毀的機械船</DepthRim.HuntedCrew.CrashSiteLabel>
   <!-- EN: The coordinates in the ruin data point to the shallows: a mechanoid ship crashed there, and its grav engine still works. The site is marked on the world map.\n\nSend a boarding craft. Once the grav engine has been inspected, it can be uninstalled and brought back to build a gravship on a floating hull platform at the surface. The shallows do not raise the lock level, but do not bring anyone whose lock level is at the limit: the shallows will not hide a target already locked on. -->
-  <DepthRim.HuntedCrew.CrashSiteText>遺跡資料裡的座標指向淺海：一艘機械船墜毀在那裡，船上的重力引擎還能用。位置已經標在世界地圖上。\n\n派突擊艇過去，檢查重力引擎之後，就能拆下來帶回去，在海面的浮動船體平台上蓋重力船。淺海不會讓鎖定等級上升，但別帶鎖定等級已達上限的人過去：淺海擋不住已經鎖定的目標。</DepthRim.HuntedCrew.CrashSiteText>
+  <DepthRim.HuntedCrew.CrashSiteText>遺跡資料裡的座標指向淺海：一艘機械船墜毀在那裡，船上的重力引擎還能用。位置已經標在世界地圖上。\n\n派突擊艇過去，檢查重力引擎之後，就能拆下來帶回去，在海面的浮動船體平台上蓋逆重飛船。淺海不會讓鎖定等級上升，但別帶鎖定等級已達上限的人過去：淺海擋不住已經鎖定的目標。</DepthRim.HuntedCrew.CrashSiteText>
   <!-- EN: The hunt is over -->
   <DepthRim.HuntedCrew.HuntEndedLabel>追獵結束</DepthRim.HuntedCrew.HuntEndedLabel>
   <!-- EN: The legion's heart has been dealt with. The mechanoid legion in orbit no longer hunts you: lock levels, locks and God's Gun are all gone.\n\nAt last, you can live in the sunlight. -->

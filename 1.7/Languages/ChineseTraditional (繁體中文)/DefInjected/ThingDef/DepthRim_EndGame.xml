@@ -2,12 +2,12 @@
 <LanguageData>
   <!-- EN: starship signal data -->
   <DepthRim_StarshipSignalData.label>星艦訊號資料</DepthRim_StarshipSignalData.label>
-  <!-- EN: A memory core from the ancient facility, still recording a faint transmission from somewhere deeper. Decoding it will reveal where the signal comes from: a starship, asleep on the seabed. -->
-  <DepthRim_StarshipSignalData.description>從古代設施帶出來的記憶核心，還在記錄一段從更深處傳來的微弱訊號。解讀之後就會知道訊號的來源：一艘沉睡在海床上的星艦。</DepthRim_StarshipSignalData.description>
+  <!-- EN: A memory core from the ancient facility, recording coordinates that point to a signal on a particular band. Decoding it will let you trace where the signal comes from. -->
+  <DepthRim_StarshipSignalData.description>從古代設施帶出來的記憶核心，記錄著一段指向特定頻段訊號的座標。解讀之後就能夠分析訊號的來源。</DepthRim_StarshipSignalData.description>
   <!-- EN: Decode the starship signal -->
   <DepthRim_StarshipSignalData.comps.0.useLabel>解讀星艦訊號</DepthRim_StarshipSignalData.comps.0.useLabel>
   <!-- EN: starship navigation core -->
   <DepthRim_StarshipNavCore.label>星艦導航核心</DepthRim_StarshipNavCore.label>
-  <!-- EN: The navigation core of an ancient starship, removed and sealed away for safekeeping. Without it, the ship's computer cannot plot a course, and its reactor will not start. -->
-  <DepthRim_StarshipNavCore.description>一艘古代星艦的導航核心，被拆下來封存保管。少了它，星艦的電腦算不出航線，反應爐也不會啟動。</DepthRim_StarshipNavCore.description>
+  <!-- EN: The navigation core of an ancient starship, removed and sealed away for safekeeping. The ship needs it to plot a course. -->
+  <DepthRim_StarshipNavCore.description>被拆下來封存保管的古代星艦導航核心。是星艦用來計算航線的重要零件。</DepthRim_StarshipNavCore.description>
 </LanguageData>

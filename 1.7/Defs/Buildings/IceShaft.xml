@@ -8,9 +8,9 @@
       <li>DepthRim_UnderwaterSurvival</li>
     </researchPrerequisites>
     <label>ice shaft elevator</label>
-    <description>A deep drilled shaft fitted with a cargo elevator. It leads down to the ocean beneath the surface. It can only reach shallow or mid-depth water.</description>
+    <description>A deep drilled shaft fitted with a cargo elevator. It leads down to the ocean beneath the sea ice. Over the deep sea or abyssal seabed it cannot reach the sea floor: the elevator stops in open water, on a small platform built around the landing.</description>
     <thingClass>DepthRim.Building_IceShaft</thingClass>
-    <!-- 只能通到淺海與變溫層的海洋生態區（鑽探深度上限；更深的海域靠潛艇） -->
+    <!-- 下方要有海洋（陸塊不行）。深海與海床到不了海底：停在中層水域，井底著陸點放在生成的船體平台上（Building_IceShaft） -->
     <placeWorkers>
       <li>DepthRim.PlaceWorker_IceShaft</li>
     </placeWorkers>
@@ -57,7 +57,7 @@
   <ThingDef ParentName="PocketMapExit">
     <defName>DepthRim_IceShaftBottom</defName>
     <label>ice shaft landing</label>
-    <description>The bottom landing of an ice shaft elevator. The cage rises back to the surface base.</description>
+    <description>The bottom landing of an ice shaft elevator.</description>
     <thingClass>PocketMapExit</thingClass>
     <graphicData>
       <graphicClass>Graphic_Single</graphicClass>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- 箱网养殖（Docs/箱网养殖_内容设计.md §14） -->
+  <!-- 箱网养殖（Docs/箱網養殖_內容設計.md §14） -->
   <DepthRim.Alert.CageHypoxia>箱网溶氧偏低</DepthRim.Alert.CageHypoxia>
   <DepthRim.Alert.CageHypoxiaDesc>这些箱网的溶氧低于 50%。鱼长得慢；低于 35% 会开始死亡。\n\n降低喂食率、盖曝气机、把箱网拉开，或者收成。</DepthRim.Alert.CageHypoxiaDesc>
   <DepthRim.Alert.CageNetBreach>箱网破损</DepthRim.Alert.CageNetBreach>

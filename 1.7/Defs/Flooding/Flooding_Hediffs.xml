@@ -59,7 +59,7 @@
   <HediffDef>
     <defName>DepthRim_Drowning</defName>
     <label>drowning</label>
-    <description>Unable to breathe underwater. Get out of the water or into a diving suit before it is too late.</description>
+    <description>The acute effects of being unable to breathe underwater. Get out of the water or into a diving suit quickly, or suffocate.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(0.9, 0.3, 0.3)</defaultLabelColor>
     <makesSickThought>false</makesSickThought>

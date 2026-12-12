@@ -7,7 +7,7 @@
   <WorldObjectDef ParentName="ClaimableSpace">
     <defName>DepthRim_Submarine</defName>
     <label>submarine</label>
-    <description>A submarine: a pressure hull carried off the shipyard platform by its keel network.</description>
+    <description>A hull built on a keel frame that can travel under its own power.</description>
     <worldObjectClass>DepthRim.WorldObject_Submarine</worldObjectClass>
     <expandingIconTexture>World/WorldObjects/Expanding/DepthRim_Submarine</expandingIconTexture>
     <expandingIconColor>(140,210,240,255)</expandingIconColor>

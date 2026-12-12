@@ -123,9 +123,9 @@
         <label>Crack the electronic lock</label>
         <skill>Intellectual</skill>
         <difficulty>8</difficulty>
-        <criticalText>{PAWN_nameDef} finds a maintenance override. The pod opens and its manifest lists a sealed spacer crate.</criticalText>
+        <criticalText>{PAWN_nameDef} finds a maintenance override. The pod opens, and on its shelves sits a sealed crate of advanced components.</criticalText>
         <successText>{PAWN_nameDef} bypasses the lock. The pod opens without letting the sea in.</successText>
-        <failureText>The lock fries itself as {PAWN_nameDef} works on it. The pod is sealed for good.</failureText>
+        <failureText>The lock fries itself as {PAWN_nameDef} works on it.</failureText>
         <critical>
           <li Class="DepthRim.LandmarkOutcome_Things">
             <things>
@@ -152,7 +152,7 @@
   <DepthRim.OceanLandmarkDef>
     <defName>DR_Landmark_DistressBeacon</defName>
     <label>distress beacon</label>
-    <description>A looping distress call on an emergency band. It comes from a small escape capsule tethered to the seafloor. Something inside is still knocking on the hull, unless the knocking is meant to lure you in.</description>
+    <description>A looping distress call on an emergency band. It comes from a small escape capsule.</description>
     <worldObjectDef>DR_Landmark_Encounter</worldObjectDef>
     <depthTiers>
       <li>Shallow</li>
@@ -169,7 +169,7 @@
         <difficulty>8</difficulty>
         <criticalText>{PAWN_nameDef} talks the survivor through the docking procedure. They come aboard calm, and they bring their emergency stash with them.</criticalText>
         <successText>{PAWN_nameDef} calms the frightened survivor long enough to dock and bring them aboard.</successText>
-        <failureText>The survivor panics and floods the capsule. As {PAWN_nameDef} pulls away, the sonar picks up a craft that was waiting nearby. The beacon was bait.</failureText>
+        <failureText>The survivor panics and floods the capsule, and {PAWN_nameDef} has to pull away.</failureText>
         <critical>
           <li Class="DepthRim.LandmarkOutcome_Survivor" />
           <li Class="DepthRim.LandmarkOutcome_Things">
@@ -216,7 +216,7 @@
   <DepthRim.OceanLandmarkDef>
     <defName>DR_Landmark_AcousticArray</defName>
     <label>ancient acoustic array</label>
-    <description>A ring of hydrophones the size of a building, older than any colony on this planet. Its core still hums and answers your sonar with a slow, patient rhythm.</description>
+    <description>An underwater detection array built by the ancients. Its basic functions have long since failed.</description>
     <worldObjectDef>DR_Landmark_Encounter</worldObjectDef>
     <depthTiers>
       <li>Thermocline</li>
@@ -233,7 +233,7 @@
         <xp>1200</xp>
         <criticalText>{PAWN_nameDef} decodes the array's archive: centuries of seafloor surveys, intact.</criticalText>
         <successText>{PAWN_nameDef} pulls a large part of the archive before the core shuts the connection.</successText>
-        <failureText>{PAWN_nameDef} trips the array's defenses. It blasts a deafening ping across the sea, and anyone listening now knows where your colony is.</failureText>
+        <failureText>{PAWN_nameDef} trips the array's defenses. It blasts a deafening ping across the sea.</failureText>
         <critical>
           <li Class="DepthRim.LandmarkOutcome_Knowledge">
             <category>DepthRim_Seabed</category>
@@ -300,7 +300,7 @@
   <DepthRim.OceanLandmarkDef>
     <defName>DR_Landmark_Shipwreck</defName>
     <label>shipwreck</label>
-    <description>The sonar returns a long, hard outline: a steel hull broken into sections on the seafloor. Send a boarding craft and the crew can search the flooded holds in diving gear.</description>
+    <description>The wreck of a ship lies broken into sections on the seafloor.</description>
     <kind>Site</kind>
     <worldObjectDef>DR_LandmarkSite_Shipwreck</worldObjectDef>
     <depthTiers>

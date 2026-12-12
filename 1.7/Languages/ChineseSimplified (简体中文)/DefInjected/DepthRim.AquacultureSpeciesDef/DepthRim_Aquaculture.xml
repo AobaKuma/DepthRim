@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DepthRim_Aquaculture_Cod.label>鳕鱼</DepthRim_Aquaculture_Cod.label>
-  <DepthRim_Aquaculture_Cod.description>入门鱼种：耐操、冷水、容错高。</DepthRim_Aquaculture_Cod.description>
+  <DepthRim_Aquaculture_Cod.description>常见的食用鱼，肉质洁白细腻、腥味低、富含优质蛋白。在水产养殖中因为生存能力强，被作为冷水养殖的主流品种。</DepthRim_Aquaculture_Cod.description>
   <DepthRim_Aquaculture_Salmon.label>鲑鱼</DepthRim_Aquaculture_Salmon.label>
-  <DepthRim_Aquaculture_Salmon.description>值钱，但一有机会就跳网。</DepthRim_Aquaculture_Salmon.description>
+  <DepthRim_Aquaculture_Salmon.description>洄游性的食用鱼，肉色橙红、油脂丰厚，市场价值很高。在水产养殖中因为跳跃能力强、一有机会就会跃出网外，需要更严密的网具管理。</DepthRim_Aquaculture_Salmon.description>
   <DepthRim_Aquaculture_Bluefish.label>蓝鱼</DepthRim_Aquaculture_Bluefish.label>
-  <DepthRim_Aquaculture_Bluefish.description>快周转的暖水鱼；饵不够时会互食。</DepthRim_Aquaculture_Bluefish.description>
+  <DepthRim_Aquaculture_Bluefish.description>凶猛的掠食性鱼类，肉质紧实、风味浓郁，但不耐久放。在水产养殖中因为生长快速，被作为暖水快周转的品种，不过饵料不足时会同类相食。</DepthRim_Aquaculture_Bluefish.description>
   <DepthRim_Aquaculture_Flounder.label>比目鱼</DepthRim_Aquaculture_Flounder.label>
-  <DepthRim_Aquaculture_Flounder.description>长得慢、耐低氧，单价高。</DepthRim_Aquaculture_Flounder.description>
+  <DepthRim_Aquaculture_Flounder.description>双眼位于身体同一侧的底栖鱼类，肉质细嫩、口感滑顺，属于高价的食用鱼。在水产养殖中虽然生长缓慢，但耐低氧、不易生病，适合作为稳定的高单价品种。</DepthRim_Aquaculture_Flounder.description>
   <DepthRim_Aquaculture_Tuna.label>鲔鱼</DepthRim_Aquaculture_Tuna.label>
-  <DepthRim_Aquaculture_Tuna.description>体型巨大、极耗氧，非常值钱。只能养在外海。</DepthRim_Aquaculture_Tuna.description>
+  <DepthRim_Aquaculture_Tuna.description>体型巨大的远洋鱼类，肉质鲜红肥美，是极为珍贵的高级食材。在水产养殖中因为耗氧量极高、需要广阔水域，只能在外海用箱网养殖。</DepthRim_Aquaculture_Tuna.description>
   <DepthRim_Aquaculture_Hake.label>无须鳕</DepthRim_Aquaculture_Hake.label>
-  <DepthRim_Aquaculture_Hake.description>第一种深水鱼：在斜温层以下的冷水里很稳定。</DepthRim_Aquaculture_Hake.description>
+  <DepthRim_Aquaculture_Hake.description>鳕形目的深水鱼类，肉质洁白柔软、味道清淡，是常见的平价食用鱼。在水产养殖中因为能在温跃层以下的冷水中稳定生长，被作为深水养殖的入门品种。</DepthRim_Aquaculture_Hake.description>
   <DepthRim_Aquaculture_Frostfish.label>霜鱼</DepthRim_Aquaculture_Frostfish.label>
-  <DepthRim_Aquaculture_Frostfish.description>最值钱的鱼获，也最挑水温。只能养在深层网。</DepthRim_Aquaculture_Frostfish.description>
+  <DepthRim_Aquaculture_Frostfish.description>栖息于极冷深海的稀有鱼类，肉质晶莹细密、带有清甜的鲜味，是最昂贵的鱼获之一。在水产养殖中因为对水温极为挑剔，只能养在深层网中。</DepthRim_Aquaculture_Frostfish.description>
 </LanguageData>

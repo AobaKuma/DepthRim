@@ -5,7 +5,7 @@
   <DepthRim_OceanSite.description>海床上的一个地点。</DepthRim_OceanSite.description>
 
   <DepthRim_Submarine.label>潜艇</DepthRim_Submarine.label>
-  <DepthRim_Submarine.description>潜艇：由龙骨网络从船坞平台上带走的耐压船体。</DepthRim_Submarine.description>
+  <DepthRim_Submarine.description>以龙骨为基础框架、能够自主航行的船体结构。</DepthRim_Submarine.description>
 
   <DepthRim_WorldObject_Torpedo.label>鱼雷</DepthRim_WorldObject_Torpedo.label>
   <DepthRim_WorldObject_Torpedo.description>在水中航行的鱼雷。</DepthRim_WorldObject_Torpedo.description>
@@ -16,7 +16,7 @@
   <DepthRim_TravelingBoardingCraft.label>突击艇</DepthRim_TravelingBoardingCraft.label>
   <DepthRim_TravelingBoardingCraft.description>在水中航行的突击艇。</DepthRim_TravelingBoardingCraft.description>
   <DepthRim_PirateSubmarine.label>海盗潜艇</DepthRim_PirateSubmarine.label>
-  <DepthRim_PirateSubmarine.description>在航道上巡弋的海盗攻击潜艇。它会朝你的海洋地图发射鱼雷，也会用自己的拦截弹击落来袭的鱼雷。用鱼雷把它的船壳打穿让它沉没，或派突击艇强攻。</DepthRim_PirateSubmarine.description>
+  <DepthRim_PirateSubmarine.description>在航道上巡弋的海盗攻击潜艇。在它离开之前，会不断朝你的海洋地图发射鱼雷。</DepthRim_PirateSubmarine.description>
   <DepthRim_FishSchool.label>鱼群</DepthRim_FishSchool.label>
   <DepthRim_FishSchool.description>一大群鱼。在声呐上听起来和潜艇很像，要靠近才分得出来。</DepthRim_FishSchool.description>
 
@@ -30,6 +30,6 @@
   <DepthRim_TravelingShuttleBoat.description>航行中的交通艇。</DepthRim_TravelingShuttleBoat.description>
 
   <DepthRim_WreckedPlatformSite.label>平台残骸</DepthRim_WreckedPlatformSite.label>
-  <DepthRim_WreckedPlatformSite.description>船员们的海上平台残骸，还在海面上冒着烟。</DepthRim_WreckedPlatformSite.description>
+  <DepthRim_WreckedPlatformSite.description>船员们的海上平台残骸。</DepthRim_WreckedPlatformSite.description>
 
 </LanguageData>

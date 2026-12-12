@@ -149,6 +149,9 @@ namespace DepthRim
 
         public static MapGeneratorDef DepthRim_PlatformLevel;
 
+        /// <summary>升降井停在深海／海床的中層水域：整片深淵（井底平台由升降井鋪）。</summary>
+        public static MapGeneratorDef DepthRim_OceanMidwater;
+
         public static ThingDef DepthRim_PlatformPillarTop;
 
         // ── 破冰上浮 ──

@@ -12,7 +12,7 @@
   <DepthRim.OceanLandmarkDef>
     <defName>DR_Landmark_AncientFacility</defName>
     <label>ancient facility</label>
-    <description>The sonar picks out straight lines on the deep seabed, too regular to be rock: an ancient sealed facility. Something inside is still transmitting, very faintly, on a frequency nobody has used in centuries.\n\nSend a boarding craft. The chambers may still hold air, and whatever guards them may still be waiting.</description>
+    <description>A regular structure picked out by the sonar on the deep seabed. Something inside is still transmitting a very faint signal.\n\nWhatever is in there, the team exploring it should go fully armed and ready for a fight.</description>
     <kind>Site</kind>
     <worldObjectDef>DR_LandmarkSite_AncientFacility</worldObjectDef>
     <depthTiers>
@@ -81,7 +81,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>DepthRim_StarshipSignalData</defName>
     <label>starship signal data</label>
-    <description>A memory core from the ancient facility, still recording a faint transmission from somewhere deeper. Decoding it will reveal where the signal comes from: a starship, asleep on the seabed.</description>
+    <description>A memory core from the ancient facility, recording coordinates that point to a signal on a particular band. Decoding it will let you trace where the signal comes from.</description>
     <thingClass>ThingWithComps</thingClass>
     <graphicData>
       <texPath>Things/Item/Special/AIPersonaCore</texPath>
@@ -121,7 +121,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>DepthRim_StarshipNavCore</defName>
     <label>starship navigation core</label>
-    <description>The navigation core of an ancient starship, removed and sealed away for safekeeping. Without it, the ship's computer cannot plot a course, and its reactor will not start.</description>
+    <description>The navigation core of an ancient starship, removed and sealed away for safekeeping. The ship needs it to plot a course.</description>
     <graphicData>
       <texPath>Things/Item/Special/AIPersonaCore</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -157,7 +157,7 @@
   <DepthRim.OceanLandmarkDef>
     <defName>DR_Landmark_SeabedStarship</defName>
     <label>sleeping starship</label>
-    <description>The signal leads here: an ancient hangar on the seabed, and inside it a starship in deep hibernation.\n\nAnchor on the seabed and go inside. Install the navigation core, start the reactor, and hold the hangar until the startup is complete.</description>
+    <description>An ancient hangar on the abyssal seabed, with a starship in deep hibernation inside.</description>
     <kind>Site</kind>
     <worldObjectDef>DR_LandmarkSite_SeabedStarship</worldObjectDef>
     <commonality>0</commonality>
@@ -168,7 +168,7 @@
   <WorldObjectDef>
     <defName>DR_LandmarkSite_SeabedStarship</defName>
     <label>sleeping starship</label>
-    <description>An ancient hangar on the seabed, with a starship asleep inside.</description>
+    <description>An ancient hangar on the deep seabed, and a starship asleep within.</description>
     <worldObjectClass>DepthRim.WorldObject_StarshipSite</worldObjectClass>
     <mapGenerator>DR_SeabedStarshipSite</mapGenerator>
     <canBePlayerHome>false</canBePlayerHome>
@@ -227,7 +227,7 @@
     </questNameRules>
     <questDescriptionRules>
       <rulesStrings>
-        <li>questDescription->The signal has been decoded. It comes from an ancient hangar on the seabed, and inside it lies a starship in deep hibernation. Its location is marked on the world map.\n\nOnly a hull rated for the seabed can reach it. Anchor there, go inside, and install the navigation core in the ship's computer. Then start the reactor: the startup takes many days, and its signal will draw raiders down through the water to the hangar. Hold it until the startup is complete.\n\nIf the ship launches, you will leave this rimworld for the stars.</li>
+        <li>questDescription->The signal has been decoded and its source located. It comes from an ancient hangar on the seabed, and inside it lies a starship in deep hibernation.\n\nReaching that depth takes a submarine with a strong enough hull, and a working navigation core must be found and installed in the ship's computer as the last step before the reactor can be started.\n\nIf the ship launches, you will leave this rimworld for the stars.</li>
       </rulesStrings>
     </questDescriptionRules>
     <questAvailableLetterLabel>Starship located</questAvailableLetterLabel>

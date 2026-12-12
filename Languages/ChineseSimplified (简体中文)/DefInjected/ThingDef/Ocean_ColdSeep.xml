@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: cold seep -->
-  <DR_ColdSeep.label>冷泉</DR_ColdSeep.label>
-  <!-- EN: A crack in the sea floor where methane and hydrogen sulfide slowly leak out of the sediment. Pale mats of bacteria that live off the gas spread around it, and strange life gathers on the mats. A seafloor sampler set beside it can study it. -->
-  <DR_ColdSeep.description>海床上的裂缝，甲烷与硫化氢从沉积物里慢慢渗出。以这些气体维生的细菌在周围长成灰白色的菌垫，奇特的生物聚集在菌垫上。在旁边架设海底采样器就能研究它。</DR_ColdSeep.description>
-  
-</LanguageData>

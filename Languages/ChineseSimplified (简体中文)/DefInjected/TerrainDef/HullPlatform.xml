@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: hull platform -->
-  <DepthRim_HullPlatform.label>船体平台</DepthRim_HullPlatform.label>
-  <!-- EN: A steel lattice deck laid over water or the seabed. Ships and submarines are built on it. -->
-  <DepthRim_HullPlatform.description>铺在开放水域或海床上、可承受水压的格状甲板：水下的深渊、海床本身（坐在海床上），或是海面上（在海面上会浮在水线）。它是潜艇的基础结构：水密隔墙、舱门与各种机械都能盖在上面。\n\n可以用“拆除平台”指令拆掉，露出底下的水。</DepthRim_HullPlatform.description>
-  
-</LanguageData>

@@ -140,7 +140,7 @@
   <ThingDef ParentName="DepthRim_FishBase">
     <defName>DepthRim_Fish_Large</defName>
     <label>large fish</label>
-    <description>A large, powerful fish of the open water. Its kind depends on the local sea and water temperature. Killed, it becomes a large catch of fish.</description>
+    <description>A large, powerful fish of the open water. Its kind depends on the local sea and water temperature. Killed, it becomes a catch of fish.</description>
     <statBases>
       <MoveSpeed>4.6</MoveSpeed>
     </statBases>

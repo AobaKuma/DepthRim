@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DepthRim_Aquaculture_Cod.label>鱈魚</DepthRim_Aquaculture_Cod.label>
-  <DepthRim_Aquaculture_Cod.description>入門魚種：耐操、冷水、容錯高。</DepthRim_Aquaculture_Cod.description>
+  <DepthRim_Aquaculture_Cod.description>常見的食用魚，肉質潔白細緻、腥味低、富含優質蛋白。在水產養殖中由於其生存能力強因此被作為冷水養殖的主流品種。</DepthRim_Aquaculture_Cod.description>
   <DepthRim_Aquaculture_Salmon.label>鮭魚</DepthRim_Aquaculture_Salmon.label>
-  <DepthRim_Aquaculture_Salmon.description>值錢，但一有機會就跳網。</DepthRim_Aquaculture_Salmon.description>
+  <DepthRim_Aquaculture_Salmon.description>洄游性的食用魚，肉色橙紅、油脂豐厚，市場價值很高。在水產養殖中由於其跳躍能力強、一有機會就會躍出網外，因此需要更嚴密的網具管理。</DepthRim_Aquaculture_Salmon.description>
   <DepthRim_Aquaculture_Bluefish.label>藍魚</DepthRim_Aquaculture_Bluefish.label>
-  <DepthRim_Aquaculture_Bluefish.description>快週轉的暖水魚；餌不夠時會互食。</DepthRim_Aquaculture_Bluefish.description>
+  <DepthRim_Aquaculture_Bluefish.description>凶猛的掠食性魚類，肉質緊實、風味濃郁，但不耐久放。在水產養殖中由於其生長快速因此被作為暖水快週轉的品種，不過餌料不足時會同類相食。</DepthRim_Aquaculture_Bluefish.description>
   <DepthRim_Aquaculture_Flounder.label>比目魚</DepthRim_Aquaculture_Flounder.label>
-  <DepthRim_Aquaculture_Flounder.description>長得慢、耐低氧，單價高。</DepthRim_Aquaculture_Flounder.description>
+  <DepthRim_Aquaculture_Flounder.description>雙眼位於身體同一側的底棲魚類，肉質細嫩、口感滑順，屬於高價的食用魚。在水產養殖中由於其生長緩慢但耐低氧、不易生病，因此適合作為穩定的高單價品種。</DepthRim_Aquaculture_Flounder.description>
   <DepthRim_Aquaculture_Tuna.label>鮪魚</DepthRim_Aquaculture_Tuna.label>
-  <DepthRim_Aquaculture_Tuna.description>體型巨大、極耗氧，非常值錢。只能養在外海。</DepthRim_Aquaculture_Tuna.description>
+  <DepthRim_Aquaculture_Tuna.description>體型巨大的遠洋魚類，肉質鮮紅肥美，是極為珍貴的高級食材。在水產養殖中由於其耗氧量極高、需要廣闊水域，因此只能在外海以箱網養殖。</DepthRim_Aquaculture_Tuna.description>
   <DepthRim_Aquaculture_Hake.label>無鬚鱈</DepthRim_Aquaculture_Hake.label>
-  <DepthRim_Aquaculture_Hake.description>第一種深水魚：在斜溫層以下的冷水裡很穩定。</DepthRim_Aquaculture_Hake.description>
+  <DepthRim_Aquaculture_Hake.description>鱈形目的深水魚類，肉質潔白柔軟、味道清淡，是常見的平價食用魚。在水產養殖中由於其能在斜溫層以下的冷水中穩定生長，因此被作為深水養殖的入門品種。</DepthRim_Aquaculture_Hake.description>
   <DepthRim_Aquaculture_Frostfish.label>霜魚</DepthRim_Aquaculture_Frostfish.label>
-  <DepthRim_Aquaculture_Frostfish.description>最值錢的魚獲，也最挑水溫。只能養在深層網。</DepthRim_Aquaculture_Frostfish.description>
+  <DepthRim_Aquaculture_Frostfish.description>棲息於極冷深海的稀有魚類，肉質晶瑩細密、帶有清甜的鮮味，是最昂貴的魚獲之一。在水產養殖中由於其對水溫極為挑剔，因此只能養在深層網中。</DepthRim_Aquaculture_Frostfish.description>
 </LanguageData>

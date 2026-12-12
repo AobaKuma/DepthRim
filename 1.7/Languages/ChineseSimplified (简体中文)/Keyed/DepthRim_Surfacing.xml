@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
 
   <!-- Surfacing (open sea) -->
@@ -14,7 +14,7 @@
   <DepthRim.Surface.NotShallow>先上升到{0}。</DepthRim.Surface.NotShallow>
   <!-- EN: There is land above, not sea. -->
   <DepthRim.Surface.Land>上面是陆地，不是海。</DepthRim.Surface.Land>
-  <!-- EN: There is an ice shelf above: hundreds of metres of ice that no submarine can break. -->
+  <!-- EN: There is an ice shelf above: hundreds of meters of ice that no submarine can break. -->
   <DepthRim.Surface.Shelf>上面是冰棚：几百公尺厚的冰，任何潜艇都顶不开。</DepthRim.Surface.Shelf>
   <!-- EN: The sea above is frozen under {0} m of ice. Use ice-breaking surfacing. -->
   <DepthRim.Surface.Iced>上面的海结了 {0} m 厚的冰，要用破冰上浮。</DepthRim.Surface.Iced>
@@ -62,7 +62,7 @@
   <DepthRim.IceBreach.Begin>{0}正缓缓上升贴住冰底，一小时后吹除压载。</DepthRim.IceBreach.Begin>
   <!-- EN: {0} gave up breaking the ice: {1} -->
   <DepthRim.IceBreach.Cancelled>{0}放弃破冰：{1}</DepthRim.IceBreach.Cancelled>
-  <!-- EN: cancelled. -->
+  <!-- EN: canceled. -->
   <DepthRim.IceBreach.CancelledByPlayer>已取消。</DepthRim.IceBreach.CancelledByPlayer>
   <!-- EN: the submarine moved or changed depth. -->
   <DepthRim.IceBreach.CancelledMoved>潜艇移动或改变了深度。</DepthRim.IceBreach.CancelledMoved>
@@ -154,13 +154,13 @@ Over by {3} tier(s).
 The outward walls will be crushed bit by bit: the weakest loses about {4} HP a day. Once they break, the sea comes in.
 
 Dive anyway? -->
-  <DepthRim.HullWarn.Text>目标深度：{0}
-船壳能耐：{1}，最弱的一块：{2}
-超出 {3} 级
+  <DepthRim.HullWarn.Text>目標深度：{0}
+船殼能耐：{1}，最弱的一塊：{2}
+超出 {3} 級
 
-最弱的舱壁每天约损失 {4} HP，直到海水灌进来。
+最弱的艙壁每天約損失 {4} HP，直到海水灌進來。
 
-仍然下潜？</DepthRim.HullWarn.Text>
+仍然下潛？</DepthRim.HullWarn.Text>
   <!-- EN: Hull overloaded -->
   <DepthRim.HullWarn.AlertLabel>船壳超载</DepthRim.HullWarn.AlertLabel>
   <!-- EN: These submarines are deeper than their hull is rated for. Their outward walls are being crushed; rise or rebuild them with stronger walls. -->
@@ -280,7 +280,7 @@ Dive anyway? -->
   <DepthRim.Bell.Lost>失联：没有吊架吊着这台钟。</DepthRim.Bell.Lost>
   <!-- EN: The ship is under way. -->
   <DepthRim.Bell.UnderWay>船正在航行。</DepthRim.Bell.UnderWay>
-  <!-- EN: No sea below: a harbour sits on land. Take the ship out to sea to lower the bell. -->
+  <!-- EN: No sea below: a harbor sits on land. Take the ship out to sea to lower the bell. -->
   <DepthRim.Bell.InPort>下面没有海：港口在陆地上。把船开出海才能下钟。</DepthRim.Bell.InPort>
   <!-- EN: The hull crane is not on a ship at sea or a submarine. -->
   <DepthRim.Bell.NotAtSea>吊架不在海上的船或潜艇上。</DepthRim.Bell.NotAtSea>
@@ -367,7 +367,7 @@ Dive anyway? -->
   <DepthRim.Dock.NoGangwayAshore>没有舷梯接到岸上：在甲板上朝陆地盖一座舷梯才能上下船。</DepthRim.Dock.NoGangwayAshore>
   <!-- EN: {0} is off {1}. Use Dock on the helm to choose a berth. -->
   <DepthRim.Dock.ArrivedOffColony>{0}到了{1}外海。用舰桥的“靠岸”选泊位。</DepthRim.Dock.ArrivedOffColony>
-  <!-- EN: Docking cancelled: {0} waits in the sea off {1}. -->
+  <!-- EN: Docking canceled: {0} waits in the sea off {1}. -->
   <DepthRim.Dock.Cancelled>取消靠岸：{0}停在{1}外海。</DepthRim.Dock.Cancelled>
 
 </LanguageData>

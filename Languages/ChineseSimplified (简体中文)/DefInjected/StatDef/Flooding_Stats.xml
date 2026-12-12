@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<LanguageData>
-  
-  <!-- EN: water pressure resistance -->
-  <DepthRim_PressureResistance.label>水压抗性</DepthRim_PressureResistance.label>
-  <!-- EN: How much water pressure this creature can withstand while submerged.\n\n0: shallows only\n1: down to the thermocline\n2: the deep sea\n3: the abyssal seabed\n\nA body's pressure adaptation level is added to this. -->
-  <DepthRim_PressureResistance.description>这种生物在水下能承受多大的水压。\n\n0：只能待在浅海\n1：可到变温层\n2：可到深海\n3：可到深海海床\n\n身体的压力适应值会加在这上面。</DepthRim_PressureResistance.description>
-  
-</LanguageData>

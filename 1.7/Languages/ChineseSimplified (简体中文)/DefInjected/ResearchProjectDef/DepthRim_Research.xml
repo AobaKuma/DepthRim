@@ -2,20 +2,21 @@
 <LanguageData>
 
   <DepthRim_UnderwaterSurvival.label>水下生存</DepthRim_UnderwaterSurvival.label>
-  <DepthRim_UnderwaterSurvival.description>钻穿海冰的钻井设备，以及让殖民者能在水下工作的基本维生技术。</DepthRim_UnderwaterSurvival.description>
+  <DepthRim_UnderwaterSurvival.description>建造升降井钻穿海冰，并制作潜水服、水密门、排水泵等让殖民者能在水下作业的基本设备。建造海底采样器，从海底收集进一步研究所需的海底研究点数。</DepthRim_UnderwaterSurvival.description>
 
   <DepthRim_CoastalShipbuilding.label>海岸造船</DepthRim_CoastalShipbuilding.label>
-  <DepthRim_CoastalShipbuilding.description>从岸边往海上铺设钢制甲板，装上舰桥与推进器：在海湾里造好、能开到外海的船。</DepthRim_CoastalShipbuilding.description>
+  <DepthRim_CoastalShipbuilding.description>从岸边往海上铺设船体平台，装上舰桥与推进器，在海湾里造出能开往外海的船。也可以架设吊架来吊放潜水钟。</DepthRim_CoastalShipbuilding.description>
 
   <DepthRim_PressureEngineering.label>耐压工程</DepthRim_PressureEngineering.label>
-  <DepthRim_PressureEngineering.description>能挡住变温层以下水压的厚壁结构，以及架在开放海面上的平台。</DepthRim_PressureEngineering.description>
+  <DepthRim_PressureEngineering.description>建造能承受变温层以下水压的抗压水密墙与耐压甲板，以及架设在开放海面上的海上平台。普通的墙在这个深度会被水压慢慢压坏。</DepthRim_PressureEngineering.description>
 
   <DepthRim_SubmarineConstruction.label>潜航器建造</DepthRim_SubmarineConstruction.label>
-  <DepthRim_SubmarineConstruction.description>把耐压舱段组成能自行航行的潜艇，离开升降井前往海洋各处。</DepthRim_SubmarineConstruction.description>
+  <DepthRim_SubmarineConstruction.description>建造压载水舱与水下推进器，将耐压舱段组成能自行潜航的潜艇，离开升降井前往海洋各处。</DepthRim_SubmarineConstruction.description>
 
   <DepthRim_AbyssalNavigation.label>深渊潜航</DepthRim_AbyssalNavigation.label>
-  <DepthRim_AbyssalNavigation.description>船体与船员在深海能承受的极限：近乎无声的磁流体推进，以及在深处离舰用的硬壳潜水服。</DepthRim_AbyssalNavigation.description>
+  <DepthRim_AbyssalNavigation.description>建造近乎无声的磁流体推进器，以及能让殖民者在深海离舰的耐压舱门。</DepthRim_AbyssalNavigation.description>
 
   <DepthRim_UnderwaterCombat.label>水下战斗</DepthRim_UnderwaterCombat.label>
-  <DepthRim_UnderwaterCombat.description>在黑暗中搜索并对付其他船舰：声呐、鱼雷，以及躲在变温层后的战术。</DepthRim_UnderwaterCombat.description>
+  <DepthRim_UnderwaterCombat.description>建造声呐与鱼雷发射管，在黑暗的海中找出并攻击其他船舰。制作水下步枪、鱼叉枪等能在水中使用的武器。</DepthRim_UnderwaterCombat.description>
+
 </LanguageData>

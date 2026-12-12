@@ -27,7 +27,7 @@
   <!-- 耐壓四級 -->
   <DepthRim_PressureFragile.label>不耐壓</DepthRim_PressureFragile.label>
   <DepthRim_PressureFragile.labelShortAdj>不耐壓</DepthRim_PressureFragile.labelShortAdj>
-  <DepthRim_PressureFragile.description>帶有這個基因的人血管與關節僵硬，承受不了壓力變化。一點點壓差就會不適，適應速度只有一般人的一半，而且永遠無法完全適應深海海床。水壓對他們的傷害也更重。</DepthRim_PressureFragile.description>
+  <DepthRim_PressureFragile.description>帶有這個基因的人血管與關節僵硬，承受不了壓力變化。水壓對他們的傷害也更重。</DepthRim_PressureFragile.description>
   <DepthRim_PressureFragile.customEffectDescriptions.0>和身體習慣的壓力差半級就會不適。</DepthRim_PressureFragile.customEffectDescriptions.0>
   <DepthRim_PressureFragile.customEffectDescriptions.1>壓力適應速度減半，而且最多只能適應到深海。</DepthRim_PressureFragile.customEffectDescriptions.1>
   <DepthRim_PressureFragile.customEffectDescriptions.2>水壓傷害 ×150%。</DepthRim_PressureFragile.customEffectDescriptions.2>
@@ -47,18 +47,18 @@
 
   <DepthRim_PressureImmune.label>淵體</DepthRim_PressureImmune.label>
   <DepthRim_PressureImmune.labelShortAdj>淵體</DepthRim_PressureImmune.labelShortAdj>
-  <DepthRim_PressureImmune.description>帶有這個基因的人每一處組織裡都織著 archite，讓身體在任何壓力下都保持原狀。他們不穿任何防護就能在深海海床游泳，也永遠不會因壓力變化而不適。</DepthRim_PressureImmune.description>
+  <DepthRim_PressureImmune.description>帶有這個基因的人每一處細胞裡充滿了某種常規科學無法解釋的細胞支架，讓身體在任何壓力下都保持原狀。他們不穿任何防護就能在深海海床游泳，也永遠不會因壓力變化而不適。</DepthRim_PressureImmune.description>
   <DepthRim_PressureImmune.customEffectDescriptions.0>壓力變化永遠不會造成不適。</DepthRim_PressureImmune.customEffectDescriptions.0>
   <DepthRim_PressureImmune.customEffectDescriptions.1>不受水壓傷害。</DepthRim_PressureImmune.customEffectDescriptions.1>
 
   <!-- 畏光 -->
   <DepthRim_Photophobia.label>畏光</DepthRim_Photophobia.label>
   <DepthRim_Photophobia.labelShortAdj>畏光</DepthRim_Photophobia.labelShortAdj>
-  <DepthRim_Photophobia.description>帶有這個基因的人瞳孔大而無法完全收縮。日光和很亮的燈會刺痛他們的眼睛，射擊與工作都變差；在黑暗中則覺得安心。\n\n他們的潛水服頭燈預設改用暗紅光。</DepthRim_Photophobia.description>
+  <DepthRim_Photophobia.description>帶有這個基因的人瞳孔大而無法完全收縮。日光和明亮的照明燈會刺痛他們的眼睛。</DepthRim_Photophobia.description>
 
   <DepthRim_PhotophobiaIntense.label>強烈畏光</DepthRim_PhotophobiaIntense.label>
   <DepthRim_PhotophobiaIntense.labelShortAdj>光盲</DepthRim_PhotophobiaIntense.labelShortAdj>
-  <DepthRim_PhotophobiaIntense.description>帶有這個基因的人眼睛只為深海而生。任何普通的燈都會讓他們眩光，視力、射擊與工作都變差；直射的日光還會拖慢腳步。在黑暗中則覺得安心。\n\n他們的潛水服頭燈預設關閉。</DepthRim_PhotophobiaIntense.description>
+  <DepthRim_PhotophobiaIntense.description>帶有這個基因的人眼睛只為深海而生。任何普通的燈都會讓他們眩光。</DepthRim_PhotophobiaIntense.description>
 
   <!-- 低成本 A -->
   <DepthRim_ConfinedAdapted.label>幽閉適應</DepthRim_ConfinedAdapted.label>
@@ -67,16 +67,16 @@
 
   <DepthRim_RawSeafood.label>海食</DepthRim_RawSeafood.label>
   <DepthRim_RawSeafood.labelShortAdj>海食</DepthRim_RawSeafood.labelShortAdj>
-  <DepthRim_RawSeafood.description>帶有這個基因的人腸胃適應生魚與海藻。他們不介意吃生食，食物中毒的機率也只有一半。</DepthRim_RawSeafood.description>
+  <DepthRim_RawSeafood.description>帶有這個基因的人腸胃適應生魚與海藻。他們不介意吃生食。</DepthRim_RawSeafood.description>
 
   <DepthRim_Waterproof.label>防水皮膚</DepthRim_Waterproof.label>
   <DepthRim_Waterproof.labelShortAdj>防水</DepthRim_Waterproof.labelShortAdj>
-  <DepthRim_Waterproof.description>帶有這個基因的人皮膚油亮，水一沾就滑落。濕透了也不會在意。</DepthRim_Waterproof.description>
+  <DepthRim_Waterproof.description>帶有這個基因的人皮膚表面具有一層疏水層因此不會在意濕透。</DepthRim_Waterproof.description>
   <DepthRim_Waterproof.customEffectDescriptions.0>濕透時沒有心情懲罰。</DepthRim_Waterproof.customEffectDescriptions.0>
 
   <DepthRim_ConcussionResistant.label>抗震</DepthRim_ConcussionResistant.label>
   <DepthRim_ConcussionResistant.labelShortAdj>抗震</DepthRim_ConcussionResistant.labelShortAdj>
-  <DepthRim_ConcussionResistant.description>帶有這個基因的人身體緻密，有液體緩衝，就像深潛的鯨魚。爆炸對他們的傷害比較輕。</DepthRim_ConcussionResistant.description>
+  <DepthRim_ConcussionResistant.description>帶有這個基因的人體內有緻密液體緩衝，就像深潛的鯨魚。爆炸對他們的傷害比較輕。</DepthRim_ConcussionResistant.description>
 
   <DepthRim_ScaledSkin.label>鱗皮</DepthRim_ScaledSkin.label>
   <DepthRim_ScaledSkin.labelShortAdj>有鱗</DepthRim_ScaledSkin.labelShortAdj>
@@ -84,7 +84,7 @@
 
   <DepthRim_ColdWaterBody.label>冷水體質</DepthRim_ColdWaterBody.label>
   <DepthRim_ColdWaterBody.labelShortAdj>耐冷水</DepthRim_ColdWaterBody.labelShortAdj>
-  <DepthRim_ColdWaterBody.description>帶有這個基因的人像極地的海豹一樣有厚厚的保溫脂肪，皮膚的血流也比較慢。極地的寒冷對他們來說很舒適，但比較早就會覺得熱。</DepthRim_ColdWaterBody.description>
+  <DepthRim_ColdWaterBody.description>帶有這個基因的人像極地的海豹一樣有厚厚的保溫脂肪，皮膚的血流也比較慢。極地的寒冷對他們來說很舒適，但比較不耐熱。</DepthRim_ColdWaterBody.description>
 
   <DepthRim_Skin_AbyssGrey.label>深淵灰藍膚</DepthRim_Skin_AbyssGrey.label>
   <DepthRim_Skin_AbyssGrey.labelShortAdj>灰藍</DepthRim_Skin_AbyssGrey.labelShortAdj>
@@ -92,7 +92,7 @@
 
   <DepthRim_Skin_Pearl.label>珍珠白膚</DepthRim_Skin_Pearl.label>
   <DepthRim_Skin_Pearl.labelShortAdj>珍珠白</DepthRim_Skin_Pearl.labelShortAdj>
-  <DepthRim_Skin_Pearl.description>帶有這個基因的人皮膚蒼白、帶著淡淡的光澤，像從沒見過太陽。</DepthRim_Skin_Pearl.description>
+  <DepthRim_Skin_Pearl.description>帶有這個基因的人皮膚蒼白、帶著淡淡的光澤。</DepthRim_Skin_Pearl.description>
 
   <DepthRim_Skin_Coral.label>珊瑚紅膚</DepthRim_Skin_Coral.label>
   <DepthRim_Skin_Coral.labelShortAdj>珊瑚紅</DepthRim_Skin_Coral.labelShortAdj>
@@ -105,7 +105,7 @@
 
   <DepthRim_UnderwaterWorker.label>水中作業手</DepthRim_UnderwaterWorker.label>
   <DepthRim_UnderwaterWorker.labelShortAdj>水中作業</DepthRim_UnderwaterWorker.labelShortAdj>
-  <DepthRim_UnderwaterWorker.description>帶有這個基因的人在水下也抓得穩、動作協調。沒入水中時工作快得多，幾乎抵掉潛水服的笨重。</DepthRim_UnderwaterWorker.description>
+  <DepthRim_UnderwaterWorker.description>帶有這個基因的人在水下也抓得穩、動作協調。處於水中時工作快得多，幾乎抵掉潛水服的笨重。</DepthRim_UnderwaterWorker.description>
 
   <DepthRim_DeepCalm.label>深海安定</DepthRim_DeepCalm.label>
   <DepthRim_DeepCalm.labelShortAdj>安定</DepthRim_DeepCalm.labelShortAdj>
@@ -122,12 +122,24 @@
   <!-- 第一批 -->
   <DepthRim_Bioluminescent.label>生物發光</DepthRim_Bioluminescent.label>
   <DepthRim_Bioluminescent.labelShortAdj>發光</DepthRim_Bioluminescent.labelShortAdj>
-  <DepthRim_Bioluminescent.description>帶有這個基因的人皮膚下有會發光的細胞紋路。在水下和夜裡會發出柔和的藍綠光，照亮身邊一小片地方。很多人覺得很美。</DepthRim_Bioluminescent.description>
+  <DepthRim_Bioluminescent.description>帶有這個基因的人皮膚下有會發光的細胞紋路。在水下和夜裡會發出柔和的藍綠光照亮身邊。</DepthRim_Bioluminescent.description>
   <DepthRim_Bioluminescent.customEffectDescriptions.0>在水下與夜裡發光，半徑 2。</DepthRim_Bioluminescent.customEffectDescriptions.0>
 
   <DepthRim_DecompressionResistant.label>抗減壓病</DepthRim_DecompressionResistant.label>
   <DepthRim_DecompressionResistant.labelShortAdj>抗減壓</DepthRim_DecompressionResistant.labelShortAdj>
   <DepthRim_DecompressionResistant.description>帶有這個基因的人能很快排掉血液中溶解的氣體。水壓造成的傷好得快一倍。</DepthRim_DecompressionResistant.description>
   <DepthRim_DecompressionResistant.customEffectDescriptions.0>水壓傷害的恢復速度加倍。</DepthRim_DecompressionResistant.customEffectDescriptions.0>
+
+  <DepthRim_LongBreath.symbolPack.prefixSymbols.0.symbol>深</DepthRim_LongBreath.symbolPack.prefixSymbols.0.symbol>
+  <DepthRim_LongBreath.symbolPack.prefixSymbols.1.symbol>靜</DepthRim_LongBreath.symbolPack.prefixSymbols.1.symbol>
+  <DepthRim_Gills.symbolPack.prefixSymbols.0.symbol>鰓</DepthRim_Gills.symbolPack.prefixSymbols.0.symbol>
+  <DepthRim_Gills.symbolPack.prefixSymbols.1.symbol>滷</DepthRim_Gills.symbolPack.prefixSymbols.1.symbol>
+  <DepthRim_Gills.symbolPack.prefixSymbols.2.symbol>潮</DepthRim_Gills.symbolPack.prefixSymbols.2.symbol>
+  <DepthRim_Gills.symbolPack.suffixSymbols.0.symbol>鰭</DepthRim_Gills.symbolPack.suffixSymbols.0.symbol>
+  <DepthRim_SeaLegs.symbolPack.prefixSymbols.0.symbol>帆</DepthRim_SeaLegs.symbolPack.prefixSymbols.0.symbol>
+  <DepthRim_SeaLegs.symbolPack.prefixSymbols.1.symbol>甲板</DepthRim_SeaLegs.symbolPack.prefixSymbols.1.symbol>
+  <DepthRim_SeaLegs.symbolPack.prefixSymbols.2.symbol>鹽</DepthRim_SeaLegs.symbolPack.prefixSymbols.2.symbol>
+  <DepthRim_Photophobia.symbolPack.prefixSymbols.0.symbol>幽</DepthRim_Photophobia.symbolPack.prefixSymbols.0.symbol>
+  <DepthRim_Photophobia.symbolPack.prefixSymbols.1.symbol>濁</DepthRim_Photophobia.symbolPack.prefixSymbols.1.symbol>
 
 </LanguageData>

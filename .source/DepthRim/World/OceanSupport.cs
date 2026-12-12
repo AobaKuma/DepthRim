@@ -103,8 +103,8 @@ namespace DepthRim
     }
 
     /// <summary>
-    /// 升降井只能蓋在「下方海洋是淺海或變溫層」的地表格上（設計上的鑽探深度上限；潛水服雖然撐得到深海，
-    /// 深海與海床的生態區仍留給潛艇）。
+    /// 升降井只能蓋在下方有海洋的地表格上（陸塊下方不行）。
+    /// 下方是深海或海床時井到不了海底，會停在中層水域的一塊生成平台上：放置時在滑鼠旁提醒玩家。
     /// </summary>
     public class PlaceWorker_IceShaft : PlaceWorker
     {
@@ -120,21 +120,29 @@ namespace DepthRim
             {
                 return "DepthRim.IceShaft.NoOcean".Translate();
             }
-            WaterMapExtension ext = below.GetModExtension<WaterMapExtension>();
-            if (ext != null && !ext.ShaftAccessible)
-            {
-                return "DepthRim.IceShaft.TooDeep".Translate(below.LabelCap, ext.depthTier.Label());
-            }
             return true;
         }
 
         public override void DrawMouseAttachments(BuildableDef def)
         {
             BiomeDef below = OceanBelow(Find.CurrentMap);
-            if (below != null)
+            if (below == null || OceanWorldView.IsLandmass(below))
             {
-                Widgets.MouseAttachedLabel("DepthRim.IceShaft.Below".Translate(below.LabelCap));
+                return;
             }
+            string label = "DepthRim.IceShaft.Below".Translate(below.LabelCap);
+            if (StopsMidwater(below))
+            {
+                label += "\n" + "DepthRim.IceShaft.MidwaterWarning".Translate(below.GetModExtension<WaterMapExtension>().depthTier.Label()).Resolve().Colorize(ColoredText.WarningColor);
+            }
+            Widgets.MouseAttachedLabel(label);
+        }
+
+        /// <summary>這個海洋生態區太深，升降井到不了海床、停在中層水域。</summary>
+        public static bool StopsMidwater(BiomeDef below)
+        {
+            WaterMapExtension ext = below?.GetModExtension<WaterMapExtension>();
+            return ext != null && !ext.ShaftReachesSeafloor;
         }
 
         /// <summary>這張地表地圖正下方的海洋生態區（沒有海洋層或不在地表時回傳 null）。</summary>

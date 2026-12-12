@@ -6,7 +6,7 @@
   <DesignationCategoryDef>
     <defName>DepthRim_Underwater</defName>
     <label>underwater</label>
-    <description>Ice shafts, drainage, watertight structures and submarine hull platforms for living under the ocean.</description>
+    <description>Structures, drainage, watertight compartments, hull platforms and more for a colony to survive in the ocean.</description>
     <order>280</order>
     <specialDesignatorClasses>
       <li>Designator_Cancel</li>

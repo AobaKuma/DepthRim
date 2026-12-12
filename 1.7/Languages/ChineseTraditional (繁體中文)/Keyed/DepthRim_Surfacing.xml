@@ -14,7 +14,7 @@
   <DepthRim.Surface.NotShallow>先上升到{0}。</DepthRim.Surface.NotShallow>
   <!-- EN: There is land above, not sea. -->
   <DepthRim.Surface.Land>上面是陸地，不是海。</DepthRim.Surface.Land>
-  <!-- EN: There is an ice shelf above: hundreds of metres of ice that no submarine can break. -->
+  <!-- EN: There is an ice shelf above: hundreds of meters of ice that no submarine can break. -->
   <DepthRim.Surface.Shelf>上面是冰棚：幾百公尺厚的冰，任何潛艇都頂不開。</DepthRim.Surface.Shelf>
   <!-- EN: The sea above is frozen under {0} m of ice. Use ice-breaking surfacing. -->
   <DepthRim.Surface.Iced>上面的海結了 {0} m 厚的冰，要用破冰上浮。</DepthRim.Surface.Iced>
@@ -62,7 +62,7 @@
   <DepthRim.IceBreach.Begin>{0}正緩緩上升貼住冰底，一小時後吹除壓載。</DepthRim.IceBreach.Begin>
   <!-- EN: {0} gave up breaking the ice: {1} -->
   <DepthRim.IceBreach.Cancelled>{0}放棄破冰：{1}</DepthRim.IceBreach.Cancelled>
-  <!-- EN: cancelled. -->
+  <!-- EN: canceled. -->
   <DepthRim.IceBreach.CancelledByPlayer>已取消。</DepthRim.IceBreach.CancelledByPlayer>
   <!-- EN: the submarine moved or changed depth. -->
   <DepthRim.IceBreach.CancelledMoved>潛艇移動或改變了深度。</DepthRim.IceBreach.CancelledMoved>
@@ -280,7 +280,7 @@ Dive anyway? -->
   <DepthRim.Bell.Lost>失聯：沒有吊架吊著這台鐘。</DepthRim.Bell.Lost>
   <!-- EN: The ship is under way. -->
   <DepthRim.Bell.UnderWay>船正在航行。</DepthRim.Bell.UnderWay>
-  <!-- EN: No sea below: a harbour sits on land. Take the ship out to sea to lower the bell. -->
+  <!-- EN: No sea below: a harbor sits on land. Take the ship out to sea to lower the bell. -->
   <DepthRim.Bell.InPort>下面沒有海：港口在陸地上。把船開出海才能下鐘。</DepthRim.Bell.InPort>
   <!-- EN: The hull crane is not on a ship at sea or a submarine. -->
   <DepthRim.Bell.NotAtSea>吊架不在海上的船或潛艇上。</DepthRim.Bell.NotAtSea>
@@ -367,7 +367,7 @@ Dive anyway? -->
   <DepthRim.Dock.NoGangwayAshore>沒有舷梯接到岸上：在甲板上朝陸地蓋一座舷梯才能上下船。</DepthRim.Dock.NoGangwayAshore>
   <!-- EN: {0} is off {1}. Use Dock on the helm to choose a berth. -->
   <DepthRim.Dock.ArrivedOffColony>{0}到了{1}外海。用艦橋的「靠岸」選泊位。</DepthRim.Dock.ArrivedOffColony>
-  <!-- EN: Docking cancelled: {0} waits in the sea off {1}. -->
+  <!-- EN: Docking canceled: {0} waits in the sea off {1}. -->
   <DepthRim.Dock.Cancelled>取消靠岸：{0}停在{1}外海。</DepthRim.Dock.Cancelled>
 
 </LanguageData>

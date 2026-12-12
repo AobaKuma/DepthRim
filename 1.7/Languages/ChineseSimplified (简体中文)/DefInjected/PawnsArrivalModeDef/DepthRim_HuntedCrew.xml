@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <DepthRim_SinkingMechPods.textEnemy>机械舱沉到了这片海域边缘的海床上，一群来自{1}的{0}正从那里走过来！</DepthRim_SinkingMechPods.textEnemy>
-  <DepthRim_SinkingMechPods.textFriendly>载着来自{1}的友善{0}的舱体沉到了附近的海床上。</DepthRim_SinkingMechPods.textFriendly>
-  <DepthRim_SinkingMechPods.textWillArrive>{0_pawnsPluralDef}会搭乘沉到海床的舱体抵达。</DepthRim_SinkingMechPods.textWillArrive>
+  <DepthRim_SinkingMechPods.textEnemy>空降舱沉进了这片海域边缘的海床，一群来自{1}的{0}正从那里走过来！</DepthRim_SinkingMechPods.textEnemy>
+  <DepthRim_SinkingMechPods.textFriendly>载着来自{1}的友善{0}的空降舱沉到了附近的海床上。</DepthRim_SinkingMechPods.textFriendly>
+  <DepthRim_SinkingMechPods.textWillArrive>{0_pawnsPluralDef}会搭乘空降舱沉到海床抵达。</DepthRim_SinkingMechPods.textWillArrive>
 </LanguageData>

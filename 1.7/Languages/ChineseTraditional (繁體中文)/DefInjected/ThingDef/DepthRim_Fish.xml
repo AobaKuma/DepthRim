@@ -11,7 +11,7 @@
   <DepthRim_Fish_Medium.race.meatLabel>魚肉</DepthRim_Fish_Medium.race.meatLabel>
 
   <DepthRim_Fish_Large.label>大型魚</DepthRim_Fish_Large.label>
-  <DepthRim_Fish_Large.description>開放水域中強壯的大魚。是什麼魚取決於所在的海域與水溫。殺死後會變成大量漁獲。</DepthRim_Fish_Large.description>
+  <DepthRim_Fish_Large.description>開放水域中強壯的大魚。是什麼魚取決於所在的海域與水溫。殺死後會變成漁獲。</DepthRim_Fish_Large.description>
   <DepthRim_Fish_Large.tools.mouth.label>嘴</DepthRim_Fish_Large.tools.mouth.label>
 
 </LanguageData>

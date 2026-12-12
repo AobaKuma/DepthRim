@@ -13,7 +13,7 @@
     <defName>DepthRim_ShuttleBoat</defName>
     <thingClass>DepthRim.Building_ShuttleBoat</thingClass>
     <label>shuttle boat</label>
-    <description>A small enclosed boat for travel between ships, platforms and the shore, or for escape. It runs on chemfuel; released underwater, it floats up to the surface on its own.</description>
+    <description>A small enclosed boat for travel between ships, platforms and the shore, or for emergency escape. It runs on chemfuel; released underwater, it rises to the surface on its own buoyancy.</description>
     <graphicData>
       <texPath>Thing/DR_Lifeboat/Lifeboat</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
