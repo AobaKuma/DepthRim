@@ -62,7 +62,7 @@
     </researchPrerequisites>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <label>watertight door</label>
-    <description>A heavy, gasketed steel door. When one side is flooded deeper than a person's head, colonists without a working diving suit will not walk through it on their own (drafted colonists still can). A damaged watertight door leaks far less than an ordinary wall.</description>
+    <description>A heavy, gasketed steel door. When one side is flooded deeper than a person's head, colonists without a working diving suit will not walk through it on their own. A damaged watertight door leaks far less than an ordinary wall.</description>
     <thingClass>DepthRim.Building_WatertightDoor</thingClass>
     <graphicData>
       <texPath>Things/Building/Door/Autodoor_Mover</texPath>
@@ -105,7 +105,7 @@
     </researchPrerequisites>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <label>pressure hatch</label>
-    <description>A massive, dogged plasteel hatch rated for the crushing pressure of the sea floor. It follows the same rules as a watertight door: colonists without a working diving suit will not walk through it on their own when one side is flooded (drafted colonists still can). A submarine can only dive as deep as its weakest outward-facing wall or door allows, so every outer door must be a pressure hatch to go below the thermocline.</description>
+    <description>A massive dogged plasteel hatch rated for the pressure of the seabed. To dive below the thermocline, every outward door must be a pressure hatch.</description>
     <thingClass>DepthRim.Building_WatertightDoor</thingClass>
     <graphicData>
       <texPath>Things/Building/Door/Autodoor_Mover</texPath>

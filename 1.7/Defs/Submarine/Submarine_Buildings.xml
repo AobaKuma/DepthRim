@@ -46,7 +46,7 @@
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
     <label>keel frame</label>
-    <description>A massive pressure frame that ties a section of hull platform into one rigid body. Keel frames joined by steel girders form a submarine: everything on the hull platform within their reach leaves with it. Small keel frames can be built within its link range.\n\nCan only be built on a hull platform.</description>
+    <description>A massive pressure frame that binds hull platform into one rigid body. Keel frames joined by girders form a submarine, and everything within their reach leaves with it.\n\nCan only be built on a hull platform.</description>
     <graphicData>
       <texPath>Thing/DR_Keel/Keel</texPath>
       <drawSize>(5,5)</drawSize>

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bluefish -->
+  <DepthRim_FishVariant_Bluefish.label>扁鲹</DepthRim_FishVariant_Bluefish.label>
+  <!-- EN: A fully grown bluefish, hunting in temperate and warm water. -->
+  <DepthRim_FishVariant_Bluefish.description>在温带与温暖水域猎食的成年扁鲹。</DepthRim_FishVariant_Bluefish.description>
+  
+  <!-- EN: cod -->
+  <DepthRim_FishVariant_Cod.label>鳕鱼</DepthRim_FishVariant_Cod.label>
+  <!-- EN: A small olive-brown cod, schooling in cold water. -->
+  <DepthRim_FishVariant_Cod.description>在冷水中成群游动的橄榄褐色小鳕鱼。</DepthRim_FishVariant_Cod.description>
+  
+  <!-- EN: dogfish -->
+  <DepthRim_FishVariant_Dogfish.label>角鲨</DepthRim_FishVariant_Dogfish.label>
+  <!-- EN: A slate-grey dogfish, a small shark that roams from the shelf to the deep. -->
+  <DepthRim_FishVariant_Dogfish.description>石板灰色的角鲨，一种从大陆棚游到深海的小型鲨鱼。</DepthRim_FishVariant_Dogfish.description>
+  
+  <!-- EN: flounder -->
+  <DepthRim_FishVariant_Flounder.label>比目鱼</DepthRim_FishVariant_Flounder.label>
+  <!-- EN: A broad, sandy-brown flounder lying flat on the seabed. -->
+  <DepthRim_FishVariant_Flounder.description>平贴在海床上、宽大的沙褐色比目鱼。</DepthRim_FishVariant_Flounder.description>
+  
+  <!-- EN: frostfish -->
+  <DepthRim_FishVariant_Frostfish.label>霜鱼</DepthRim_FishVariant_Frostfish.label>
+  <!-- EN: A pale, icy-white frostfish. Its bioengineered ancestors went feral in the cold seas long ago. -->
+  <DepthRim_FishVariant_Frostfish.description>苍白如冰的霜鱼。牠们经基因改造的祖先很久以前就在寒冷的海中野化了。</DepthRim_FishVariant_Frostfish.description>
+  
+  <!-- EN: grenadier -->
+  <DepthRim_FishVariant_Grenadier.label>鼠尾鳕</DepthRim_FishVariant_Grenadier.label>
+  <!-- EN: A dusky grey rattail of the deep, a distant relative of cod. -->
+  <DepthRim_FishVariant_Grenadier.description>深海中灰暗的鼠尾鳕，是鳕鱼的远亲。</DepthRim_FishVariant_Grenadier.description>
+  
+  <!-- EN: hake -->
+  <DepthRim_FishVariant_Hake.label>无须鳕</DepthRim_FishVariant_Hake.label>
+  <!-- EN: A long, steel-grey hake prowling the cold deep water, a close relative of cod. -->
+  <DepthRim_FishVariant_Hake.description>在寒冷深水中巡游、钢灰色的细长无须鳕，是鳕鱼的近亲。</DepthRim_FishVariant_Hake.description>
+  
+  <!-- EN: marlin -->
+  <DepthRim_FishVariant_Marlin.label>旗鱼</DepthRim_FishVariant_Marlin.label>
+  <!-- EN: A cobalt marlin of tropical seas. -->
+  <DepthRim_FishVariant_Marlin.description>热带海域的钴蓝色旗鱼。</DepthRim_FishVariant_Marlin.description>
+  
+  <!-- EN: cod -->
+  <DepthRim_FishVariant_MediumCod.label>鳕鱼</DepthRim_FishVariant_MediumCod.label>
+  <!-- EN: A fully grown cod, heavy-bodied and slow, from cold water. -->
+  <DepthRim_FishVariant_MediumCod.description>冷水中身躯厚实、动作缓慢的成年鳕鱼。</DepthRim_FishVariant_MediumCod.description>
+  
+  <!-- EN: salmon -->
+  <DepthRim_FishVariant_MediumSalmon.label>鲑鱼</DepthRim_FishVariant_MediumSalmon.label>
+  <!-- EN: A large, deep-pink salmon fattened on the coastal shoals. -->
+  <DepthRim_FishVariant_MediumSalmon.description>在沿岸浅滩养得肥壮、肉色深粉的大鲑鱼。</DepthRim_FishVariant_MediumSalmon.description>
+  
+  <!-- EN: salmon -->
+  <DepthRim_FishVariant_Salmon.label>鲑鱼</DepthRim_FishVariant_Salmon.label>
+  <!-- EN: A silvery-pink salmon feeding along the coast. -->
+  <DepthRim_FishVariant_Salmon.description>沿着海岸觅食、银中带粉的鲑鱼。</DepthRim_FishVariant_Salmon.description>
+  
+  <!-- EN: sleeper shark -->
+  <DepthRim_FishVariant_SleeperShark.label>睡鲨</DepthRim_FishVariant_SleeperShark.label>
+  <!-- EN: A sluggish, dark sleeper shark of the cold deep. -->
+  <DepthRim_FishVariant_SleeperShark.description>寒冷深海中行动迟缓的深色睡鲨。</DepthRim_FishVariant_SleeperShark.description>
+  
+  <!-- EN: bluefish -->
+  <DepthRim_FishVariant_SmallBluefish.label>扁鲹</DepthRim_FishVariant_SmallBluefish.label>
+  <!-- EN: A young blue-backed bluefish of warm water. -->
+  <DepthRim_FishVariant_SmallBluefish.description>暖水中背部蓝色的年轻扁鲹。</DepthRim_FishVariant_SmallBluefish.description>
+  
+  <!-- EN: tuna -->
+  <DepthRim_FishVariant_Tuna.label>鲔鱼</DepthRim_FishVariant_Tuna.label>
+  <!-- EN: A dark-blue tuna, cruising through temperate and warm open water. -->
+  <DepthRim_FishVariant_Tuna.description>在温带与温暖开放水域巡游的深蓝色鲔鱼。</DepthRim_FishVariant_Tuna.description>
+  
+  <!-- EN: toxfish -->
+  <DepthRim_FishVariant_VentToxfish.label>毒鱼</DepthRim_FishVariant_VentToxfish.label>
+  <!-- EN: A small, sickly green fish that thrives in the mineral plumes of hydrothermal vents. -->
+  <DepthRim_FishVariant_VentToxfish.description>在热液喷口的矿物烟流中繁盛的病态绿色小鱼。</DepthRim_FishVariant_VentToxfish.description>
+  
+</LanguageData>

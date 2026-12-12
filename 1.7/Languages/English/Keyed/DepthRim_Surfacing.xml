@@ -3,13 +3,13 @@
 
   <!-- Surfacing (open sea) -->
   <DepthRim.Surface.Label>Surface</DepthRim.Surface.Label>
-  <DepthRim.Surface.Desc>Blow the ballast and rise to the open sea above. The hull floats on the sea surface map of this tile; dive again from the helm.\n\nThe submarine must be stopped, under open water without ice. From deeper down it first rises to the shallows (an hour per tier, longer with too little ballast) and surfaces when it gets there.</DepthRim.Surface.Desc>
+  <DepthRim.Surface.Desc>Blow the ballast and rise to the sea surface above. The submarine must be stopped under open, ice-free water.</DepthRim.Surface.Desc>
   <DepthRim.Surface.NoHull>The submarine has no hull.</DepthRim.Surface.NoHull>
   <DepthRim.Surface.InFlight>The submarine is under way. Stop first.</DepthRim.Surface.InFlight>
   <DepthRim.Surface.NotShallow>Rise to {0} depth first.</DepthRim.Surface.NotShallow>
   <DepthRim.Surface.Land>There is land above, not sea.</DepthRim.Surface.Land>
-  <DepthRim.Surface.Shelf>There is an ice shelf above: hundreds of metres of ice that no submarine can break.</DepthRim.Surface.Shelf>
-  <DepthRim.Surface.Iced>The sea above is frozen ({0} m of ice). Use ice-breaking surfacing.</DepthRim.Surface.Iced>
+  <DepthRim.Surface.Shelf>There is an ice shelf above: hundreds of meters of ice that no submarine can break.</DepthRim.Surface.Shelf>
+  <DepthRim.Surface.Iced>The sea above is frozen under {0} m of ice. Use ice-breaking surfacing.</DepthRim.Surface.Iced>
   <DepthRim.Surface.Occupied>{0} is already above.</DepthRim.Surface.Occupied>
   <DepthRim.Surface.NoRoom>There is no room for the hull at {0}.</DepthRim.Surface.NoRoom>
   <DepthRim.Surface.Surfacing>Surfacing</DepthRim.Surface.Surfacing>
@@ -26,27 +26,27 @@
 
   <!-- Ice-breaking surfacing -->
   <DepthRim.IceBreach.Label>Break through ice</DepthRim.IceBreach.Label>
-  <DepthRim.IceBreach.Desc>Hover up against the ice for an hour, then blow the main ballast and try to punch through.\n\nWhether it works depends on the ice thickness and temperature against the size of the hull (bigger hulls have more lift). If the ice only cracks, try again within a day: cracked ice gives way more easily. Every attempt damages the ice-breaker frames and needs six hours to reflood and recharge.</DepthRim.IceBreach.Desc>
+  <DepthRim.IceBreach.Desc>Press up against the ice for an hour, then blow the main ballast to break through. Success depends on the ice thickness, the temperature and the size of the hull.</DepthRim.IceBreach.Desc>
   <DepthRim.IceBreach.NoFrame>No ice-breaker frame aboard.</DepthRim.IceBreach.NoFrame>
   <DepthRim.IceBreach.Cooldown>Reflooding and recharging the ballast: {0} left.</DepthRim.IceBreach.Cooldown>
   <DepthRim.IceBreach.NoIce>There is no ice above. Surface normally.</DepthRim.IceBreach.NoIce>
-  <DepthRim.IceBreach.TooThick>The ice is {0} m thick, more than the ice-breaker frame can take ({1} m).</DepthRim.IceBreach.TooThick>
+  <DepthRim.IceBreach.TooThick>The ice is {0} m thick, more than the {1} m the ice-breaker frame can take.</DepthRim.IceBreach.TooThick>
   <DepthRim.IceBreach.Hovering>Hovering under the ice, about to break through.</DepthRim.IceBreach.Hovering>
   <DepthRim.IceBreach.Begin>{0} is rising slowly against the ice. It will blow its ballast in an hour.</DepthRim.IceBreach.Begin>
   <DepthRim.IceBreach.Cancelled>{0} gave up breaking the ice: {1}</DepthRim.IceBreach.Cancelled>
-  <DepthRim.IceBreach.CancelledByPlayer>cancelled.</DepthRim.IceBreach.CancelledByPlayer>
+  <DepthRim.IceBreach.CancelledByPlayer>canceled.</DepthRim.IceBreach.CancelledByPlayer>
   <DepthRim.IceBreach.CancelledMoved>the submarine moved or changed depth.</DepthRim.IceBreach.CancelledMoved>
   <DepthRim.IceBreach.CancelLabel>Stop hovering</DepthRim.IceBreach.CancelLabel>
   <DepthRim.IceBreach.CancelDesc>Call off the ice breach. The ballast blows in {0}.</DepthRim.IceBreach.CancelDesc>
   <DepthRim.IceBreach.InspectHovering>Hovering under the ice: breaking through in {0}</DepthRim.IceBreach.InspectHovering>
   <DepthRim.IceBreach.StuckLabel>Ice held</DepthRim.IceBreach.StuckLabel>
-  <DepthRim.IceBreach.StuckText>{0} slammed into the ice ({1} m thick) and could not move it (lift ratio {2}). The ice-breaker frames took the blow.\n\nFind thinner ice, a lead, or a bigger hull.</DepthRim.IceBreach.StuckText>
+  <DepthRim.IceBreach.StuckText>{0} slammed into the ice, {1} m thick, and could not move it. Lift ratio: {2}. The ice-breaker frames took the blow.\n\nFind thinner ice, a lead, or a bigger hull.</DepthRim.IceBreach.StuckText>
   <DepthRim.IceBreach.PartialLabel>Ice cracked</DepthRim.IceBreach.PartialLabel>
-  <DepthRim.IceBreach.PartialText>{0} cracked the ice ({1} m thick) but did not break through (lift ratio {2}). The ice-breaker frames are damaged.\n\nTry again within a day, once the ballast is recharged in six hours: the cracked ice will give way more easily.</DepthRim.IceBreach.PartialText>
+  <DepthRim.IceBreach.PartialText>{0} cracked the ice, {1} m thick, but did not break through. Lift ratio: {2}.\n\nCracked ice gives way more easily: try again within a day.</DepthRim.IceBreach.PartialText>
   <DepthRim.IceBreach.SurfacedLabel>Broke through the ice</DepthRim.IceBreach.SurfacedLabel>
-  <DepthRim.IceBreach.SurfacedText>{0} punched up through {1} m of sea ice (lift ratio {2}) and is resting in the hole it broke.\n\nThe open water around the hull freezes over again. Dive before the ice around the hull grows thicker than 0.4 m, or use the ice-breaker frame to break free.</DepthRim.IceBreach.SurfacedText>
+  <DepthRim.IceBreach.SurfacedText>{0} broke through {1} m of sea ice with a lift ratio of {2}.\n\nThe water around the hull will freeze over again. Dive before the ice grows thicker than 0.4 m.</DepthRim.IceBreach.SurfacedText>
   <DepthRim.IceBreach.Violent>The hull burst through so hard that the ice shattered far around it.</DepthRim.IceBreach.Violent>
-  <DepthRim.IceBreach.FrozenIn>The hull is frozen in ({0} m of ice around it, more than {1} m). Break free with the ice-breaker frame.</DepthRim.IceBreach.FrozenIn>
+  <DepthRim.IceBreach.FrozenIn>The hull is frozen in: {0} m of ice around it, more than {1} m. Break free with the ice-breaker frame.</DepthRim.IceBreach.FrozenIn>
   <DepthRim.IceBreach.NotFrozen>The hull is not frozen in.</DepthRim.IceBreach.NotFrozen>
   <DepthRim.IceBreach.BreakFreeLabel>Break free</DepthRim.IceBreach.BreakFreeLabel>
   <DepthRim.IceBreach.BreakFreeDesc>Ram the ice around the hull with the ice-breaker frames until it is open water again. The frames share {0} damage.</DepthRim.IceBreach.BreakFreeDesc>
@@ -59,8 +59,8 @@
   <DepthRim.IceBreach.MeasureLabel>Measure ice</DepthRim.IceBreach.MeasureLabel>
   <DepthRim.IceBreach.MeasureDesc>Sound the ice above with the upward sonar and estimate whether the submarine can break through.</DepthRim.IceBreach.MeasureDesc>
   <DepthRim.IceBreach.MeasureOpen>{0} above: you can surface normally.</DepthRim.IceBreach.MeasureOpen>
-  <DepthRim.IceBreach.MeasureText>Ice above: {0}, {1} m thick{2}.\nAir temperature: {3} °C (flexural strength {4} MPa).\nHull: {5} cells.\n\nEstimated lift ratio: {6} → {7}</DepthRim.IceBreach.MeasureText>
-  <DepthRim.IceBreach.MeasureLead> (a lead has opened here)</DepthRim.IceBreach.MeasureLead>
+  <DepthRim.IceBreach.MeasureText>Ice above: {0}, {1} m thick{2}.\nAir temperature: {3} °C, flexural strength {4} MPa.\nHull: {5} cells.\n\nEstimated lift ratio: {6} → {7}</DepthRim.IceBreach.MeasureText>
+  <DepthRim.IceBreach.MeasureLead>, a lead has opened here</DepthRim.IceBreach.MeasureLead>
   <DepthRim.IceBreach.Result.TooThick>too thick for the ice-breaker frame</DepthRim.IceBreach.Result.TooThick>
   <DepthRim.IceBreach.Result.Stuck>the ice will not move</DepthRim.IceBreach.Result.Stuck>
   <DepthRim.IceBreach.Result.Partial>the ice will crack but not break</DepthRim.IceBreach.Result.Partial>
@@ -74,16 +74,16 @@
 
   <!-- Coastal shipbuilding (M1): launching a ship built in the bay -->
   <DepthRim.Ballast.None>There are no ballast tanks on this hull: it cannot dive.</DepthRim.Ballast.None>
-  <DepthRim.Ballast.InspectNone>Ballast: none (can only rise, slowly).</DepthRim.Ballast.InspectNone>
+  <DepthRim.Ballast.InspectNone>Ballast: none.</DepthRim.Ballast.InspectNone>
   <DepthRim.Ballast.Inspect>Ballast: {0} tanks, lifting {1} of {2} hull cells.</DepthRim.Ballast.Inspect>
   <DepthRim.Ballast.InspectShort>Not enough: depth changes take {0}x as long.</DepthRim.Ballast.InspectShort>
   <DepthRim.Dive.DeckOccupied>Get everyone off the open deck first: {0}.</DepthRim.Dive.DeckOccupied>
   <DepthRim.HullWarn.Title>Hull not rated for this depth</DepthRim.HullWarn.Title>
   <DepthRim.HullWarn.Text>Target depth: {0}
-Hull rating: {1} (weakest piece: {2})
-Over by {3} tier(s).
+Hull rating: {1}, weakest piece: {2}
+Tiers over the rating: {3}
 
-The outward walls will be crushed bit by bit: the weakest loses about {4} HP a day. Once they break, the sea comes in.
+The weakest wall will lose about {4} HP a day until the sea breaks in.
 
 Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.HullWarn.AlertLabel>Hull overloaded</DepthRim.HullWarn.AlertLabel>
@@ -93,11 +93,11 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Surface.Ascending>{0} is rising from the {1} and will surface once it reaches the shallows.</DepthRim.Surface.Ascending>
   <DepthRim.Surface.AscendBlocked>{0} reached the shallows but cannot surface: {1}</DepthRim.Surface.AscendBlocked>
   <DepthRim.Launch.Label>Launch</DepthRim.Launch.Label>
-  <DepthRim.Launch.Desc>Take the ship out of the bay onto the open sea next to the colony. The whole hull held by the keel frames goes, with everyone and everything on it; the bay returns to open water.\n\nTo come back, sail to the sea next to the colony and use Dock on the helm.</DepthRim.Launch.Desc>
+  <DepthRim.Launch.Desc>Take the ship out of the bay onto the open sea, with everyone and everything aboard. Dock at the helm to come back.</DepthRim.Launch.Desc>
   <DepthRim.Launch.NotInPort>The ship is not in a coastal colony.</DepthRim.Launch.NotInPort>
   <DepthRim.Launch.NoPower>The helm has no power.</DepthRim.Launch.NoPower>
   <DepthRim.Launch.GangwayOut>Retract the gangway first.</DepthRim.Launch.GangwayOut>
-  <DepthRim.Launch.NoSea>There is no open sea next to the colony to sail out to (land, or sea ice).</DepthRim.Launch.NoSea>
+  <DepthRim.Launch.NoSea>There is no open sea next to the colony to sail out to.</DepthRim.Launch.NoSea>
   <DepthRim.Launch.Launching>Launching</DepthRim.Launch.Launching>
   <DepthRim.Launch.LetterLabel>Ship launched</DepthRim.Launch.LetterLabel>
   <DepthRim.Launch.LetterText>The ship has left the bay and is now floating at {0}.</DepthRim.Launch.LetterText>
@@ -114,7 +114,7 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Sail.NoCharge>The batteries aboard cannot run the thrusters for a single tile.</DepthRim.Sail.NoCharge>
   <DepthRim.Sail.NotSurface>Pick a tile on the surface.</DepthRim.Sail.NotSurface>
   <DepthRim.Sail.Here>The ship is already here.</DepthRim.Sail.Here>
-  <DepthRim.Sail.NotOpenSea>Not open sea (land or sea ice).</DepthRim.Sail.NotOpenSea>
+  <DepthRim.Sail.NotOpenSea>Not open sea.</DepthRim.Sail.NotOpenSea>
   <DepthRim.Sail.OutOfRange>Too far: {0} tiles, the batteries last {1}.</DepthRim.Sail.OutOfRange>
   <DepthRim.Sail.Eta>{0} tiles, about {1}</DepthRim.Sail.Eta>
   <DepthRim.Sail.RetractingGangway>Retracting the gangway; the ship sails once it is in.</DepthRim.Sail.RetractingGangway>
@@ -128,31 +128,31 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Sail.ArrivedChooseBerth>{0} has arrived at {1}. Choose where to moor.</DepthRim.Sail.ArrivedChooseBerth>
   <DepthRim.Sail.Mooring>Mooring</DepthRim.Sail.Mooring>
   <DepthRim.Sail.InspectUnderWay>Under way: {0} tiles to go, thrust {1}</DepthRim.Sail.InspectUnderWay>
-  <DepthRim.Sail.InspectStalled>Drifting: no thrust ({0} tiles to go)</DepthRim.Sail.InspectStalled>
+  <DepthRim.Sail.InspectStalled>Drifting: no thrust, {0} tiles to go</DepthRim.Sail.InspectStalled>
 
-  <!-- Diving bell and davit (M5) -->
+  <!-- Diving bell and hull crane (M5) -->
   <DepthRim.Bell.LowerLabel>Lower bell</DepthRim.Bell.LowerLabel>
-  <DepthRim.Bell.LowerDesc>Lower the diving bell straight down to the seabed below. Whoever and whatever is in the bell steps out at the bottom. The winch only turns while the davit has power.</DepthRim.Bell.LowerDesc>
+  <DepthRim.Bell.LowerDesc>Lower the diving bell straight down to the seabed below. Whoever and whatever is in the bell steps out at the bottom. The winch only turns while the hull crane has power.</DepthRim.Bell.LowerDesc>
   <DepthRim.Bell.RaiseLabel>Raise bell</DepthRim.Bell.RaiseLabel>
-  <DepthRim.Bell.RaiseDesc>Haul the bell back up to the davit. Only those who have climbed into the bell come up; anyone still out on the seabed stays there.</DepthRim.Bell.RaiseDesc>
+  <DepthRim.Bell.RaiseDesc>Haul the bell back up to the hull crane. Only those who have climbed into the bell come up; anyone still out on the seabed stays there.</DepthRim.Bell.RaiseDesc>
   <DepthRim.Bell.AbandonLabel>Abandon bell</DepthRim.Bell.AbandonLabel>
-  <DepthRim.Bell.AbandonDesc>Cut the bell loose. While it is still being lowered, this just stops and lets everyone out. Once it is on the seabed, the bell and anyone down there are left behind with no air supply.</DepthRim.Bell.AbandonDesc>
+  <DepthRim.Bell.AbandonDesc>Cut the bell loose. Anyone still on the seabed is left behind with no air supply.</DepthRim.Bell.AbandonDesc>
   <DepthRim.Bell.AbandonConfirm>Abandon the diving bell? If it is on the seabed, the bell and anyone down there are left behind with no air supply and no way back up.</DepthRim.Bell.AbandonConfirm>
   <DepthRim.Bell.BoardOption>Climb into {0}</DepthRim.Bell.BoardOption>
   <DepthRim.Bell.Full>full: {0} people at most</DepthRim.Bell.Full>
   <DepthRim.Bell.Unload>Unload bell</DepthRim.Bell.Unload>
   <DepthRim.Bell.UnloadDesc>Let everyone and everything out of the bell here.</DepthRim.Bell.UnloadDesc>
   <DepthRim.Bell.Aboard>Aboard: {0}/{1}</DepthRim.Bell.Aboard>
-  <DepthRim.Bell.AirSupplied>Air: supplied by the davit</DepthRim.Bell.AirSupplied>
+  <DepthRim.Bell.AirSupplied>Air: supplied by the hull crane</DepthRim.Bell.AirSupplied>
   <DepthRim.Bell.AirReserve>Air: no supply, reserve lasts about {0}</DepthRim.Bell.AirReserve>
-  <DepthRim.Bell.Lost>Cut loose: no davit is holding this bell.</DepthRim.Bell.Lost>
+  <DepthRim.Bell.Lost>Cut loose: no hull crane is holding this bell.</DepthRim.Bell.Lost>
   <DepthRim.Bell.UnderWay>The ship is under way.</DepthRim.Bell.UnderWay>
-  <DepthRim.Bell.InPort>No sea below: a harbour sits on land. Take the ship out to sea to lower the bell.</DepthRim.Bell.InPort>
-  <DepthRim.Bell.NotAtSea>The davit is not on a ship at sea or a submarine.</DepthRim.Bell.NotAtSea>
+  <DepthRim.Bell.InPort>No sea below: a harbor sits on land. Take the ship out to sea to lower the bell.</DepthRim.Bell.InPort>
+  <DepthRim.Bell.NotAtSea>The hull crane is not on a ship at sea or a submarine.</DepthRim.Bell.NotAtSea>
   <DepthRim.Bell.NoSeaBelow>There is no sea below here.</DepthRim.Bell.NoSeaBelow>
   <DepthRim.Bell.Busy>The bell is not stowed.</DepthRim.Bell.Busy>
-  <DepthRim.Bell.NoBell>No diving bell within {0} cells of the davit.</DepthRim.Bell.NoBell>
-  <DepthRim.Bell.NoPower>The davit has no power.</DepthRim.Bell.NoPower>
+  <DepthRim.Bell.NoBell>No diving bell within {0} cells of the hull crane.</DepthRim.Bell.NoBell>
+  <DepthRim.Bell.NoPower>The hull crane has no power.</DepthRim.Bell.NoPower>
   <DepthRim.Bell.NotDeployed>The bell is not on the seabed.</DepthRim.Bell.NotDeployed>
   <DepthRim.Bell.Lowering>Lowering the bell: about {0} with power.</DepthRim.Bell.Lowering>
   <DepthRim.Bell.Raising>Raising the bell: about {0} with power.</DepthRim.Bell.Raising>
@@ -160,17 +160,16 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Bell.Destroyed>The diving bell has been destroyed.</DepthRim.Bell.Destroyed>
   <DepthRim.Bell.NoLandingSpot>There is nowhere on the seabed below for the bell to settle.</DepthRim.Bell.NoLandingSpot>
   <DepthRim.Bell.Landed>The diving bell has reached the seabed.</DepthRim.Bell.Landed>
-  <DepthRim.Bell.NoStowRoom>No room beside the davit to set the bell down: clear the deck.</DepthRim.Bell.NoStowRoom>
+  <DepthRim.Bell.NoStowRoom>No room beside the hull crane to set the bell down: clear the deck.</DepthRim.Bell.NoStowRoom>
   <DepthRim.Bell.Stowed>The diving bell is back on deck.</DepthRim.Bell.Stowed>
   <DepthRim.Bell.LostLabel>Diving bell lost</DepthRim.Bell.LostLabel>
-  <DepthRim.Bell.LostText>The diving bell has been cut loose on the seabed. Nobody above is feeding it air any more, and it cannot be raised. Another ship or submarine above the same spot can lower its own bell or anchor to reach anyone down there.</DepthRim.Bell.LostText>
+  <DepthRim.Bell.LostText>The diving bell has been cut loose on the seabed and can no longer be raised. Another vessel above the same spot can lower its own bell to reach anyone down there.</DepthRim.Bell.LostText>
   <DepthRim.Bell.StateStowed>Bell: stowed</DepthRim.Bell.StateStowed>
   <DepthRim.Bell.StateNoBell>Bell: none within reach</DepthRim.Bell.StateNoBell>
-  <DepthRim.Bell.StateLowering>Bell: lowering ({0})</DepthRim.Bell.StateLowering>
-  <DepthRim.Bell.StateRaising>Bell: raising ({0})</DepthRim.Bell.StateRaising>
+  <DepthRim.Bell.StateLowering>Bell: lowering {0}</DepthRim.Bell.StateLowering>
+  <DepthRim.Bell.StateRaising>Bell: raising {0}</DepthRim.Bell.StateRaising>
   <DepthRim.Bell.StateDeployed>Bell: on the seabed</DepthRim.Bell.StateDeployed>
-  <DepthRim.Bell.Paused>(paused: no power)</DepthRim.Bell.Paused>
-  <DepthRim.Bell.DavitPlacement>Must be built on a ship's deck or a moon pool.</DepthRim.Bell.DavitPlacement>
+  <DepthRim.Bell.Paused>, paused: no power</DepthRim.Bell.Paused>
   <DepthRim.Bell.NotStowed>The diving bell is not back on deck.</DepthRim.Bell.NotStowed>
 
   <!-- Docking (M3) -->
@@ -193,6 +192,6 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Dock.LetterText>{0} has berthed at {1}.</DepthRim.Dock.LetterText>
   <DepthRim.Dock.NoGangwayAshore>No gangway reaches the shore: build one on the deck facing land to walk on and off.</DepthRim.Dock.NoGangwayAshore>
   <DepthRim.Dock.ArrivedOffColony>{0} is off {1}. Use Dock on the helm to choose a berth.</DepthRim.Dock.ArrivedOffColony>
-  <DepthRim.Dock.Cancelled>Docking cancelled: {0} waits in the sea off {1}.</DepthRim.Dock.Cancelled>
+  <DepthRim.Dock.Cancelled>Docking canceled: {0} waits in the sea off {1}.</DepthRim.Dock.Cancelled>
 
 </LanguageData>

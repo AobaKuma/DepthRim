@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_IceBreakerFrame.label>破冰结构</DepthRim_IceBreakerFrame.label>
+  <DepthRim_IceBreakerFrame.description>加强肋与液压顶杆，让海冰下的潜艇能吹除压载、把冰顶破。内置的上视声呐可以量测上方的冰。\n\n必须盖在船体平台上有屋顶的舱室里。</DepthRim_IceBreakerFrame.description>
+  <DepthRim_Filth_IceChunks.label>碎冰</DepthRim_Filth_IceChunks.label>
+
+</LanguageData>

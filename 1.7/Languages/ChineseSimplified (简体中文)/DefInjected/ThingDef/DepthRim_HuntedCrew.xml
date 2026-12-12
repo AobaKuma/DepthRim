@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ruin data core -->
+  <DepthRim_RuinDataCore.label>遗迹数据核心</DepthRim_RuinDataCore.label>
+  <!-- EN: A memory core pulled from the heart of the seabed ruin. It is still warm. Decoding it will tell the crew what the ruin was built to hide, and where the way off this planet lies. -->
+  <DepthRim_RuinDataCore.description>从海床遗迹深处拔出来的存储核心，摸起来还是温的。解读之后，船员就会知道这座遗迹是为了藏什么而建的，以及离开这颗星球的路在哪里。</DepthRim_RuinDataCore.description>
+  <!-- EN: Decode the ruin data -->
+  <DepthRim_RuinDataCore.comps.0.useLabel>解读遗迹数据</DepthRim_RuinDataCore.comps.0.useLabel>
+</LanguageData>

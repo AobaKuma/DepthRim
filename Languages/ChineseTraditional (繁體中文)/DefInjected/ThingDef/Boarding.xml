@@ -19,7 +19,9 @@
   
   <!-- EN: boarding craft -->
   <DepthRim_PlayerBoardingCraft.label>突擊艇</DepthRim_PlayerBoardingCraft.label>
-  <!-- EN: Your own boarding craft. Colonists board it from the right-click menu, then launch it at any ocean tile within 8 tiles by sea. Each tile of sea costs 5 chemfuel, and the craft only launches with enough fuel for the round trip. It cuts into the target's sealed compartments without breaking the seal, or settles on the seabed if there are none, and lets the crew out.\n\nMust be built on a moon pool. -->
+  <!-- EN: Your own boarding craft. It carries a boarding party to a nearby vessel and cuts into its sealed compartments without breaking the seal.
+
+Must be built on a moon pool. -->
   <DepthRim_PlayerBoardingCraft.description>你自己的突擊艇。殖民者從右鍵選單登艇，然後選海路 8 格內的任一海洋格出發。每格海路燒 5 化學燃料，燃料要夠來回才能出發。它會切入目標的密閉艙室而不破壞密閉；沒有艙室就降在海床上，再放出船員。\n\n必須造在月池上。</DepthRim_PlayerBoardingCraft.description>
   
 </LanguageData>

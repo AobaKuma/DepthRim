@@ -153,7 +153,7 @@ namespace DepthRim
         public const int AirInterval = 250;
 
         /// <summary>吊著這台鐘的吊架（放在甲板上、還沒連上時 null）。</summary>
-        public Building_BellDavit davit;
+        public Building_HullCrane crane;
 
         /// <summary>鐘裡剩下的殘氣（人·tick）。</summary>
         public float reserve = BellMath.ReserveOccupantTicks;
@@ -167,7 +167,7 @@ namespace DepthRim
         public int PeopleAboard => PeopleInside.Count();
 
         /// <summary>現在有沒有供氧：連著吊架、吊架沒被毀、有電。</summary>
-        public bool Supplied => davit != null && !davit.Destroyed && davit.Bell == this && davit.PowerOn;
+        public bool Supplied => crane != null && !crane.Destroyed && crane.Bell == this && crane.PowerOn;
 
         /// <summary>放出鐘裡的人與貨（原版載入程序留下的 lord／清單一併收掉）。</summary>
         public void Eject()
@@ -201,8 +201,8 @@ namespace DepthRim
             GetComp<CompShuttle>()?.CleanUpLoadingVars();
         }
 
-        /// <summary>收放途中：鐘不在地圖上，收在吊架的容器裡（<see cref="Building_BellDavit.InTransit"/>）。</summary>
-        public bool InTransit => !Spawned && ParentHolder is Building_BellDavit;
+        /// <summary>收放途中：鐘不在地圖上，收在吊架的容器裡（<see cref="Building_HullCrane.InTransit"/>）。</summary>
+        public bool InTransit => !Spawned && ParentHolder is Building_HullCrane;
 
         protected override void Tick()
         {
@@ -261,9 +261,9 @@ namespace DepthRim
                 };
             }
             // 在海床上時也能直接下令收鐘
-            if (davit != null && !davit.Destroyed && davit.Bell == this && davit.State == BellState.Deployed && Map != davit.Map)
+            if (crane != null && !crane.Destroyed && crane.Bell == this && crane.State == BellState.Deployed && Map != crane.Map)
             {
-                yield return davit.RetractGizmo();
+                yield return crane.RetractGizmo();
             }
         }
 
@@ -281,7 +281,7 @@ namespace DepthRim
                 lines.Add(Supplied ? "DepthRim.Bell.AirSupplied".Translate().ToString()
                     : "DepthRim.Bell.AirReserve".Translate(Mathf.RoundToInt(reserve / Mathf.Max(1, PeopleAboard)).ToStringTicksToPeriod()).ToString());
             }
-            if (davit == null || davit.Destroyed || davit.Bell != this)
+            if (crane == null || crane.Destroyed || crane.Bell != this)
             {
                 if (Map != null && SeaLevels.IsVanillaSurface(Map) == false && !(Map.Parent is WorldObject_SeaSurfaceSite) && !(Map.Parent is WorldObject_Submarine))
                 {
@@ -295,7 +295,7 @@ namespace DepthRim
         protected override void DrawAt(Vector3 drawLoc, bool flip = false)
         {
             base.DrawAt(drawLoc, flip);
-            if (davit != null && !davit.Destroyed && davit.Bell == this && davit.Map != Map)
+            if (crane != null && !crane.Destroyed && crane.Bell == this && crane.Map != Map)
             {
                 Vector3 top = drawLoc + new Vector3(0f, 0f, 0.9f);
                 DiveBellDraw.Cable(top, top + new Vector3(0f, 0f, 9f), AltitudeLayer.MoteOverhead.AltitudeFor());
@@ -305,7 +305,7 @@ namespace DepthRim
         public override void ExposeData()
         {
             base.ExposeData();
-            Scribe_References.Look(ref davit, "davit");
+            Scribe_References.Look(ref crane, "davit");
             Scribe_Values.Look(ref reserve, "reserve", BellMath.ReserveOccupantTicks);
         }
     }
@@ -329,7 +329,12 @@ namespace DepthRim
     }
 
     /// <summary>
-    /// 吊架（設計稿 §7.3–7.7b）：潛水鐘的母港與狀態機。
+    /// 船體吊架（HullCrane，原「潛水鐘吊架」）：3×1，蓋在船甲板或月池上，收放旁邊 <see cref="BellRange"/> 格內的載具。
+    /// <list type="bullet">
+    /// <item>潛水鐘：垂直放到正下方的海床、再吊回來（下面的狀態機，設計稿 §7.3–7.7b）。</item>
+    /// <item>交通艇（<see cref="Building_ShuttleBoat"/>）：放到船邊的海面上、再吊回甲板；停在吊架旁的艇隨船帶走。</item>
+    /// </list>
+    /// 潛水鐘的狀態機：
     /// <list type="bullet">
     /// <item>Stowed：鐘停在吊架旁 2 格內。</item>
     /// <item>Deploying：倒數（只在通電時前進）；鐘還在甲板上、人在鐘裡。倒數完：鐘從這張地圖消失，在正下方的海床生成，人與貨放出來。</item>
@@ -338,9 +343,20 @@ namespace DepthRim
     /// </list>
     /// 任何中斷都把鐘留在它此刻實際所在的地圖，不瞬移（§7.7b）。
     /// </summary>
-    public class Building_BellDavit : Building, IThingHolder
+    public class Building_HullCrane : Building, IThingHolder
     {
         public const float BellRange = 2f;
+
+        /// <summary>兩個矩形最近的兩格之間的距離（吊架 3×1，範圍從整座吊架量起）。</summary>
+        public static float Gap(CellRect a, CellRect b)
+        {
+            int dx = Mathf.Max(0, Mathf.Max(a.minX - b.maxX, b.minX - a.maxX));
+            int dz = Mathf.Max(0, Mathf.Max(a.minZ - b.maxZ, b.minZ - a.maxZ));
+            return Mathf.Sqrt(dx * dx + dz * dz);
+        }
+
+        /// <summary><paramref name="rect"/> 在這座吊架的範圍（<paramref name="range"/> 格）內。</summary>
+        public bool InRange(CellRect rect, float range = BellRange) => Gap(this.OccupiedRect(), rect) <= range;
 
         /// <summary>
         /// 收放途中的鐘（2026-11-22：收放一開始鐘就播離場動畫、離開地圖，倒數結束才出現在目的地）。
@@ -353,7 +369,7 @@ namespace DepthRim
 
         private PlanetTile seabedTile = PlanetTile.Invalid;
 
-        public Building_BellDavit()
+        public Building_HullCrane()
         {
             transit = new ThingOwner<Building_DivingBell>(this, oneStackOnly: true);
         }
@@ -431,7 +447,7 @@ namespace DepthRim
                 return null;
             }
             return Map.listerBuildings.allBuildingsColonist.OfType<Building_DivingBell>()
-                .Where(b => (b.davit == null || b.davit == this || b.davit.Destroyed || b.davit.Bell != b) && b.OccupiedRect().ClosestCellTo(Position).DistanceTo(Position) <= BellRange)
+                .Where(b => (b.crane == null || b.crane == this || b.crane.Destroyed || b.crane.Bell != b) && InRange(b.OccupiedRect()))
                 .OrderBy(b => b.Position.DistanceToSquared(Position)).FirstOrDefault();
         }
 
@@ -525,7 +541,7 @@ namespace DepthRim
                 return;
             }
             bell = FindNearbyBell();
-            bell.davit = this;
+            bell.crane = this;
             stowCell = bell.Position;
             PlanetTile tile = SeabedTile(Map, out _);
             transitTicks = BellMath.TransitTicks(WorldObject_Submarine.SeafloorAt(tile));
@@ -738,14 +754,14 @@ namespace DepthRim
             {
                 CellRect r = GenAdj.OccupiedRect(p, Rot4.North, new IntVec2(2, 2));
                 return r.InBounds(Map) && r.Cells.All(c => c.Standable(Map) && c.GetEdifice(Map) == null)
-                    && r.ClosestCellTo(Position).DistanceTo(Position) <= BellRange;
+                    && InRange(r);
             }
             spot = stowCell;
             if (stowCell.IsValid && Ok(stowCell))
             {
                 return true;
             }
-            for (int i = 0; i < GenRadial.NumCellsInRadius(4f); i++)
+            for (int i = 0; i < GenRadial.NumCellsInRadius(5f); i++)
             {
                 IntVec3 c = Position + GenRadial.RadialPattern[i];
                 if (Ok(c))
@@ -772,7 +788,7 @@ namespace DepthRim
                 ReturnToDeck();
                 if (bell != null)
                 {
-                    bell.davit = null;
+                    bell.crane = null;
                 }
                 bell = null;
                 return;
@@ -797,7 +813,7 @@ namespace DepthRim
             }
             if (lost != null)
             {
-                lost.davit = null;
+                lost.crane = null;
             }
             bell = null;
             state = BellState.Stowed;
@@ -848,7 +864,12 @@ namespace DepthRim
             {
                 yield break;
             }
-            if (state == BellState.Stowed)
+            // 交通艇：吊架旁的每一艘都可以從吊架這裡收放（動作與條件由艇自己判斷）
+            foreach (Building_ShuttleBoat boat in BoatsInRange())
+            {
+                yield return boat.CraneGizmo();
+            }
+            if (state == BellState.Stowed && FindNearbyBell() != null)
             {
                 Command_Action lower = new Command_Action
                 {
@@ -888,9 +909,48 @@ namespace DepthRim
             }
         }
 
+        /// <summary>吊架範圍內的交通艇（在甲板上或掛在旁邊的海面上）。</summary>
+        public IEnumerable<Building_ShuttleBoat> BoatsInRange()
+        {
+            if (!Spawned)
+            {
+                return Enumerable.Empty<Building_ShuttleBoat>();
+            }
+            IEnumerable<Building_ShuttleBoat> here = Map.listerBuildings.allBuildingsColonist.OfType<Building_ShuttleBoat>().Where(b => InRange(b.OccupiedRect()));
+            // 海上平台的吊架：下面水面層上、在範圍內的艇也歸它收放
+            Map below = SeaLevels.IsPlatformLevel(Map) ? SeaLevels.SeaLevelOf(Map) : null;
+            if (below == null)
+            {
+                return here;
+            }
+            return here.Concat(below.listerBuildings.allBuildingsColonist.OfType<Building_ShuttleBoat>().Where(b => b.Afloat && InRange(b.OccupiedRect())));
+        }
+
         public override string GetInspectString()
         {
             string s = base.GetInspectString();
+            List<string> lines = new List<string>();
+            if (!s.NullOrEmpty())
+            {
+                lines.Add(s);
+            }
+            if (state != BellState.Stowed || FindNearbyBell() != null)
+            {
+                lines.Add(BellStateLine());
+            }
+            foreach (Building_ShuttleBoat boat in BoatsInRange())
+            {
+                lines.Add("DepthRim.HullCrane.BoatLine".Translate(boat.LabelCap, boat.Afloat ? "DepthRim.HullCrane.BoatAfloat".Translate() : "DepthRim.HullCrane.BoatStowed".Translate()));
+            }
+            if (lines.Count == (s.NullOrEmpty() ? 0 : 1))
+            {
+                lines.Add("DepthRim.HullCrane.Idle".Translate(BellRange));
+            }
+            return string.Join("\n", lines);
+        }
+
+        private string BellStateLine()
+        {
             string line;
             switch (state)
             {
@@ -909,9 +969,9 @@ namespace DepthRim
             }
             if ((state == BellState.Deploying || state == BellState.Retracting) && !PowerOn)
             {
-                line += " " + "DepthRim.Bell.Paused".Translate();
+                line += "DepthRim.Bell.Paused".Translate();
             }
-            return s.NullOrEmpty() ? line : s + "\n" + line;
+            return line;
         }
 
         /// <summary>鐘下去之後畫往下的臍帶（純渲染）。</summary>
@@ -948,7 +1008,7 @@ namespace DepthRim
     }
 
     /// <summary>吊架只能蓋在船體平台（船甲板）或月池上；碼頭（陸地）不行（§5.4）。</summary>
-    public class PlaceWorker_BellDavit : PlaceWorker
+    public class PlaceWorker_HullCrane : PlaceWorker
     {
         public override AcceptanceReport AllowsPlacing(BuildableDef checkingDef, IntVec3 loc, Rot4 rot, Map map, Thing thingToIgnore = null, Thing thing = null)
         {
@@ -956,9 +1016,21 @@ namespace DepthRim
             {
                 return false;
             }
-            bool deck = MapComponent_SeabedMemory.IsPlatform(map.terrainGrid.TerrainAt(loc)) || MapComponent_SeabedMemory.IsPlatform(map.terrainGrid.UnderTerrainAt(loc));
-            bool moonPool = loc.GetThingList(map).Any(t => t.def == BoardingDefOf.DepthRim_MoonPool || t.def.entityDefToBuild == BoardingDefOf.DepthRim_MoonPool);
-            return deck || moonPool ? (AcceptanceReport)true : (AcceptanceReport)"DepthRim.Bell.DavitPlacement".Translate().ToString();
+            // 3×1：每一格都要在甲板或月池上
+            foreach (IntVec3 c in GenAdj.OccupiedRect(loc, rot, checkingDef.Size))
+            {
+                if (!c.InBounds(map))
+                {
+                    return false;
+                }
+                bool deck = MapComponent_SeabedMemory.IsPlatform(map.terrainGrid.TerrainAt(c)) || MapComponent_SeabedMemory.IsPlatform(map.terrainGrid.UnderTerrainAt(c));
+                bool moonPool = c.GetThingList(map).Any(t => t.def == BoardingDefOf.DepthRim_MoonPool || t.def.entityDefToBuild == BoardingDefOf.DepthRim_MoonPool);
+                if (!deck && !moonPool)
+                {
+                    return "DepthRim.HullCrane.Placement".Translate().ToString();
+                }
+            }
+            return true;
         }
     }
 
@@ -971,14 +1043,14 @@ namespace DepthRim
             {
                 return null;
             }
-            foreach (Building_BellDavit d in map.listerBuildings.allBuildingsColonist.OfType<Building_BellDavit>())
+            foreach (Building_HullCrane d in map.listerBuildings.allBuildingsColonist.OfType<Building_HullCrane>())
             {
                 if (d.State != BellState.Stowed && (footprint == null || footprint.Contains(d.Position)))
                 {
                     return "DepthRim.Bell.NotStowed".Translate();
                 }
             }
-            return null;
+            return ShuttleBoatLock.Reason(map, footprint);
         }
     }
 

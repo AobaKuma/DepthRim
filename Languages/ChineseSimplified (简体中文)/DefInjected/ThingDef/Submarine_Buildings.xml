@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: advanced underwater thruster -->
+  <DepthRim_AdvancedThruster.label>先进水下推进器</DepthRim_AdvancedThruster.label>
+  <!-- EN: A magnetohydrodynamic drive with no moving parts: it pushes seawater directly with electromagnetic force. Much stronger and more efficient than a propeller pod, and almost silent. -->
+  <DepthRim_AdvancedThruster.description>以磁流体推进的推进器，没有任何转动部件，直接以电磁力推动海水。推力与效率都远胜螺旋桨，运转时几乎不发出声音。</DepthRim_AdvancedThruster.description>
+  
+  <!-- EN: submarine helm -->
+  <DepthRim_Helm.label>潜艇舰桥</DepthRim_Helm.label>
+  <!-- EN: Navigation and dive controls for the submarine it stands on. Plan a voyage, check battery charge and readiness, set the cruising depth, and give the order to cast off. -->
+  <DepthRim_Helm.description>所在潜艇的航行与下潜控制台。在这里规划航程、确认电池存量与整备状态、设置巡航深度，并下令离港。</DepthRim_Helm.description>
+  
+  <!-- EN: keel frame -->
+  <DepthRim_Keel.label>龙骨框架</DepthRim_Keel.label>
+  <!-- EN: A massive pressure frame that binds hull platform into one rigid body. Keel frames joined by girders form a submarine, and everything within their reach leaves with it.\n\nCan only be built on a hull platform. -->
+  <DepthRim_Keel.description>把一段船体平台绑成一个整体的巨型耐压框架。以钢梁相连的龙骨框架构成一艘潜艇：覆盖范围内船体平台上的一切都会跟着离开。小型龙骨框架可以盖在它的链接范围内。\n\n只能盖在船体平台上。</DepthRim_Keel.description>
+  
+  <!-- EN: small keel frame -->
+  <DepthRim_KeelSmall.label>小型龙骨框架</DepthRim_KeelSmall.label>
+  <!-- EN: A lighter pressure frame for a smaller section of hull platform. It has no link range of its own: it must be built within the link range of a keel frame and can only be joined to one.\n\nCan only be built on a hull platform. -->
+  <DepthRim_KeelSmall.description>用于较小一段船体平台的轻型耐压框架。本身没有链接范围：必须盖在龙骨框架的链接范围内，也只能连到龙骨框架。\n\n只能盖在船体平台上。</DepthRim_KeelSmall.description>
+  
+  <!-- EN: underwater thruster -->
+  <DepthRim_Thruster.label>水下推进器</DepthRim_Thruster.label>
+  <!-- EN: An electric propeller pod mounted on the hull. Low thrust, but simple and easy to repair. It draws its full power from the batteries aboard only while the submarine is under way, and its noise can be heard by passive sonar. -->
+  <DepthRim_Thruster.description>装在潜艇船体上的电动螺旋桨推进器。推力不大，但构造简单、容易维修。只有潜艇航行时才从船上的电池全速取电，运转时的噪音会被被动声呐听见。</DepthRim_Thruster.description>
+  
+</LanguageData>

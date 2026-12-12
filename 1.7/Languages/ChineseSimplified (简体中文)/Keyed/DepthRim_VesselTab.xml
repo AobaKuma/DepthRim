@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- 舰桥查看分页（ITab_Vessel） -->
+  <DepthRim.VesselTab.InPort>停泊在港 · {0}</DepthRim.VesselTab.InPort>
+  <DepthRim.VesselTab.Surfaced>浮在海面</DepthRim.VesselTab.Surfaced>
+  <DepthRim.VesselTab.SailingSurface>水面航行中</DepthRim.VesselTab.SailingSurface>
+  <DepthRim.VesselTab.Submerged>海中 · {0}</DepthRim.VesselTab.Submerged>
+  <DepthRim.VesselTab.Diving>换深度中 · {0} → {1}</DepthRim.VesselTab.Diving>
+  <DepthRim.VesselTab.SailingSubmerged>水下航行中 · {0}</DepthRim.VesselTab.SailingSubmerged>
+
+  <DepthRim.VesselTab.Actions>现在能做的事</DepthRim.VesselTab.Actions>
+  <DepthRim.VesselTab.Ready>可以</DepthRim.VesselTab.Ready>
+  <DepthRim.VesselTab.Blocked>不行</DepthRim.VesselTab.Blocked>
+  <DepthRim.VesselTab.Dive>下潜</DepthRim.VesselTab.Dive>
+  <DepthRim.VesselTab.Surface>上浮</DepthRim.VesselTab.Surface>
+  <DepthRim.VesselTab.RangeTiles>{0} 格</DepthRim.VesselTab.RangeTiles>
+
+  <DepthRim.VesselTab.Voyage>航程</DepthRim.VesselTab.Voyage>
+  <DepthRim.VesselTab.TilesLeft>还有</DepthRim.VesselTab.TilesLeft>
+  <DepthRim.VesselTab.Eta>预计抵达</DepthRim.VesselTab.Eta>
+  <DepthRim.VesselTab.Stalled>停在水中：没有能运作的推进器</DepthRim.VesselTab.Stalled>
+
+  <DepthRim.VesselTab.Hull>船体</DepthRim.VesselTab.Hull>
+  <DepthRim.VesselTab.HullSize>大小</DepthRim.VesselTab.HullSize>
+  <DepthRim.VesselTab.HullSizeValue>{0} 格 · {1} 根龙骨</DepthRim.VesselTab.HullSizeValue>
+  <DepthRim.VesselTab.Rating>耐压深度</DepthRim.VesselTab.Rating>
+  <DepthRim.VesselTab.RatingEstimate>预估耐压深度</DepthRim.VesselTab.RatingEstimate>
+  <DepthRim.VesselTab.NoHullPieces>还没有外壳</DepthRim.VesselTab.NoHullPieces>
+  <DepthRim.VesselTab.Weakest>最弱的一块：{0}</DepthRim.VesselTab.Weakest>
+  <DepthRim.VesselTab.Ballast>压载水舱</DepthRim.VesselTab.Ballast>
+  <DepthRim.VesselTab.NoBallast>没有压载水舱只能在水面航行。</DepthRim.VesselTab.NoBallast>
+  <DepthRim.VesselTab.NoBallastSubmerged>没有压载水舱：不能换深度。</DepthRim.VesselTab.NoBallastSubmerged>
+  <DepthRim.VesselTab.BallastShort>水舱不够这么大的船体：换深度会比较慢。</DepthRim.VesselTab.BallastShort>
+
+  <DepthRim.VesselTab.Power>动力</DepthRim.VesselTab.Power>
+  <DepthRim.VesselTab.Battery>电池</DepthRim.VesselTab.Battery>
+  <DepthRim.VesselTab.Thrusters>水下推进器</DepthRim.VesselTab.Thrusters>
+  <DepthRim.VesselTab.SurfaceThrusters>水面推进器</DepthRim.VesselTab.SurfaceThrusters>
+  <DepthRim.VesselTab.PerTile>每格时间</DepthRim.VesselTab.PerTile>
+  <DepthRim.VesselTab.SurfaceRange>水面航程</DepthRim.VesselTab.SurfaceRange>
+  <DepthRim.VesselTab.SubRange>水下航程</DepthRim.VesselTab.SubRange>
+  <DepthRim.VesselTab.CannotGo>无法出航</DepthRim.VesselTab.CannotGo>
+
+  <DepthRim.VesselTab.ShowDetails>▸ 展开设备明细</DepthRim.VesselTab.ShowDetails>
+  <DepthRim.VesselTab.HideDetails>▾ 收起设备明细</DepthRim.VesselTab.HideDetails>
+  <DepthRim.VesselTab.None>船上没有</DepthRim.VesselTab.None>
+  <DepthRim.VesselTab.Working>运作中</DepthRim.VesselTab.Working>
+  <DepthRim.VesselTab.Idle>没电或故障</DepthRim.VesselTab.Idle>
+</LanguageData>

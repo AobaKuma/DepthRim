@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 水下呼吸 -->
+  <DepthRim_LongBreath.label>屏息</DepthRim_LongBreath.label>
+  <DepthRim_LongBreath.labelShortAdj>长息</DepthRim_LongBreath.labelShortAdj>
+  <DepthRim_LongBreath.description>带有这个基因的人肺比较大，血液也能携带更多氧气。在水下撑到溺水的时间将近一般人的三倍，用气瓶时也比较省气。</DepthRim_LongBreath.description>
+  <DepthRim_LongBreath.customEffectDescriptions.0>溺水速度慢 65%。</DepthRim_LongBreath.customEffectDescriptions.0>
+  <DepthRim_LongBreath.customEffectDescriptions.1>潜水气瓶耗气少 40%。</DepthRim_LongBreath.customEffectDescriptions.1>
+
+  <DepthRim_Gills.label>鳃</DepthRim_Gills.label>
+  <DepthRim_Gills.labelShortAdj>有鳃</DepthRim_Gills.labelShortAdj>
+  <DepthRim_Gills.description>带有这个基因的人颈部长有鳃裂，能直接从水中吸取氧气。他们不会溺水，但离开水后鳃会慢慢干掉。</DepthRim_Gills.description>
+  <DepthRim_Gills.customEffectDescriptions.0>能在水中呼吸：不会溺水，也不耗潜水气瓶的气。</DepthRim_Gills.customEffectDescriptions.0>
+  <DepthRim_Gills.customEffectDescriptions.1>离水几天后鳃会干燥。</DepthRim_Gills.customEffectDescriptions.1>
+
+  <!-- 晕船 -->
+  <DepthRim_SeasickProne.label>易晕船</DepthRim_SeasickProne.label>
+  <DepthRim_SeasickProne.labelShortAdj>易晕</DepthRim_SeasickProne.labelShortAdj>
+  <DepthRim_SeasickProne.description>带有这个基因的人内耳过度敏感。他们晕船的程度是一般人的两倍，而且永远习惯不了海的晃动。</DepthRim_SeasickProne.description>
+  <DepthRim_SeasickProne.customEffectDescriptions.0>永远不会习惯晕船。</DepthRim_SeasickProne.customEffectDescriptions.0>
+
+  <DepthRim_SeaLegs.label>海脚</DepthRim_SeaLegs.label>
+  <DepthRim_SeaLegs.labelShortAdj>站得稳</DepthRim_SeaLegs.labelShortAdj>
+  <DepthRim_SeaLegs.description>带有这个基因的人平衡感天生适应晃动的甲板。他们永远不会晕船，在摇晃的海面上走得更快、射得更稳。</DepthRim_SeaLegs.description>
+
+  <!-- 耐压四级 -->
+  <DepthRim_PressureFragile.label>不耐压</DepthRim_PressureFragile.label>
+  <DepthRim_PressureFragile.labelShortAdj>不耐压</DepthRim_PressureFragile.labelShortAdj>
+  <DepthRim_PressureFragile.description>带有这个基因的人血管与关节僵硬，承受不了压力变化。一点点压差就会不适，适应速度只有一般人的一半，而且永远无法完全适应深海海床。水压对他们的伤害也更重。</DepthRim_PressureFragile.description>
+  <DepthRim_PressureFragile.customEffectDescriptions.0>和身体习惯的压力差半级就会不适。</DepthRim_PressureFragile.customEffectDescriptions.0>
+  <DepthRim_PressureFragile.customEffectDescriptions.1>压力适应速度减半，而且最多只能适应到深海。</DepthRim_PressureFragile.customEffectDescriptions.1>
+  <DepthRim_PressureFragile.customEffectDescriptions.2>水压伤害 ×150%。</DepthRim_PressureFragile.customEffectDescriptions.2>
+
+  <DepthRim_PressureTolerant.label>耐压</DepthRim_PressureTolerant.label>
+  <DepthRim_PressureTolerant.labelShortAdj>耐压</DepthRim_PressureTolerant.labelShortAdj>
+  <DepthRim_PressureTolerant.description>带有这个基因的人组织柔韧，身体本身就能承受一些水压，适应压力变化也快一点。</DepthRim_PressureTolerant.description>
+  <DepthRim_PressureTolerant.customEffectDescriptions.0>和身体习惯的压力差 1.25 级以内都不会不适。</DepthRim_PressureTolerant.customEffectDescriptions.0>
+  <DepthRim_PressureTolerant.customEffectDescriptions.1>压力适应速度快 25%。</DepthRim_PressureTolerant.customEffectDescriptions.1>
+
+  <DepthRim_PressureAdapted.label>深海适应</DepthRim_PressureAdapted.label>
+  <DepthRim_PressureAdapted.labelShortAdj>深海适应</DepthRim_PressureAdapted.labelShortAdj>
+  <DepthRim_PressureAdapted.description>带有这个基因的人有能塌陷的肺和耐压的蛋白质，就像深潜的鲸鱼。不穿潜水服也撑得住深海的水压，换深度时适应得很快。</DepthRim_PressureAdapted.description>
+  <DepthRim_PressureAdapted.customEffectDescriptions.0>和身体习惯的压力差 1.5 级以内都不会不适。</DepthRim_PressureAdapted.customEffectDescriptions.0>
+  <DepthRim_PressureAdapted.customEffectDescriptions.1>压力适应速度快 50%。</DepthRim_PressureAdapted.customEffectDescriptions.1>
+  <DepthRim_PressureAdapted.customEffectDescriptions.2>水压伤害 ×75%。</DepthRim_PressureAdapted.customEffectDescriptions.2>
+
+  <DepthRim_PressureImmune.label>渊体</DepthRim_PressureImmune.label>
+  <DepthRim_PressureImmune.labelShortAdj>渊体</DepthRim_PressureImmune.labelShortAdj>
+  <DepthRim_PressureImmune.description>带有这个基因的人每一处组织里都织着 archite，让身体在任何压力下都保持原状。他们不穿任何防护就能在深海海床游泳，也永远不会因压力变化而不适。</DepthRim_PressureImmune.description>
+  <DepthRim_PressureImmune.customEffectDescriptions.0>压力变化永远不会造成不适。</DepthRim_PressureImmune.customEffectDescriptions.0>
+  <DepthRim_PressureImmune.customEffectDescriptions.1>不受水压伤害。</DepthRim_PressureImmune.customEffectDescriptions.1>
+
+  <!-- 畏光 -->
+  <DepthRim_Photophobia.label>畏光</DepthRim_Photophobia.label>
+  <DepthRim_Photophobia.labelShortAdj>畏光</DepthRim_Photophobia.labelShortAdj>
+  <DepthRim_Photophobia.description>带有这个基因的人瞳孔大而无法完全收缩。日光和很亮的灯会刺痛他们的眼睛，射击与工作都变差；在黑暗中则觉得安心。\n\n他们的潜水服头灯默认改用暗红光。</DepthRim_Photophobia.description>
+
+  <DepthRim_PhotophobiaIntense.label>强烈畏光</DepthRim_PhotophobiaIntense.label>
+  <DepthRim_PhotophobiaIntense.labelShortAdj>光盲</DepthRim_PhotophobiaIntense.labelShortAdj>
+  <DepthRim_PhotophobiaIntense.description>带有这个基因的人眼睛只为深海而生。任何普通的灯都会让他们眩光，视力、射击与工作都变差；直射的日光还会拖慢脚步。在黑暗中则觉得安心。\n\n他们的潜水服头灯默认关闭。</DepthRim_PhotophobiaIntense.description>
+
+  <!-- 低成本 A -->
+  <DepthRim_ConfinedAdapted.label>幽闭适应</DepthRim_ConfinedAdapted.label>
+  <DepthRim_ConfinedAdapted.labelShortAdj>不怕挤</DepthRim_ConfinedAdapted.labelShortAdj>
+  <DepthRim_ConfinedAdapted.description>带有这个基因的人待在狭小的空间里就像在家。小船舱与窄小的潜艇舱室从来不会让他们不舒服。</DepthRim_ConfinedAdapted.description>
+
+  <DepthRim_RawSeafood.label>海食</DepthRim_RawSeafood.label>
+  <DepthRim_RawSeafood.labelShortAdj>海食</DepthRim_RawSeafood.labelShortAdj>
+  <DepthRim_RawSeafood.description>带有这个基因的人肠胃适应生鱼与海藻。他们不介意吃生食，食物中毒的概率也只有一半。</DepthRim_RawSeafood.description>
+
+  <DepthRim_Waterproof.label>防水皮肤</DepthRim_Waterproof.label>
+  <DepthRim_Waterproof.labelShortAdj>防水</DepthRim_Waterproof.labelShortAdj>
+  <DepthRim_Waterproof.description>带有这个基因的人皮肤油亮，水一沾就滑落。湿透了也不会在意。</DepthRim_Waterproof.description>
+  <DepthRim_Waterproof.customEffectDescriptions.0>湿透时没有心情惩罚。</DepthRim_Waterproof.customEffectDescriptions.0>
+
+  <DepthRim_ConcussionResistant.label>抗震</DepthRim_ConcussionResistant.label>
+  <DepthRim_ConcussionResistant.labelShortAdj>抗震</DepthRim_ConcussionResistant.labelShortAdj>
+  <DepthRim_ConcussionResistant.description>带有这个基因的人身体致密，有液体缓冲，就像深潜的鲸鱼。爆炸对他们的伤害比较轻。</DepthRim_ConcussionResistant.description>
+
+  <DepthRim_ScaledSkin.label>鳞皮</DepthRim_ScaledSkin.label>
+  <DepthRim_ScaledSkin.labelShortAdj>有鳞</DepthRim_ScaledSkin.labelShortAdj>
+  <DepthRim_ScaledSkin.description>带有这个基因的人手臂、背部与脖子长着细小交叠的鳞片。鳞片能挡开刀刃与钝击，但大多数人觉得不好看。</DepthRim_ScaledSkin.description>
+
+  <DepthRim_ColdWaterBody.label>冷水体质</DepthRim_ColdWaterBody.label>
+  <DepthRim_ColdWaterBody.labelShortAdj>耐冷水</DepthRim_ColdWaterBody.labelShortAdj>
+  <DepthRim_ColdWaterBody.description>带有这个基因的人像极地的海豹一样有厚厚的保温脂肪，皮肤的血流也比较慢。极地的寒冷对他们来说很舒适，但比较早就会觉得热。</DepthRim_ColdWaterBody.description>
+
+  <DepthRim_Skin_AbyssGrey.label>深渊灰蓝肤</DepthRim_Skin_AbyssGrey.label>
+  <DepthRim_Skin_AbyssGrey.labelShortAdj>灰蓝</DepthRim_Skin_AbyssGrey.labelShortAdj>
+  <DepthRim_Skin_AbyssGrey.description>带有这个基因的人皮肤是深水般的灰蓝色。</DepthRim_Skin_AbyssGrey.description>
+
+  <DepthRim_Skin_Pearl.label>珍珠白肤</DepthRim_Skin_Pearl.label>
+  <DepthRim_Skin_Pearl.labelShortAdj>珍珠白</DepthRim_Skin_Pearl.labelShortAdj>
+  <DepthRim_Skin_Pearl.description>带有这个基因的人皮肤苍白、带着淡淡的光泽，像从没见过太阳。</DepthRim_Skin_Pearl.description>
+
+  <DepthRim_Skin_Coral.label>珊瑚红肤</DepthRim_Skin_Coral.label>
+  <DepthRim_Skin_Coral.labelShortAdj>珊瑚红</DepthRim_Skin_Coral.labelShortAdj>
+  <DepthRim_Skin_Coral.description>带有这个基因的人皮肤是珊瑚礁般温暖的橘红色。</DepthRim_Skin_Coral.description>
+
+  <!-- 低成本 B -->
+  <DepthRim_StrongSwimmer.label>善泳</DepthRim_StrongSwimmer.label>
+  <DepthRim_StrongSwimmer.labelShortAdj>善泳</DepthRim_StrongSwimmer.labelShortAdj>
+  <DepthRim_StrongSwimmer.description>带有这个基因的人手脚有蹼、双腿有力，游得比别人快得多。</DepthRim_StrongSwimmer.description>
+
+  <DepthRim_UnderwaterWorker.label>水中作业手</DepthRim_UnderwaterWorker.label>
+  <DepthRim_UnderwaterWorker.labelShortAdj>水中作业</DepthRim_UnderwaterWorker.labelShortAdj>
+  <DepthRim_UnderwaterWorker.description>带有这个基因的人在水下也抓得稳、动作协调。没入水中时工作快得多，几乎抵掉潜水服的笨重。</DepthRim_UnderwaterWorker.description>
+
+  <DepthRim_DeepCalm.label>深海安定</DepthRim_DeepCalm.label>
+  <DepthRim_DeepCalm.labelShortAdj>安定</DepthRim_DeepCalm.labelShortAdj>
+  <DepthRim_DeepCalm.description>带有这个基因的人在海里觉得安稳、头脑清楚。在水下比较不容易崩溃，学得也比较快。</DepthRim_DeepCalm.description>
+
+  <DepthRim_LandSick.label>陆地不适</DepthRim_LandSick.label>
+  <DepthRim_LandSick.labelShortAdj>怕陆地</DepthRim_LandSick.labelShortAdj>
+  <DepthRim_LandSick.description>带有这个基因的人属于海底。离开深海的任何地方都让他们觉得身体沉重、动作迟缓、心神不宁。</DepthRim_LandSick.description>
+
+  <DepthRim_DarkWorker.label>暗处工作者</DepthRim_DarkWorker.label>
+  <DepthRim_DarkWorker.labelShortAdj>暗处</DepthRim_DarkWorker.labelShortAdj>
+  <DepthRim_DarkWorker.description>带有这个基因的人在黑暗中最敏锐。在没有光的地方工作更快、射得更准。</DepthRim_DarkWorker.description>
+
+  <!-- 第一批 -->
+  <DepthRim_Bioluminescent.label>生物发光</DepthRim_Bioluminescent.label>
+  <DepthRim_Bioluminescent.labelShortAdj>发光</DepthRim_Bioluminescent.labelShortAdj>
+  <DepthRim_Bioluminescent.description>带有这个基因的人皮肤下有会发光的细胞纹路。在水下和夜里会发出柔和的蓝绿光，照亮身边一小片地方。很多人觉得很美。</DepthRim_Bioluminescent.description>
+  <DepthRim_Bioluminescent.customEffectDescriptions.0>在水下与夜里发光，半径 2。</DepthRim_Bioluminescent.customEffectDescriptions.0>
+
+  <DepthRim_DecompressionResistant.label>抗减压病</DepthRim_DecompressionResistant.label>
+  <DepthRim_DecompressionResistant.labelShortAdj>抗减压</DepthRim_DecompressionResistant.labelShortAdj>
+  <DepthRim_DecompressionResistant.description>带有这个基因的人能很快排掉血液中溶解的气体。水压造成的伤好得快一倍。</DepthRim_DecompressionResistant.description>
+  <DepthRim_DecompressionResistant.customEffectDescriptions.0>水压伤害的恢复速度加倍。</DepthRim_DecompressionResistant.customEffectDescriptions.0>
+
+</LanguageData>

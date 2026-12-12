@@ -13,7 +13,7 @@
   
   <!-- EN: keel frame -->
   <DepthRim_Keel.label>龍骨框架</DepthRim_Keel.label>
-  <!-- EN: A massive pressure frame that ties a section of hull platform into one rigid body. Keel frames joined by steel girders form a submarine: everything on the hull platform within their reach leaves with it. Small keel frames can be built within its link range.\n\nCan only be built on a hull platform. -->
+  <!-- EN: A massive pressure frame that binds hull platform into one rigid body. Keel frames joined by girders form a submarine, and everything within their reach leaves with it.\n\nCan only be built on a hull platform. -->
   <DepthRim_Keel.description>把一段船體平台綁成一個整體的巨型耐壓框架。以鋼樑相連的龍骨框架構成一艘潛艇：覆蓋範圍內船體平台上的一切都會跟著離開。小型龍骨框架可以蓋在它的連結範圍內。\n\n只能蓋在船體平台上。</DepthRim_Keel.description>
   
   <!-- EN: small keel frame -->

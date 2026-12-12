@@ -2,20 +2,20 @@
 <LanguageData>
 
   <DepthRim_UnderwaterSurvival.label>水下生存</DepthRim_UnderwaterSurvival.label>
-  <DepthRim_UnderwaterSurvival.description>用於探鑽冰海的鑽機，以及讓殖民者在水下作業及生存的基本技術與維生設備。\n\n解鎖：冰層升降井、潛水服、水密艙門、排水泵、洋流發電機、海底採樣器。之後的水下科技需要海底研究點數，只有海底採樣器收集得到。</DepthRim_UnderwaterSurvival.description>
+  <DepthRim_UnderwaterSurvival.description>鑽穿海冰的鑽井設備，以及讓殖民者能在水下工作的基本維生技術。</DepthRim_UnderwaterSurvival.description>
 
   <DepthRim_CoastalShipbuilding.label>海岸造船</DepthRim_CoastalShipbuilding.label>
-  <DepthRim_CoastalShipbuilding.description>從岸邊往海上鋪鋼製甲板，用龍骨框架把它們連成一體，再裝上艦橋和螺旋槳：在灣裡造好、可以下水開到外海的船。\n\n解鎖：船體平台（可以鋪在海水上）、龍骨框架、潛艇艦橋、水面推進器、可收放舷梯。船要研究潛航器建造之後才能下潛。</DepthRim_CoastalShipbuilding.description>
+  <DepthRim_CoastalShipbuilding.description>從岸邊往海上鋪設鋼製甲板，裝上艦橋與推進器：在海灣裡造好、能開到外海的船。</DepthRim_CoastalShipbuilding.description>
 
   <DepthRim_PressureEngineering.label>耐壓工程</DepthRim_PressureEngineering.label>
-  <DepthRim_PressureEngineering.description>能承受變溫層以下水壓的厚壁結構。一般的牆在這個深度會被水壓慢慢壓壞，要往下擴張就必須換上耐壓外殼。\n\n解鎖：水密隔牆、耐壓甲板、加壓機，以及在開放海面上搭建用的平台支柱與海上平台。</DepthRim_PressureEngineering.description>
+  <DepthRim_PressureEngineering.description>能擋住變溫層以下水壓的厚壁結構，以及架在開放海面上的平台。</DepthRim_PressureEngineering.description>
 
   <DepthRim_SubmarineConstruction.label>潛航器建造</DepthRim_SubmarineConstruction.label>
-  <DepthRim_SubmarineConstruction.description>把耐壓艙室組裝成能自行航行的潛艇。完成後就能離開升降井，前往海洋的其他地方。\n\n解鎖：水下推進器、安全繩錨點，並讓浮在海面上的船可以下潛。</DepthRim_SubmarineConstruction.description>
+  <DepthRim_SubmarineConstruction.description>把耐壓艙段組成能自行航行的潛艇，離開升降井前往海洋各處。</DepthRim_SubmarineConstruction.description>
 
   <DepthRim_AbyssalNavigation.label>深淵潛航</DepthRim_AbyssalNavigation.label>
-  <DepthRim_AbyssalNavigation.description>撐住深海與淵底水壓的極限技術：幾乎無聲的磁流體推進、讓殖民者在深海出艙的硬殼潛水服，以及出艙前的加壓程序。\n\n解鎖：先進水下推進器、耐壓艙門。</DepthRim_AbyssalNavigation.description>
+  <DepthRim_AbyssalNavigation.description>船體與船員在深海能承受的極限：近乎無聲的磁流體推進，以及在深處離艦用的硬殼潛水服。</DepthRim_AbyssalNavigation.description>
 
   <DepthRim_UnderwaterCombat.label>水下戰鬥</DepthRim_UnderwaterCombat.label>
-  <DepthRim_UnderwaterCombat.description>在黑暗中找出並對付其他船艦：能聽遍海洋的聲納陣列，以及躲在溫躍層後面的戰術。\n\n解鎖：主動聲納、被動聲納、火控聲納、魚雷發射管、魚雷、反魚雷魚雷、超空泡近防砲、月池、突擊艇，以及在水中射程不打折的水下步槍。</DepthRim_UnderwaterCombat.description>
+  <DepthRim_UnderwaterCombat.description>在黑暗中搜尋並對付其他船艦：聲納、魚雷，以及躲在變溫層後的戰術。</DepthRim_UnderwaterCombat.description>
 </LanguageData>

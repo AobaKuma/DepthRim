@@ -5,7 +5,7 @@
   <DepthRim_Bioluminescent.label>生物發光</DepthRim_Bioluminescent.label>
   <!-- EN: Carriers of this gene have patterns of light-producing cells under the skin. Underwater and at night they give off a soft blue-green glow that lights a small area around them. Many people find it beautiful. -->
   <DepthRim_Bioluminescent.description>帶有這個基因的人皮膚下有會發光的細胞紋路。在水下和夜裡會發出柔和的藍綠光，照亮身邊一小片地方。很多人覺得很美。</DepthRim_Bioluminescent.description>
-  <!-- EN: Glows (radius 2) underwater and at night. -->
+  <!-- EN: Glows with a radius of 2 underwater and at night. -->
   <DepthRim_Bioluminescent.customEffectDescriptions.0>在水下與夜裡發光（半徑 2）。</DepthRim_Bioluminescent.customEffectDescriptions.0>
   <!-- EN: glowing -->
   <DepthRim_Bioluminescent.labelShortAdj>發光</DepthRim_Bioluminescent.labelShortAdj>
@@ -19,7 +19,7 @@
   
   <!-- EN: concussion-resistant -->
   <DepthRim_ConcussionResistant.label>抗震</DepthRim_ConcussionResistant.label>
-  <!-- EN: Carriers of this gene have a dense, fluid-cushioned body like that of a deep-diving whale. Explosions, such as a torpedo striking the hull, hurt them less. -->
+  <!-- EN: Carriers of this gene have a dense, fluid-cushioned body like that of a deep-diving whale. Explosions hurt them less. -->
   <DepthRim_ConcussionResistant.description>帶有這個基因的人身體緻密，有液體緩衝，就像深潛的鯨魚。爆炸（例如魚雷命中船殼）對他們的傷害比較輕。</DepthRim_ConcussionResistant.description>
   <!-- EN: blast-hardened -->
   <DepthRim_ConcussionResistant.labelShortAdj>抗震</DepthRim_ConcussionResistant.labelShortAdj>
@@ -56,7 +56,7 @@
   
   <!-- EN: gills -->
   <DepthRim_Gills.label>鰓</DepthRim_Gills.label>
-  <!-- EN: Carriers of this gene grow gill slits along the neck that draw oxygen straight from the water. They never drown and need no diving tank.\n\nOut of the water the gills slowly dry out over a few days, faster in the heat, and breathing suffers. Soaking in water at least waist-deep, or standing in the rain, wets them again. -->
+  <!-- EN: Carriers of this gene grow gill slits along the neck that draw oxygen from the water. They never drown, but out of the water their gills slowly dry out. -->
   <DepthRim_Gills.description>帶有這個基因的人脖子兩側長出鰓裂，能直接從水中吸取氧氣。他們不會溺水，也不需要潛水氣瓶。\n\n離開水後，鰓會在幾天內慢慢乾掉（炎熱時更快），呼吸也跟著變差。泡在及腰以上的水裡或站在雨中，鰓就會濕回來。</DepthRim_Gills.description>
   <!-- EN: Breathes underwater: never drowns and uses no air from diving tanks. -->
   <DepthRim_Gills.customEffectDescriptions.0>能在水中呼吸：不會溺水，也不耗潛水氣瓶的氣。</DepthRim_Gills.customEffectDescriptions.0>
@@ -130,7 +130,7 @@
   <DepthRim_PressureFragile.label>不耐壓</DepthRim_PressureFragile.label>
   <!-- EN: Carriers of this gene have stiff blood vessels and joints that cope badly with pressure changes. They feel even small changes in pressure, adapt at half the normal speed, and can never fully adapt to the abyssal seabed. Water pressure hurts them more. -->
   <DepthRim_PressureFragile.description>帶有這個基因的人血管與關節僵硬，承受不了壓力變化。一點點壓差就會不適，適應速度只有一般人的一半，而且永遠無法完全適應深海海床。水壓對他們的傷害也更重。</DepthRim_PressureFragile.description>
-  <!-- EN: Uncomfortable half a pressure level away from what the body is used to (normally one level). -->
+  <!-- EN: Uncomfortable half a pressure level away from what the body is used to. -->
   <DepthRim_PressureFragile.customEffectDescriptions.0>和身體習慣的壓力差半級就會不適（一般人是一級）。</DepthRim_PressureFragile.customEffectDescriptions.0>
   <!-- EN: Adapts to pressure at half speed, and only down to the deep sea. -->
   <DepthRim_PressureFragile.customEffectDescriptions.1>壓力適應速度減半，而且最多只能適應到深海。</DepthRim_PressureFragile.customEffectDescriptions.1>

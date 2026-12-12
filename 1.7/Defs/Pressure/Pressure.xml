@@ -9,7 +9,7 @@
   <HediffDef>
     <defName>DepthRim_PressureAdaptation</defName>
     <label>pressure adaptation</label>
-    <description>How far this body has adjusted to the pressure it lives under. It drifts towards the surrounding pressure level, about a day per level for a healthy body, faster with good blood filtration.\n\nNothing happens while the surroundings are within one level of what the body is used to. Beyond that, in either direction, the body suffers until it has caught up. A pressure chamber lets someone adjust in steps.\n\nA body adapted to depth also withstands that much water pressure when it leaves the hull, on top of what its diving gear gives.</description>
+    <description>How far this body has adjusted to the surrounding pressure. Beyond one level of difference, the body suffers until it catches up.\n\nA body adapted to depth also withstands that much water pressure outside the hull.</description>
     <hediffClass>DepthRim.Hediff_PressureAdaptation</hediffClass>
     <defaultLabelColor>(0.55, 0.75, 0.9)</defaultLabelColor>
     <isBad>false</isBad>
@@ -88,7 +88,7 @@
       <li>DepthRim_PressureEngineering</li>
     </researchPrerequisites>
     <label>pressure deck</label>
-    <description>Hull platform plating laid on solid ground as a floor. A room floored entirely with it, closed with watertight doors, can be held at pressure by a pressuriser.</description>
+    <description>Hull platform plating laid on solid ground as a floor. A room floored entirely with it, closed with watertight doors, can be held at pressure by a pressurizer.</description>
     <texturePath>Thing/DR_LightPlatform/Platform</texturePath>
     <edgeType>Hard</edgeType>
     <renderPrecedence>240</renderPrecedence>
@@ -116,8 +116,8 @@
     <researchPrerequisites>
       <li>DepthRim_PressureEngineering</li>
     </researchPrerequisites>
-    <label>pressuriser</label>
-    <description>A compressor that pushes the sealed chamber it stands in to a chosen pressure level, so the people inside adapt to that pressure instead of the one outside. Use it to bring a crew up from the deep in steps, or to prepare them before a dive.\n\nThe chamber must be roofed and enclosed, floored entirely with pressure deck or hull platform, and every door must be a watertight door. One pressuriser controls a chamber of up to 80 cells. A sealed chamber keeps its pressure when the pressuriser is switched off or loses power; a room that does not meet these conditions slowly loses it.\n\nWalls and doors must hold the pressure difference or they are slowly crushed, just as against the sea: a single ordinary wall holds the shallows, a watertight door the thermocline, a pressure hull wall anything. Opening a door lets some pressure out. People who would suffer on the other side of a watertight door will not walk through it on their own. Requires power.</description>
+    <label>pressurizer</label>
+    <description>A compressor that sets the pressure of the sealed chamber it stands in, so the people inside can adapt in steps before or after a dive. Requires power.</description>
     <graphicData>
       <texPath>Thing/DR_Pressurizer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -143,6 +143,12 @@
       <Mass>25</Mass>
     </statBases>
     <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.ChamberSize</li>
+          <li>DepthRim.Info.ChamberWalls</li>
+        </notes>
+      </li>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>400</basePowerConsumption>

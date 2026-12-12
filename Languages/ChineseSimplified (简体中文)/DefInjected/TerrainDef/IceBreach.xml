@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: open water -->
+  <DepthRim_BreachWater.label>开放水</DepthRim_BreachWater.label>
+  <!-- EN: Freezing open water in a hole broken through the sea ice. It slowly ices over again. -->
+  <DepthRim_BreachWater.description>海冰被撞开的破口里冰冷的海水，会慢慢重新结冰。</DepthRim_BreachWater.description>
+  <!-- EN: water -->
+  <DepthRim_BreachWater.tools.water.label>TODO</DepthRim_BreachWater.tools.water.label>
+  
+  <!-- EN: cracked sea ice -->
+  <DepthRim_IceCracked.label>裂开的海冰</DepthRim_IceCracked.label>
+  <!-- EN: Sea ice split by the pressure of a surfacing hull. The cracks freeze shut again within a few days of frost. -->
+  <DepthRim_IceCracked.description>被浮上来的船体顶裂的海冰。结冻几天之后裂缝会重新冻合。</DepthRim_IceCracked.description>
+  
+  <!-- EN: ice rubble -->
+  <DepthRim_IceRubble.label>碎冰堆</DepthRim_IceRubble.label>
+  <!-- EN: Slabs of sea ice shoved up and piled around a surfaced hull. Slow and awkward to cross. -->
+  <DepthRim_IceRubble.description>被推开、堆在浮出的船体四周的冰块，走起来又慢又不稳。</DepthRim_IceRubble.description>
+  
+  <!-- EN: new ice -->
+  <DepthRim_NewIce.label>新冰</DepthRim_NewIce.label>
+  <!-- EN: A thin skin of ice freezing over open water. It holds a person, but nothing can be built on it. -->
+  <DepthRim_NewIce.description>开放水上刚结起来的一层薄冰。撑得住人，但不能在上面建造。</DepthRim_NewIce.description>
+  
+  <!-- EN: sea ice -->
+  <DepthRim_SeaIceSheet.label>海冰</DepthRim_SeaIceSheet.label>
+  <!-- EN: Floating sea ice, thick enough to walk and build on. -->
+  <DepthRim_SeaIceSheet.description>浮在海上的冰，厚到可以行走、建造。</DepthRim_SeaIceSheet.description>
+  
+</LanguageData>

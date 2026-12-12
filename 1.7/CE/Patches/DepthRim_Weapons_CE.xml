@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- ========== 水下步槍：改用 CE 鋼鏢彈藥 ========== -->
+
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+    <defName>DepthRim_Gun_UnderwaterRifle</defName>
+    <statBases>
+      <Mass>3.4</Mass>
+      <RangedWeapon_Cooldown>0.40</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.08</ShotSpread>
+      <SwayFactor>1.35</SwayFactor>
+      <Bulk>10.5</Bulk>
+      <WorkToMake>38000</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>70</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <Properties>
+      <recoilAmount>1.30</recoilAmount>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_DepthRim_UnderwaterDart</defaultProjectile>
+      <warmupTime>1.1</warmupTime>
+      <range>40</range>
+      <burstShotCount>3</burstShotCount>
+      <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+      <soundCast>Shot_AssaultRifle</soundCast>
+      <soundCastTail>GunTail_Medium</soundCastTail>
+      <muzzleFlashScale>7</muzzleFlashScale>
+    </Properties>
+    <AmmoUser>
+      <magazineSize>25</magazineSize>
+      <reloadTime>4</reloadTime>
+      <ammoSet>AmmoSet_DepthRim_UnderwaterDart</ammoSet>
+    </AmmoUser>
+    <FireModes>
+      <aimedBurstShotCount>3</aimedBurstShotCount>
+      <aiUseBurstMode>TRUE</aiUseBurstMode>
+      <aiAimMode>AimedShot</aiAimMode>
+    </FireModes>
+    <weaponTags>
+      <li>CE_AI_AR</li>
+    </weaponTags>
+  </Operation>
+
+  <!-- ========== 魚叉槍：單發、無彈匣（每發自帶魚叉） ========== -->
+
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+    <defName>DepthRim_Gun_HarpoonGun</defName>
+    <statBases>
+      <Mass>3.8</Mass>
+      <RangedWeapon_Cooldown>2.40</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.10</ShotSpread>
+      <SwayFactor>1.50</SwayFactor>
+      <Bulk>11</Bulk>
+      <WorkToMake>24000</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <Properties>
+      <recoilAmount>2.0</recoilAmount>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_DepthRim_Harpoon</defaultProjectile>
+      <warmupTime>1.5</warmupTime>
+      <range>30</range>
+      <soundCast>Bow_Large</soundCast>
+    </Properties>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+    </FireModes>
+  </Operation>
+
+  <!-- ========== 近戰工具改為 ToolCE ========== -->
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_Gun_UnderwaterRifle" or defName="DepthRim_Gun_HarpoonGun"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>stock</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>8</power>
+          <cooldownTime>1.55</cooldownTime>
+          <chanceFactor>1.5</chanceFactor>
+          <armorPenetrationBlunt>2.755</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>barrel</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>5</power>
+          <cooldownTime>2.02</cooldownTime>
+          <armorPenetrationBlunt>1.630</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_MeleeWeapon_Harpoon"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>shaft</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>8</power>
+          <cooldownTime>1.35</cooldownTime>
+          <chanceFactor>0.15</chanceFactor>
+          <armorPenetrationBlunt>2.5</armorPenetrationBlunt>
+          <linkedBodyPartsGroup>Shaft</linkedBodyPartsGroup>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>barb</label>
+          <capacities>
+            <li>Stab</li>
+          </capacities>
+          <power>22</power>
+          <cooldownTime>1.25</cooldownTime>
+          <armorPenetrationBlunt>3</armorPenetrationBlunt>
+          <armorPenetrationSharp>3.5</armorPenetrationSharp>
+          <linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_MeleeWeapon_Harpoon"]/statBases</xpath>
+    <value>
+      <Bulk>10</Bulk>
+      <MeleeCounterParryBonus>1.68</MeleeCounterParryBonus>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_MeleeWeapon_Harpoon"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <MeleeCritChance>0.2</MeleeCritChance>
+        <MeleeParryChance>1.4</MeleeParryChance>
+        <MeleeDodgeChance>0.9</MeleeDodgeChance>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+</Patch>

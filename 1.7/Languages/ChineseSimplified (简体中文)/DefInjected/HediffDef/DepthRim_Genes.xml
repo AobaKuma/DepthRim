@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Seasick.label>晕船</DepthRim_Seasick.label>
+  <DepthRim_Seasick.description>海的晃动造成的恶心与头晕。在恶劣海况或潜艇换深度时累积，回到平稳的地方几小时内就会消退。在海上待上几天的人会慢慢习惯。</DepthRim_Seasick.description>
+  <DepthRim_Seasick.stages.1.label>头晕</DepthRim_Seasick.stages.1.label>
+  <DepthRim_Seasick.stages.2.label>晕船</DepthRim_Seasick.stages.2.label>
+  <DepthRim_Seasick.stages.3.label>严重晕船</DepthRim_Seasick.stages.3.label>
+
+  <DepthRim_GillDrying.label>鳃干燥</DepthRim_GillDrying.label>
+  <DepthRim_GillDrying.description>离水太久的鳃。几天内会干掉，炎热时更快，呼吸也跟着变差。泡在及腰以上的水里或站在雨中，鳃会立刻湿回来。</DepthRim_GillDrying.description>
+  <DepthRim_GillDrying.stages.1.label>干燥</DepthRim_GillDrying.stages.1.label>
+  <DepthRim_GillDrying.stages.2.label>干裂</DepthRim_GillDrying.stages.2.label>
+  <DepthRim_GillDrying.stages.3.label>龟裂</DepthRim_GillDrying.stages.3.label>
+
+  <DepthRim_Dazzled.label>眩光</DepthRim_Dazzled.label>
+  <DepthRim_Dazzled.description>为黑暗而生的眼睛承受不了光。光一消失，视力就会恢复。</DepthRim_Dazzled.description>
+
+</LanguageData>

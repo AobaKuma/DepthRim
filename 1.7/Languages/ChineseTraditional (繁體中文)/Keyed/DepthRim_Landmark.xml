@@ -6,8 +6,8 @@
   <DepthRim.Landmark.Discovered>聲納捕捉到一個值得調查的新接觸。</DepthRim.Landmark.Discovered>
   <!-- EN: Too far away to tell what it is. Get it within half the sonar's range. -->
   <DepthRim.Landmark.Unclassified>距離太遠，分辨不出是什麼。要進到聲納範圍的一半以內。</DepthRim.Landmark.Unclassified>
-  <!-- EN: Landmark: reach it with a boarding craft or a submarine to investigate (no landing). -->
-  <DepthRim.Landmark.KindEncounter>地標：用突擊艇或潛艇抵達後調查（不下艇）。</DepthRim.Landmark.KindEncounter>
+  <!-- EN: Landmark: reach it with a boarding craft or a submarine to investigate. -->
+  <DepthRim.Landmark.KindEncounter>地標：用突擊艇或潛艇抵達後調查。</DepthRim.Landmark.KindEncounter>
   <!-- EN: Site: a boarding craft can land the crew here to explore it. -->
   <DepthRim.Landmark.KindSite>地點：突擊艇可以載乘員下去實地探索。</DepthRim.Landmark.KindSite>
   <!-- EN: Skills: {0} -->
@@ -16,18 +16,18 @@
   <DepthRim.Landmark.FadesIn>{0}後從聲納上消失</DepthRim.Landmark.FadesIn>
   <!-- EN: Crew: {0} -->
   <DepthRim.Landmark.Crew>乘員：{0}</DepthRim.Landmark.Crew>
-  <!-- EN: {0} ({1}, {2} {3}: {4}) -->
-  <DepthRim.Landmark.OptionLabel>{0}（{1}，{2} {3}：{4}）</DepthRim.Landmark.OptionLabel>
+  <!-- EN: {0}: {1}, {2} {3}, {4} chance -->
+  <DepthRim.Landmark.OptionLabel>{0}：{1}，{2} {3}，{4}</DepthRim.Landmark.OptionLabel>
   <!-- EN: Nobody aboard can do {0}. -->
   <DepthRim.Landmark.NoActor>艇上沒有人會{0}。</DepthRim.Landmark.NoActor>
   <!-- EN: Leave it alone -->
   <DepthRim.Landmark.Leave>不去碰它</DepthRim.Landmark.Leave>
-  <!-- EN: Great success: {0} ({1}, {2} chance). -->
-  <DepthRim.Landmark.Result.Critical>大成功：{0}（{1}，成功率 {2}）。</DepthRim.Landmark.Result.Critical>
-  <!-- EN: Success: {0} ({1}, {2} chance). -->
-  <DepthRim.Landmark.Result.Success>成功：{0}（{1}，成功率 {2}）。</DepthRim.Landmark.Result.Success>
-  <!-- EN: Failure: {0} ({1}, {2} chance). -->
-  <DepthRim.Landmark.Result.Failure>失敗：{0}（{1}，成功率 {2}）。</DepthRim.Landmark.Result.Failure>
+  <!-- EN: Great success: {0}. {1}, {2} chance. -->
+  <DepthRim.Landmark.Result.Critical>大成功：{0}。{1}，成功率 {2}。</DepthRim.Landmark.Result.Critical>
+  <!-- EN: Success: {0}. {1}, {2} chance. -->
+  <DepthRim.Landmark.Result.Success>成功：{0}。{1}，成功率 {2}。</DepthRim.Landmark.Result.Success>
+  <!-- EN: Failure: {0}. {1}, {2} chance. -->
+  <DepthRim.Landmark.Result.Failure>失敗：{0}。{1}，成功率 {2}。</DepthRim.Landmark.Result.Failure>
   <!-- EN: Recovered: {0} -->
   <DepthRim.Landmark.GotThings>取得：{0}</DepthRim.Landmark.GotThings>
   <!-- EN: {0} {1} points -->

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_AlgalBloomIncident.label>藻华</DepthRim_AlgalBloomIncident.label>
+  <DepthRim_AlgalBloomIncident.letterLabel>藻华</DepthRim_AlgalBloomIncident.letterLabel>
+  <DepthRim_AlgalBloomIncident.letterText>藻华：箱网周围的水变绿、溶氧正在下降。停止喂食，打开曝气机。</DepthRim_AlgalBloomIncident.letterText>
+  <DepthRim_WarmCurrentIncident.label>暖流</DepthRim_WarmCurrentIncident.label>
+  <DepthRim_WarmCurrentIncident.letterLabel>暖流</DepthRim_WarmCurrentIncident.letterLabel>
+  <DepthRim_WarmCurrentIncident.letterText>暖流穿过箱网：水变暖、溶氧变低。</DepthRim_WarmCurrentIncident.letterText>
+  <DepthRim_ColdCurrentIncident.label>寒流</DepthRim_ColdCurrentIncident.label>
+  <DepthRim_ColdCurrentIncident.letterLabel>寒流</DepthRim_ColdCurrentIncident.letterLabel>
+  <DepthRim_ColdCurrentIncident.letterText>寒流穿过箱网：水变冷、溶氧变高。</DepthRim_ColdCurrentIncident.letterText>
+  <DepthRim_CagePredator.label>箱网掠食者</DepthRim_CagePredator.label>
+  <DepthRim_CagePredator.letterLabel>掠食者来到箱网</DepthRim_CagePredator.letterLabel>
+  <DepthRim_CagePredator.letterText>一只{PREDATOR}发现了箱网里的鱼，正在撕咬网子。在网子撑不住之前把牠赶走。</DepthRim_CagePredator.letterText>
+</LanguageData>

@@ -24,7 +24,7 @@
   <DepthRim.VesselTab.HullSize>大小</DepthRim.VesselTab.HullSize>
   <DepthRim.VesselTab.HullSizeValue>{0} 格 · {1} 根龍骨</DepthRim.VesselTab.HullSizeValue>
   <DepthRim.VesselTab.Rating>耐壓深度</DepthRim.VesselTab.Rating>
-  <DepthRim.VesselTab.RatingEstimate>耐壓深度（預估）</DepthRim.VesselTab.RatingEstimate>
+  <DepthRim.VesselTab.RatingEstimate>預估耐壓深度</DepthRim.VesselTab.RatingEstimate>
   <DepthRim.VesselTab.NoHullPieces>還沒有外殼</DepthRim.VesselTab.NoHullPieces>
   <DepthRim.VesselTab.Weakest>最弱的一塊：{0}</DepthRim.VesselTab.Weakest>
   <DepthRim.VesselTab.Ballast>壓載水艙</DepthRim.VesselTab.Ballast>

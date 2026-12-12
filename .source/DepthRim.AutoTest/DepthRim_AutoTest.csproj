@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    遊戲內自動測試（開發用）。建置到獨立模組資料夾 <RimWorld>/Mods/_DepthRim_AutoTest，
+    run_autotest.ps1 只在隔離的存檔資料夾裡啟用它。做法比照 DMSE.AutoTest。
+    In-game test harness, built into its own mod folder; run_autotest.ps1 enables it only in an isolated save-data folder.
+  -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>DepthRim_AutoTest</RootNamespace>
+    <AssemblyName>DepthRim_AutoTest</AssemblyName>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <LangVersion>10.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\..\</RimWorldDir>
+    <TestModDir>$(RimWorldDir)Mods\_DepthRim_AutoTest\</TestModDir>
+    <OutputPath>$(TestModDir)1.7\Assemblies\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.2" ExcludeAssets="runtime" />
+    <Reference Include="Assembly-CSharp"><HintPath>$(RimWorldDir)Assembly-CSharp.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityStubs"><HintPath>$(RimWorldDir)UnityStubs.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Waylith"><HintPath>$(RimWorldDir)Waylith.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="DMSE"><HintPath>$(RimWorldDir)Mods\_Dead-Man-Switch-Expedition\1.7\Assemblies\DMSE.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Fortified"><HintPath>$(RimWorldDir)Mods\_Fortified-Framework\1.7\Assemblies\Fortified.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="DepthRim"><HintPath>$(MSBuildThisFileDirectory)..\..\1.7\Assemblies\DepthRim.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+
+  <Target Name="CopyAbout" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)About.xml" DestinationFolder="$(TestModDir)About\" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

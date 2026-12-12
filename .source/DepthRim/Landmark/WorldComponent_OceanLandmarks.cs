@@ -42,7 +42,7 @@ namespace DepthRim
                 float range = node.DetectionRange(AirTargetExtension.Default);
                 if (Rand.Chance(LandmarkMath.DiscoveryChancePerHour(range)))
                 {
-                    TryDiscover(node, range, out _);
+                    TryDiscover(node, range, out _, SonarUtility.HasActiveSonar(node.parent.Map, Faction.OfPlayer));
                 }
             }
         }
@@ -110,7 +110,7 @@ namespace DepthRim
             return result;
         }
 
-        public static bool TryDiscover(AirDefenseNode node, float range, out WorldObject landmark)
+        public static bool TryDiscover(AirDefenseNode node, float range, out WorldObject landmark, bool activeSonar = false)
         {
             landmark = null;
             PlanetTile center = OceanCenter(node.parent);
@@ -122,18 +122,18 @@ namespace DepthRim
             {
                 return false;
             }
-            return TryPlace(center, range, null, out landmark);
+            return TryPlace(center, range, null, out landmark, activeSonar);
         }
 
         /// <summary>在 <paramref name="center"/> 的範圍內放一個地標；<paramref name="forced"/> 指定種類（除錯與測試用）。</summary>
-        public static bool TryPlace(PlanetTile center, float range, OceanLandmarkDef forced, out WorldObject landmark)
+        public static bool TryPlace(PlanetTile center, float range, OceanLandmarkDef forced, out WorldObject landmark, bool activeSonar = false)
         {
             landmark = null;
             foreach (PlanetTile tile in CandidateTiles(center, range).InRandomOrder())
             {
                 DepthTier tier = WorldObject_Submarine.SeafloorAt(tile);
                 OceanLandmarkDef def = forced;
-                if (def == null && !OceanLandmarkDef.AllAvailable.Where(d => d.AllowsTier(tier)).TryRandomElementByWeight(d => d.commonality, out def))
+                if (def == null && !PickFor(tier, activeSonar, out def))
                 {
                     continue;
                 }
@@ -147,11 +147,17 @@ namespace DepthRim
             return false;
         }
 
+        /// <summary>依層級與聲納種類挑一種地標（照出現權重）。</summary>
+        public static bool PickFor(DepthTier tier, bool activeSonar, out OceanLandmarkDef def)
+        {
+            return DefDatabase<OceanLandmarkDef>.AllDefs.Where(d => d.commonality > 0f && d.CanSpawn(tier, activeSonar)).TryRandomElementByWeight(d => d.commonality, out def);
+        }
+
         public static WorldObject Spawn(OceanLandmarkDef def, PlanetTile tile)
         {
             WorldObject o = WorldObjectMaker.MakeWorldObject(def.worldObjectDef);
             o.Tile = tile;
-            int expire = Find.TickManager.TicksGame + def.lifetimeDays.RandomInRange * GenDate.TicksPerDay;
+            int expire = def.NeverExpires ? -1 : Find.TickManager.TicksGame + def.lifetimeDays.RandomInRange * GenDate.TicksPerDay;
             if (o is WorldObject_OceanLandmark encounter)
             {
                 encounter.landmarkDef = def;

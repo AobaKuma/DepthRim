@@ -28,7 +28,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_IceBreakerFrame</defName>
     <label>ice-breaker frame</label>
-    <description>Reinforcing ribs and hydraulic jacks that brace the cabin roof against the keel. With one aboard, a submarine resting in the shallows under sea ice can blow its main ballast and punch up through the ice. Its built-in upward sonar measures the ice above.\n\nHow thick the ice can be is limited by the frame (half as much once it is below half health). Every attempt damages it; more frames share the damage but do not add lift.\n\nMust be built inside a roofed cabin on a hull platform. It is not part of the hull and does not affect how deep the submarine can dive.</description>
+    <description>Reinforcing ribs and hydraulic jacks that let a submarine under sea ice blow its ballast and punch up through the ice. Its upward sonar measures the ice above.\n\nMust be built inside a roofed cabin on a hull platform.</description>
     <graphicData>
       <texPath>Thing/DR_Keel/Keel</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -62,6 +62,11 @@
       <destroySound>BuildingDestroyed_Metal_Big</destroySound>
     </building>
     <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.IceFrame</li>
+        </notes>
+      </li>
       <li Class="DepthRim.CompProperties_IceBreakerFrame">
         <maxThickness>2.0</maxThickness>
       </li>

@@ -10,7 +10,7 @@
 
   <DepthRim_Gills.label>鰓</DepthRim_Gills.label>
   <DepthRim_Gills.labelShortAdj>有鰓</DepthRim_Gills.labelShortAdj>
-  <DepthRim_Gills.description>帶有這個基因的人脖子兩側長出鰓裂，能直接從水中吸取氧氣。他們不會溺水，也不需要潛水氣瓶。\n\n離開水後，鰓會在幾天內慢慢乾掉（炎熱時更快），呼吸也跟著變差。泡在及腰以上的水裡或站在雨中，鰓就會濕回來。</DepthRim_Gills.description>
+  <DepthRim_Gills.description>帶有這個基因的人頸部長有鰓裂，能直接從水中吸取氧氣。他們不會溺水，但離開水後鰓會慢慢乾掉。</DepthRim_Gills.description>
   <DepthRim_Gills.customEffectDescriptions.0>能在水中呼吸：不會溺水，也不耗潛水氣瓶的氣。</DepthRim_Gills.customEffectDescriptions.0>
   <DepthRim_Gills.customEffectDescriptions.1>離水幾天後鰓會乾燥。</DepthRim_Gills.customEffectDescriptions.1>
 
@@ -28,7 +28,7 @@
   <DepthRim_PressureFragile.label>不耐壓</DepthRim_PressureFragile.label>
   <DepthRim_PressureFragile.labelShortAdj>不耐壓</DepthRim_PressureFragile.labelShortAdj>
   <DepthRim_PressureFragile.description>帶有這個基因的人血管與關節僵硬，承受不了壓力變化。一點點壓差就會不適，適應速度只有一般人的一半，而且永遠無法完全適應深海海床。水壓對他們的傷害也更重。</DepthRim_PressureFragile.description>
-  <DepthRim_PressureFragile.customEffectDescriptions.0>和身體習慣的壓力差半級就會不適（一般人是一級）。</DepthRim_PressureFragile.customEffectDescriptions.0>
+  <DepthRim_PressureFragile.customEffectDescriptions.0>和身體習慣的壓力差半級就會不適。</DepthRim_PressureFragile.customEffectDescriptions.0>
   <DepthRim_PressureFragile.customEffectDescriptions.1>壓力適應速度減半，而且最多只能適應到深海。</DepthRim_PressureFragile.customEffectDescriptions.1>
   <DepthRim_PressureFragile.customEffectDescriptions.2>水壓傷害 ×150%。</DepthRim_PressureFragile.customEffectDescriptions.2>
 
@@ -76,7 +76,7 @@
 
   <DepthRim_ConcussionResistant.label>抗震</DepthRim_ConcussionResistant.label>
   <DepthRim_ConcussionResistant.labelShortAdj>抗震</DepthRim_ConcussionResistant.labelShortAdj>
-  <DepthRim_ConcussionResistant.description>帶有這個基因的人身體緻密，有液體緩衝，就像深潛的鯨魚。爆炸（例如魚雷命中船殼）對他們的傷害比較輕。</DepthRim_ConcussionResistant.description>
+  <DepthRim_ConcussionResistant.description>帶有這個基因的人身體緻密，有液體緩衝，就像深潛的鯨魚。爆炸對他們的傷害比較輕。</DepthRim_ConcussionResistant.description>
 
   <DepthRim_ScaledSkin.label>鱗皮</DepthRim_ScaledSkin.label>
   <DepthRim_ScaledSkin.labelShortAdj>有鱗</DepthRim_ScaledSkin.labelShortAdj>
@@ -123,7 +123,7 @@
   <DepthRim_Bioluminescent.label>生物發光</DepthRim_Bioluminescent.label>
   <DepthRim_Bioluminescent.labelShortAdj>發光</DepthRim_Bioluminescent.labelShortAdj>
   <DepthRim_Bioluminescent.description>帶有這個基因的人皮膚下有會發光的細胞紋路。在水下和夜裡會發出柔和的藍綠光，照亮身邊一小片地方。很多人覺得很美。</DepthRim_Bioluminescent.description>
-  <DepthRim_Bioluminescent.customEffectDescriptions.0>在水下與夜裡發光（半徑 2）。</DepthRim_Bioluminescent.customEffectDescriptions.0>
+  <DepthRim_Bioluminescent.customEffectDescriptions.0>在水下與夜裡發光，半徑 2。</DepthRim_Bioluminescent.customEffectDescriptions.0>
 
   <DepthRim_DecompressionResistant.label>抗減壓病</DepthRim_DecompressionResistant.label>
   <DepthRim_DecompressionResistant.labelShortAdj>抗減壓</DepthRim_DecompressionResistant.labelShortAdj>

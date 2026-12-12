@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 交通艇（DepthRim.Building_ShuttleBoat） -->
+  <DepthRim.ShuttleBoat.BoardOption>Board {0}</DepthRim.ShuttleBoat.BoardOption>
+  <DepthRim.ShuttleBoat.Full>full: {0} people at most</DepthRim.ShuttleBoat.Full>
+  <DepthRim.ShuttleBoat.Aboard>Aboard: {0} / {1}</DepthRim.ShuttleBoat.Aboard>
+  <DepthRim.ShuttleBoat.Range>Fuel range: {0} tiles by sea</DepthRim.ShuttleBoat.Range>
+  <DepthRim.ShuttleBoat.StateStowed>Stowed beside a hull crane.</DepthRim.ShuttleBoat.StateStowed>
+  <DepthRim.ShuttleBoat.StateNoCrane>No hull crane nearby: it cannot be lowered into the water.</DepthRim.ShuttleBoat.StateNoCrane>
+  <DepthRim.ShuttleBoat.StateAtCrane>Afloat at the hull crane. The ship cannot sail until it is hoisted back aboard.</DepthRim.ShuttleBoat.StateAtCrane>
+  <DepthRim.ShuttleBoat.StateAdrift>Afloat.</DepthRim.ShuttleBoat.StateAdrift>
+
+  <DepthRim.ShuttleBoat.UnloadLabel>Unload</DepthRim.ShuttleBoat.UnloadLabel>
+  <DepthRim.ShuttleBoat.UnloadDesc>Let everyone and everything out of the boat.</DepthRim.ShuttleBoat.UnloadDesc>
+  <DepthRim.ShuttleBoat.AscendLabel>Float up</DepthRim.ShuttleBoat.AscendLabel>
+  <DepthRim.ShuttleBoat.AscendDesc>Release the boat and let it float up to the sea surface directly above, with everyone aboard. Uses no fuel. The deeper the seabed, the longer the ascent.</DepthRim.ShuttleBoat.AscendDesc>
+  <DepthRim.ShuttleBoat.LowerLabel>Lower to sea</DepthRim.ShuttleBoat.LowerLabel>
+  <DepthRim.ShuttleBoat.LowerDesc>Have the hull crane lower the boat onto the water beside it. A crane on a sea platform lowers it straight down to the sea surface below. The crane needs power.</DepthRim.ShuttleBoat.LowerDesc>
+  <DepthRim.ShuttleBoat.HoistLabel>Hoist aboard</DepthRim.ShuttleBoat.HoistLabel>
+  <DepthRim.ShuttleBoat.HoistDesc>Have the hull crane lift the boat back onto the deck, where it is carried along when the ship sails.</DepthRim.ShuttleBoat.HoistDesc>
+  <DepthRim.ShuttleBoat.SailLabel>Set out</DepthRim.ShuttleBoat.SailLabel>
+  <DepthRim.ShuttleBoat.SailDesc>Sail to a sea, river or coastal tile. Costs 4 chemfuel per tile.</DepthRim.ShuttleBoat.SailDesc>
+
+  <DepthRim.ShuttleBoat.NotSpawned>The boat is not here.</DepthRim.ShuttleBoat.NotSpawned>
+  <DepthRim.ShuttleBoat.BrokenDown>The boat has broken down.</DepthRim.ShuttleBoat.BrokenDown>
+  <DepthRim.ShuttleBoat.NotUnderwater>The boat can only float up from underwater.</DepthRim.ShuttleBoat.NotUnderwater>
+  <DepthRim.ShuttleBoat.Roofed>Something is overhead: the boat needs open water or a moon pool above it to float up.</DepthRim.ShuttleBoat.Roofed>
+  <DepthRim.ShuttleBoat.IceAbove>The sea above is frozen over.</DepthRim.ShuttleBoat.IceAbove>
+  <DepthRim.ShuttleBoat.NotOnDeck>The boat is not stowed on a deck.</DepthRim.ShuttleBoat.NotOnDeck>
+  <DepthRim.ShuttleBoat.NoCrane>No hull crane within {0} cells of the boat.</DepthRim.ShuttleBoat.NoCrane>
+  <DepthRim.ShuttleBoat.NoSeaBeside>There is no open sea beside the hull crane to lower the boat onto.</DepthRim.ShuttleBoat.NoSeaBeside>
+  <DepthRim.ShuttleBoat.NoDeckRoom>There is no free deck beside the hull crane for the boat.</DepthRim.ShuttleBoat.NoDeckRoom>
+  <DepthRim.ShuttleBoat.NotAfloat>The boat must be afloat on the sea surface.</DepthRim.ShuttleBoat.NotAfloat>
+  <DepthRim.ShuttleBoat.NoCrew>Nobody is aboard to steer the boat.</DepthRim.ShuttleBoat.NoCrew>
+  <DepthRim.ShuttleBoat.NoFuel>The boat has no fuel.</DepthRim.ShuttleBoat.NoFuel>
+  <DepthRim.ShuttleBoat.SurfaceOnly>The boat can only travel on the sea surface.</DepthRim.ShuttleBoat.SurfaceOnly>
+  <DepthRim.ShuttleBoat.OutOfFuel>Not enough fuel: needs {0}, has {1}.</DepthRim.ShuttleBoat.OutOfFuel>
+  <DepthRim.ShuttleBoat.FuelNeeded>Fuel: {0} / has {1}</DepthRim.ShuttleBoat.FuelNeeded>
+  <DepthRim.ShuttleBoat.NowhereToStep>There is nowhere to step out: the boat is adrift at sea.</DepthRim.ShuttleBoat.NowhereToStep>
+  <DepthRim.ShuttleBoat.NotStowedLock>A shuttle boat is still afloat at a hull crane: hoist it aboard first.</DepthRim.ShuttleBoat.NotStowedLock>
+
+  <DepthRim.ShuttleBoat.Lowered>The shuttle boat is in the water.</DepthRim.ShuttleBoat.Lowered>
+  <DepthRim.ShuttleBoat.Hoisted>The shuttle boat is back on deck.</DepthRim.ShuttleBoat.Hoisted>
+  <DepthRim.ShuttleBoat.Ascending>The shuttle boat is floating up. It will reach the surface in {0}.</DepthRim.ShuttleBoat.Ascending>
+  <DepthRim.ShuttleBoat.Departed>The shuttle boat has set out: {0} tiles by sea.</DepthRim.ShuttleBoat.Departed>
+  <DepthRim.ShuttleBoat.Moored>The shuttle boat has tied up at {0}.</DepthRim.ShuttleBoat.Moored>
+  <DepthRim.ShuttleBoat.Adrift>The shuttle boat is afloat at {0}, with nothing to tie up to.</DepthRim.ShuttleBoat.Adrift>
+  <DepthRim.ShuttleBoat.WorldAscending>Floating up: {0}</DepthRim.ShuttleBoat.WorldAscending>
+  <DepthRim.ShuttleBoat.WorldSailing>Under way: {0}</DepthRim.ShuttleBoat.WorldSailing>
+
+  <DepthRim.ShuttleBoat.CannotPushAfloat>The boat is in the water: use the hull crane to hoist it aboard.</DepthRim.ShuttleBoat.CannotPushAfloat>
+  <DepthRim.ShuttleBoat.CannotPushLoading>The boat is loading: finish or cancel loading first.</DepthRim.ShuttleBoat.CannotPushLoading>
+
+  <DepthRim.ShuttleBoat.NoExitLane>No clear water runs from the boat to the edge of the map: it can only leave in a straight line through open water.</DepthRim.ShuttleBoat.NoExitLane>
+  <DepthRim.ShuttleBoat.NoWaterway>The boat can only go to sea, to tiles with a river, or to coastal tiles.</DepthRim.ShuttleBoat.NoWaterway>
+
+  <!-- 船體吊架（DepthRim.Building_HullCrane） -->
+  <DepthRim.HullCrane.Placement>Must be built on a ship's deck or a moon pool.</DepthRim.HullCrane.Placement>
+  <DepthRim.HullCrane.BoatLine>{0}: {1}</DepthRim.HullCrane.BoatLine>
+  <DepthRim.HullCrane.BoatStowed>stowed on deck</DepthRim.HullCrane.BoatStowed>
+  <DepthRim.HullCrane.BoatAfloat>in the water at the crane</DepthRim.HullCrane.BoatAfloat>
+  <DepthRim.HullCrane.Idle>Nothing to lift: place a diving bell or a shuttle boat within {0} cells.</DepthRim.HullCrane.Idle>
+
+</LanguageData>

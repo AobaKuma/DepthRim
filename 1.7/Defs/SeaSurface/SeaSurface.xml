@@ -81,7 +81,7 @@
       <li>DepthRim_PressureEngineering</li>
     </researchPrerequisites>
     <label>ocean platform</label>
-    <description>A steel deck raised high above the waves on pillars. Anything can be built on it. It can only be laid on the platform level, within the support radius of a platform pillar, and collapses into the sea if it loses that support.\n\nIt can be taken apart with the 'remove platform' command, leaving open air.</description>
+    <description>A steel deck raised high above the waves on pillars. It collapses into the sea if no platform pillar supports it.</description>
     <texturePath>Thing/DR_OceanPlatform/Platform</texturePath>
     <renderPrecedence>241</renderPrecedence>
     <preventCraters>true</preventCraters>
@@ -156,9 +156,9 @@
     </researchPrerequisites>
     <thingClass>DepthRim.Building_PillarFoot</thingClass>
     <label>platform pillar</label>
-    <description>A massive steel-and-concrete pillar driven into the seabed, rising high above the waves. When it is finished, a small ocean platform opens on top of it; the pillar holds up any ocean platform within its support radius, and platform left without any pillar in range collapses into the sea.
+    <description>A massive pillar driven into the seabed, holding up ocean platforms above the waves. An elevator inside links the water below with the platform above.
 
-      An elevator inside the pillar links the water below with the platform above. Build it on open sea right next to a floating platform: at least one side of its 9x9 footprint must touch it, and that cell (outlined green while placing) is the elevator spot.</description>
+Build it on open sea beside a floating platform.</description>
     <graphicData>
       <!-- 藍圖與圖示用；蓋好後不畫（柱身由背景層畫） -->
       <texPath>Thing/DR_PlatformPillarBase</texPath>

@@ -119,6 +119,15 @@ namespace DepthRim
 
         public static WorldObjectDef DepthRim_SeaSurfaceSite;
 
+        /// <summary>劇本「深淵逃亡」開局時潛艇正上方的平台殘骸（海面地點）。</summary>
+        public static WorldObjectDef DepthRim_WreckedPlatformSite;
+
+        /// <summary>劇本「深淵逃亡」：水下淺海的機械襲擊用下沉的機械艙進場。</summary>
+        public static PawnsArrivalModeDef DepthRim_SinkingMechPods;
+
+        /// <summary>劇本「深淵逃亡」：把追兵帶進友善據點、據點被機械摧毀（§3.6.1）。</summary>
+        public static HistoryEventDef DepthRim_BroughtHuntersToSettlement;
+
         // ── 研究（海岸造船 M1）──
         /// <summary>海岸造船（一般研究）：船體平台、龍骨、艦橋、水面推進器、舷梯。</summary>
         public static ResearchProjectDef DepthRim_CoastalShipbuilding;

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ice chunks -->
+  <DepthRim_Filth_IceChunks.label>碎冰</DepthRim_Filth_IceChunks.label>
+  
+  <!-- EN: ice-breaker frame -->
+  <DepthRim_IceBreakerFrame.label>破冰结构</DepthRim_IceBreakerFrame.label>
+  <!-- EN: Reinforcing ribs and hydraulic jacks that let a submarine under sea ice blow its ballast and punch up through the ice. Its upward sonar measures the ice above.\n\nMust be built inside a roofed cabin on a hull platform. -->
+  <DepthRim_IceBreakerFrame.description>把舱顶顶在龙骨上的加强肋材与液压千斤顶。船上有它，停在海冰下浅海的潜艇就能紧急吹除主压载，把冰顶破。内置的上视声呐可以量测上方的冰。\n\n能顶多厚的冰由破冰结构决定（血量低于一半时减半）。每次尝试都会让它受损；多盖几座可以分摊受损，但不会增加上浮力。\n\n必须盖在船体平台上、有屋顶的船舱里。它不是船壳，不影响潜艇能下多深。</DepthRim_IceBreakerFrame.description>
+  
+</LanguageData>

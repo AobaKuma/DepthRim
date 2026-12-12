@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 劇本「深淵逃亡」專屬研究（設計稿 §6、§7）：其他劇本看不到（HuntedCrewResearchExtension） -->
+  <ResearchProjectDef>
+    <defName>DepthRim_RuinSignal</defName>
+    <label>ruin signal analysis</label>
+    <description>The research mission that brought the crew here was hunting for something on the deep seabed. With the right filters, an active sonar ping should pick out the ruin's faint, regular echo from the noise of the abyss.\n\nOnce researched, active sonar can find ruin signals on the deep sea and the seabed.</description>
+    <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
+    <knowledgeCost>1500</knowledgeCost>
+    <techLevel>Industrial</techLevel>
+    <tab>DepthRim_SeabedResearchTab</tab>
+    <prerequisites>
+      <li>DepthRim_UnderwaterCombat</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>1.00</researchViewY>
+    <modExtensions>
+      <li Class="DepthRim.HuntedCrewResearchExtension" />
+    </modExtensions>
+  </ResearchProjectDef>
+
+</Defs>

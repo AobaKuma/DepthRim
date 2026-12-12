@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_SeaIceSheet.label>海冰</DepthRim_SeaIceSheet.label>
+  <DepthRim_SeaIceSheet.description>浮在海上的冰，厚到可以行走、建造。</DepthRim_SeaIceSheet.description>
+  <DepthRim_IceCracked.label>裂开的海冰</DepthRim_IceCracked.label>
+  <DepthRim_IceCracked.description>被浮上来的船体顶裂的海冰。结冻几天之后裂缝会重新冻合。</DepthRim_IceCracked.description>
+  <DepthRim_IceRubble.label>碎冰堆</DepthRim_IceRubble.label>
+  <DepthRim_IceRubble.description>被推开、堆在浮出的船体四周的冰块，走起来又慢又不稳。</DepthRim_IceRubble.description>
+  <DepthRim_NewIce.label>新冰</DepthRim_NewIce.label>
+  <DepthRim_NewIce.description>开放水上刚结起来的一层薄冰。撑得住人，但不能在上面建造。</DepthRim_NewIce.description>
+  <DepthRim_BreachWater.label>开放水</DepthRim_BreachWater.label>
+  <DepthRim_BreachWater.description>海冰被撞开的破口里冰冷的海水，会慢慢重新结冰。</DepthRim_BreachWater.description>
+
+</LanguageData>

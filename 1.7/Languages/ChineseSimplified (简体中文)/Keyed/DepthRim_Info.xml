@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 信息卡统计列（CompProperties_InfoNotes）：描述保持简短，规则细节放在这里，滑过去才看到。 -->
+  <DepthRim.Info.CageDepth.Label>水深</DepthRim.Info.CageDepth.Label>
+  <DepthRim.Info.CageDepth.Value>10 m 以上</DepthRim.Info.CageDepth.Value>
+  <DepthRim.Info.CageDepth.Desc>必须浮在至少 10 m 深的海水上，旁边要有岸、甲板或桥可以作业。</DepthRim.Info.CageDepth.Desc>
+
+  <DepthRim.Info.BoardingRange.Label>航程</DepthRim.Info.BoardingRange.Label>
+  <DepthRim.Info.BoardingRange.Value>8 格</DepthRim.Info.BoardingRange.Value>
+  <DepthRim.Info.BoardingRange.Desc>可以发射到海路 8 格内的任何海域，每格耗 5 化合燃料，燃料要够来回才能出发。目标没有密封舱时会停在海床上。</DepthRim.Info.BoardingRange.Desc>
+
+  <DepthRim.Info.CraneStow.Label>收放范围</DepthRim.Info.CraneStow.Label>
+  <DepthRim.Info.CraneStow.Value>2 格</DepthRim.Info.CraneStow.Value>
+  <DepthRim.Info.CraneStow.Desc>2 格内的潜水钟与交通艇会随船出航，并由这座吊架收放。交通艇还在吊架旁的水上时，船不能出航。港口里不能放潜水钟。</DepthRim.Info.CraneStow.Desc>
+
+  <DepthRim.Info.BellCapacity.Label>容量</DepthRim.Info.BellCapacity.Label>
+  <DepthRim.Info.BellCapacity.Value>2 人</DepthRim.Info.BellCapacity.Value>
+  <DepthRim.Info.BellCapacity.Desc>潜水钟本身不耐压：潜水员能不能在那个深度工作，取决于潜水服与适应程度。吊架没电时无法收回，钟内的空气会开始消耗。潜水钟被摧毁时，里面的人与物会留在海床上。</DepthRim.Info.BellCapacity.Desc>
+
+  <DepthRim.Info.BoatPassengers.Label>乘员</DepthRim.Info.BoatPassengers.Label>
+  <DepthRim.Info.BoatPassengers.Value>6</DepthRim.Info.BoatPassengers.Value>
+  <DepthRim.Info.BoatPassengers.Desc>密封舱内的人不会溺水。</DepthRim.Info.BoatPassengers.Desc>
+
+  <DepthRim.Info.BoatFuel.Label>耗油</DepthRim.Info.BoatFuel.Label>
+  <DepthRim.Info.BoatFuel.Value>每格 4 化合燃料</DepthRim.Info.BoatFuel.Value>
+  <DepthRim.Info.BoatFuel.Desc>可前往海面、有河流或沿海的地块。只能沿直线、经由通到地图边缘的水体驶入与驶出。</DepthRim.Info.BoatFuel.Desc>
+
+  <DepthRim.Info.BoatLaunch.Label>下水</DepthRim.Info.BoatLaunch.Label>
+  <DepthRim.Info.BoatLaunch.Value>船体吊架</DepthRim.Info.BoatLaunch.Value>
+  <DepthRim.Info.BoatLaunch.Desc>在水面以上时，要由 2 格内的船体吊架放到海面上才能出航。在海床上可以从开放水域或月池自己浮上去，不需要燃料。</DepthRim.Info.BoatLaunch.Desc>
+
+  <DepthRim.Info.IceFrame.Label>破冰</DepthRim.Info.IceFrame.Label>
+  <DepthRim.Info.IceFrame.Value>分摊损伤</DepthRim.Info.IceFrame.Value>
+  <DepthRim.Info.IceFrame.Desc>能顶破多厚的冰由破冰结构决定。每次尝试都会让它受损；多盖几座可以分摊损伤，但不会增加上浮力。它不属于船壳，不影响潜航深度。</DepthRim.Info.IceFrame.Desc>
+
+  <DepthRim.Info.ChamberSize.Label>舱室上限</DepthRim.Info.ChamberSize.Label>
+  <DepthRim.Info.ChamberSize.Value>80 格</DepthRim.Info.ChamberSize.Value>
+  <DepthRim.Info.ChamberSize.Desc>舱室要有屋顶且封闭，地板全是耐压甲板或船体平台，门都要是水密门。密闭舱室断电后仍会保持压力；开门会泄掉一些。</DepthRim.Info.ChamberSize.Desc>
+
+  <DepthRim.Info.ChamberWalls.Label>舱壁强度</DepthRim.Info.ChamberWalls.Label>
+  <DepthRim.Info.ChamberWalls.Value>依深度</DepthRim.Info.ChamberWalls.Value>
+  <DepthRim.Info.ChamberWalls.Desc>墙与门要撑得住压差，否则会慢慢被压坏：一般墙撑得住浅海，水密门撑得住变温层，耐压舱壁任何深度都行。</DepthRim.Info.ChamberWalls.Desc>
+
+  <DepthRim.Info.RopeLines.Label>安全绳</DepthRim.Info.RopeLines.Label>
+  <DepthRim.Info.RopeLines.Value>9 格内 2 条</DepthRim.Info.RopeLines.Value>
+  <DepthRim.Info.RopeLines.Desc>墙会挡住绳子，门不会。锚点被摧毁或拆除时，绳子会立刻断开。</DepthRim.Info.RopeLines.Desc>
+
+  <DepthRim.Info.GangwayReach.Label>跨距</DepthRim.Info.GangwayReach.Label>
+  <DepthRim.Info.GangwayReach.Value>6 格</DepthRim.Info.GangwayReach.Value>
+  <DepthRim.Info.GangwayReach.Desc>下令后会收回，会等上面的人离开。对面移走或被拆掉时，步道会立刻掉落，上面的人会落海。</DepthRim.Info.GangwayReach.Desc>
+
+  <DepthRim.Info.SonarLayer.Label>变温层</DepthRim.Info.SonarLayer.Label>
+  <DepthRim.Info.SonarLayer.Value>射程减半</DepthRim.Info.SonarLayer.Value>
+  <DepthRim.Info.SonarLayer.Desc>变温层另一侧的目标只能在一半距离内听到，躲在层内的则是四分之三。</DepthRim.Info.SonarLayer.Desc>
+
+  <DepthRim.Info.BallastLift.Label>浮力</DepthRim.Info.BallastLift.Label>
+  <DepthRim.Info.BallastLift.Value>200 格船体</DepthRim.Info.BallastLift.Value>
+  <DepthRim.Info.BallastLift.Desc>船体比压载撑得住的大时还是能潜，但换深度最多慢 4 倍。往上不需要压载。要盖在船体上才算。</DepthRim.Info.BallastLift.Desc>
+
+</LanguageData>

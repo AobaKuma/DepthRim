@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <DepthRim_NetCage_Shallow.label>表層箱網</DepthRim_NetCage_Shallow.label>
-  <DepthRim_NetCage_Shallow.description>浮在水面的網框，網袋垂到 10 公尺深。放養、投餌，在風暴撕破網子之前收成。灣內有遮蔽，外海沒有。\n\n水溫跟著季節變，能養的魚種一年中會換。必須浮在至少 10 m 深的海水上，旁邊要有岸邊、甲板或橋可以作業。</DepthRim_NetCage_Shallow.description>
+  <DepthRim_NetCage_Shallow.description>掛著網袋垂入海中的浮框。放養、餵食，並在暴風撕破網子前收成。能養的魚種隨季節變化。</DepthRim_NetCage_Shallow.description>
   <DepthRim_NetCage_Midwater.label>斜溫層箱網</DepthRim_NetCage_Midwater.label>
   <DepthRim_NetCage_Midwater.description>沉重的浮框，網袋垂到 150 公尺，水溫幾乎不隨季節變化。風暴對魚的影響比表層網小得多。\n\n只能放外海，水深至少 180 m，旁邊要有甲板或橋。</DepthRim_NetCage_Midwater.description>
   <DepthRim_NetCage_Deep.label>深層箱網</DepthRim_NetCage_Deep.label>

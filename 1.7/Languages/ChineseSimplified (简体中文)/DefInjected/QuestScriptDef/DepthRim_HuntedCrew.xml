@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: questName->the legion's mechhive -->
+  <DepthRim_HuntedCrew_Mechhive.questNameRules.rulesStrings>
+    <li>questName->军团的机械主巢</li>
+  </DepthRim_HuntedCrew_Mechhive.questNameRules.rulesStrings>
+  <!-- EN: questDescription->The grav engine has answered the ruin data. ... (see Defs) -->
+  <DepthRim_HuntedCrew_Mechhive.questDescriptionRules.rulesStrings>
+    <li>questDescription->逆重引擎回应了遗迹数据。它的被动扫描锁定了追猎的源头：轨道上的一座机械主巢，远古机械军团的中枢。位置已经标在世界地图上。\n\n关掉它，整颗星球上的机械都会停机，追猎也跟着结束。或者把它的核心拿来自己用，军团就再也不会追猎你们。\n\n机械主巢有反舰武器防守。靠近之前先建好信号干扰器，也要准备好在轨道上待很久：在处理掉核心之前，追猎不会停。</li>
+  </DepthRim_HuntedCrew_Mechhive.questDescriptionRules.rulesStrings>
+  <!-- EN: Legion mechhive found -->
+  <DepthRim_HuntedCrew_Mechhive.questAvailableLetterLabel>找到军团的机械主巢</DepthRim_HuntedCrew_Mechhive.questAvailableLetterLabel>
+</LanguageData>

@@ -15,7 +15,7 @@
   <DepthRim.Submarine.Console.Primary>Main helm</DepthRim.Submarine.Console.Primary>
   <DepthRim.Submarine.Console.Backup>Backup helm</DepthRim.Submarine.Console.Backup>
   <DepthRim.Submarine.Console.ShipSummary>Submarine: {0} keel frames, {1} working thrusters, thrust/mass {2}, power {3}</DepthRim.Submarine.Console.ShipSummary>
-  <DepthRim.Submarine.Console.PlanSummary>Voyage planned: to tile {0} ({1} tiles)</DepthRim.Submarine.Console.PlanSummary>
+  <DepthRim.Submarine.Console.PlanSummary>Voyage planned: to tile {0}, {1} tiles</DepthRim.Submarine.Console.PlanSummary>
   <DepthRim.Submarine.Console.Launch>Cast off</DepthRim.Submarine.Console.Launch>
   <DepthRim.Submarine.Console.LaunchDesc>Begin casting off. Once a colonist mans this helm, the submarine counts down and leaves the shipyard.</DepthRim.Submarine.Console.LaunchDesc>
   <DepthRim.Submarine.Console.AwaitingOperatorMsg>Casting off: waiting for a helmsman.</DepthRim.Submarine.Console.AwaitingOperatorMsg>
@@ -23,7 +23,7 @@
   <DepthRim.Submarine.Console.StateCountdown>Casting off in {0}.</DepthRim.Submarine.Console.StateCountdown>
   <DepthRim.Submarine.Console.Rename>Name submarine</DepthRim.Submarine.Console.Rename>
   <DepthRim.Submarine.Console.RenameDesc>Name this submarine. The name is kept on every helm aboard and used on every voyage.</DepthRim.Submarine.Console.RenameDesc>
-  <DepthRim.Submarine.Console.Unnamed>Unnamed (named when it casts off)</DepthRim.Submarine.Console.Unnamed>
+  <DepthRim.Submarine.Console.Unnamed>Unnamed</DepthRim.Submarine.Console.Unnamed>
   <DepthRim.Submarine.Separating>Casting off</DepthRim.Submarine.Separating>
 
   <DepthRim.Submarine.Abort.NoPlan>No voyage plan.</DepthRim.Submarine.Abort.NoPlan>
@@ -36,7 +36,7 @@
   <DepthRim.Submarine.Letter.SeparatedText>{0} has cast off from the shipyard and is under way.</DepthRim.Submarine.Letter.SeparatedText>
   <DepthRim.Submarine.Letter.Destroyed>Destroyed at the hull's edge:</DepthRim.Submarine.Letter.Destroyed>
   <DepthRim.Submarine.Letter.LeftBehind>Left behind at the shipyard:</DepthRim.Submarine.Letter.LeftBehind>
-  <DepthRim.Submarine.Letter.BrokenLinks>Keel beams broken: {0}. Construction orders cancelled: {1}.</DepthRim.Submarine.Letter.BrokenLinks>
+  <DepthRim.Submarine.Letter.BrokenLinks>Keel beams broken: {0}. Construction orders canceled: {1}.</DepthRim.Submarine.Letter.BrokenLinks>
   <DepthRim.Submarine.Letter.OriginAbandoned>The shipyard has been abandoned.</DepthRim.Submarine.Letter.OriginAbandoned>
 
   <DepthRim.Submarine.Ship.DefaultName>Submarine {0}</DepthRim.Submarine.Ship.DefaultName>
@@ -50,7 +50,7 @@
   <DepthRim.Submarine.Alert.CountdownDesc>A submarine is counting down to cast off.</DepthRim.Submarine.Alert.CountdownDesc>
 
   <DepthRim.Submarine.Dest.OtherLayer>Must be in the same ocean.</DepthRim.Submarine.Dest.OtherLayer>
-  <DepthRim.Submarine.Dest.OutOfRange>Out of range ({0} tiles).</DepthRim.Submarine.Dest.OutOfRange>
+  <DepthRim.Submarine.Dest.OutOfRange>Out of range: {0} tiles.</DepthRim.Submarine.Dest.OutOfRange>
   <DepthRim.Submarine.Dest.Occupied>That tile is taken, and there is no free water nearby.</DepthRim.Submarine.Dest.Occupied>
 
   <DepthRim.Submarine.Dialog.Title>Voyage plan</DepthRim.Submarine.Dialog.Title>
@@ -60,7 +60,7 @@
   <DepthRim.Submarine.UI.NetworkHeader>Keel</DepthRim.Submarine.UI.NetworkHeader>
   <DepthRim.Submarine.UI.Piles>Keel frames</DepthRim.Submarine.UI.Piles>
   <DepthRim.Submarine.UI.Beams>Keel beams</DepthRim.Submarine.UI.Beams>
-  <DepthRim.Submarine.UI.TornApart>Structures across the hull's edge (destroyed when casting off)</DepthRim.Submarine.UI.TornApart>
+  <DepthRim.Submarine.UI.TornApart>Structures across the hull's edge, destroyed when casting off</DepthRim.Submarine.UI.TornApart>
   <DepthRim.Submarine.UI.UnlinkedPiles>Unlinked keel frames nearby</DepthRim.Submarine.UI.UnlinkedPiles>
   <DepthRim.Submarine.UI.PendingOrders>Keel frames with beam orders</DepthRim.Submarine.UI.PendingOrders>
   <DepthRim.Submarine.UI.NoEngines>This submarine has no thrusters.</DepthRim.Submarine.UI.NoEngines>
@@ -68,8 +68,8 @@
   <DepthRim.Submarine.UI.NoFuelSources>This submarine has no power storage.</DepthRim.Submarine.UI.NoFuelSources>
   <DepthRim.Submarine.UI.EstimateHeader>Voyage capability</DepthRim.Submarine.UI.EstimateHeader>
   <DepthRim.Submarine.UI.ParkedAtNeighbor>The destination is taken; the submarine will stop alongside.</DepthRim.Submarine.UI.ParkedAtNeighbor>
-  <DepthRim.Submarine.UI.MassWeightValue>{0} ({1} keel frames)</DepthRim.Submarine.UI.MassWeightValue>
-  <DepthRim.Submarine.UI.TWR>Thrust/mass (min {0})</DepthRim.Submarine.UI.TWR>
+  <DepthRim.Submarine.UI.MassWeightValue>{0}, {1} keel frames</DepthRim.Submarine.UI.MassWeightValue>
+  <DepthRim.Submarine.UI.TWR>Thrust/mass, min {0}</DepthRim.Submarine.UI.TWR>
   <DepthRim.Submarine.UI.Eta>Power use multiplier</DepthRim.Submarine.UI.Eta>
   <DepthRim.Submarine.UI.FuelAvailable>Stored power</DepthRim.Submarine.UI.FuelAvailable>
   <DepthRim.Submarine.UI.CannotDepart>Cannot cast off</DepthRim.Submarine.UI.CannotDepart>
@@ -86,11 +86,11 @@
   <DepthRim.Submarine.Issue.ConsoleUnavailable>The helm is unpowered, switched off or broken.</DepthRim.Submarine.Issue.ConsoleUnavailable>
   <DepthRim.Submarine.Issue.NoEngines>No working thrusters.</DepthRim.Submarine.Issue.NoEngines>
   <DepthRim.Submarine.Issue.LowTWR>Thrust/mass {0} is below {1}.</DepthRim.Submarine.Issue.LowTWR>
-  <DepthRim.Submarine.Issue.NotEnoughFuel>Not enough stored power ({0}/{1}).</DepthRim.Submarine.Issue.NotEnoughFuel>
+  <DepthRim.Submarine.Issue.NotEnoughFuel>Not enough stored power: {0}/{1}.</DepthRim.Submarine.Issue.NotEnoughFuel>
   <DepthRim.Submarine.Issue.OtherShipDeparting>Another submarine is already casting off here.</DepthRim.Submarine.Issue.OtherShipDeparting>
   <DepthRim.Submarine.Issue.PawnsLeftBehind>{0} outside the hull will be left behind.</DepthRim.Submarine.Issue.PawnsLeftBehind>
   <DepthRim.Submarine.Issue.NearbyUnlinkedPiles>{0} keel frames nearby are not linked to this submarine.</DepthRim.Submarine.Issue.NearbyUnlinkedPiles>
-  <DepthRim.Submarine.Issue.Contested>Will take {0} cells from another submarine ({1} structures, {2} keel frames).</DepthRim.Submarine.Issue.Contested>
+  <DepthRim.Submarine.Issue.Contested>Will take {0} cells from another submarine: {1} structures, {2} keel frames.</DepthRim.Submarine.Issue.Contested>
   <DepthRim.Submarine.Issue.PendingBeamOrders>{0} keel frames have unfinished beams.</DepthRim.Submarine.Issue.PendingBeamOrders>
   <DepthRim.Submarine.Issue.InFlight>The submarine is under way.</DepthRim.Submarine.Issue.InFlight>
 
@@ -110,7 +110,7 @@
   <DepthRim.Submarine.Flight.ArrivalBurnBegin>{0} is slowing to arrive.</DepthRim.Submarine.Flight.ArrivalBurnBegin>
   <DepthRim.Submarine.Flight.Rerouted>{0}'s destination is taken; it will stop nearby.</DepthRim.Submarine.Flight.Rerouted>
   <DepthRim.Submarine.Flight.NoThrustLabel>No thrust to slow down</DepthRim.Submarine.Flight.NoThrustLabel>
-  <DepthRim.Submarine.Flight.NoThrustText>{0} has no working thrusters and will drift to a stop on its rudders and ballast ({1}).</DepthRim.Submarine.Flight.NoThrustText>
+  <DepthRim.Submarine.Flight.NoThrustText>{0} has no working thrusters and will drift to a stop on its rudders and ballast: {1}.</DepthRim.Submarine.Flight.NoThrustText>
   <DepthRim.Submarine.Flight.ArrivedLabel>Voyage complete</DepthRim.Submarine.Flight.ArrivedLabel>
   <DepthRim.Submarine.ShuttleBlockedBurn>The submarine's thrusters are running.</DepthRim.Submarine.ShuttleBlockedBurn>
 
@@ -123,7 +123,7 @@
   <DepthRim.Submarine.Land.Gizmo>Dock at {0}</DepthRim.Submarine.Land.Gizmo>
   <DepthRim.Submarine.Land.GizmoDesc>Choose a docking spot at {0}.</DepthRim.Submarine.Land.GizmoDesc>
   <DepthRim.Submarine.Land.Auto>Dock automatically</DepthRim.Submarine.Land.Auto>
-  <DepthRim.Submarine.Land.AutoDesc>Dock at the free spot closest to the map centre.</DepthRim.Submarine.Land.AutoDesc>
+  <DepthRim.Submarine.Land.AutoDesc>Dock at the free spot closest to the map center.</DepthRim.Submarine.Land.AutoDesc>
   <DepthRim.Submarine.Land.Cancel>Cancel docking</DepthRim.Submarine.Land.Cancel>
   <DepthRim.Submarine.Land.CancelDesc>Hold position.</DepthRim.Submarine.Land.CancelDesc>
   <DepthRim.Submarine.Land.NoRoom>There is not enough room to dock at {0}.</DepthRim.Submarine.Land.NoRoom>

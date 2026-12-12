@@ -10,4 +10,15 @@
 
 現在潛艇就是你們的家。讓艙室保持乾燥、電池保持充電；準備好之後，就去艦橋掌舵，找個值得上浮的地方。</DepthRim_SubmarineStart.scenario.parts.0.text>
 
+  <DepthRim_HuntedCrew.label>深淵逃亡</DepthRim_HuntedCrew.label>
+  <DepthRim_HuntedCrew.description>深海遺跡的科研任務是一場糟糕的選擇。軌道上的遠古機械軍團正在獵殺你的船員：一旦暴露在監視衛星的視線下，敵意機械就會來襲，名為「上帝之槍」的全球軌道打擊武器也會瞄準他們。
+
+海上平台已經失守。船員們駕駛潛艇逃到水下，幾乎沒有在陸地上活下去的可能，只能依靠廣闊的海洋躲避追獵，尋找逃出生天的方法。
+
+可以選星球上任何地點，潛艇會在它下方最近的淺海開局，平台的殘骸就漂在正上方的海面。</DepthRim_HuntedCrew.description>
+  <DepthRim_HuntedCrew.scenario.summary>三名船員在潛艇上，被軌道上的機械軍團追獵。困難。</DepthRim_HuntedCrew.scenario.summary>
+  <DepthRim_HuntedCrew.scenario.parts.0.text>在這顆邊緣星球上實施深海遺跡的科研任務被證實是一場十分糟糕的選擇。你的船員們現在被軌道上的遠古機械軍團所針對性的獵殺，一旦暴露於監視衛星的視線下就會受到敵意機械的襲擊，並受到一種名為「上帝之槍」的全球軌道打擊武器所攻擊。
+
+在失去海面上的平台基地後，你與你的船員不得不駕駛著潛艇藏匿到水下。你們幾乎沒有逃到陸地上生存的可能性，因此只能依靠著廣闊的海洋來躲避追獵並尋找逃出生天的方法。</DepthRim_HuntedCrew.scenario.parts.0.text>
+
 </LanguageData>

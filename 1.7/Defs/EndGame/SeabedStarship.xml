@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    終局：啟動海底星艦（Docs/終局_海底星艦_機制設計.md）。
+    一般遊戲：深海的古代海底設施 → 星艦訊號資料（解讀）＋導航核心 → 任務在海床放星艦地點。
+    劇本「深淵逃亡」：遺跡資料直接觸發任務、導航核心在遺跡的資料庫（設計稿 §8），古代海底設施不出現。
+  -->
+
+  <!-- ============================================================ 古代海底設施（§2） -->
+
+  <DepthRim.OceanLandmarkDef>
+    <defName>DR_Landmark_AncientFacility</defName>
+    <label>ancient facility</label>
+    <description>The sonar picks out straight lines on the deep seabed, too regular to be rock: an ancient sealed facility. Something inside is still transmitting, very faintly, on a frequency nobody has used in centuries.\n\nSend a boarding craft. The chambers may still hold air, and whatever guards them may still be waiting.</description>
+    <kind>Site</kind>
+    <worldObjectDef>DR_LandmarkSite_AncientFacility</worldObjectDef>
+    <depthTiers>
+      <li>Deep</li>
+      <li>Seabed</li>
+    </depthTiers>
+    <commonality>2</commonality>
+    <lifetimeDays>0~0</lifetimeDays>
+    <maxInWorld>1</maxInWorld>
+    <starshipClue>true</starshipClue>
+    <siteMapSize>(100,1,100)</siteMapSize>
+  </DepthRim.OceanLandmarkDef>
+
+  <WorldObjectDef>
+    <defName>DR_LandmarkSite_AncientFacility</defName>
+    <label>ancient facility</label>
+    <description>An ancient sealed facility on the deep seabed.</description>
+    <worldObjectClass>DepthRim.WorldObject_LandmarkSite</worldObjectClass>
+    <mapGenerator>DR_AncientFacilitySite</mapGenerator>
+    <canBePlayerHome>false</canBePlayerHome>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/DestroyedSettlement</expandingIconTexture>
+    <expandingIconColor>(140,220,255,255)</expandingIconColor>
+    <expandingIconPriority>60</expandingIconPriority>
+    <neverMultiSelect>true</neverMultiSelect>
+    <IncidentTargetTags>
+      <li>DepthRim_OceanMap</li>
+    </IncidentTargetTags>
+    <inspectorTabs>
+      <li>WITab_Terrain</li>
+      <li>WITab_Planet</li>
+    </inspectorTabs>
+  </WorldObjectDef>
+
+  <MapGeneratorDef ParentName="DepthRim_OceanBase">
+    <defName>DR_AncientFacilitySite</defName>
+    <label>ancient facility</label>
+    <genSteps>
+      <li>DR_AncientFacility</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <!-- 和劇本的遺跡同一套結構，資料庫裡放星艦訊號資料與導航核心 -->
+  <GenStepDef>
+    <defName>DR_AncientFacility</defName>
+    <order>1480</order>
+    <genStep Class="DepthRim.GenStep_AncientRuin">
+      <dataThing>DepthRim_StarshipSignalData</dataThing>
+      <mechPoints>400~650</mechPoints>
+      <loot>
+        <Plasteel>25~50</Plasteel>
+        <ComponentIndustrial>4~8</ComponentIndustrial>
+        <ComponentSpacer>1~3</ComponentSpacer>
+        <Gold>15~40</Gold>
+        <Uranium>15~35</Uranium>
+      </loot>
+      <vaultLoot>
+        <DepthRim_StarshipNavCore>1~1</DepthRim_StarshipNavCore>
+        <ComponentSpacer>1~2</ComponentSpacer>
+      </vaultLoot>
+    </genStep>
+  </GenStepDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>DepthRim_StarshipSignalData</defName>
+    <label>starship signal data</label>
+    <description>A memory core from the ancient facility, still recording a faint transmission from somewhere deeper. Decoding it will reveal where the signal comes from: a starship, asleep on the seabed.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>Things/Item/Special/AIPersonaCore</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(255,210,130)</color>
+    </graphicData>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MarketValue>1200</MarketValue>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>2</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <tradeability>None</tradeability>
+    <techLevel>Ultra</techLevel>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Decode the starship signal</useLabel>
+        <useDuration>1200</useDuration>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>DepthRim.CompUseEffect_DecodeStarshipSignal</compClass>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>DepthRim_StarshipNavCore</defName>
+    <label>starship navigation core</label>
+    <description>The navigation core of an ancient starship, removed and sealed away for safekeeping. Without it, the ship's computer cannot plot a course, and its reactor will not start.</description>
+    <graphicData>
+      <texPath>Things/Item/Special/AIPersonaCore</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(160,255,190)</color>
+    </graphicData>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MarketValue>2500</MarketValue>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>3</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <tradeability>None</tradeability>
+    <techLevel>Ultra</techLevel>
+  </ThingDef>
+
+  <JobDef>
+    <defName>DepthRim_InstallNavCore</defName>
+    <driverClass>DepthRim.JobDriver_InstallNavCore</driverClass>
+    <reportString>installing the navigation core in TargetA.</reportString>
+  </JobDef>
+
+  <!-- ============================================================ 星艦地點（§3、§4） -->
+
+  <DepthRim.OceanLandmarkDef>
+    <defName>DR_Landmark_SeabedStarship</defName>
+    <label>sleeping starship</label>
+    <description>The signal leads here: an ancient hangar on the seabed, and inside it a starship in deep hibernation.\n\nAnchor on the seabed and go inside. Install the navigation core, start the reactor, and hold the hangar until the startup is complete.</description>
+    <kind>Site</kind>
+    <worldObjectDef>DR_LandmarkSite_SeabedStarship</worldObjectDef>
+    <commonality>0</commonality>
+    <lifetimeDays>0~0</lifetimeDays>
+    <siteMapSize>(120,1,120)</siteMapSize>
+  </DepthRim.OceanLandmarkDef>
+
+  <WorldObjectDef>
+    <defName>DR_LandmarkSite_SeabedStarship</defName>
+    <label>sleeping starship</label>
+    <description>An ancient hangar on the seabed, with a starship asleep inside.</description>
+    <worldObjectClass>DepthRim.WorldObject_StarshipSite</worldObjectClass>
+    <mapGenerator>DR_SeabedStarshipSite</mapGenerator>
+    <canBePlayerHome>false</canBePlayerHome>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <texture>World/WorldObjects/JourneyDestination</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/JourneyDestination</expandingIconTexture>
+    <expandingIconPriority>70</expandingIconPriority>
+    <expandMore>true</expandMore>
+    <neverMultiSelect>true</neverMultiSelect>
+    <IncidentTargetTags>
+      <li>DepthRim_OceanMap</li>
+    </IncidentTargetTags>
+    <inspectorTabs>
+      <li>WITab_Terrain</li>
+      <li>WITab_Planet</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="WorldObjectCompProperties_EscapeShip" />
+    </comps>
+  </WorldObjectDef>
+
+  <MapGeneratorDef ParentName="DepthRim_OceanBase">
+    <defName>DR_SeabedStarshipSite</defName>
+    <label>sleeping starship</label>
+    <genSteps>
+      <li>DR_StarshipHangar</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>DR_StarshipHangar</defName>
+    <order>1480</order>
+    <genStep Class="DepthRim.GenStep_StarshipHangar">
+      <mechPoints>600~900</mechPoints>
+      <loot>
+        <Plasteel>60~120</Plasteel>
+        <ComponentSpacer>3~6</ComponentSpacer>
+        <ComponentIndustrial>6~12</ComponentIndustrial>
+        <Steel>150~300</Steel>
+      </loot>
+    </genStep>
+  </GenStepDef>
+
+  <!-- ============================================================ 任務（§1、§7） -->
+
+  <QuestScriptDef>
+    <defName>DepthRim_EndGame_SeabedStarship</defName>
+    <autoAccept>true</autoAccept>
+    <defaultChallengeRating>4</defaultChallengeRating>
+    <isRootSpecial>true</isRootSpecial>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Starship of the Deep</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->The signal has been decoded. It comes from an ancient hangar on the seabed, and inside it lies a starship in deep hibernation. Its location is marked on the world map.\n\nOnly a hull rated for the seabed can reach it. Anchor there, go inside, and install the navigation core in the ship's computer. Then start the reactor: the startup takes many days, and its signal will draw raiders down through the water to the hangar. Hold it until the startup is complete.\n\nIf the ship launches, you will leave this rimworld for the stars.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterLabel>Starship located</questAvailableLetterLabel>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_QuestUnique">
+          <tag>DepthRim_EndGame_SeabedStarship</tag>
+        </li>
+        <li Class="QuestNode_AddPassageOffworldReward">
+          <inSignalChoiceUsed>starship.LaunchedShip</inSignalChoiceUsed>
+        </li>
+        <li Class="DepthRim.QuestNode_FindSeabedStarshipTile">
+          <storeAs>tile</storeAs>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>DR_LandmarkSite_SeabedStarship</def>
+          <tile>$tile</tile>
+          <storeAs>starship</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$starship</worldObjects>
+          <tile>$tile</tile>
+        </li>
+        <li Class="QuestNode_NoWorldObject">
+          <worldObject>$starship</worldObject>
+          <node Class="QuestNode_End">
+            <outcome>Fail</outcome>
+          </node>
+        </li>
+        <li Class="QuestNode_Signal">
+          <inSignal>starship.ReactorDestroyed</inSignal>
+          <node Class="QuestNode_End">
+            <outcome>Fail</outcome>
+          </node>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>starship.LaunchedShip</inSignal>
+          <outcome>Success</outcome>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+</Defs>

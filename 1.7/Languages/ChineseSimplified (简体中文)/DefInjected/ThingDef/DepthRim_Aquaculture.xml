@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_NetCage_Shallow.label>表层箱网</DepthRim_NetCage_Shallow.label>
+  <DepthRim_NetCage_Shallow.description>挂着网袋垂入海中的浮框。放养、喂食，并在暴风撕破网子前收成。能养的鱼种随季节变化。</DepthRim_NetCage_Shallow.description>
+  <DepthRim_NetCage_Midwater.label>斜温层箱网</DepthRim_NetCage_Midwater.label>
+  <DepthRim_NetCage_Midwater.description>沉重的浮框，网袋垂到 150 公尺，水温几乎不随季节变化。风暴对鱼的影响比表层网小得多。\n\n只能放外海，水深至少 180 m，旁边要有甲板或桥。</DepthRim_NetCage_Midwater.description>
+  <DepthRim_NetCage_Deep.label>深层箱网</DepthRim_NetCage_Deep.label>
+  <DepthRim_NetCage_Deep.description>耐压网框与 500 公尺的网袋，固定在冰冷、平静的深层水里。慢、贵，但水温稳定，鱼的价钱最好。\n\n只能放外海，水深至少 550 m，旁边要有甲板或桥。</DepthRim_NetCage_Deep.description>
+  <DepthRim_Aerator.label>曝气机</DepthRim_Aerator.label>
+  <DepthRim_Aerator.description>把空气打进附近箱网的压缩机。每台让 4.9 格内箱网的溶氧上升；每座箱网最多计 2 台。停电就没有曝气。</DepthRim_Aerator.description>
+  <DepthRim_SleeperShark.label>睡鲨</DepthRim_SleeperShark.label>
+  <DepthRim_SleeperShark.description>迟缓、暗色的睡鲨，被养殖鱼的气味从深海引上来。牠会撕咬网子直到腻了为止。杀死后变成大型鱼获。</DepthRim_SleeperShark.description>
+  <DepthRim_SleeperShark.tools.jaws.label>腭</DepthRim_SleeperShark.tools.jaws.label>
+</LanguageData>

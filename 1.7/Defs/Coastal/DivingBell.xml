@@ -2,34 +2,34 @@
 <Defs>
 
   <!--
-    潛水鐘與吊架 M5（Docs/海岸船舶與潛水鐘_機制設計.md §7）。
-    - 吊架（DepthRim.Building_BellDavit）：1×1，蓋在船體平台（船甲板）或月池上（碼頭不行），接船上的電網。
+    潛水鐘與船體吊架 M5（Docs/海岸船舶與潛水鐘_機制設計.md §7）。
+    - 船體吊架（DepthRim.Building_HullCrane，原「潛水鐘吊架」DepthRim_BellDavit，舊存檔由 BackCompatibility_Ocean 對應）：3×1（可旋轉），同時收放潛水鐘與交通艇，蓋在船體平台（船甲板）或月池上（碼頭不行），接船上的電網。
       狀態 Stowed／Deploying／Deployed／Retracting；收放依深度計時（淺海 20 秒、最深 60 秒，一倍速），**只在通電時前進**。
       鐘不在 Stowed 時，船與潛艇都不能出航、下潛、上浮、離港、靠岸。
     - 潛水鐘（DepthRim.Building_DivingBell）：2×2 載具建築，人與貨在原版 CompTransporter 容器裡（最多 2 人）。
       放在吊架旁邊 2 格內；下潛時從這張地圖消失、在正下方的海床生成同一台鐘，裡面的人與貨自動放到旁邊。
       鐘裡的人：吊架有電就有氧（潛水服回充、溺水消退）；沒電先用鐘裡的殘氣，用完再用自己的潛水服，最後窒息（同溺水）。
-    - 貼圖暫用安全繩錨點與突擊艇（待補內容清單）。
+    - 吊架貼圖：DR_HullRack；潛水鐘貼圖暫用突擊艇（待補內容清單）。
   -->
   <ThingDef ParentName="BuildingBase">
-    <defName>DepthRim_BellDavit</defName>
-    <thingClass>DepthRim.Building_BellDavit</thingClass>
+    <defName>DepthRim_HullCrane</defName>
+    <thingClass>DepthRim.Building_HullCrane</thingClass>
     <researchPrerequisites>
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
-    <label>bell davit</label>
-    <description>A winch and boom that lowers a diving bell straight down to the seabed below the ship and hauls it back up. It feeds the bell air for as long as it has power; without power the bell cannot be raised and the people in it start using up its air.\n\nBuild it on a ship's deck or a moon pool, with the diving bell within 2 cells. It cannot lower the bell in port: there is no sea below a harbour.</description>
+    <label>hull crane</label>
+    <description>A powered boom and winch on a ship's side, for lowering a diving bell or a shuttle boat over the side and hauling it back aboard.\n\nBuild it on a deck or a moon pool, facing the sea.</description>
+    <!-- 船舷吊架：3×1，貼圖 320×192（5×3 格），吊臂朝向 = 建築朝向（朝海那一側）；東向用西向貼圖翻轉 -->
     <graphicData>
-      <texPath>Thing/DR_RopeAnchor</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.3,1.3)</drawSize>
-      <color>(200,170,90)</color>
+      <texPath>Thing/DR_HullRack/DR_HullRack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(5,3)</drawSize>
       <damageData>
-        <rect>(0.2,0.2,0.6,0.6)</rect>
+        <rect>(1,1,3,1)</rect>
       </damageData>
     </graphicData>
-    <size>(1,1)</size>
-    <rotatable>false</rotatable>
+    <size>(3,1)</size>
+    <rotatable>true</rotatable>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>40</pathCost>
@@ -50,9 +50,14 @@
       <ComponentIndustrial>3</ComponentIndustrial>
     </costList>
     <placeWorkers>
-      <li>DepthRim.PlaceWorker_BellDavit</li>
+      <li>DepthRim.PlaceWorker_HullCrane</li>
     </placeWorkers>
     <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.CraneStow</li>
+        </notes>
+      </li>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>350</basePowerConsumption>
@@ -72,7 +77,7 @@
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
     <label>diving bell</label>
-    <description>A small open-bottomed chamber lowered on a cable from a bell davit. Up to two people and some cargo ride down in it; at the bottom they step out onto the seabed, and climb back in to be hauled up.\n\nThe bell has no pressure rating of its own: whether the divers can work at that depth is up to their suits and adaptation. If it is destroyed, whoever and whatever is inside ends up on the seabed beside it.</description>
+    <description>A small open-bottomed chamber lowered from a hull crane, carrying divers down to the seabed and back.</description>
     <graphicData>
       <texPath>Thing/DR_Boarding/BoardingCraft</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -108,6 +113,11 @@
       <destroySound>BuildingDestroyed_Metal_Big</destroySound>
     </building>
     <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.BellCapacity</li>
+        </notes>
+      </li>
       <!-- 鐘裡的人與貨：原版 CompTransporter 容器（存檔一律 deep-scribe，同突擊艇） -->
       <li Class="DepthRim.CompProperties_UnderwaterTransporter">
         <massCapacity>200</massCapacity>

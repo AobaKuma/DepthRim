@@ -13,7 +13,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DR_SeafloorSampler</defName>
     <label>seafloor sampler</label>
-    <description>A drilling and sensor rig set down beside a cold seep, an underwater volcano or a hydrothermal vent. While powered, it takes rock cores, water and microbe samples and turns them into seabed research, the only way to gather it.\n\nEach site only has so much to teach: once it has been fully sampled, move on and find another. Several samplers beside the same site share it.</description>
+    <description>A drilling and sensor rig set beside a cold seep, an underwater volcano or a hydrothermal vent. While powered, it gathers seabed research until the site is exhausted.</description>
     <graphicData>
       <texPath>Things/Building/Ruins/LargeEngineBlock</texPath>
       <graphicClass>Graphic_Single</graphicClass>

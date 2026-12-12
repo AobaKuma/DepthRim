@@ -8,4 +8,16 @@
   <DepthRim_Gun_UnderwaterRifle.tools.stock.label>槍托</DepthRim_Gun_UnderwaterRifle.tools.stock.label>
   <DepthRim_Gun_UnderwaterRifle.tools.barrel.label>槍管</DepthRim_Gun_UnderwaterRifle.tools.barrel.label>
 
+  <DepthRim_Bullet_Harpoon.label>魚叉</DepthRim_Bullet_Harpoon.label>
+
+  <DepthRim_Gun_HarpoonGun.label>魚叉槍</DepthRim_Gun_HarpoonGun.label>
+  <DepthRim_Gun_HarpoonGun.description>靠壓縮空氣罐擊發的氣動槍，一次射出一支帶倒鉤的鋼製魚叉。沉重的魚叉在水中不會損失射程、命中時威力強大，但每一發都要花很久重新裝填。</DepthRim_Gun_HarpoonGun.description>
+  <DepthRim_Gun_HarpoonGun.tools.grip.label>握把</DepthRim_Gun_HarpoonGun.tools.grip.label>
+  <DepthRim_Gun_HarpoonGun.tools.barrel.label>槍管</DepthRim_Gun_HarpoonGun.tools.barrel.label>
+
+  <DepthRim_MeleeWeapon_Harpoon.label>魚叉</DepthRim_MeleeWeapon_Harpoon.label>
+  <DepthRim_MeleeWeapon_Harpoon.description>前端帶倒鉤的長柄鋼魚叉。以突刺攻擊，在揮砍刀刃又慢又笨拙的水中也能保有攻擊距離。</DepthRim_MeleeWeapon_Harpoon.description>
+  <DepthRim_MeleeWeapon_Harpoon.tools.shaft.label>叉柄</DepthRim_MeleeWeapon_Harpoon.tools.shaft.label>
+  <DepthRim_MeleeWeapon_Harpoon.tools.barb.label>倒鉤</DepthRim_MeleeWeapon_Harpoon.tools.barb.label>
+
 </LanguageData>

@@ -41,7 +41,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_UnderwaterSurvival</defName>
     <label>underwater survival</label>
-    <description>Drilling rigs to bore through the ice sea, and the basic techniques and life support that let colonists work and survive underwater.\n\nUnlocks the ice shaft, diving suit, watertight door, bilge pump, ocean current turbine and seafloor sampler. Further underwater technology needs seabed research, which only seafloor samplers can gather.</description>
+    <description>Drilling rigs to bore through sea ice, and the basic life support that lets colonists work underwater.</description>
     <baseCost>500</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -57,7 +57,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_CoastalShipbuilding</defName>
     <label>coastal shipbuilding</label>
-    <description>Laying steel decks out over the sea from the shore, tying them together with keel frames, and fitting them with a helm and propellers: a ship built in the bay that can be launched onto the open sea.\n\nUnlocks the hull platform (it can be laid on ocean water), the keel frames, the submarine helm, the surface thruster and the retractable gangway. A ship cannot dive until it has submarine construction.</description>
+    <description>Laying steel decks over the sea and fitting them with a helm and propellers: a ship built in the bay that can sail onto the open sea.</description>
     <baseCost>600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -71,7 +71,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_PressureEngineering</defName>
     <label>pressure engineering</label>
-    <description>Thick-walled structures that can hold back the water pressure below the thermocline. Ordinary walls are slowly crushed at that depth; going further down means switching to a pressure-rated hull.\n\nUnlocks the pressure hull wall, the pressure deck, the pressuriser, and the platform pillar and ocean platform for building over the open sea.</description>
+    <description>Thick-walled structures that hold back the water pressure below the thermocline, and platforms raised over the open sea.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>800</knowledgeCost>
     <techLevel>Industrial</techLevel>
@@ -86,7 +86,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_SubmarineConstruction</defName>
     <label>submarine construction</label>
-    <description>Assembling pressure compartments into a submarine that can sail on its own. Once built, it can leave the ice shaft behind and travel to other parts of the ocean.\n\nUnlocks the underwater thruster and the safety rope anchor, and lets a ship on the sea surface dive.</description>
+    <description>Assembling pressure compartments into a submarine that can leave the ice shaft behind and travel the ocean on its own.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>1200</knowledgeCost>
     <techLevel>Industrial</techLevel>
@@ -102,7 +102,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_AbyssalNavigation</defName>
     <label>abyssal navigation</label>
-    <description>The limits of what a hull and a crew can endure in the deep: magnetohydrodynamic propulsion that is almost silent, hard suits for leaving the hull at depth, and the pressurisation procedures needed before stepping out into the abyss.\n\nUnlocks the advanced underwater thruster and the pressure hatch.</description>
+    <description>The limits of what a hull and a crew can endure in the deep: near-silent magnetohydrodynamic propulsion and hard suits for leaving the hull at depth.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>3000</knowledgeCost>
     <techLevel>Spacer</techLevel>
@@ -117,7 +117,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_UnderwaterCombat</defName>
     <label>underwater combat</label>
-    <description>Finding and fighting other vessels in the dark: sonar arrays that hear across the ocean, and the tactics of hiding behind the thermocline.\n\nUnlocks the active, passive and fire-control sonars, the torpedo tube, torpedoes and anti-torpedo torpedoes, the supercavitating point-defence gun, the moon pool and boarding craft, and the underwater rifle, whose range does not suffer underwater.</description>
+    <description>Finding and fighting other vessels in the dark: sonar, torpedoes, and the tactics of hiding behind the thermocline.</description>
     <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
     <knowledgeCost>2000</knowledgeCost>
     <techLevel>Industrial</techLevel>

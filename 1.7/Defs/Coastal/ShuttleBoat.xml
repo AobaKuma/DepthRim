@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    交通艇（DepthRim.Building_ShuttleBoat）：小型封閉式船隻，交通往返或應急逃生用，燒化學燃料。
+    - 海底（海洋層的地圖）：放在哪裡都可以；「上浮」不燒燃料，頭頂是開放水域（或月池）時依深度（20～60 秒）浮到正上方的海面。
+    - 其他地圖（船上、海上平台、港口）：放在哪裡都可以（停在甲板上就跟著船體走）；要下水時得在船體吊架（DepthRim_HullCrane）旁 2 格內。
+      「放艇下水」把艇吊到吊架旁的海面上（吊架要有電）；艇掛在吊架旁的海面上時船不能出航，要先「吊回甲板」。
+    - 水面：艇浮在海面上才能「出航」：沿海路走，每格 4 化學燃料（滿箱 60 = 15 格），抵達後優先靠在吊架旁、其次靠在甲板或岸邊（人與貨下艇），都沒有就漂在海上。
+    - 艙內常壓、有空氣：艇上的人溺水會消退。
+  -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_ShuttleBoat</defName>
+    <thingClass>DepthRim.Building_ShuttleBoat</thingClass>
+    <label>shuttle boat</label>
+    <description>A small enclosed boat for travel between ships, platforms and the shore, or for escape. It runs on chemfuel; released underwater, it floats up to the surface on its own.</description>
+    <graphicData>
+      <texPath>Thing/DR_Lifeboat/Lifeboat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.6,3.9)</drawSize>
+      <shadowData>
+        <volume>(1.6, 0.8, 2.6)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,1.6,2.6)</rect>
+      </damageData>
+    </graphicData>
+    <size>(2,3)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>60</pathCost>
+    <fillPercent>0.7</fillPercent>
+    <tickerType>Normal</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <canOverlapZones>true</canOverlapZones>
+    <preventSkyfallersLandingOn>true</preventSkyfallersLandingOn>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <researchPrerequisites>
+      <li>DepthRim_CoastalShipbuilding</li>
+    </researchPrerequisites>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Mass>150</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costList>
+      <Steel>160</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <placeWorkers>
+      <!-- 不限制位置，只在放置時標出各船體吊架的收放範圍 -->
+      <li>DepthRim.PlaceWorker_ShuttleBoat</li>
+    </placeWorkers>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+      <!-- 原版油漆（Designator_PaintBuilding）：遮罩貼圖（_m）的紅色區域吃顏色 -->
+      <paintable>true</paintable>
+    </building>
+    <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.BoatPassengers</li>
+          <li>DepthRim.Info.BoatFuel</li>
+          <li>DepthRim.Info.BoatLaunch</li>
+        </notes>
+      </li>
+      <!-- 艇上的人與貨：原版 CompTransporter 容器（存檔一律 deep-scribe，同突擊艇） -->
+      <li Class="DepthRim.CompProperties_UnderwaterTransporter">
+        <massCapacity>400</massCapacity>
+        <max1PerGroup>true</max1PerGroup>
+        <canChangeAssignedThingsAfterStarting>true</canChangeAssignedThingsAfterStarting>
+        <showMassInInspectString>true</showMassInInspectString>
+      </li>
+      <!-- 登艇：原版 CompShuttle 的右鍵與載入／卸下 gizmo；只收玩家的人，最多 6 人 -->
+      <li Class="DepthRim.CompProperties_ShuttleBoatShuttle">
+        <maxPeople>6</maxPeople>
+      </li>
+      <!-- 燃料：水面航行每格 4 化學燃料，上浮不燒；新造好的艇是空的 -->
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>60</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </fuelFilter>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <initialFuelPercent>0</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+      <!-- 原版可染色 -->
+      <li>
+        <compClass>CompColorable</compClass>
+      </li>
+      <!-- FFF 建築推移：殖民者把艇推到新位置（放置規則同建造：哪裡都可以），艇上的人與貨留在艇裡；浮在水上時不能推 -->
+      <li Class="Fortified.CompProperties_Relocatable">
+        <workTicksPickup>150</workTicksPickup>
+        <workTicksPlace>200</workTicksPlace>
+        <moveSpeedFactor>0.45</moveSpeedFactor>
+        <carryStyle>Tow</carryStyle>
+      </li>
+    </comps>
+    <uiOrder>2232</uiOrder>
+  </ThingDef>
+
+  <!-- 駛入／駛出動畫（DepthRim.ShuttleBoatPassage，約 5 秒）：艇在動畫期間收在這個物件裡，沿直線從地圖邊緣駛入或駛出；太遠時在遠端淡入淡出。 -->
+  <ThingDef>
+    <defName>DepthRim_ShuttleBoatPassage</defName>
+    <label>shuttle boat</label>
+    <thingClass>DepthRim.ShuttleBoatPassage</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <drawOffscreen>true</drawOffscreen>
+    <graphicData>
+      <texPath>Thing/DR_Lifeboat/Lifeboat</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.2,3.3)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <WorldObjectDef>
+    <defName>DepthRim_TravelingShuttleBoat</defName>
+    <label>shuttle boat</label>
+    <description>A shuttle boat under way.</description>
+    <worldObjectClass>DepthRim.WorldObject_TravelingShuttleBoat</worldObjectClass>
+    <texture>World/WorldObjects/Caravan</texture>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/Caravan</expandingIconTexture>
+    <expandingIconPriority>70</expandingIconPriority>
+    <canHaveFaction>true</canHaveFaction>
+  </WorldObjectDef>
+
+</Defs>

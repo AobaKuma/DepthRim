@@ -30,8 +30,22 @@ namespace DepthRim
 
         public float commonality = 1f;
 
-        /// <summary>沒人處理時，存在幾天後消失。</summary>
+        /// <summary>沒人處理時，存在幾天後消失；上限 ≤ 0 表示不會消失。</summary>
         public IntRange lifetimeDays = new IntRange(8, 15);
+
+        /// <summary>只有運作中的主動聲納掃得到（被動聲納聽不到）。</summary>
+        public bool activeSonarOnly;
+
+        /// <summary>全世界同時最多幾個（0 = 不限）。</summary>
+        public int maxInWorld;
+
+        /// <summary>劇本「深淵逃亡」的遺跡訊號（設計稿 §7）：只在那個劇本裡、遺跡資料還沒解讀前出現。</summary>
+        public bool huntedCrewRuin;
+
+        /// <summary>終局星艦的線索（古代海底設施，終局設計稿 §2）：劇本「深淵逃亡」以外、星艦任務還沒給過時才出現。</summary>
+        public bool starshipClue;
+
+        public bool NeverExpires => lifetimeDays.max <= 0;
 
         public ResearchProjectDef requiredResearch;
 
@@ -40,7 +54,32 @@ namespace DepthRim
 
         public List<LandmarkOption> options = new List<LandmarkOption>();
 
-        public bool Available => requiredResearch == null || requiredResearch.IsFinished;
+        public bool Available
+        {
+            get
+            {
+                if (requiredResearch != null && !requiredResearch.IsFinished)
+                {
+                    return false;
+                }
+                if (starshipClue && (ScenPart_OrbitalHunters.Current != null || SeabedStarship.QuestGiven))
+                {
+                    return false;
+                }
+                if (huntedCrewRuin)
+                {
+                    ScenPart_OrbitalHunters part = ScenPart_OrbitalHunters.Current;
+                    if (part == null || part.RuinDecoded)
+                    {
+                        return false;
+                    }
+                }
+                return maxInWorld <= 0 || OceanLandmarkUtility.AllLandmarks.Count(o => (o as IOceanLandmark)?.LandmarkDef == this) < maxInWorld;
+            }
+        }
+
+        /// <summary>這具聲納（主動或被動）現在能不能在這個層級掃到這種地標。</summary>
+        public bool CanSpawn(DepthTier tier, bool activeSonar) => Available && AllowsTier(tier) && (!activeSonarOnly || activeSonar);
 
         public bool AllowsTier(DepthTier tier) => depthTiers.NullOrEmpty() || depthTiers.Contains(tier);
 

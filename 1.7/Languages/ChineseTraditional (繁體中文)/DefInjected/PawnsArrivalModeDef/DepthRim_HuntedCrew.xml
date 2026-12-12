@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_SinkingMechPods.textEnemy>機械艙沉到了這片海域邊緣的海床上，一群來自{1}的{0}正從那裡走過來！</DepthRim_SinkingMechPods.textEnemy>
+  <DepthRim_SinkingMechPods.textFriendly>載著來自{1}的友善{0}的艙體沉到了附近的海床上。</DepthRim_SinkingMechPods.textFriendly>
+  <DepthRim_SinkingMechPods.textWillArrive>{0_pawnsPluralDef}會搭乘沉到海床的艙體抵達。</DepthRim_SinkingMechPods.textWillArrive>
+</LanguageData>

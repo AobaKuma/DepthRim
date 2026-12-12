@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Seasick.stages.0.label>头晕</DepthRim_Seasick.stages.0.label>
+  <DepthRim_Seasick.stages.0.description>甲板一直在动，胃不太舒服。</DepthRim_Seasick.stages.0.description>
+  <DepthRim_Seasick.stages.1.label>晕船</DepthRim_Seasick.stages.1.label>
+  <DepthRim_Seasick.stages.1.description>什么都在晃。我只想找个不会动的地方躺下。</DepthRim_Seasick.stages.1.description>
+  <DepthRim_Seasick.stages.2.label>严重晕船</DepthRim_Seasick.stages.2.label>
+  <DepthRim_Seasick.stages.2.description>吃什么吐什么。拜托让海停下来。</DepthRim_Seasick.stages.2.description>
+
+  <DepthRim_BrightLight.stages.0.label>刺眼</DepthRim_BrightLight.stages.0.label>
+  <DepthRim_BrightLight.stages.0.description>这光刺得眼睛好痛。</DepthRim_BrightLight.stages.0.description>
+  <DepthRim_BrightLight.stages.1.label>强光灼眼</DepthRim_BrightLight.stages.1.label>
+  <DepthRim_BrightLight.stages.1.description>太亮了。我几乎看不见，眼睛像在烧。</DepthRim_BrightLight.stages.1.description>
+
+  <DepthRim_ComfortingDark.stages.0.label>安心的黑暗</DepthRim_ComfortingDark.stages.0.label>
+  <DepthRim_ComfortingDark.stages.0.description>终于有个光不会刺眼的地方。</DepthRim_ComfortingDark.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_Aquaculture_Cod.label>鳕鱼</DepthRim_Aquaculture_Cod.label>
+  <DepthRim_Aquaculture_Cod.description>入门鱼种：耐操、冷水、容错高。</DepthRim_Aquaculture_Cod.description>
+  <DepthRim_Aquaculture_Salmon.label>鲑鱼</DepthRim_Aquaculture_Salmon.label>
+  <DepthRim_Aquaculture_Salmon.description>值钱，但一有机会就跳网。</DepthRim_Aquaculture_Salmon.description>
+  <DepthRim_Aquaculture_Bluefish.label>蓝鱼</DepthRim_Aquaculture_Bluefish.label>
+  <DepthRim_Aquaculture_Bluefish.description>快周转的暖水鱼；饵不够时会互食。</DepthRim_Aquaculture_Bluefish.description>
+  <DepthRim_Aquaculture_Flounder.label>比目鱼</DepthRim_Aquaculture_Flounder.label>
+  <DepthRim_Aquaculture_Flounder.description>长得慢、耐低氧，单价高。</DepthRim_Aquaculture_Flounder.description>
+  <DepthRim_Aquaculture_Tuna.label>鲔鱼</DepthRim_Aquaculture_Tuna.label>
+  <DepthRim_Aquaculture_Tuna.description>体型巨大、极耗氧，非常值钱。只能养在外海。</DepthRim_Aquaculture_Tuna.description>
+  <DepthRim_Aquaculture_Hake.label>无须鳕</DepthRim_Aquaculture_Hake.label>
+  <DepthRim_Aquaculture_Hake.description>第一种深水鱼：在斜温层以下的冷水里很稳定。</DepthRim_Aquaculture_Hake.description>
+  <DepthRim_Aquaculture_Frostfish.label>霜鱼</DepthRim_Aquaculture_Frostfish.label>
+  <DepthRim_Aquaculture_Frostfish.description>最值钱的鱼获，也最挑水温。只能养在深层网。</DepthRim_Aquaculture_Frostfish.description>
+</LanguageData>

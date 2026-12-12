@@ -26,4 +26,10 @@
   <DepthRim_SurfaceShip.label>船</DepthRim_SurfaceShip.label>
   <DepthRim_SurfaceShip.description>浮在海面上的船。沿著開放海面航行，避開陸地與海冰。</DepthRim_SurfaceShip.description>
 
+  <DepthRim_TravelingShuttleBoat.label>交通艇</DepthRim_TravelingShuttleBoat.label>
+  <DepthRim_TravelingShuttleBoat.description>航行中的交通艇。</DepthRim_TravelingShuttleBoat.description>
+
+  <DepthRim_WreckedPlatformSite.label>平台殘骸</DepthRim_WreckedPlatformSite.label>
+  <DepthRim_WreckedPlatformSite.description>船員們的海上平台殘骸，還在海面上冒著煙。</DepthRim_WreckedPlatformSite.description>
+
 </LanguageData>

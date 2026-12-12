@@ -23,7 +23,9 @@ namespace DepthRim
             { "DepthRim_IceOcean_Settings", "DepthRim_Ocean_Settings" },
             { "DepthRim_IceOceanSite", "DepthRim_OceanSite" },
             { "DepthRim_IceOceanTiles", "DepthRim_OceanTiles" },
-            { "DepthRim_IceOceanFog", "DepthRim_OceanFog" }
+            { "DepthRim_IceOceanFog", "DepthRim_OceanFog" },
+            // 2026-12-12：潛水鐘吊架改名為船體吊架（同時收放潛水鐘與交通艇）
+            { "DepthRim_BellDavit", "DepthRim_HullCrane" }
         };
 
         public override bool AppliesToVersion(int majorVer, int minorVer)
@@ -57,6 +59,10 @@ namespace DepthRim
             if (providedClassName == "DepthRim.WorldObject_IceOceanSite")
             {
                 return typeof(WorldObject_OceanSite);
+            }
+            if (providedClassName == "DepthRim.Building_BellDavit")
+            {
+                return typeof(Building_HullCrane);
             }
             return null;
         }

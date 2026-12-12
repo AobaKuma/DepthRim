@@ -10,7 +10,7 @@
       <li>DepthRim_SubmarineConstruction</li>
     </researchPrerequisites>
     <label>ballast tank</label>
-    <description>A pressure-proof tank that floods to sink the hull and blows to raise it. A ship needs at least one on its hull to dive or go deeper; without any it stays on the surface.\n\nEach tank can lift 200 cells of hull. A hull bigger than its tanks can lift still dives, but changes depth more slowly (up to four times slower). Rising never needs ballast, but without any it is as slow as it gets.\n\nOnly counts when it stands on the hull (inside the keel's reach).</description>
+    <description>A pressure-proof tank that floods to sink the hull and blows to raise it. A ship needs at least one on its hull to dive.</description>
     <graphicData>
       <texPath>Things/Building/Power/Battery</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -38,6 +38,13 @@
     </costList>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <uiOrder>2200</uiOrder>
+    <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.BallastLift</li>
+        </notes>
+      </li>
+    </comps>
   </ThingDef>
 
 </Defs>

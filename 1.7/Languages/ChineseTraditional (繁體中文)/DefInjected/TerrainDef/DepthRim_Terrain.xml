@@ -15,14 +15,14 @@
   <DR_RockFloor.description>海底裸露的年輕玄武岩，冷卻時裂成一塊一塊，上面幾乎還沒有沉積物。</DR_RockFloor.description>
 
   <DepthRim_HullPlatform.label>船體平台</DepthRim_HullPlatform.label>
-  <DepthRim_HullPlatform.description>鋪在開放水域或海床上的鋼製格狀甲板：岸邊的海水、開放海面（會浮在水線），水下的深淵，或海床本身（坐在海床上）。它是所有船與潛艇的基礎結構：龍骨框架、牆、艙門與各種機械都能蓋在上面。甲板本身不需要耐壓，耐壓的是牆。\n\n可以用「拆除平台」指令拆掉，露出原本的水。</DepthRim_HullPlatform.description>
+  <DepthRim_HullPlatform.description>鋪在水面或海床上的鋼製格狀甲板，船艦與潛艇都蓋在它上面。</DepthRim_HullPlatform.description>
 
 
   <DepthRim_OpenSea.label>開放海面</DepthRim_OpenSea.label>
   <DepthRim_OpenSea.description>一望無際的海。水面上站不了任何東西，但可以在上面搭建平台、支柱與橋。</DepthRim_OpenSea.description>
 
   <DepthRim_OceanPlatform.label>海上平台</DepthRim_OceanPlatform.label>
-  <DepthRim_OceanPlatform.description>架在支柱上、高高離開浪頭的鋼製甲板，什麼都能蓋在上面。只能鋪在平台層、平台支柱的支撐範圍內，失去支撐就會塌進海裡。\n\n可以用「拆除平台」指令拆掉，露出底下的高空。</DepthRim_OceanPlatform.description>
+  <DepthRim_OceanPlatform.description>由支柱架在浪頭之上的鋼製甲板。失去平台支柱的支撐就會崩塌入海。</DepthRim_OceanPlatform.description>
 
   <DepthRim_PressureDeck.label>耐壓甲板</DepthRim_PressureDeck.label>
   <DepthRim_PressureDeck.description>把船體平台的甲板鋪在實地上當地板。整間房間都鋪上它、再用水密門封起來，加壓機就能讓房間維持在指定的壓力。</DepthRim_PressureDeck.description>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: pressure deck -->
+  <DepthRim_PressureDeck.label>耐压甲板</DepthRim_PressureDeck.label>
+  <!-- EN: Hull platform plating laid on solid ground as a floor. A room floored entirely with it, closed with watertight doors, can be held at pressure by a pressuriser. -->
+  <DepthRim_PressureDeck.description>把船体平台的甲板铺在实地上当地板。整间房间都铺上它、再用水密门封起来，加压机就能让房间维持在指定的压力。</DepthRim_PressureDeck.description>
+  
+</LanguageData>

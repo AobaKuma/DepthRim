@@ -233,7 +233,7 @@
         <xp>1200</xp>
         <criticalText>{PAWN_nameDef} decodes the array's archive: centuries of seafloor surveys, intact.</criticalText>
         <successText>{PAWN_nameDef} pulls a large part of the archive before the core shuts the connection.</successText>
-        <failureText>{PAWN_nameDef} trips the array's defences. It blasts a deafening ping across the sea, and anyone listening now knows where your colony is.</failureText>
+        <failureText>{PAWN_nameDef} trips the array's defenses. It blasts a deafening ping across the sea, and anyone listening now knows where your colony is.</failureText>
         <critical>
           <li Class="DepthRim.LandmarkOutcome_Knowledge">
             <category>DepthRim_Seabed</category>

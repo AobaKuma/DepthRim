@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    劇本「深淵逃亡」M6：遺跡訊號（設計稿 §7）。研究 DepthRim_RuinSignal 後主動聲納才掃得到，
+    只出現在深海與海床，全世界同時最多一個，不會消失；解讀遺跡資料之後不再出現。
+  -->
+
+  <DepthRim.OceanLandmarkDef>
+    <defName>DR_Landmark_AncientRuin</defName>
+    <label>ruin signal</label>
+    <description>Beneath the noise of the abyss, the active sonar picks out a faint, perfectly regular echo: a structure on the deep seabed, older than any colony on this planet. This is what the research mission came here to find.\n\nSend a boarding craft. The chambers inside may still hold air, and whatever built them may still be waiting.</description>
+    <kind>Site</kind>
+    <worldObjectDef>DR_LandmarkSite_AncientRuin</worldObjectDef>
+    <depthTiers>
+      <li>Deep</li>
+      <li>Seabed</li>
+    </depthTiers>
+    <commonality>6</commonality>
+    <lifetimeDays>0~0</lifetimeDays>
+    <requiredResearch>DepthRim_RuinSignal</requiredResearch>
+    <activeSonarOnly>true</activeSonarOnly>
+    <maxInWorld>1</maxInWorld>
+    <huntedCrewRuin>true</huntedCrewRuin>
+    <siteMapSize>(100,1,100)</siteMapSize>
+  </DepthRim.OceanLandmarkDef>
+
+  <WorldObjectDef>
+    <defName>DR_LandmarkSite_AncientRuin</defName>
+    <label>ancient ruin</label>
+    <description>An ancient structure on the deep seabed.</description>
+    <worldObjectClass>DepthRim.WorldObject_LandmarkSite</worldObjectClass>
+    <mapGenerator>DR_AncientRuinSite</mapGenerator>
+    <canBePlayerHome>false</canBePlayerHome>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/DestroyedSettlement</expandingIconTexture>
+    <expandingIconColor>(140,220,255,255)</expandingIconColor>
+    <expandingIconPriority>60</expandingIconPriority>
+    <neverMultiSelect>true</neverMultiSelect>
+    <IncidentTargetTags>
+      <li>DepthRim_OceanMap</li>
+    </IncidentTargetTags>
+    <inspectorTabs>
+      <li>WITab_Terrain</li>
+      <li>WITab_Planet</li>
+    </inspectorTabs>
+  </WorldObjectDef>
+
+  <MapGeneratorDef ParentName="DepthRim_OceanBase">
+    <defName>DR_AncientRuinSite</defName>
+    <label>ancient ruin</label>
+    <genSteps>
+      <li>DR_AncientRuin</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <!-- 和沉船一樣排在海底地形之後、迷霧之前 -->
+  <GenStepDef>
+    <defName>DR_AncientRuin</defName>
+    <order>1480</order>
+    <genStep Class="DepthRim.GenStep_AncientRuin">
+      <dataThing>DepthRim_RuinDataCore</dataThing>
+      <mechPoints>350~550</mechPoints>
+      <loot>
+        <Plasteel>25~50</Plasteel>
+        <ComponentIndustrial>4~8</ComponentIndustrial>
+        <ComponentSpacer>1~3</ComponentSpacer>
+        <Gold>15~40</Gold>
+        <Uranium>15~35</Uranium>
+      </loot>
+      <vaultLoot>
+        <ComponentSpacer>1~2</ComponentSpacer>
+        <Plasteel>20~40</Plasteel>
+      </vaultLoot>
+      <!-- 路線 A（M8）：海底星艦的導航核心 -->
+      <vaultLootHuntedCrew>
+        <DepthRim_StarshipNavCore>1~1</DepthRim_StarshipNavCore>
+      </vaultLootHuntedCrew>
+    </genStep>
+  </GenStepDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>DepthRim_RuinDataCore</defName>
+    <label>ruin data core</label>
+    <description>A memory core pulled from the heart of the seabed ruin. It is still warm. Decoding it will tell the crew what the ruin was built to hide, and where the way off this planet lies.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>Things/Item/Special/AIPersonaCore</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(140,220,255)</color>
+    </graphicData>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MarketValue>1500</MarketValue>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>2</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <tradeability>None</tradeability>
+    <techLevel>Ultra</techLevel>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Decode the ruin data</useLabel>
+        <useDuration>1200</useDuration>
+      </li>
+      <li Class="CompProperties_UseEffect">
+        <compClass>DepthRim.CompUseEffect_DecodeRuinData</compClass>
+      </li>
+      <li Class="CompProperties_UseEffectDestroySelf" />
+    </comps>
+  </ThingDef>
+
+</Defs>

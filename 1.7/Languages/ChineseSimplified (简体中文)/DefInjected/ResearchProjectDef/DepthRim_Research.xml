@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_UnderwaterSurvival.label>水下生存</DepthRim_UnderwaterSurvival.label>
+  <DepthRim_UnderwaterSurvival.description>钻穿海冰的钻井设备，以及让殖民者能在水下工作的基本维生技术。</DepthRim_UnderwaterSurvival.description>
+
+  <DepthRim_CoastalShipbuilding.label>海岸造船</DepthRim_CoastalShipbuilding.label>
+  <DepthRim_CoastalShipbuilding.description>从岸边往海上铺设钢制甲板，装上舰桥与推进器：在海湾里造好、能开到外海的船。</DepthRim_CoastalShipbuilding.description>
+
+  <DepthRim_PressureEngineering.label>耐压工程</DepthRim_PressureEngineering.label>
+  <DepthRim_PressureEngineering.description>能挡住变温层以下水压的厚壁结构，以及架在开放海面上的平台。</DepthRim_PressureEngineering.description>
+
+  <DepthRim_SubmarineConstruction.label>潜航器建造</DepthRim_SubmarineConstruction.label>
+  <DepthRim_SubmarineConstruction.description>把耐压舱段组成能自行航行的潜艇，离开升降井前往海洋各处。</DepthRim_SubmarineConstruction.description>
+
+  <DepthRim_AbyssalNavigation.label>深渊潜航</DepthRim_AbyssalNavigation.label>
+  <DepthRim_AbyssalNavigation.description>船体与船员在深海能承受的极限：近乎无声的磁流体推进，以及在深处离舰用的硬壳潜水服。</DepthRim_AbyssalNavigation.description>
+
+  <DepthRim_UnderwaterCombat.label>水下战斗</DepthRim_UnderwaterCombat.label>
+  <DepthRim_UnderwaterCombat.description>在黑暗中搜索并对付其他船舰：声呐、鱼雷，以及躲在变温层后的战术。</DepthRim_UnderwaterCombat.description>
+</LanguageData>

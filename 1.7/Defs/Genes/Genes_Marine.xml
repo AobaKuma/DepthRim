@@ -55,7 +55,7 @@
     <geneClass>DepthRim.Gene_DepthRim</geneClass>
     <label>gills</label>
     <labelShortAdj>gilled</labelShortAdj>
-    <description>Carriers of this gene grow gill slits along the neck that draw oxygen straight from the water. They never drown and need no diving tank.\n\nOut of the water the gills slowly dry out over a few days, faster in the heat, and breathing suffers. Soaking in water at least waist-deep, or standing in the rain, wets them again.</description>
+    <description>Carriers of this gene grow gill slits along the neck that draw oxygen from the water. They never drown, but out of the water their gills slowly dry out.</description>
     <iconPath>UI/Icons/Genes/Gene_Breathless</iconPath>
     <displayOrderInCategory>20</displayOrderInCategory>
     <exclusionTags>
@@ -156,7 +156,7 @@
       <li>DepthRim_PressureTolerance</li>
     </exclusionTags>
     <customEffectDescriptions>
-      <li>Uncomfortable half a pressure level away from what the body is used to (normally one level).</li>
+      <li>Uncomfortable half a pressure level away from what the body is used to.</li>
       <li>Adapts to pressure at half speed, and only down to the deep sea.</li>
       <li>Water pressure damage x150%.</li>
     </customEffectDescriptions>
@@ -374,7 +374,7 @@
     <defName>DepthRim_ConcussionResistant</defName>
     <label>concussion-resistant</label>
     <labelShortAdj>blast-hardened</labelShortAdj>
-    <description>Carriers of this gene have a dense, fluid-cushioned body like that of a deep-diving whale. Explosions, such as a torpedo striking the hull, hurt them less.</description>
+    <description>Carriers of this gene have a dense, fluid-cushioned body like that of a deep-diving whale. Explosions hurt them less.</description>
     <iconPath>UI/Icons/Genes/Gene_PainReduced</iconPath>
     <displayOrderInCategory>130</displayOrderInCategory>
     <damageFactors>
@@ -428,9 +428,9 @@
 
   <GeneDef ParentName="DepthRim_SkinColorBase">
     <defName>DepthRim_Skin_AbyssGrey</defName>
-    <label>abyss-grey skin</label>
-    <labelShortAdj>abyss-grey</labelShortAdj>
-    <description>Carriers of this gene have skin the blue-grey of deep water.</description>
+    <label>abyss-gray skin</label>
+    <labelShortAdj>abyss-gray</labelShortAdj>
+    <description>Carriers of this gene have skin the blue-gray of deep water.</description>
     <skinColorOverride>(96, 112, 128)</skinColorOverride>
     <displayOrderInCategory>200</displayOrderInCategory>
   </GeneDef>
@@ -569,7 +569,7 @@
     <iconPath>UI/Icons/Genes/Gene_RedEyes</iconPath>
     <displayOrderInCategory>400</displayOrderInCategory>
     <customEffectDescriptions>
-      <li>Glows (radius 2) underwater and at night.</li>
+      <li>Glows with a radius of 2 underwater and at night.</li>
     </customEffectDescriptions>
     <statOffsets>
       <PawnBeauty>1</PawnBeauty>

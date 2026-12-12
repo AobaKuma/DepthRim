@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 交通艇（DepthRim.Building_ShuttleBoat） -->
+  <DepthRim.ShuttleBoat.BoardOption>登上{0}</DepthRim.ShuttleBoat.BoardOption>
+  <DepthRim.ShuttleBoat.Full>已满：最多 {0} 人</DepthRim.ShuttleBoat.Full>
+  <DepthRim.ShuttleBoat.Aboard>艇上：{0} / {1}</DepthRim.ShuttleBoat.Aboard>
+  <DepthRim.ShuttleBoat.Range>燃料航程：海路 {0} 格</DepthRim.ShuttleBoat.Range>
+  <DepthRim.ShuttleBoat.StateStowed>停在吊架旁。</DepthRim.ShuttleBoat.StateStowed>
+  <DepthRim.ShuttleBoat.StateNoCrane>附近没有船体吊架：无法下水。</DepthRim.ShuttleBoat.StateNoCrane>
+  <DepthRim.ShuttleBoat.StateAtCrane>浮在吊架旁的海面上。吊回甲板之前船不能出航。</DepthRim.ShuttleBoat.StateAtCrane>
+  <DepthRim.ShuttleBoat.StateAdrift>浮在海面上。</DepthRim.ShuttleBoat.StateAdrift>
+
+  <DepthRim.ShuttleBoat.UnloadLabel>下艇</DepthRim.ShuttleBoat.UnloadLabel>
+  <DepthRim.ShuttleBoat.UnloadDesc>让艇上的人与货全部出来。</DepthRim.ShuttleBoat.UnloadDesc>
+  <DepthRim.ShuttleBoat.AscendLabel>上浮</DepthRim.ShuttleBoat.AscendLabel>
+  <DepthRim.ShuttleBoat.AscendDesc>放开交通艇，让它载着艇上的人自然浮到正上方的海面。不耗燃料；海床越深，上浮越久。</DepthRim.ShuttleBoat.AscendDesc>
+  <DepthRim.ShuttleBoat.LowerLabel>放艇下水</DepthRim.ShuttleBoat.LowerLabel>
+  <DepthRim.ShuttleBoat.LowerDesc>让船体吊架把交通艇放到旁边的水面上；海上平台的吊架会直接放到下方的海面。吊架要有电。</DepthRim.ShuttleBoat.LowerDesc>
+  <DepthRim.ShuttleBoat.HoistLabel>吊回甲板</DepthRim.ShuttleBoat.HoistLabel>
+  <DepthRim.ShuttleBoat.HoistDesc>让吊架把交通艇吊回甲板上，船出航时就会一起带走。</DepthRim.ShuttleBoat.HoistDesc>
+  <DepthRim.ShuttleBoat.SailLabel>出航</DepthRim.ShuttleBoat.SailLabel>
+  <DepthRim.ShuttleBoat.SailDesc>前往海面、有河流或沿海的地块。每格耗 4 化合燃料。</DepthRim.ShuttleBoat.SailDesc>
+
+  <DepthRim.ShuttleBoat.NotSpawned>交通艇不在这里。</DepthRim.ShuttleBoat.NotSpawned>
+  <DepthRim.ShuttleBoat.BrokenDown>交通艇故障了。</DepthRim.ShuttleBoat.BrokenDown>
+  <DepthRim.ShuttleBoat.NotUnderwater>交通艇只能从水下上浮。</DepthRim.ShuttleBoat.NotUnderwater>
+  <DepthRim.ShuttleBoat.Roofed>头顶有屏蔽：交通艇上方要是开放水域或月池才能上浮。</DepthRim.ShuttleBoat.Roofed>
+  <DepthRim.ShuttleBoat.IceAbove>上方的海面结冰了。</DepthRim.ShuttleBoat.IceAbove>
+  <DepthRim.ShuttleBoat.NotOnDeck>交通艇没有停在甲板上。</DepthRim.ShuttleBoat.NotOnDeck>
+  <DepthRim.ShuttleBoat.NoCrane>交通艇旁 {0} 格内没有吊架。</DepthRim.ShuttleBoat.NoCrane>
+  <DepthRim.ShuttleBoat.NoSeaBeside>吊架旁没有可以放艇的海面。</DepthRim.ShuttleBoat.NoSeaBeside>
+  <DepthRim.ShuttleBoat.NoDeckRoom>吊架旁没有空的甲板可以放艇。</DepthRim.ShuttleBoat.NoDeckRoom>
+  <DepthRim.ShuttleBoat.NotAfloat>交通艇要浮在海面上。</DepthRim.ShuttleBoat.NotAfloat>
+  <DepthRim.ShuttleBoat.NoCrew>艇上没有人驾驶。</DepthRim.ShuttleBoat.NoCrew>
+  <DepthRim.ShuttleBoat.NoFuel>交通艇没有燃料。</DepthRim.ShuttleBoat.NoFuel>
+  <DepthRim.ShuttleBoat.SurfaceOnly>交通艇只能在海面上航行。</DepthRim.ShuttleBoat.SurfaceOnly>
+  <DepthRim.ShuttleBoat.OutOfFuel>燃料不足：需要 {0}，现有 {1}。</DepthRim.ShuttleBoat.OutOfFuel>
+  <DepthRim.ShuttleBoat.FuelNeeded>燃料：{0}／现有 {1}</DepthRim.ShuttleBoat.FuelNeeded>
+  <DepthRim.ShuttleBoat.NowhereToStep>没有地方可以下艇：交通艇正浮在海上。</DepthRim.ShuttleBoat.NowhereToStep>
+  <DepthRim.ShuttleBoat.NotStowedLock>还有交通艇浮在吊架旁：先吊回甲板。</DepthRim.ShuttleBoat.NotStowedLock>
+
+  <DepthRim.ShuttleBoat.Lowered>交通艇下水了。</DepthRim.ShuttleBoat.Lowered>
+  <DepthRim.ShuttleBoat.Hoisted>交通艇回到甲板上了。</DepthRim.ShuttleBoat.Hoisted>
+  <DepthRim.ShuttleBoat.Ascending>交通艇正在上浮，{0}后抵达海面。</DepthRim.ShuttleBoat.Ascending>
+  <DepthRim.ShuttleBoat.Departed>交通艇出航了：海路 {0} 格。</DepthRim.ShuttleBoat.Departed>
+  <DepthRim.ShuttleBoat.Moored>交通艇靠上了{0}。</DepthRim.ShuttleBoat.Moored>
+  <DepthRim.ShuttleBoat.Adrift>交通艇浮在{0}的海面上，没有地方可靠。</DepthRim.ShuttleBoat.Adrift>
+  <DepthRim.ShuttleBoat.WorldAscending>上浮中：{0}</DepthRim.ShuttleBoat.WorldAscending>
+  <DepthRim.ShuttleBoat.WorldSailing>航行中：{0}</DepthRim.ShuttleBoat.WorldSailing>
+
+  <DepthRim.ShuttleBoat.CannotPushAfloat>交通艇在水上：要用船体吊架吊回甲板。</DepthRim.ShuttleBoat.CannotPushAfloat>
+  <DepthRim.ShuttleBoat.CannotPushLoading>交通艇正在加载：先完成或取消加载。</DepthRim.ShuttleBoat.CannotPushLoading>
+
+  <DepthRim.ShuttleBoat.NoExitLane>交通艇到地图边缘之间没有连续的水道：只能沿直线经水面驶出。</DepthRim.ShuttleBoat.NoExitLane>
+  <DepthRim.ShuttleBoat.NoWaterway>交通艇只能前往海面、有河流的地块或沿海地块。</DepthRim.ShuttleBoat.NoWaterway>
+
+  <!-- 船体吊架（DepthRim.Building_HullCrane） -->
+  <DepthRim.HullCrane.Placement>必须盖在船甲板或月池上。</DepthRim.HullCrane.Placement>
+  <DepthRim.HullCrane.BoatLine>{0}：{1}</DepthRim.HullCrane.BoatLine>
+  <DepthRim.HullCrane.BoatStowed>停在甲板上</DepthRim.HullCrane.BoatStowed>
+  <DepthRim.HullCrane.BoatAfloat>在吊架旁的海面上</DepthRim.HullCrane.BoatAfloat>
+  <DepthRim.HullCrane.Idle>没有可以收放的载具：在 {0} 格内放潜水钟或交通艇。</DepthRim.HullCrane.Idle>
+
+</LanguageData>

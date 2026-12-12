@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: underwater dart -->
+  <DepthRim_Bullet_UnderwaterDart.label>水下钢镖</DepthRim_Bullet_UnderwaterDart.label>
+  
+  <!-- EN: underwater rifle -->
+  <DepthRim_Gun_UnderwaterRifle.label>水下步枪</DepthRim_Gun_UnderwaterRifle.label>
+  <!-- EN: An assault rifle that fires long steel darts instead of bullets. Its darts keep their line and speed underwater, where ordinary guns lose three quarters of their range, but out of the water it reaches noticeably less far than a regular assault rifle. -->
+  <DepthRim_Gun_UnderwaterRifle.description>发射细长钢镖而非子弹的突击步枪。钢镖在水中能保持弹道与速度；一般枪械在水里会损失四分之三的射程，这把不会。但离开水面后，它的射程明显比一般突击步枪短。</DepthRim_Gun_UnderwaterRifle.description>
+  <!-- EN: stock -->
+  <DepthRim_Gun_UnderwaterRifle.tools.stock.label>枪托</DepthRim_Gun_UnderwaterRifle.tools.stock.label>
+  <!-- EN: barrel -->
+  <DepthRim_Gun_UnderwaterRifle.tools.barrel.label>枪管</DepthRim_Gun_UnderwaterRifle.tools.barrel.label>
+  <!-- EN: underwater rifle -->
+  <DepthRim_Gun_UnderwaterRifle.verbs.Verb_Shoot.label>TODO</DepthRim_Gun_UnderwaterRifle.verbs.Verb_Shoot.label>
+  
+</LanguageData>

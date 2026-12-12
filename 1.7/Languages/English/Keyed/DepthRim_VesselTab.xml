@@ -24,7 +24,7 @@
   <DepthRim.VesselTab.HullSize>Size</DepthRim.VesselTab.HullSize>
   <DepthRim.VesselTab.HullSizeValue>{0} cells · {1} keels</DepthRim.VesselTab.HullSizeValue>
   <DepthRim.VesselTab.Rating>Pressure rating</DepthRim.VesselTab.Rating>
-  <DepthRim.VesselTab.RatingEstimate>Pressure rating (est.)</DepthRim.VesselTab.RatingEstimate>
+  <DepthRim.VesselTab.RatingEstimate>Estimated pressure rating</DepthRim.VesselTab.RatingEstimate>
   <DepthRim.VesselTab.NoHullPieces>No outer hull yet</DepthRim.VesselTab.NoHullPieces>
   <DepthRim.VesselTab.Weakest>Weakest piece: {0}</DepthRim.VesselTab.Weakest>
   <DepthRim.VesselTab.Ballast>Ballast tanks</DepthRim.VesselTab.Ballast>

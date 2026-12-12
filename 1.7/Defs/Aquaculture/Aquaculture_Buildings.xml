@@ -53,7 +53,7 @@
   <ThingDef ParentName="DepthRim_NetCageBase">
     <defName>DepthRim_NetCage_Shallow</defName>
     <label>surface net cage</label>
-    <description>A floating frame with a net bag hanging ten metres into the sea. Stock it, feed it, and harvest the fish before a storm tears the net open. A sheltered bay is forgiving; the open sea is not.\n\nThe water follows the seasons closely, so what can be farmed changes through the year. It must float on sea water at least 10 m deep, with a shore, deck or bridge alongside to work from.</description>
+    <description>A floating frame with a net bag hanging into the sea. Stock it, feed it, and harvest the fish before a storm tears the net. What can be farmed changes with the seasons.</description>
     <uiOrder>2500</uiOrder>
     <statBases>
       <MaxHitPoints>300</MaxHitPoints>
@@ -67,6 +67,11 @@
       <li>DepthRim_Aquaculture</li>
     </researchPrerequisites>
     <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.CageDepth</li>
+        </notes>
+      </li>
       <li Class="DepthRim.CompProperties_NetCage">
         <layer>Shallow</layer>
         <netDepth>10</netDepth>

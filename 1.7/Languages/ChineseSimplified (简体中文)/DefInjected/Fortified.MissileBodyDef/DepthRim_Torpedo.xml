@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_TorpedoBody.label>鱼雷弹体</DepthRim_TorpedoBody.label>
+  <DepthRim_TorpedoBody.description>装电动马达的重型鱼雷弹体。速度慢，目标有时间听见它接近；只能走海路，而且保持在发射时的深度。\n\n有战斗部、制导与载荷三个槽位。</DepthRim_TorpedoBody.description>
+  <DepthRim_AntiTorpedoBody.label>反鱼雷鱼雷弹体</DepthRim_AntiTorpedoBody.label>
+  <DepthRim_AntiTorpedoBody.description>短而快的鱼雷，专门迎上来袭的鱼雷，在它旁边引爆。打不了其他东西。\n\n有一个战斗部槽。</DepthRim_AntiTorpedoBody.description>
+</LanguageData>

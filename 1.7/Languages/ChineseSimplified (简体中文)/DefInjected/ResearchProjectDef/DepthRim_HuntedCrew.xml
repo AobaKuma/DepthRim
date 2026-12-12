@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ruin signal analysis -->
+  <DepthRim_RuinSignal.label>遗迹信号分析</DepthRim_RuinSignal.label>
+  <!-- EN: The research mission that brought the crew here was hunting for something on the deep seabed. With the right filters, an active sonar ping should pick out the ruin's faint, regular echo from the noise of the abyss.\n\nOnce researched, active sonar can find ruin signals on the deep sea and the seabed. -->
+  <DepthRim_RuinSignal.description>把船员带到这里的科研任务，要找的就是深海海床上的某样东西。只要滤波设置得对，主动声呐的回波就能从深渊的杂音里挑出遗迹微弱而规律的回声。\n\n完成后，主动声呐就能在深海与海床找到遗迹信号。</DepthRim_RuinSignal.description>
+</LanguageData>

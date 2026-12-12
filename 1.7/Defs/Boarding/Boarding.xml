@@ -249,7 +249,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_PlayerBoardingCraft</defName>
     <label>boarding craft</label>
-    <description>Your own boarding craft. Colonists board it from the right-click menu, then launch it at any ocean tile within 8 tiles by sea. Each tile of sea costs 5 chemfuel, and the craft only launches with enough fuel for the round trip. It cuts into the target's sealed compartments without breaking the seal, or settles on the seabed if there are none, and lets the crew out.
+    <description>Your own boarding craft. It carries a boarding party to a nearby vessel and cuts into its sealed compartments without breaking the seal.
 
 Must be built on a moon pool.</description>
     <thingClass>DepthRim.Building_BoardingCraft</thingClass>
@@ -294,6 +294,11 @@ Must be built on a moon pool.</description>
     </building>
     <uiOrder>2221</uiOrder>
     <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.BoardingRange</li>
+        </notes>
+      </li>
       <!-- 艇上的人與貨：原版 CompTransporter 容器。存檔修正（艇在世界地圖上時仍 deep-scribe）由子類別負責。 -->
       <li Class="DepthRim.CompProperties_UnderwaterTransporter">
         <massCapacity>500</massCapacity>

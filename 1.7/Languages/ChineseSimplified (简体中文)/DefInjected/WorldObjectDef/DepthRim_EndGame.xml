@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ancient facility -->
+  <DR_LandmarkSite_AncientFacility.label>古代设施</DR_LandmarkSite_AncientFacility.label>
+  <!-- EN: An ancient sealed facility on the deep seabed. -->
+  <DR_LandmarkSite_AncientFacility.description>深海海床上一座密封的古代设施。</DR_LandmarkSite_AncientFacility.description>
+  <!-- EN: sleeping starship -->
+  <DR_LandmarkSite_SeabedStarship.label>沉睡的星舰</DR_LandmarkSite_SeabedStarship.label>
+  <!-- EN: An ancient hangar on the seabed, with a starship asleep inside. -->
+  <DR_LandmarkSite_SeabedStarship.description>海床上的一座古代机库，里面沉睡着一艘星舰。</DR_LandmarkSite_SeabedStarship.description>
+</LanguageData>

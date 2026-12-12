@@ -134,7 +134,7 @@ namespace DepthRim
             else
             {
                 string text = "DepthRim.Readiness.Suit".Translate(air.parent.LabelNoParenthesisCap, air.AirPercent.ToStringPercent());
-                lines.Add(issues.HasFlag(BoardingReadinessIssue.LowAir) ? Warn(text + " " + "DepthRim.Readiness.LowAir".Translate()) : Good(text));
+                lines.Add(issues.HasFlag(BoardingReadinessIssue.LowAir) ? Warn(text + "DepthRim.Readiness.LowAir".Translate()) : Good(text));
             }
 
             // 水壓抗性（裝備 + 適應值 對 水深層級）

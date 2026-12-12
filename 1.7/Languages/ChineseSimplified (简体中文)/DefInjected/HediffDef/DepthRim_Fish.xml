@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_FishOutOfWater.label>离水</DepthRim_FishOutOfWater.label>
+  <DepthRim_FishOutOfWater.description>搁浅在没有水的地方的鱼。牠只能无助地拍打，除非回到水里，否则几分钟内就会窒息。</DepthRim_FishOutOfWater.description>
+  <DepthRim_FishOutOfWater.stages.0.label>窒息中</DepthRim_FishOutOfWater.stages.0.label>
+
+</LanguageData>

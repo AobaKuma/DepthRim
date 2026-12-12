@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: questName->the legion's mechhive -->
+  <DepthRim_HuntedCrew_Mechhive.questNameRules.rulesStrings>
+    <li>questName->軍團的機巢</li>
+  </DepthRim_HuntedCrew_Mechhive.questNameRules.rulesStrings>
+  <!-- EN: questDescription->The grav engine has answered the ruin data. ... (see Defs) -->
+  <DepthRim_HuntedCrew_Mechhive.questDescriptionRules.rulesStrings>
+    <li>questDescription->重力引擎回應了遺跡資料。它的被動掃描鎖定了追獵的源頭：軌道上的一座機巢，遠古機械軍團的中樞。位置已經標在世界地圖上。\n\n關掉它，整顆星球上的機械都會停機，追獵也跟著結束。或者把它的核心拿來自己用，軍團就再也不會追獵你們。\n\n機巢有反艦武器防守。靠近之前先蓋好訊號干擾器，也要準備好在軌道上待很久：在處理掉核心之前，追獵不會停。</li>
+  </DepthRim_HuntedCrew_Mechhive.questDescriptionRules.rulesStrings>
+  <!-- EN: Legion mechhive found -->
+  <DepthRim_HuntedCrew_Mechhive.questAvailableLetterLabel>找到軍團的機巢</DepthRim_HuntedCrew_Mechhive.questAvailableLetterLabel>
+</LanguageData>

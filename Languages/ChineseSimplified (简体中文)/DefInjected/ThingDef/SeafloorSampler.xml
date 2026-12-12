@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: seafloor sampler -->
+  <DR_SeafloorSampler.label>海底采样器</DR_SeafloorSampler.label>
+  <!-- EN: A drilling and sensor rig set beside a cold seep, an underwater volcano or a hydrothermal vent. While powered, it gathers seabed research until the site is exhausted. -->
+  <DR_SeafloorSampler.description>架在冷泉、海底火山或热液泉旁的钻探与传感设备。通电时会采集岩芯、水样与微生物样本，转成海底研究点数，这是取得海底研究的唯一方式。\n\n每个地点能提供的研究有限：采样完毕后就得另找新的地点。同一个地点旁的多台采样器共用同一份。</DR_SeafloorSampler.description>
+  
+</LanguageData>

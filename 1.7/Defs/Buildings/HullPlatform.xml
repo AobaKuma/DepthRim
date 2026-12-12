@@ -45,7 +45,7 @@
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
     <label>hull platform</label>
-    <description>A steel lattice deck laid over open water or the seabed: ocean water off the shore, the open sea surface, where it floats at the waterline, the abyss below the sea, or the seabed itself, where it rests on the bottom. It is the base structure of every ship and submarine: keel frames, walls, doors and machinery can all be built on it. The deck itself does not need to resist pressure; the walls do.\n\nIt can be taken apart with the 'remove platform' command, leaving the water that was there before.</description>
+    <description>A steel lattice deck laid over water or the seabed. Ships and submarines are built on it.</description>
     <texturePath>Thing/DR_LightPlatform/Platform</texturePath>
     <renderPrecedence>240</renderPrecedence>
     <preventCraters>true</preventCraters>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: ancient ruin -->
+  <DR_LandmarkSite_AncientRuin.label>古代遗迹</DR_LandmarkSite_AncientRuin.label>
+  <!-- EN: An ancient structure on the deep seabed. -->
+  <DR_LandmarkSite_AncientRuin.description>深海海床上的一座古代建筑。</DR_LandmarkSite_AncientRuin.description>
+  <!-- EN: crashed mechanoid ship -->
+  <DR_LandmarkSite_CrashedMechShip.label>坠毁的机械船</DR_LandmarkSite_CrashedMechShip.label>
+  <!-- EN: A mechanoid ship wrecked on the shallow seabed. -->
+  <DR_LandmarkSite_CrashedMechShip.description>一艘在浅海海床上坠毁的机械船。</DR_LandmarkSite_CrashedMechShip.description>
+</LanguageData>

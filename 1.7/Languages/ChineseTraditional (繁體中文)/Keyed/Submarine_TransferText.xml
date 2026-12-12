@@ -25,8 +25,8 @@
   <DepthRim.Submarine.Console.Backup>備援操舵台</DepthRim.Submarine.Console.Backup>
   <!-- EN: Submarine: {0} keel frames, {1} working thrusters, thrust/mass {2}, power {3} -->
   <DepthRim.Submarine.Console.ShipSummary>潛艇：{0} 座龍骨架、可用推進器 {1} 具、推重比 {2}、電力 {3}</DepthRim.Submarine.Console.ShipSummary>
-  <!-- EN: Voyage planned: to tile {0} ({1} tiles) -->
-  <DepthRim.Submarine.Console.PlanSummary>已制定航行計畫：前往格子 {0}（{1} 格）</DepthRim.Submarine.Console.PlanSummary>
+  <!-- EN: Voyage planned: to tile {0}, {1} tiles -->
+  <DepthRim.Submarine.Console.PlanSummary>已制定航行計畫：前往格子 {0}，{1} 格</DepthRim.Submarine.Console.PlanSummary>
   <!-- EN: Cast off -->
   <DepthRim.Submarine.Console.Launch>啟動出港程序</DepthRim.Submarine.Console.Launch>
   <!-- EN: Begin casting off. Once a colonist mans this helm, the submarine counts down and leaves the shipyard. -->
@@ -41,8 +41,8 @@
   <DepthRim.Submarine.Console.Rename>命名潛艇</DepthRim.Submarine.Console.Rename>
   <!-- EN: Name this submarine. The name is kept on every helm aboard and used on every voyage. -->
   <DepthRim.Submarine.Console.RenameDesc>為這艘潛艇命名。名稱會保存在艇上所有操舵台，之後每次航行都沿用。</DepthRim.Submarine.Console.RenameDesc>
-  <!-- EN: Unnamed (named when it casts off) -->
-  <DepthRim.Submarine.Console.Unnamed>未命名（出港時自動命名）</DepthRim.Submarine.Console.Unnamed>
+  <!-- EN: Unnamed -->
+  <DepthRim.Submarine.Console.Unnamed>未命名</DepthRim.Submarine.Console.Unnamed>
   <!-- EN: Casting off -->
   <DepthRim.Submarine.Separating>出港中</DepthRim.Submarine.Separating>
 
@@ -90,8 +90,8 @@
 
   <!-- EN: Must be in the same ocean. -->
   <DepthRim.Submarine.Dest.OtherLayer>必須在同一片海洋。</DepthRim.Submarine.Dest.OtherLayer>
-  <!-- EN: Out of range ({0} tiles). -->
-  <DepthRim.Submarine.Dest.OutOfRange>超出航程（{0} 格）。</DepthRim.Submarine.Dest.OutOfRange>
+  <!-- EN: Out of range: {0} tiles. -->
+  <DepthRim.Submarine.Dest.OutOfRange>超出航程：{0} 格。</DepthRim.Submarine.Dest.OutOfRange>
   <!-- EN: That tile is taken, and there is no free water nearby. -->
   <DepthRim.Submarine.Dest.Occupied>該格已被占用，附近也沒有空水域。</DepthRim.Submarine.Dest.Occupied>
 
@@ -107,7 +107,7 @@
   <DepthRim.Submarine.UI.Piles>龍骨架</DepthRim.Submarine.UI.Piles>
   <!-- EN: Keel beams -->
   <DepthRim.Submarine.UI.Beams>龍骨樑</DepthRim.Submarine.UI.Beams>
-  <!-- EN: Structures across the hull's edge (destroyed when casting off) -->
+  <!-- EN: Structures across the hull's edge, destroyed when casting off -->
   <DepthRim.Submarine.UI.TornApart>出港時將被摧毀的跨界建築</DepthRim.Submarine.UI.TornApart>
   <!-- EN: Unlinked keel frames nearby -->
   <DepthRim.Submarine.UI.UnlinkedPiles>附近未連結的龍骨架</DepthRim.Submarine.UI.UnlinkedPiles>
@@ -123,10 +123,10 @@
   <DepthRim.Submarine.UI.EstimateHeader>航行能力</DepthRim.Submarine.UI.EstimateHeader>
   <!-- EN: The destination is taken; the submarine will stop alongside. -->
   <DepthRim.Submarine.UI.ParkedAtNeighbor>目標格已被占用，潛艇會停在旁邊。</DepthRim.Submarine.UI.ParkedAtNeighbor>
-  <!-- EN: {0} ({1} keel frames) -->
-  <DepthRim.Submarine.UI.MassWeightValue>{0}（{1} 座龍骨架）</DepthRim.Submarine.UI.MassWeightValue>
-  <!-- EN: Thrust/mass (min {0}) -->
-  <DepthRim.Submarine.UI.TWR>推重比（最低 {0}）</DepthRim.Submarine.UI.TWR>
+  <!-- EN: {0}, {1} keel frames -->
+  <DepthRim.Submarine.UI.MassWeightValue>{0}，{1} 座龍骨架</DepthRim.Submarine.UI.MassWeightValue>
+  <!-- EN: Thrust/mass, min {0} -->
+  <DepthRim.Submarine.UI.TWR>推重比，最低 {0}</DepthRim.Submarine.UI.TWR>
   <!-- EN: Power use multiplier -->
   <DepthRim.Submarine.UI.Eta>耗電倍率</DepthRim.Submarine.UI.Eta>
   <!-- EN: Stored power -->
@@ -158,16 +158,16 @@
   <DepthRim.Submarine.Issue.NoEngines>沒有可用的推進器。</DepthRim.Submarine.Issue.NoEngines>
   <!-- EN: Thrust/mass {0} is below {1}. -->
   <DepthRim.Submarine.Issue.LowTWR>推重比 {0} 低於 {1}。</DepthRim.Submarine.Issue.LowTWR>
-  <!-- EN: Not enough stored power ({0}/{1}). -->
-  <DepthRim.Submarine.Issue.NotEnoughFuel>儲電不足（{0}/{1}）。</DepthRim.Submarine.Issue.NotEnoughFuel>
+  <!-- EN: Not enough stored power: {0}/{1}. -->
+  <DepthRim.Submarine.Issue.NotEnoughFuel>儲電不足：{0}/{1}。</DepthRim.Submarine.Issue.NotEnoughFuel>
   <!-- EN: Another submarine is already casting off here. -->
   <DepthRim.Submarine.Issue.OtherShipDeparting>此地圖已有其他潛艇正在出港。</DepthRim.Submarine.Issue.OtherShipDeparting>
   <!-- EN: {0} outside the hull will be left behind. -->
   <DepthRim.Submarine.Issue.PawnsLeftBehind>{0} 人在船體外，將被留下。</DepthRim.Submarine.Issue.PawnsLeftBehind>
   <!-- EN: {0} keel frames nearby are not linked to this submarine. -->
   <DepthRim.Submarine.Issue.NearbyUnlinkedPiles>附近有 {0} 座龍骨架未與這艘潛艇相連。</DepthRim.Submarine.Issue.NearbyUnlinkedPiles>
-  <!-- EN: Will take {0} cells from another submarine ({1} structures, {2} keel frames). -->
-  <DepthRim.Submarine.Issue.Contested>將從其他潛艇帶走 {0} 格（{1} 座建築、{2} 座龍骨架）。</DepthRim.Submarine.Issue.Contested>
+  <!-- EN: Will take {0} cells from another submarine: {1} structures, {2} keel frames. -->
+  <DepthRim.Submarine.Issue.Contested>將從其他潛艇帶走 {0} 格：{1} 座建築、{2} 座龍骨架。</DepthRim.Submarine.Issue.Contested>
   <!-- EN: {0} keel frames have unfinished beams. -->
   <DepthRim.Submarine.Issue.PendingBeamOrders>{0} 座龍骨架有未完工的龍骨樑。</DepthRim.Submarine.Issue.PendingBeamOrders>
   <!-- EN: The submarine is under way. -->
@@ -202,8 +202,8 @@
   <DepthRim.Submarine.Flight.Rerouted>{0} 的目的地已被占用，將停在附近。</DepthRim.Submarine.Flight.Rerouted>
   <!-- EN: No thrust to slow down -->
   <DepthRim.Submarine.Flight.NoThrustLabel>減速無推力</DepthRim.Submarine.Flight.NoThrustLabel>
-  <!-- EN: {0} has no working thrusters and will drift to a stop on its rudders and ballast ({1}). -->
-  <DepthRim.Submarine.Flight.NoThrustText>{0} 沒有可用的推進器，將靠舵面與壓艙水慢慢停下（{1}）。</DepthRim.Submarine.Flight.NoThrustText>
+  <!-- EN: {0} has no working thrusters and will drift to a stop on its rudders and ballast: {1}. -->
+  <DepthRim.Submarine.Flight.NoThrustText>{0} 沒有可用的推進器，將靠舵面與壓艙水慢慢停下：{1}。</DepthRim.Submarine.Flight.NoThrustText>
   <!-- EN: Voyage complete -->
   <DepthRim.Submarine.Flight.ArrivedLabel>航行完成</DepthRim.Submarine.Flight.ArrivedLabel>
   <!-- EN: The submarine's thrusters are running. -->

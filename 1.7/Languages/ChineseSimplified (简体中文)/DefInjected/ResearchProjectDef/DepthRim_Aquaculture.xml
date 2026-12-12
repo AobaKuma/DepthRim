@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_Aquaculture.label>箱网养殖</DepthRim_Aquaculture.label>
+  <DepthRim_Aquaculture.description>在湾内或外海挂一圈浮框，网袋垂进海里养鱼：放养、用粗饲料投饵，在天气或水质变坏之前收成。\n\n解锁表层箱网，以及屠宰台的纯鱼肉饲料配方。</DepthRim_Aquaculture.description>
+  <DepthRim_WaterQuality.label>水质管理</DepthRim_WaterQuality.label>
+  <DepthRim_WaterQuality.description>监看箱网的溶氧，在水温高、密度高或藻华时把它撑住。\n\n解锁曝气机。</DepthRim_WaterQuality.description>
+  <DepthRim_DeepNetCages.label>深水箱网</DepthRim_DeepNetCages.label>
+  <DepthRim_DeepNetCages.description>耐压的网框与锚泊，把网袋挂到远离海面、冰冷而稳定的深处。\n\n解锁斜温层箱网与深层箱网，并可放养无须鳕与霜鱼。</DepthRim_DeepNetCages.description>
+</LanguageData>

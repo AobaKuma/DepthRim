@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_WaterTier_Shallow.label>浅海</DepthRim_WaterTier_Shallow.label>
+  <DepthRim_WaterTier_Shallow.description>冰棚边缘，阳光还穿得透冰层照到海底。大而缓慢的波纹与光柱。</DepthRim_WaterTier_Shallow.description>
+
+  <DepthRim_WaterTier_Thermocline.label>变温层</DepthRim_WaterTier_Thermocline.label>
+  <DepthRim_WaterTier_Thermocline.description>冷水与暖水交会的地方：水面像在摇晃，隐约有漂浮物的微光。</DepthRim_WaterTier_Thermocline.description>
+
+  <DepthRim_WaterTier_Deep.label>深海</DepthRim_WaterTier_Deep.label>
+  <DepthRim_WaterTier_Deep.description>日光完全到不了。开灯照得到飘落的海洋雪；不开灯只剩稀疏的生物光。</DepthRim_WaterTier_Deep.description>
+
+  <DepthRim_WaterTier_Seabed.label>深海海床</DepthRim_WaterTier_Seabed.label>
+  <DepthRim_WaterTier_Seabed.description>海的最底部：细沉积物悬在水里、几乎看不到地面，只有几点漂动的冷光。</DepthRim_WaterTier_Seabed.description>
+
+</LanguageData>

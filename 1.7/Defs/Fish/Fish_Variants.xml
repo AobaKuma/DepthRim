@@ -66,7 +66,7 @@
   <DepthRim.FishVariantDef>
     <defName>DepthRim_FishVariant_Grenadier</defName>
     <label>grenadier</label>
-    <description>A dusky grey rattail of the deep, a distant relative of cod.</description>
+    <description>A dusky gray rattail of the deep, a distant relative of cod.</description>
     <size>Small</size>
     <color>(0.40, 0.38, 0.43)</color>
     <catchDef>Fish_Cod</catchDef>
@@ -148,7 +148,7 @@
   <DepthRim.FishVariantDef>
     <defName>DepthRim_FishVariant_Hake</defName>
     <label>hake</label>
-    <description>A long, steel-grey hake prowling the cold deep water, a close relative of cod.</description>
+    <description>A long, steel-gray hake prowling the cold deep water, a close relative of cod.</description>
     <size>Medium</size>
     <color>(0.50, 0.52, 0.56)</color>
     <catchDef>Fish_Cod</catchDef>
@@ -166,7 +166,7 @@
   <DepthRim.FishVariantDef>
     <defName>DepthRim_FishVariant_Dogfish</defName>
     <label>dogfish</label>
-    <description>A slate-grey dogfish, a small shark that roams from the shelf to the deep.</description>
+    <description>A slate-gray dogfish, a small shark that roams from the shelf to the deep.</description>
     <size>Large</size>
     <color>(0.52, 0.56, 0.60)</color>
     <catchDef>Fish_Dogfish</catchDef>

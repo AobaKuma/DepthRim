@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: retractable gangway -->
+  <DepthRim_Gangway.label>可收放舷梯</DepthRim_Gangway.label>
+  <!-- EN: A folding steel walkway on the edge of a floating deck. When extended, it reaches across open sea to the next deck in front of it. -->
+  <DepthRim_Gangway.description>装在浮船甲板边上的折叠钢制步道。伸出时可以跨过前方最多 6 格的开放海面，接到对面的甲板（另一艘浮船、上浮的潜艇或桥），人可以直接走过去。\n\n可以随时收回，收回时会等还站在上面的人离开。对岸移走或被拆掉时，舷梯会立刻掉下去，站在上面的人会落海。</DepthRim_Gangway.description>
+  
+</LanguageData>

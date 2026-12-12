@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: bilge pump -->
+  <DepthRim_BilgePump.label>舱底排水泵</DepthRim_BilgePump.label>
+  <!-- EN: An electric pump that drains water out of the sealed compartment it stands in. It cannot drain open water. -->
+  <DepthRim_BilgePump.description>把所在密闭舱室的积水抽出去的电动泵。抽不了和外海相通的开放水域。</DepthRim_BilgePump.description>
+  
+  <!-- EN: diving suit -->
+  <DepthRim_DivingSuit.label>潜水服</DepthRim_DivingSuit.label>
+  <!-- EN: A sealed, insulated diving suit with an integrated air tank. It keeps the wearer alive under the ice, but it is heavy and clumsy. The tank refills automatically whenever the wearer is out of the water. -->
+  <DepthRim_DivingSuit.description>密封隔热的潜水服，附集成式氧气瓶。让穿著者在冰层下活下来，但笨重迟缓。离开水面时氧气瓶会自动回充。</DepthRim_DivingSuit.description>
+  <!-- EN: DepthRim diving suit -->
+  <DepthRim_DivingSuit.apparel.renderNodeProperties.0.debugLabel>TODO</DepthRim_DivingSuit.apparel.renderNodeProperties.0.debugLabel>
+  
+  <!-- EN: pressure hatch -->
+  <DepthRim_PressureHatch.label>耐压舱门</DepthRim_PressureHatch.label>
+  <!-- EN: A massive dogged plasteel hatch rated for the pressure of the seabed. To dive below the thermocline, every outward door must be a pressure hatch. -->
+  <DepthRim_PressureHatch.description>以玻璃钢铸成、用多道卡榫锁紧的厚重舱门，撑得住海床的水压。通行规则和水密门一样：一侧淹水时，没有可用潜水服的殖民者不会自己走过去（征召中仍然可以）。潜艇只能潜到朝外海最弱的那面墙或门撑得住的深度，所以要下到变温层以下，所有朝外的门都要换成耐压舱门。</DepthRim_PressureHatch.description>
+  
+  <!-- EN: pressure hull wall -->
+  <DepthRim_PressureHullWall.label>抗压水密墙</DepthRim_PressureHullWall.label>
+  <!-- EN: A thick, ribbed wall of steel and plasteel built to hold back the sea. It barely leaks even when damaged, and can take a great deal of punishment. -->
+  <DepthRim_PressureHullWall.description>钢与玻璃钢构成的厚实肋墙，专门用来挡住海水。即使受损也几乎不渗水，而且非常耐打。</DepthRim_PressureHullWall.description>
+  
+  <!-- EN: watertight door -->
+  <DepthRim_WatertightDoor.label>水密门</DepthRim_WatertightDoor.label>
+  <!-- EN: A heavy, gasketed steel door. When one side is flooded deeper than a person's head, colonists without a working diving suit will not walk through it on their own. A damaged watertight door leaks far less than an ordinary wall. -->
+  <DepthRim_WatertightDoor.description>加了密封垫的厚重钢门。门的任一侧水深超过头顶时，没有可用潜水服的殖民者不会自己走过去（征召中仍然可以）。受损的水密门渗水量远低于一般墙。</DepthRim_WatertightDoor.description>
+  
+</LanguageData>

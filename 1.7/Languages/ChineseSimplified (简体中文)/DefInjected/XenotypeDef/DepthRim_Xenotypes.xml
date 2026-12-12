@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Mariner.label>水手</DepthRim_Mariner.label>
+  <DepthRim_Mariner.description>水手是为了在寒冷、多浪的海上生活而培育的船员。他们在颠簸的甲板上站得稳，憋气比基准人类久得多，不在意浪花与极地的寒冷，不穿潜水服也能承受一些水压。\n\n大多数水手血统来自长途破冰货船的船员：比起替船加热，船主宁可改造水手。</DepthRim_Mariner.description>
+  <DepthRim_Mariner.descriptionShort>为寒冷多浪的海培育的船员：不会晕船、憋气久、在极地寒冷中舒适、能承受一些水压。</DepthRim_Mariner.descriptionShort>
+
+  <DepthRim_Deepdiver.label>深潜者</DepthRim_Deepdiver.label>
+  <DepthRim_Deepdiver.description>深潜者是为了在潜艇与海底站生活、工作而造的人。他们用鳃在水中呼吸，承受得住深海的水压，在水下游得好、做得好，也看得见黑暗中的东西。强光会刺痛他们的眼睛，起伏的海面则让他们晕船。\n\n打捞业者和海盗都很看重深潜者船员，而他们大多数人从没见过天空。</DepthRim_Deepdiver.description>
+  <DepthRim_Deepdiver.descriptionShort>有鳃的潜艇船员：能在水中呼吸、承受深海水压、水下游泳与工作都强、看得见黑暗。怕强光，在海面上会晕船。</DepthRim_Deepdiver.descriptionShort>
+
+  <DepthRim_Abyssal.label>渊民</DepthRim_Abyssal.label>
+  <DepthRim_Abyssal.description>渊民是来自深海海床遗迹、由 archite 造出来的人。任何水压都伤不了他们；他们用鳃呼吸，在黑暗中发出柔光，只有在海底才真正平静。到了陆地上，他们迟缓又不安，普通的灯就足以让他们目眩。\n\n没有人知道是谁造了他们、又为了什么。找到的少数几个人，都沉睡在海底密封的舱室里。</DepthRim_Abyssal.description>
+  <DepthRim_Abyssal.descriptionShort>archite 造出的海床居民：不受水压影响、用鳃呼吸、在黑暗中发光、在水下平静。到陆地上迟缓不安，灯光会让他们目眩。</DepthRim_Abyssal.descriptionShort>
+
+</LanguageData>

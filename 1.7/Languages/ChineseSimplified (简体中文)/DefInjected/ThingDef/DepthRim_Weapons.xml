@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Bullet_UnderwaterDart.label>水下钢镖</DepthRim_Bullet_UnderwaterDart.label>
+
+  <DepthRim_Gun_UnderwaterRifle.label>水下步枪</DepthRim_Gun_UnderwaterRifle.label>
+  <DepthRim_Gun_UnderwaterRifle.description>发射细长钢镖而非子弹的突击步枪。钢镖在水中能保持弹道与速度；一般枪械在水里会损失四分之三的射程，这把不会。但离开水面后，它的射程明显比一般突击步枪短。</DepthRim_Gun_UnderwaterRifle.description>
+  <DepthRim_Gun_UnderwaterRifle.tools.stock.label>枪托</DepthRim_Gun_UnderwaterRifle.tools.stock.label>
+  <DepthRim_Gun_UnderwaterRifle.tools.barrel.label>枪管</DepthRim_Gun_UnderwaterRifle.tools.barrel.label>
+
+  <DepthRim_Bullet_Harpoon.label>鱼叉</DepthRim_Bullet_Harpoon.label>
+
+  <DepthRim_Gun_HarpoonGun.label>鱼叉枪</DepthRim_Gun_HarpoonGun.label>
+  <DepthRim_Gun_HarpoonGun.description>靠压缩空气罐击发的气动枪，一次射出一支带倒钩的钢制鱼叉。沉重的鱼叉在水中不会损失射程、命中时威力强大，但每一发都要花很久重新装填。</DepthRim_Gun_HarpoonGun.description>
+  <DepthRim_Gun_HarpoonGun.tools.grip.label>握把</DepthRim_Gun_HarpoonGun.tools.grip.label>
+  <DepthRim_Gun_HarpoonGun.tools.barrel.label>枪管</DepthRim_Gun_HarpoonGun.tools.barrel.label>
+
+  <DepthRim_MeleeWeapon_Harpoon.label>鱼叉</DepthRim_MeleeWeapon_Harpoon.label>
+  <DepthRim_MeleeWeapon_Harpoon.description>前端带倒钩的长柄钢鱼叉。以突刺攻击，在挥砍刀刃又慢又笨拙的水中也能保有攻击距离。</DepthRim_MeleeWeapon_Harpoon.description>
+  <DepthRim_MeleeWeapon_Harpoon.tools.shaft.label>叉柄</DepthRim_MeleeWeapon_Harpoon.tools.shaft.label>
+  <DepthRim_MeleeWeapon_Harpoon.tools.barb.label>倒钩</DepthRim_MeleeWeapon_Harpoon.tools.barb.label>
+
+</LanguageData>

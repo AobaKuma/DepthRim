@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- Surfacing (open sea) -->
+  <!-- EN: Surface -->
+  <DepthRim.Surface.Label>上浮</DepthRim.Surface.Label>
+  <!-- EN: Blow the ballast and rise to the sea surface above. The submarine must be stopped under open, ice-free water. -->
+  <DepthRim.Surface.Desc>吹除压载，浮到正上方的海面。潜艇要停着，上方是没有结冰的开放海面。</DepthRim.Surface.Desc>
+  <!-- EN: The submarine has no hull. -->
+  <DepthRim.Surface.NoHull>潜艇没有船体。</DepthRim.Surface.NoHull>
+  <!-- EN: The submarine is under way. Stop first. -->
+  <DepthRim.Surface.InFlight>潜艇正在航行，先停下来。</DepthRim.Surface.InFlight>
+  <!-- EN: Rise to {0} depth first. -->
+  <DepthRim.Surface.NotShallow>先上升到{0}。</DepthRim.Surface.NotShallow>
+  <!-- EN: There is land above, not sea. -->
+  <DepthRim.Surface.Land>上面是陆地，不是海。</DepthRim.Surface.Land>
+  <!-- EN: There is an ice shelf above: hundreds of metres of ice that no submarine can break. -->
+  <DepthRim.Surface.Shelf>上面是冰棚：几百公尺厚的冰，任何潜艇都顶不开。</DepthRim.Surface.Shelf>
+  <!-- EN: The sea above is frozen under {0} m of ice. Use ice-breaking surfacing. -->
+  <DepthRim.Surface.Iced>上面的海结了 {0} m 厚的冰，要用破冰上浮。</DepthRim.Surface.Iced>
+  <!-- EN: {0} is already above. -->
+  <DepthRim.Surface.Occupied>上面已经有{0}。</DepthRim.Surface.Occupied>
+  <!-- EN: There is no room for the hull at {0}. -->
+  <DepthRim.Surface.NoRoom>{0}没有地方放得下船体。</DepthRim.Surface.NoRoom>
+  <!-- EN: Surfacing -->
+  <DepthRim.Surface.Surfacing>上浮中</DepthRim.Surface.Surfacing>
+  <!-- EN: Surfaced -->
+  <DepthRim.Surface.LetterLabel>浮出海面</DepthRim.Surface.LetterLabel>
+  <!-- EN: {0} blew its ballast and broke the surface. The hull is riding the open sea.\n\nDive again from the helm when you are ready. -->
+  <DepthRim.Surface.LetterText>{0}吹除压载，冲出了海面，船体正浮在开放海面上。\n\n准备好之后从舰桥下潜。</DepthRim.Surface.LetterText>
+
+  <!-- Diving from the surface -->
+  <!-- EN: Flood the ballast and sink back into the ocean below, then on down to the chosen depth. Everything on the hull goes with it; whatever is off the hull stays behind. -->
+  <DepthRim.Surface.DiveDesc>注水入压载舱，沉回下方海洋，再下潜到选择的深度。船体上的一切都会跟着走；不在船体上的东西留在原地。</DepthRim.Surface.DiveDesc>
+  <!-- EN: The submarine is not on the surface. -->
+  <DepthRim.Surface.NotSurfaced>潜艇不在水面上。</DepthRim.Surface.NotSurfaced>
+  <!-- EN: The helm is not on a hull held by keel frames. -->
+  <DepthRim.Surface.NotOnHull>舰桥不在龙骨框架撑住的船体上。</DepthRim.Surface.NotOnHull>
+  <!-- EN: There is no free, navigable ocean below. -->
+  <DepthRim.Surface.NoSeaBelow>下面没有空着、可以航行的海。</DepthRim.Surface.NoSeaBelow>
+  <!-- EN: Diving -->
+  <DepthRim.Surface.Diving>下潜中</DepthRim.Surface.Diving>
+  <!-- EN: {0} slipped beneath the surface and is resting in the shallows. -->
+  <DepthRim.Surface.Dived>{0}沉入水面之下，停在浅海。</DepthRim.Surface.Dived>
+
+  <!-- Ice-breaking surfacing -->
+  <!-- EN: Break through ice -->
+  <DepthRim.IceBreach.Label>破冰上浮</DepthRim.IceBreach.Label>
+  <!-- EN: Press up against the ice for an hour, then blow the main ballast to break through. Success depends on the ice thickness, the temperature and the size of the hull. -->
+  <DepthRim.IceBreach.Desc>贴住冰底一小时，然后紧急吹除主压载把冰顶破。成功与否取决于冰厚、气温与船体大小。</DepthRim.IceBreach.Desc>
+  <!-- EN: No ice-breaker frame aboard. -->
+  <DepthRim.IceBreach.NoFrame>船上没有破冰结构。</DepthRim.IceBreach.NoFrame>
+  <!-- EN: Reflooding and recharging the ballast: {0} left. -->
+  <DepthRim.IceBreach.Cooldown>压载舱重新注水、充气中：还要{0}。</DepthRim.IceBreach.Cooldown>
+  <!-- EN: There is no ice above. Surface normally. -->
+  <DepthRim.IceBreach.NoIce>上面没有冰，直接上浮。</DepthRim.IceBreach.NoIce>
+  <!-- EN: The ice is {0} m thick, more than the {1} m the ice-breaker frame can take. -->
+  <DepthRim.IceBreach.TooThick>冰厚 {0} m，超过破冰结构的上限 {1} m。</DepthRim.IceBreach.TooThick>
+  <!-- EN: Hovering under the ice, about to break through. -->
+  <DepthRim.IceBreach.Hovering>正在冰下悬停，准备顶冰。</DepthRim.IceBreach.Hovering>
+  <!-- EN: {0} is rising slowly against the ice. It will blow its ballast in an hour. -->
+  <DepthRim.IceBreach.Begin>{0}正缓缓上升贴住冰底，一小时后吹除压载。</DepthRim.IceBreach.Begin>
+  <!-- EN: {0} gave up breaking the ice: {1} -->
+  <DepthRim.IceBreach.Cancelled>{0}放弃破冰：{1}</DepthRim.IceBreach.Cancelled>
+  <!-- EN: cancelled. -->
+  <DepthRim.IceBreach.CancelledByPlayer>已取消。</DepthRim.IceBreach.CancelledByPlayer>
+  <!-- EN: the submarine moved or changed depth. -->
+  <DepthRim.IceBreach.CancelledMoved>潜艇移动或改变了深度。</DepthRim.IceBreach.CancelledMoved>
+  <!-- EN: Stop hovering -->
+  <DepthRim.IceBreach.CancelLabel>停止悬停</DepthRim.IceBreach.CancelLabel>
+  <!-- EN: Call off the ice breach. The ballast blows in {0}. -->
+  <DepthRim.IceBreach.CancelDesc>取消破冰。压载将在{0}后吹除。</DepthRim.IceBreach.CancelDesc>
+  <!-- EN: Hovering under the ice: breaking through in {0} -->
+  <DepthRim.IceBreach.InspectHovering>冰下悬停：{0}后顶冰</DepthRim.IceBreach.InspectHovering>
+  <!-- EN: Ice held -->
+  <DepthRim.IceBreach.StuckLabel>冰顶不动</DepthRim.IceBreach.StuckLabel>
+  <!-- EN: {0} slammed into the ice, {1} m thick, and could not move it. Lift ratio: {2}. The ice-breaker frames took the blow.\n\nFind thinner ice, a lead, or a bigger hull. -->
+  <DepthRim.IceBreach.StuckText>{0}撞上 {1} m 厚的冰层，却完全顶不动。上浮比：{2}。破冰结构承受了冲击。\n\n找薄一点的冰、冰间水道，或换一艘更大的船。</DepthRim.IceBreach.StuckText>
+  <!-- EN: Ice cracked -->
+  <DepthRim.IceBreach.PartialLabel>冰被顶裂</DepthRim.IceBreach.PartialLabel>
+  <!-- EN: {0} cracked the ice, {1} m thick, but did not break through. Lift ratio: {2}.\n\nCracked ice gives way more easily: try again within a day. -->
+  <DepthRim.IceBreach.PartialText>{0}把 {1} m 厚的冰层顶裂了，但没有穿透。上浮比：{2}。\n\n裂过的冰比较容易顶破，在一天内再试一次。</DepthRim.IceBreach.PartialText>
+  <!-- EN: Broke through the ice -->
+  <DepthRim.IceBreach.SurfacedLabel>破冰出水</DepthRim.IceBreach.SurfacedLabel>
+  <!-- EN: {0} broke through {1} m of sea ice with a lift ratio of {2}.\n\nThe water around the hull will freeze over again. Dive before the ice grows thicker than 0.4 m. -->
+  <DepthRim.IceBreach.SurfacedText>{0}顶破了 {1} m 厚的海冰，上浮比 {2}。\n\n船体四周的水会重新结冰，在冰长到 0.4 m 之前下潜。</DepthRim.IceBreach.SurfacedText>
+  <!-- EN: The hull burst through so hard that the ice shattered far around it. -->
+  <DepthRim.IceBreach.Violent>船体冲出得太猛，四周的冰碎了一大片。</DepthRim.IceBreach.Violent>
+  <!-- EN: The hull is frozen in: {0} m of ice around it, more than {1} m. Break free with the ice-breaker frame. -->
+  <DepthRim.IceBreach.FrozenIn>船体被冻住了：四周的冰厚 {0} m，超过 {1} m。用破冰结构把冰撞开。</DepthRim.IceBreach.FrozenIn>
+  <!-- EN: The hull is not frozen in. -->
+  <DepthRim.IceBreach.NotFrozen>船体没有被冻住。</DepthRim.IceBreach.NotFrozen>
+  <!-- EN: Break free -->
+  <DepthRim.IceBreach.BreakFreeLabel>撞开冻冰</DepthRim.IceBreach.BreakFreeLabel>
+  <!-- EN: Ram the ice around the hull with the ice-breaker frames until it is open water again. The frames share {0} damage. -->
+  <DepthRim.IceBreach.BreakFreeDesc>用破冰结构撞开船体四周的冰，让它变回开放水。破冰结构平分 {0} 点伤害。</DepthRim.IceBreach.BreakFreeDesc>
+  <!-- EN: The ice around the hull is broken open. -->
+  <DepthRim.IceBreach.BrokeFree>船体四周的冰已经撞开。</DepthRim.IceBreach.BrokeFree>
+  <!-- EN: Breaks ice up to {0} m -->
+  <DepthRim.IceBreach.FrameLimit>可破冰厚 {0} m</DepthRim.IceBreach.FrameLimit>
+  <!-- EN: Must be under a roof: the frame braces the cabin roof. -->
+  <DepthRim.IceBreach.NeedsRoof>要盖在屋顶下：破冰结构要顶住舱顶。</DepthRim.IceBreach.NeedsRoof>
+  <!-- EN: {0}, {1} m thick -->
+  <DepthRim.IceBreach.SiteInspect>{0}，厚 {1} m</DepthRim.IceBreach.SiteInspect>
+
+  <!-- Measuring the ice -->
+  <!-- EN: Measure ice -->
+  <DepthRim.IceBreach.MeasureLabel>量测冰层</DepthRim.IceBreach.MeasureLabel>
+  <!-- EN: Sound the ice above with the upward sonar and estimate whether the submarine can break through. -->
+  <DepthRim.IceBreach.MeasureDesc>用上视声呐量测上方的冰，估计潜艇能不能顶破。</DepthRim.IceBreach.MeasureDesc>
+  <!-- EN: {0} above: you can surface normally. -->
+  <DepthRim.IceBreach.MeasureOpen>上方是{0}：可以直接上浮。</DepthRim.IceBreach.MeasureOpen>
+  <!-- EN: Ice above: {0}, {1} m thick{2}.\nAir temperature: {3} °C, flexural strength {4} MPa.\nHull: {5} cells.\n\nEstimated lift ratio: {6} → {7} -->
+  <DepthRim.IceBreach.MeasureText>上方的冰：{0}，厚 {1} m{2}。\n气温：{3} °C，抗弯强度 {4} MPa。\n船体：{5} 格。\n\n预估上浮比：{6} → {7}</DepthRim.IceBreach.MeasureText>
+  <!-- EN: , a lead has opened here -->
+  <DepthRim.IceBreach.MeasureLead>，这里裂开了一道冰间水道</DepthRim.IceBreach.MeasureLead>
+  <!-- EN: too thick for the ice-breaker frame -->
+  <DepthRim.IceBreach.Result.TooThick>太厚，超过破冰结构的上限</DepthRim.IceBreach.Result.TooThick>
+  <!-- EN: the ice will not move -->
+  <DepthRim.IceBreach.Result.Stuck>顶不动</DepthRim.IceBreach.Result.Stuck>
+  <!-- EN: the ice will crack but not break -->
+  <DepthRim.IceBreach.Result.Partial>会顶裂但顶不穿</DepthRim.IceBreach.Result.Partial>
+  <!-- EN: breaks through -->
+  <DepthRim.IceBreach.Result.Surfaced>顶得破</DepthRim.IceBreach.Result.Surfaced>
+  <!-- EN: bursts through violently -->
+  <DepthRim.IceBreach.Result.Violent>猛烈冲出</DepthRim.IceBreach.Result.Violent>
+
+  <!-- EN: open sea -->
+  <DepthRim.IceKind.None>开放海面</DepthRim.IceKind.None>
+  <!-- EN: first-year sea ice -->
+  <DepthRim.IceKind.FirstYear>一年冰</DepthRim.IceKind.FirstYear>
+  <!-- EN: multi-year sea ice -->
+  <DepthRim.IceKind.MultiYear>多年冰</DepthRim.IceKind.MultiYear>
+  <!-- EN: ice shelf -->
+  <DepthRim.IceKind.Shelf>冰棚</DepthRim.IceKind.Shelf>
+
+  <!-- 海岸造船（M1）：湾里造好的船下水 -->
+  <!-- EN: There are no ballast tanks on this hull: it cannot dive. -->
+  <DepthRim.Ballast.None>船体上没有压载水舱，不能下潜。</DepthRim.Ballast.None>
+  <!-- EN: Ballast: none. -->
+  <DepthRim.Ballast.InspectNone>压载：没有。</DepthRim.Ballast.InspectNone>
+  <!-- EN: Ballast: {0} tanks, lifting {1} of {2} hull cells. -->
+  <DepthRim.Ballast.Inspect>压载：{0} 座，撑得住 {1} 格，船体 {2} 格。</DepthRim.Ballast.Inspect>
+  <!-- EN: Not enough: depth changes take {0}x as long. -->
+  <DepthRim.Ballast.InspectShort>不够：换深度要 {0} 倍的时间。</DepthRim.Ballast.InspectShort>
+  <!-- EN: Get everyone off the open deck first: {0}. -->
+  <DepthRim.Dive.DeckOccupied>甲板上还有人，先让他们进舱或下船：{0}。</DepthRim.Dive.DeckOccupied>
+  <!-- EN: Hull not rated for this depth -->
+  <DepthRim.HullWarn.Title>船壳撑不住这个深度</DepthRim.HullWarn.Title>
+  <!-- EN: Target depth: {0}
+Hull rating: {1} (weakest piece: {2})
+Over by {3} tier(s).
+
+The outward walls will be crushed bit by bit: the weakest loses about {4} HP a day. Once they break, the sea comes in.
+
+Dive anyway? -->
+  <DepthRim.HullWarn.Text>目标深度：{0}
+船壳能耐：{1}，最弱的一块：{2}
+超出 {3} 级
+
+最弱的舱壁每天约损失 {4} HP，直到海水灌进来。
+
+仍然下潜？</DepthRim.HullWarn.Text>
+  <!-- EN: Hull overloaded -->
+  <DepthRim.HullWarn.AlertLabel>船壳超载</DepthRim.HullWarn.AlertLabel>
+  <!-- EN: These submarines are deeper than their hull is rated for. Their outward walls are being crushed; rise or rebuild them with stronger walls. -->
+  <DepthRim.HullWarn.AlertDesc>这些潜艇在比船壳能耐更深的地方，朝外的舱壁正在被压坏。往上，或换成更耐压的墙。</DepthRim.HullWarn.AlertDesc>
+  <!-- EN: Hull overloaded: rated for {0}. -->
+  <DepthRim.HullWarn.Inspect>船壳超载：只撑得住{0}。</DepthRim.HullWarn.Inspect>
+  <!-- EN: Rising to surface. -->
+  <DepthRim.Surface.InspectPending>正在往上，到浅海就上浮。</DepthRim.Surface.InspectPending>
+  <!-- EN: {0} is rising from the {1} and will surface once it reaches the shallows. -->
+  <DepthRim.Surface.Ascending>{0}正从{1}往上，到了浅海就上浮。</DepthRim.Surface.Ascending>
+  <!-- EN: {0} reached the shallows but cannot surface: {1} -->
+  <DepthRim.Surface.AscendBlocked>{0}到了浅海，但不能上浮：{1}</DepthRim.Surface.AscendBlocked>
+  <!-- EN: Launch -->
+  <DepthRim.Launch.Label>下水</DepthRim.Launch.Label>
+  <!-- EN: Take the ship out of the bay onto the open sea, with everyone and everything aboard. Dock at the helm to come back. -->
+  <DepthRim.Launch.Desc>把船开出海湾到外海，船上的人与物都会跟着走。回来时在舰桥选择停靠。</DepthRim.Launch.Desc>
+  <!-- EN: The ship is not in a coastal colony. -->
+  <DepthRim.Launch.NotInPort>船不在海岸殖民地。</DepthRim.Launch.NotInPort>
+  <!-- EN: The helm has no power. -->
+  <DepthRim.Launch.NoPower>舰桥没有电。</DepthRim.Launch.NoPower>
+  <!-- EN: Retract the gangway first. -->
+  <DepthRim.Launch.GangwayOut>先把舷梯收起来。</DepthRim.Launch.GangwayOut>
+  <!-- EN: There is no open sea next to the colony to sail out to. -->
+  <DepthRim.Launch.NoSea>殖民地旁边没有可以开出去的开放海面。</DepthRim.Launch.NoSea>
+  <!-- EN: Launching -->
+  <DepthRim.Launch.Launching>下水中</DepthRim.Launch.Launching>
+  <!-- EN: Ship launched -->
+  <DepthRim.Launch.LetterLabel>船已下水</DepthRim.Launch.LetterLabel>
+  <!-- EN: The ship has left the bay and is now floating at {0}. -->
+  <DepthRim.Launch.LetterText>船已经开出海湾，现在浮在{0}。</DepthRim.Launch.LetterText>
+
+  <!-- 水面航行（M2） -->
+  <!-- EN: Sail to... -->
+  <DepthRim.Sail.Option>航行到……</DepthRim.Sail.Option>
+  <!-- EN: Ship {0} -->
+  <DepthRim.Sail.DefaultName>船 {0}</DepthRim.Sail.DefaultName>
+  <!-- EN: Stop here -->
+  <DepthRim.Sail.Stop>就地停船</DepthRim.Sail.Stop>
+  <!-- EN: Stop the ship where it is now. If there is already a sea site here, the ship moors at it. -->
+  <DepthRim.Sail.StopDesc>让船停在现在的位置。这一格已经有海面地点的话，就停靠在那里。</DepthRim.Sail.StopDesc>
+  <!-- EN: Stop the ship first. -->
+  <DepthRim.Sail.StopFirst>先把船停下来。</DepthRim.Sail.StopFirst>
+  <!-- EN: The ship is not floating on the open sea. -->
+  <DepthRim.Sail.NotAtSea>船不是浮在开放海面上。</DepthRim.Sail.NotAtSea>
+  <!-- EN: The ship is already under way. -->
+  <DepthRim.Sail.AlreadyUnderWay>船已经在航行中。</DepthRim.Sail.AlreadyUnderWay>
+  <!-- EN: No working surface thruster aboard. -->
+  <!-- EN: No working surface thruster aboard. -->
+  <DepthRim.Sail.NoThruster>船上没有能运作的水面推进器。</DepthRim.Sail.NoThruster>
+  <!-- EN: The batteries aboard cannot run the thrusters for a single tile. -->
+  <DepthRim.Sail.NoCharge>船上电池的电连一格都走不了。</DepthRim.Sail.NoCharge>
+  <!-- EN: Pick a tile on the surface. -->
+  <DepthRim.Sail.NotSurface>请选地表上的格子。</DepthRim.Sail.NotSurface>
+  <!-- EN: The ship is already here. -->
+  <DepthRim.Sail.Here>船已经在这里了。</DepthRim.Sail.Here>
+  <!-- EN: Not open sea. -->
+  <DepthRim.Sail.NotOpenSea>不是开放海面。</DepthRim.Sail.NotOpenSea>
+  <!-- EN: Too far: {0} tiles, the batteries last {1}. -->
+  <DepthRim.Sail.OutOfRange>太远：要走 {0} 格，电池只够 {1} 格。</DepthRim.Sail.OutOfRange>
+  <!-- EN: {0} tiles, about {1} -->
+  <DepthRim.Sail.Eta>{0} 格，约 {1}</DepthRim.Sail.Eta>
+  <!-- EN: Retracting the gangway; the ship sails once it is in. -->
+  <DepthRim.Sail.RetractingGangway>正在收起舷梯，收好就出航。</DepthRim.Sail.RetractingGangway>
+  <!-- EN: The gangway could not be retracted: the ship stays. -->
+  <DepthRim.Sail.GangwayStuck>舷梯收不起来：船留在原地。</DepthRim.Sail.GangwayStuck>
+  <!-- EN: Casting off -->
+  <DepthRim.Sail.Departing>出航中</DepthRim.Sail.Departing>
+  <!-- EN: {0} is under way: {1} tiles to go. -->
+  <DepthRim.Sail.Departed>{0}出航了：还有 {1} 格。</DepthRim.Sail.Departed>
+  <!-- EN: {0}: the sea ahead has frozen over. The ship stops here. -->
+  <DepthRim.Sail.BlockedAhead>{0}：前方的海结冰了，船停在这里。</DepthRim.Sail.BlockedAhead>
+  <!-- EN: {0} has stopped. -->
+  <DepthRim.Sail.Arrived>{0}已经停船。</DepthRim.Sail.Arrived>
+  <!-- EN: {0} stopped next to {1}: there is no room to moor there. -->
+  <DepthRim.Sail.ArrivedNoRoom>{0}停在{1}旁边：那里没有地方停靠。</DepthRim.Sail.ArrivedNoRoom>
+  <!-- EN: {0} has moored at {1}. -->
+  <DepthRim.Sail.ArrivedAt>{0}停靠在{1}。</DepthRim.Sail.ArrivedAt>
+  <!-- EN: {0} has arrived at {1}. Choose where to moor. -->
+  <DepthRim.Sail.ArrivedChooseBerth>{0}抵达{1}，选择停靠位置。</DepthRim.Sail.ArrivedChooseBerth>
+  <!-- EN: Mooring -->
+  <DepthRim.Sail.Mooring>停靠中</DepthRim.Sail.Mooring>
+  <!-- EN: Under way: {0} tiles to go, thrust {1} -->
+  <DepthRim.Sail.InspectUnderWay>航行中：还有 {0} 格，推力 {1}</DepthRim.Sail.InspectUnderWay>
+  <!-- EN: Drifting: no thrust, {0} tiles to go -->
+  <DepthRim.Sail.InspectStalled>漂流中：没有推力，还有 {0} 格</DepthRim.Sail.InspectStalled>
+
+  <!-- 潜水钟与船体吊架（M5） -->
+  <!-- EN: Lower bell -->
+  <DepthRim.Bell.LowerLabel>下钟</DepthRim.Bell.LowerLabel>
+  <!-- EN: Lower the diving bell straight down to the seabed below. Whoever and whatever is in the bell steps out at the bottom. The winch only turns while the hull crane has power. -->
+  <DepthRim.Bell.LowerDesc>把潜水钟垂直放到正下方的海床。钟里的人和东西到了底就出来。绞盘只有吊架有电时才会转。</DepthRim.Bell.LowerDesc>
+  <!-- EN: Raise bell -->
+  <DepthRim.Bell.RaiseLabel>收钟</DepthRim.Bell.RaiseLabel>
+  <!-- EN: Haul the bell back up to the hull crane. Only those who have climbed into the bell come up; anyone still out on the seabed stays there. -->
+  <DepthRim.Bell.RaiseDesc>把钟吊回吊架。只有已经进钟的人会上来；还在海床上的人留在那里。</DepthRim.Bell.RaiseDesc>
+  <!-- EN: Abandon bell -->
+  <DepthRim.Bell.AbandonLabel>放弃潜水钟</DepthRim.Bell.AbandonLabel>
+  <!-- EN: Cut the bell loose. Anyone still on the seabed is left behind with no air supply. -->
+  <DepthRim.Bell.AbandonDesc>割断潜水钟。还在海床上的人会被留下，没有空气供应。</DepthRim.Bell.AbandonDesc>
+  <!-- EN: Abandon the diving bell? If it is on the seabed, the bell and anyone down there are left behind with no air supply and no way back up. -->
+  <DepthRim.Bell.AbandonConfirm>要放弃潜水钟吗？如果钟在海床上，钟和下面的人都会被留下，没有氧气供应，也上不来。</DepthRim.Bell.AbandonConfirm>
+  <!-- EN: Climb into {0} -->
+  <DepthRim.Bell.BoardOption>进入{0}</DepthRim.Bell.BoardOption>
+  <!-- EN: full: {0} people at most -->
+  <DepthRim.Bell.Full>满了：最多 {0} 人</DepthRim.Bell.Full>
+  <!-- EN: Unload bell -->
+  <DepthRim.Bell.Unload>卸下钟内</DepthRim.Bell.Unload>
+  <!-- EN: Let everyone and everything out of the bell here. -->
+  <DepthRim.Bell.UnloadDesc>让钟里的人和东西在这里出来。</DepthRim.Bell.UnloadDesc>
+  <!-- EN: Aboard: {0}/{1} -->
+  <DepthRim.Bell.Aboard>钟内：{0}/{1}</DepthRim.Bell.Aboard>
+  <!-- EN: Air: supplied by the hull crane -->
+  <DepthRim.Bell.AirSupplied>氧气：由吊架供应</DepthRim.Bell.AirSupplied>
+  <!-- EN: Air: no supply, reserve lasts about {0} -->
+  <DepthRim.Bell.AirReserve>氧气：没有供应，残气约撑 {0}</DepthRim.Bell.AirReserve>
+  <!-- EN: Cut loose: no hull crane is holding this bell. -->
+  <DepthRim.Bell.Lost>失联：没有吊架吊着这台钟。</DepthRim.Bell.Lost>
+  <!-- EN: The ship is under way. -->
+  <DepthRim.Bell.UnderWay>船正在航行。</DepthRim.Bell.UnderWay>
+  <!-- EN: No sea below: a harbour sits on land. Take the ship out to sea to lower the bell. -->
+  <DepthRim.Bell.InPort>下面没有海：港口在陆地上。把船开出海才能下钟。</DepthRim.Bell.InPort>
+  <!-- EN: The hull crane is not on a ship at sea or a submarine. -->
+  <DepthRim.Bell.NotAtSea>吊架不在海上的船或潜艇上。</DepthRim.Bell.NotAtSea>
+  <!-- EN: There is no sea below here. -->
+  <DepthRim.Bell.NoSeaBelow>这里下面没有海。</DepthRim.Bell.NoSeaBelow>
+  <!-- EN: The bell is not stowed. -->
+  <DepthRim.Bell.Busy>钟不在吊架上。</DepthRim.Bell.Busy>
+  <!-- EN: No diving bell within {0} cells of the hull crane. -->
+  <DepthRim.Bell.NoBell>吊架旁 {0} 格内没有潜水钟。</DepthRim.Bell.NoBell>
+  <!-- EN: The hull crane has no power. -->
+  <DepthRim.Bell.NoPower>吊架没有电。</DepthRim.Bell.NoPower>
+  <!-- EN: The bell is not on the seabed. -->
+  <DepthRim.Bell.NotDeployed>钟不在海床上。</DepthRim.Bell.NotDeployed>
+  <!-- EN: Lowering the bell: about {0} with power. -->
+  <DepthRim.Bell.Lowering>正在下钟：有电的话约 {0}。</DepthRim.Bell.Lowering>
+  <!-- EN: Raising the bell: about {0} with power. -->
+  <DepthRim.Bell.Raising>正在收钟：有电的话约 {0}。</DepthRim.Bell.Raising>
+  <!-- EN: {0} colonists are still out on the seabed and will stay there. -->
+  <DepthRim.Bell.PeopleLeftBelow>还有 {0} 名殖民者在海床上，他们会留在那里。</DepthRim.Bell.PeopleLeftBelow>
+  <!-- EN: The diving bell has been destroyed. -->
+  <DepthRim.Bell.Destroyed>潜水钟被毁了。</DepthRim.Bell.Destroyed>
+  <!-- EN: There is nowhere on the seabed below for the bell to settle. -->
+  <DepthRim.Bell.NoLandingSpot>下面的海床没有可以放钟的地方。</DepthRim.Bell.NoLandingSpot>
+  <!-- EN: The diving bell has reached the seabed. -->
+  <DepthRim.Bell.Landed>潜水钟到达海床。</DepthRim.Bell.Landed>
+  <!-- EN: No room beside the hull crane to set the bell down: clear the deck. -->
+  <DepthRim.Bell.NoStowRoom>吊架旁没有地方放钟：先清出甲板。</DepthRim.Bell.NoStowRoom>
+  <!-- EN: The diving bell is back on deck. -->
+  <DepthRim.Bell.Stowed>潜水钟回到甲板上了。</DepthRim.Bell.Stowed>
+  <!-- EN: Diving bell lost -->
+  <DepthRim.Bell.LostLabel>潜水钟失联</DepthRim.Bell.LostLabel>
+  <!-- EN: The diving bell has been cut loose on the seabed and can no longer be raised. Another vessel above the same spot can lower its own bell to reach anyone down there. -->
+  <DepthRim.Bell.LostText>潜水钟在海床上被割断了，再也收不回来。同一处上方的其他船舰可以放下自己的潜水钟去接人。</DepthRim.Bell.LostText>
+  <!-- EN: Bell: stowed -->
+  <DepthRim.Bell.StateStowed>潜水钟：在吊架上</DepthRim.Bell.StateStowed>
+  <!-- EN: Bell: none within reach -->
+  <DepthRim.Bell.StateNoBell>潜水钟：旁边没有</DepthRim.Bell.StateNoBell>
+  <!-- EN: Bell: lowering {0} -->
+  <DepthRim.Bell.StateLowering>潜水钟：下放中 {0}</DepthRim.Bell.StateLowering>
+  <!-- EN: Bell: raising {0} -->
+  <DepthRim.Bell.StateRaising>潜水钟：回收中 {0}</DepthRim.Bell.StateRaising>
+  <!-- EN: Bell: on the seabed -->
+  <DepthRim.Bell.StateDeployed>潜水钟：在海床上</DepthRim.Bell.StateDeployed>
+  <!-- EN: , paused: no power -->
+  <DepthRim.Bell.Paused>，暂停：没有电</DepthRim.Bell.Paused>
+  <!-- EN: The diving bell is not back on deck. -->
+  <DepthRim.Bell.NotStowed>潜水钟还没收回。</DepthRim.Bell.NotStowed>
+
+  <!-- 靠岸（M3） -->
+  <!-- EN: Dock at {0}... -->
+  <DepthRim.Dock.Option>靠岸：{0}……</DepthRim.Dock.Option>
+  <DepthRim.Dock.Coast>海岸</DepthRim.Dock.Coast>
+  <DepthRim.Dock.LandingSite>{0}的停泊点</DepthRim.Dock.LandingSite>
+  <!-- EN: Dock... -->
+  <DepthRim.Dock.OptionNoColony>靠岸……</DepthRim.Dock.OptionNoColony>
+  <!-- EN: None of your coastal colonies is next to this tile. -->
+  <DepthRim.Dock.NoColony>这一格旁边没有你的海岸殖民地。</DepthRim.Dock.NoColony>
+  <!-- EN: Choose berth -->
+  <DepthRim.Dock.Label>选泊位</DepthRim.Dock.Label>
+  <!-- EN: Choose where the ship berths in the colony's waters and which way it faces. The ship comes in from the open sea on its own. -->
+  <DepthRim.Dock.Desc>选船在殖民地水域停在哪里、船头朝哪边。船会自己从外海开进来。</DepthRim.Dock.Desc>
+  <!-- EN: {0} / {1}: turn the ship -->
+  <DepthRim.Dock.RotateHint>{0}／{1}：转船</DepthRim.Dock.RotateHint>
+  <!-- EN: Outside the map. -->
+  <DepthRim.Dock.OutOfBounds>超出地图。</DepthRim.Dock.OutOfBounds>
+  <!-- EN: Not open water the hull can float on. -->
+  <DepthRim.Dock.NotWater>不是船体能浮的水面。</DepthRim.Dock.NotWater>
+  <!-- EN: No room near the berth to turn the ship. -->
+  <!-- EN: No room near the berth to turn the ship. -->
+  <DepthRim.Dock.NoTurningRoom>泊位旁没有让船回转的空间。</DepthRim.Dock.NoTurningRoom>
+  <!-- EN: No water route wide enough for the ship from the open sea. -->
+  <DepthRim.Dock.NoRoute>从外海进来的水路不够船宽。</DepthRim.Dock.NoRoute>
+  <!-- EN: No gangway will reach the shore from here: nobody can walk on or off. -->
+  <DepthRim.Dock.GangwayWontReach>这里的舷梯搆不到岸：停好后不能上下船。</DepthRim.Dock.GangwayWontReach>
+  <!-- EN: The ship could not be turned to that heading. -->
+  <DepthRim.Dock.CannotRotate>船转不到那个朝向。</DepthRim.Dock.CannotRotate>
+  <!-- EN: Docking -->
+  <DepthRim.Dock.Docking>靠岸中</DepthRim.Dock.Docking>
+  <!-- EN: Ship docked -->
+  <DepthRim.Dock.LetterLabel>船已靠岸</DepthRim.Dock.LetterLabel>
+  <!-- EN: {0} has berthed at {1}. -->
+  <DepthRim.Dock.LetterText>{0}已经停靠在{1}。</DepthRim.Dock.LetterText>
+  <!-- EN: No gangway reaches the shore: build one on the deck facing land to walk on and off. -->
+  <DepthRim.Dock.NoGangwayAshore>没有舷梯接到岸上：在甲板上朝陆地盖一座舷梯才能上下船。</DepthRim.Dock.NoGangwayAshore>
+  <!-- EN: {0} is off {1}. Use Dock on the helm to choose a berth. -->
+  <DepthRim.Dock.ArrivedOffColony>{0}到了{1}外海。用舰桥的“靠岸”选泊位。</DepthRim.Dock.ArrivedOffColony>
+  <!-- EN: Docking cancelled: {0} waits in the sea off {1}. -->
+  <DepthRim.Dock.Cancelled>取消靠岸：{0}停在{1}外海。</DepthRim.Dock.Cancelled>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>[DepthRim] Auto test harness</name>
+  <author>Aoba</author>
+  <packageId>DepthRim.AutoTest</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Development only. Starts the "Hunted from Orbit" scenario, runs checks and quits when the game is launched with -depthrimautotest. Does nothing otherwise. Do not enable in a normal game.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+    <li>
+      <packageId>DepthRim.Core</packageId>
+      <displayName>DepthRim</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>DepthRim.Core</li>
+  </loadAfter>
+</ModMetaData>

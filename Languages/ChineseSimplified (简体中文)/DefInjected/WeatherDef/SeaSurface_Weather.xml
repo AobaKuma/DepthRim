@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: rough sea -->
+  <DepthRim_RoughSea.label>恶劣海况</DepthRim_RoughSea.label>
+  <!-- EN: A hard wind is driving the sea into steep, breaking waves. Spray washes over low decks: things stored outside can be carried off, structures at the water's edge take a pounding, and anyone outside without a safety line can be swept away. -->
+  <DepthRim_RoughSea.description>强风把海面推成又陡又碎的大浪，浪花漫过低矮的甲板：户外存放的东西会被卷走，海边的建筑被浪拍打受损，舱外没扣安全绳的人可能被冲进海里。</DepthRim_RoughSea.description>
+  
+  <!-- EN: storm at sea -->
+  <DepthRim_RoughSeaStorm.label>海上暴风雨</DepthRim_RoughSeaStorm.label>
+  <!-- EN: A full storm over open water: driving rain, lightning and waves breaking across the decks. Anything outside is at risk, and nobody should be out without a safety line. -->
+  <DepthRim_RoughSeaStorm.description>开放海面上的一场大暴风雨：暴雨、雷击，山一样的大浪直接打过甲板。户外存放的东西很快就会被卷走，海边的建筑会被打得很惨，没扣安全绳的人不应该待在舱外。大雨也会降低移动速度与射击准确度。</DepthRim_RoughSeaStorm.description>
+  
+</LanguageData>

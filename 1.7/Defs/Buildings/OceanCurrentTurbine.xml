@@ -15,7 +15,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DR_OceanCurrentTurbine</defName>
     <label>ocean current turbine</label>
-    <description>A ducted turbine anchored to the sea floor, driven by the current rather than the wind. It only runs while the whole machine is under water, and the water has to be able to flow through it: walls, rocks and other turbines in the current path cut its output.\n\nCurrents are strongest in the shallows and fade with depth, so a turbine on the abyssal seabed produces noticeably less than one near the surface. Storms push more water through the shallows; the deep stays calm.</description>
+    <description>A ducted turbine anchored to the seabed and driven by the ocean current. It must be fully underwater with a clear current path. Currents are strongest in the shallows.</description>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
       <texPath>Thing/DR_CurrentTurbine/CurrentTurbine</texPath>

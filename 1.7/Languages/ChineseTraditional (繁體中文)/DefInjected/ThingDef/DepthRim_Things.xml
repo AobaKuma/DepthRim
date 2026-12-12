@@ -8,9 +8,9 @@
   <DepthRim_IceShaftBottom.description>升降井的井底平台。籠子會升回地表基地。</DepthRim_IceShaftBottom.description>
 
   <DepthRim_WatertightDoor.label>水密門</DepthRim_WatertightDoor.label>
-  <DepthRim_WatertightDoor.description>加了密封墊的厚重鋼門。門的任一側水深超過頭頂時，沒有可用潛水服的殖民者不會自己走過去（徵召中仍然可以）。受損的水密門滲水量遠低於一般牆。</DepthRim_WatertightDoor.description>
+  <DepthRim_WatertightDoor.description>加了密封墊的厚重鋼門。門的任一側水深超過頭頂時，沒有可用潛水服的殖民者不會自己走過去。受損的水密門滲水量遠低於一般牆。</DepthRim_WatertightDoor.description>
   <DepthRim_PressureHatch.label>耐壓艙門</DepthRim_PressureHatch.label>
-  <DepthRim_PressureHatch.description>以塑鋼鑄成、用多道卡榫鎖緊的厚重艙門，撐得住海床的水壓。通行規則和水密門一樣：一側淹水時，沒有可用潛水服的殖民者不會自己走過去（徵召中仍然可以）。潛艇只能潛到朝外海最弱的那面牆或門撐得住的深度，所以要下到變溫層以下，所有朝外的門都要換成耐壓艙門。</DepthRim_PressureHatch.description>
+  <DepthRim_PressureHatch.description>可承受海床水壓的厚重塑鋼艙門。要潛到變溫層以下，所有朝外的門都必須是耐壓艙門。</DepthRim_PressureHatch.description>
   <DepthRim_BilgePump.label>艙底排水泵</DepthRim_BilgePump.label>
   <DepthRim_BilgePump.description>把所在密閉艙室的積水抽出去的電動泵。抽不了和外海相通的開放水域。</DepthRim_BilgePump.description>
 
@@ -40,43 +40,39 @@
 
   <!-- 潛艇 -->
   <DepthRim_Keel.label>龍骨框架</DepthRim_Keel.label>
-  <DepthRim_Keel.description>把一段船體平台綁成一個整體的巨型耐壓框架。以鋼樑相連的龍骨框架構成一艘潛艇：覆蓋範圍內船體平台上的一切都會跟著離開。小型龍骨框架可以蓋在它的連結範圍內。\n\n只能蓋在船體平台上。</DepthRim_Keel.description>
+  <DepthRim_Keel.description>把船體平台結成一體的巨大耐壓框架。以鋼樑相連的龍骨架組成一艘潛艇，範圍內的一切都會跟著它走。\n\n只能蓋在船體平台上。</DepthRim_Keel.description>
   <DepthRim_KeelSmall.label>小型龍骨框架</DepthRim_KeelSmall.label>
   <DepthRim_KeelSmall.description>用於較小一段船體平台的輕型耐壓框架。本身沒有連結範圍：必須蓋在龍骨框架的連結範圍內，也只能連到龍骨框架。\n\n只能蓋在船體平台上。</DepthRim_KeelSmall.description>
   <DepthRim_BallastTank.label>壓載水艙</DepthRim_BallastTank.label>
-  <DepthRim_BallastTank.description>耐壓的水艙：灌水讓船體下沉、吹氣讓它上浮。船體上至少要有一座才能下潛或往下換深度；沒有的船只能浮在水面。
-
-每座撐得住 200 格船體。船體比壓載撐得住的大時還是能潛，但換深度變慢（最多 4 倍）。往上不需要壓載，但沒有的話最慢。
-
-要蓋在船體上（龍骨範圍內）才算。</DepthRim_BallastTank.description>
+  <DepthRim_BallastTank.description>耐壓的水艙：灌水讓船體下沉、吹氣讓它上浮。船體上至少要有一座才能下潛。</DepthRim_BallastTank.description>
   <DepthRim_Helm.label>潛艇艦橋</DepthRim_Helm.label>
   <DepthRim_Helm.description>所在潛艇的航行與下潛控制台。在這裡規劃航程、確認電池存量與整備狀態、設定巡航深度，並下令離港。</DepthRim_Helm.description>
   <DepthRim_Thruster.label>水下推進器</DepthRim_Thruster.label>
   <DepthRim_Thruster.description>裝在潛艇船體上的電動螺旋槳推進器。推力不大，但構造簡單、容易維修。只有潛艇航行時才從船上的電池全速取電，運轉時的噪音會被被動聲納聽見。</DepthRim_Thruster.description>
   <DepthRim_AdvancedThruster.label>先進水下推進器</DepthRim_AdvancedThruster.label>
   <DepthRim_AdvancedThruster.description>以磁流體推進的推進器，沒有任何轉動部件，直接以電磁力推動海水。推力與效率都遠勝螺旋槳，運轉時幾乎不發出聲音。</DepthRim_AdvancedThruster.description>
-  <DepthRim_BellDavit.label>潛水鐘吊架</DepthRim_BellDavit.label>
-  <DepthRim_BellDavit.description>把潛水鐘垂直放到船正下方的海床、再吊回來的絞盤與吊臂。只要有電就供氧給鐘；沒電時鐘收不回來，裡面的人開始用掉鐘裡的殘氣。\n\n蓋在船甲板或月池上，潛水鐘要放在 2 格內。在港口不能下鐘：港口下面沒有海。</DepthRim_BellDavit.description>
+  <DepthRim_HullCrane.label>船體吊架</DepthRim_HullCrane.label>
+  <DepthRim_HullCrane.description>裝在船舷的電動吊臂與絞盤，用來把潛水鐘或交通艇放下船舷、再吊回船上。\n\n蓋在甲板或月池上，面向海。</DepthRim_HullCrane.description>
   <DepthRim_DivingBell.label>潛水鐘</DepthRim_DivingBell.label>
-  <DepthRim_DivingBell.description>用纜繩從吊架吊下去的小型開底艙。最多坐兩個人加一點貨；到了底就走出來到海床上，回來時再進鐘被吊上去。\n\n鐘本身沒有耐壓等級：潛水員能不能在那個深度作業，看他們的潛水服和適應。鐘被毀的話，裡面的人和東西會掉在旁邊的海床上。</DepthRim_DivingBell.description>
+  <DepthRim_DivingBell.description>由船體吊架放下的小型開底艙，把潛水員送到海床再帶回來。</DepthRim_DivingBell.description>
   <DepthRim_SurfaceThruster.label>水面推進器</DepthRim_SurfaceThruster.label>
   <DepthRim_SurfaceThruster.description>讓船在水面上航行的柴電螺旋槳推進器。只有船在航行時才從船上的電池取電。在水下沒有作用：潛艇下潛之後要靠水下推進器移動。</DepthRim_SurfaceThruster.description>
 
   <DepthRim_ActiveSonar.label>主動聲納</DepthRim_ActiveSonar.label>
-  <DepthRim_ActiveSonar.description>裝在船體上的換能器陣列，發出強力聲脈衝再聆聽回波。看得很遠，但每一次發聲都在告訴別人你在哪裡：被動歸向魚雷會朝聽得到的最響的主動聲納衝過去。\n\n溫躍層會折射聲波：溫躍層另一側的目標只能在一半距離內聽見，躲在溫躍層裡的則是四分之三。</DepthRim_ActiveSonar.description>
+  <DepthRim_ActiveSonar.description>裝在船體上、發出聲波脈衝並接收回聲的陣列。看得遠，但每一次發聲都會向被動歸向魚雷暴露位置。</DepthRim_ActiveSonar.description>
   <DepthRim_PassiveSonar.label>被動聲納</DepthRim_PassiveSonar.label>
   <DepthRim_PassiveSonar.description>只聽不發的水聽器陣列。不發出任何聲音，歸向魚雷找不到它，但只聽得到近處的響亮聲音，例如推進器與來襲的魚雷。\n\n溫躍層對被動聲納一樣有遮蔽效果。</DepthRim_PassiveSonar.description>
 
   <DepthRim_Torpedo.label>魚雷</DepthRim_Torpedo.label>
   <DepthRim_Torpedo.description>重型魚雷，裝進魚雷發射管後射向地圖外的目標。只能走海路。戰鬥部、導引與酬載可以在裝配分頁更換。</DepthRim_Torpedo.description>
   <DepthRim_TorpedoTube.label>魚雷發射管</DepthRim_TorpedoTube.label>
-  <DepthRim_TorpedoTube.description>一對耐壓發射管，可裝兩枚魚雷，射向地圖外的目標。魚雷只能走海路，所以目標要從海上到得了。裝在這裡的反魚雷魚雷，會由火控聲納射向來襲的魚雷。\n\n需要電力。</DepthRim_TorpedoTube.description>
+  <DepthRim_TorpedoTube.description>一對耐壓發射管，對地圖外、走海路到得了的目標發射魚雷。裝在這裡的反魚雷魚雷由射控聲納發射。\n\n需要電力。</DepthRim_TorpedoTube.description>
   <DepthRim_AntiTorpedo.label>反魚雷魚雷</DepthRim_AntiTorpedo.label>
   <DepthRim_AntiTorpedo.description>短而快的攔截魚雷。裝進魚雷發射管後，火控聲納會自動把它射向朝這張地圖來的魚雷。只打魚雷。</DepthRim_AntiTorpedo.description>
   <DepthRim_SupercavitatingGun.label>超空泡近防砲</DepthRim_SupercavitatingGun.label>
-  <DepthRim_SupercavitatingGun.description>速射砲，彈鏢包在一層蒸氣泡裡，在水中也不減速。魚雷快抵達的最後一段，只要這張地圖上有聲納聽得到，它就會自己開火；每輪射擊都有不小的機會擊毀魚雷。\n\n需要電力與鋼製彈鏢。不需要火控。</DepthRim_SupercavitatingGun.description>
+  <DepthRim_SupercavitatingGun.description>鏢彈在水中也不減速的速射砲。會擊落這張地圖上聲納聽得到的來襲魚雷。\n\n需要電力與鋼製鏢彈。</DepthRim_SupercavitatingGun.description>
   <DepthRim_FireControlSonar.label>火控聲納</DepthRim_FireControlSonar.label>
-  <DepthRim_FireControlSonar.description>窄波束聲納，能把來襲的魚雷追得夠緊，引導反魚雷魚雷撞上去，一次兩枚。需要魚雷發射管裡裝著反魚雷魚雷，同一張地圖上也要有搜索聲納（主動或被動）先聽到魚雷。</DepthRim_FireControlSonar.description>
+  <DepthRim_FireControlSonar.description>窄波束聲納，能把來襲的魚雷追得夠緊，引導反魚雷魚雷撞上去，一次兩枚。需要魚雷發射管裡裝著反魚雷魚雷，同一張地圖上也要有搜索聲納先聽到魚雷。</DepthRim_FireControlSonar.description>
   <DepthRim_BoardingCraft.label>跳幫突擊艇</DepthRim_BoardingCraft.label>
   <DepthRim_BoardingCraft.description>矮胖的突擊艇，切穿船殼時不會破壞密閉，然後放出跳幫小隊。它會等他們回來；襲擊撤退時，存活的人爬回艇上，艇就離開。\n\n摧毀它，跳幫的人就回不了家。</DepthRim_BoardingCraft.description>
   <DepthRim_BoardingCraftIncoming.label>跳幫突擊艇（來襲中）</DepthRim_BoardingCraftIncoming.label>
@@ -84,13 +80,13 @@
   <DepthRim_MoonPool.label>月池</DepthRim_MoonPool.label>
   <DepthRim_MoonPool.description>甲板上一口密封的井，底下直通大海，可以在這裡建造、停靠與放出突擊艇。在上面建一艘突擊艇吧。</DepthRim_MoonPool.description>
   <DepthRim_PlayerBoardingCraft.label>突擊艇</DepthRim_PlayerBoardingCraft.label>
-  <DepthRim_PlayerBoardingCraft.description>你自己的突擊艇。殖民者從右鍵選單登艇，然後選海路 8 格內的任一海洋格出發。每格海路燒 5 化學燃料，燃料要夠來回才能出發。它會切入目標的密閉艙室而不破壞密閉；沒有艙室就降在海床上，再放出船員。\n\n必須造在月池上。</DepthRim_PlayerBoardingCraft.description>
+  <DepthRim_PlayerBoardingCraft.description>我方的跳幫突擊艇。載著登艦隊前往附近的船艦，切開對方的密封艙而不破壞密封。\n\n必須蓋在月池上。</DepthRim_PlayerBoardingCraft.description>
 
   <DepthRim_PlatformPillar.label>平台支柱</DepthRim_PlatformPillar.label>
-  <DepthRim_PlatformPillar.description>打進海床、高高伸出海面的巨大鋼筋混凝土支柱。完工時頂端會開出一小塊海上平台；支撐半徑內的海上平台都靠它撐住，範圍內沒有任何支柱的平台會塌進海裡。\n\n支柱裡的升降梯連接下方的水面與上方的平台。要蓋在浮船旁邊的開放海面上：9×9 的佔地至少有一邊緊貼浮船，緊貼的那一格（放置時綠框）就是升降點。</DepthRim_PlatformPillar.description>
+  <DepthRim_PlatformPillar.description>打進海床的巨大支柱，撐起浪頭之上的海上平台。柱內的升降機連接下方的水面與上方的平台。\n\n蓋在浮船旁邊的開放海面上。</DepthRim_PlatformPillar.description>
 
   <DepthRim_Pressurizer.label>加壓機</DepthRim_Pressurizer.label>
-  <DepthRim_Pressurizer.description>把所在的密閉艙室推到指定壓力等級的壓縮機，讓裡面的人照艙內的壓力適應，不受外面影響。可以讓從深處上來的人分段減壓，也可以在下潛前先加壓。\n\n艙室必須有屋頂而且密閉，地板全部是耐壓甲板或船體平台，所有的門都是水密門。一台加壓機最多控制 80 格的艙室。密閉的艙室在加壓機關掉或斷電後仍會保持原有的壓力；不符合條件的房間則會慢慢洩壓。\n\n牆和門必須撐得住壓差，否則會慢慢被壓壞，和對著海水時一樣：單層一般牆撐得住淺海、水密門撐得住變溫層、水密隔牆不限。開門會洩掉一些壓力。走過水密門會不適的人不會自己通過。需要電力。</DepthRim_Pressurizer.description>
+  <DepthRim_Pressurizer.description>設定所在密閉艙室壓力的壓縮機，讓裡面的人在下潛前後分段適應。需要電力。</DepthRim_Pressurizer.description>
   <DepthRim_PlatformPillarTop.label>平台支柱頂</DepthRim_PlatformPillarTop.label>
   <DepthRim_PlatformPillarTop.description>平台支柱的頂端，裡面有通往水面的升降梯。</DepthRim_PlatformPillarTop.description>
 
@@ -100,22 +96,21 @@
   <DR_UnderwaterVolcano.description>黑色火山岩堆成的煙囪，由噴湧而出、富含礦物的熱水一層層堆積而成，從不停止冒煙。如果被圍在房間裡，會讓房間迅速升溫。</DR_UnderwaterVolcano.description>
 
   <DR_RopeAnchor.label>安全繩錨點</DR_RopeAnchor.label>
-  <DR_RopeAnchor.description>甲板上的鋼製錨點，附兩個扣環和一捲安全繩。潛艇航行中、或水面海況惡劣時，9 格內在艙外工作的人會自動扣上（最多兩人），繩子能防止他們被沖走。牆會擋住繩子，門不會。\n\n錨點被摧毀或拆除時，繩子會立刻斷開。</DR_RopeAnchor.description>
+  <DR_RopeAnchor.description>附有安全繩的鋼製甲板錨點。航行中或海況惡劣時，附近在艙外工作的人會自動扣上，不會被沖走。</DR_RopeAnchor.description>
 
   <DR_ColdSeep.label>冷泉</DR_ColdSeep.label>
   <DR_ColdSeep.description>海床上的裂縫，甲烷與硫化氫從沉積物裡慢慢滲出。以這些氣體維生的細菌在周圍長成灰白色的菌墊，奇特的生物聚集在菌墊上。在旁邊架設海底採樣器就能研究它。</DR_ColdSeep.description>
 
   <DR_SeafloorSampler.label>海底採樣器</DR_SeafloorSampler.label>
-  <DR_SeafloorSampler.description>架在冷泉、海底火山或熱液泉旁的鑽探與感測設備。通電時會採集岩芯、水樣與微生物樣本，轉成海底研究點數，這是取得海底研究的唯一方式。\n\n每個地點能提供的研究有限：採樣完畢後就得另找新的地點。同一個地點旁的多台採樣器共用同一份。</DR_SeafloorSampler.description>
+  <DR_SeafloorSampler.description>架在冷泉、海底火山或熱泉旁的鑽探感測平台。通電時會採集海床研究，直到該地點採盡。</DR_SeafloorSampler.description>
 
   <DepthRim_Gangway.label>可收放舷梯</DepthRim_Gangway.label>
-  <DepthRim_Gangway.description>裝在浮船甲板邊上的折疊鋼製步道。伸出時可以跨過前方最多 6 格的開放海面，接到對面的甲板（另一艘浮船、上浮的潛艇或橋），人可以直接走過去。
-
-可以隨時收回，收回時會等還站在上面的人離開。對岸移走或被拆掉時，舷梯會立刻掉下去，站在上面的人會落海。</DepthRim_Gangway.description>
+  <DepthRim_Gangway.description>裝在浮船甲板邊上的折疊鋼製步道。伸出時可以跨過開放海面，接到前方的甲板。</DepthRim_Gangway.description>
 
   <DR_OceanCurrentTurbine.label>洋流發電機</DR_OceanCurrentTurbine.label>
-  <DR_OceanCurrentTurbine.description>固定在海床上的管狀水輪機，靠洋流而不是風發電。整台機器都要在水面下才會運轉，而且水必須流得過去：擋在水流通道上的牆、石塊與其他發電機都會降低輸出。
+  <DR_OceanCurrentTurbine.description>固定在海床上、由洋流推動的導管渦輪機。必須完全沒入水中，水流路徑也要暢通。淺海的洋流最強。</DR_OceanCurrentTurbine.description>
 
-洋流在淺海最強、越深越弱，海床上的發電機明顯比靠表層的少。暴風會把更多水推過淺海，深海則不受影響。</DR_OceanCurrentTurbine.description>
+  <DepthRim_ShuttleBoat.label>交通艇</DepthRim_ShuttleBoat.label>
+  <DepthRim_ShuttleBoat.description>往返船艦、平台與岸邊或逃生用的小型封閉式船隻。燒化學燃料；在水下放開時會自己浮上海面。</DepthRim_ShuttleBoat.description>
 
 </LanguageData>

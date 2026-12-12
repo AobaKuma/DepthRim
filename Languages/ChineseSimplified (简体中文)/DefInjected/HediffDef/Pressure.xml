@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: pressure adaptation -->
+  <DepthRim_PressureAdaptation.label>压力适应</DepthRim_PressureAdaptation.label>
+  <!-- EN: How far this body has adjusted to the surrounding pressure. Beyond one level of difference, the body suffers until it catches up.\n\nA body adapted to depth also withstands that much water pressure outside the hull. -->
+  <DepthRim_PressureAdaptation.description>这个身体对所在压力的适应程度。它会慢慢往周围的压力等级靠近（一般人每级约一天），血液过滤能力越好越快。\n\n周围的压力和身体习惯的压力相差不超过一级时没有任何影响。超过一级（不论是下潜还是上浮）就会不舒服，直到身体跟上为止。加压舱可以让人分段适应。\n\n适应了深处压力的身体，出舱时也撑得住同样等级的水压，和潜水装备的抗性相加。</DepthRim_PressureAdaptation.description>
+  <!-- EN: mild discomfort -->
+  <DepthRim_PressureAdaptation.stages.mild_discomfort.label>轻微不适</DepthRim_PressureAdaptation.stages.mild_discomfort.label>
+  <!-- EN: pressure sickness -->
+  <DepthRim_PressureAdaptation.stages.pressure_sickness.label>压力不适</DepthRim_PressureAdaptation.stages.pressure_sickness.label>
+  <!-- EN: severe pressure sickness -->
+  <DepthRim_PressureAdaptation.stages.severe_pressure_sickness.label>严重压力不适</DepthRim_PressureAdaptation.stages.severe_pressure_sickness.label>
+  
+</LanguageData>

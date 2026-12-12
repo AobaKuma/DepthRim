@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_SubmarineStart.label>深渊船员</DepthRim_SubmarineStart.label>
+  <DepthRim_SubmarineStart.description>船员们在一艘巡逻潜艇里醒来，潜艇就坐在海床上。上面没有殖民地、没有降落场，也没有天空：只有船壳、海水，和船员能从黑暗里捞回来的东西。
+
+可以选星球上任何地点，潜艇会在它下方最近的浅海开局。</DepthRim_SubmarineStart.description>
+  <DepthRim_SubmarineStart.scenario.summary>三名船员在海床上的潜艇里。DepthRim 的水下开局。</DepthRim_SubmarineStart.scenario.summary>
+  <DepthRim_SubmarineStart.scenario.parts.0.text>压载舱稳定下来，船壳在海水的重量下吱嘎作响。舷窗外只有漆黑的海水，和船底下海床模糊的轮廓。
+
+现在潜艇就是你们的家。让舱室保持干燥、电池保持充电；准备好之后，就去舰桥掌舵，找个值得上浮的地方。</DepthRim_SubmarineStart.scenario.parts.0.text>
+
+  <DepthRim_HuntedCrew.label>深渊逃亡</DepthRim_HuntedCrew.label>
+  <DepthRim_HuntedCrew.description>深海遗迹的科研任务是一场糟糕的选择。轨道上的远古机械军团正在猎杀你的船员：一旦暴露在监视卫星的视线下，敌意机械就会来袭，名为“上帝之枪”的全球轨道打击武器也会瞄准他们。
+
+海上平台已经失守。船员们驾驶潜艇逃到水下，几乎没有在陆地上活下去的可能，只能依靠广阔的海洋躲避追猎，寻找逃出生天的方法。
+
+可以选星球上任何地点，潜艇会在它下方最近的浅海开局，平台的残骸就漂在正上方的海面。</DepthRim_HuntedCrew.description>
+  <DepthRim_HuntedCrew.scenario.summary>三名船员在潜艇上，被轨道上的机械军团追猎。困难。</DepthRim_HuntedCrew.scenario.summary>
+  <DepthRim_HuntedCrew.scenario.parts.0.text>在这颗边缘星球上实施深海遗迹的科研任务被证实是一场十分糟糕的选择。你的船员们现在被轨道上的远古机械军团所针对性的猎杀，一旦暴露于监视卫星的视线下就会受到敌意机械的袭击，并受到一种名为“上帝之枪”的全球轨道打击武器所攻击。
+
+在失去海面上的平台基地后，你与你的船员不得不驾驶着潜艇藏匿到水下。你们几乎没有逃到陆地上生存的可能性，因此只能依靠着广阔的海洋来躲避追猎并寻找逃出生天的方法。</DepthRim_HuntedCrew.scenario.parts.0.text>
+
+</LanguageData>

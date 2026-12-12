@@ -67,7 +67,7 @@
   <WeatherDef>
     <defName>DepthRim_RoughSeaStorm</defName>
     <label>storm at sea</label>
-    <description>A full storm over open water: driving rain, lightning and mountainous waves breaking right across the decks. Anything stored outside is soon lost, structures at the water's edge are badly battered, and nobody should be outside without a safety line. The rain reduces movement speed and shooting accuracy.</description>
+    <description>A full storm over open water: driving rain, lightning and waves breaking across the decks. Anything outside is at risk, and nobody should be out without a safety line.</description>
     <isBad>true</isBad>
     <temperatureRange>0~999</temperatureRange>
     <windSpeedFactor>2.0</windSpeedFactor>

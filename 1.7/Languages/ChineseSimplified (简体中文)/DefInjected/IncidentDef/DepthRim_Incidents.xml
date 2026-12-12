@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_GiantPasses.label>巨物从下方经过</DepthRim_GiantPasses.label>
+
+  <DepthRim_EnemyTorpedoBoat.label>敌方鱼雷艇</DepthRim_EnemyTorpedoBoat.label>
+  <DepthRim_EnemyTorpedoBoat.letterLabel>敌方鱼雷艇</DepthRim_EnemyTorpedoBoat.letterLabel>
+  <DepthRim_EnemyTorpedoBoat.letterText>{0}派出一艘攻击艇，潜伏在{1}的鱼激光程内，海路 {2} 格外。在它离开之前，会不断朝你的海洋地图发射鱼雷。\n\n鱼雷很慢，而且只走海路。声呐听得到它们过来；火控声呐引导发射管里的反鱼雷鱼雷，或超空泡近防炮，都能拦下它们。</DepthRim_EnemyTorpedoBoat.letterText>
+  <DepthRim_BoardingRaid.label>跳帮袭击</DepthRim_BoardingRaid.label>
+  <DepthRim_PirateSubmarine.label>海盗潜艇</DepthRim_PirateSubmarine.label>
+  <DepthRim_PirateSubmarine.letterLabel>海盗潜艇</DepthRim_PirateSubmarine.letterLabel>
+  <DepthRim_PirateSubmarine.letterText>声呐员报告：一艘海盗潜艇在{0}附近的航道上巡弋，会朝你的海洋地图发射鱼雷。\n\n它自己带着反鱼雷鱼雷。用几发鱼雷把船壳打穿让它沉没，或从月池派突击艇强攻。</DepthRim_PirateSubmarine.letterText>
+  <DepthRim_FishSchool.label>鱼群</DepthRim_FishSchool.label>
+</LanguageData>

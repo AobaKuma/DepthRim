@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: starship signal data -->
+  <DepthRim_StarshipSignalData.label>星舰信号数据</DepthRim_StarshipSignalData.label>
+  <!-- EN: A memory core from the ancient facility, still recording a faint transmission from somewhere deeper. Decoding it will reveal where the signal comes from: a starship, asleep on the seabed. -->
+  <DepthRim_StarshipSignalData.description>从古代设施带出来的存储核心，还在记录一段从更深处传来的微弱信号。解读之后就会知道信号的来源：一艘沉睡在海床上的星舰。</DepthRim_StarshipSignalData.description>
+  <!-- EN: Decode the starship signal -->
+  <DepthRim_StarshipSignalData.comps.0.useLabel>解读星舰信号</DepthRim_StarshipSignalData.comps.0.useLabel>
+  <!-- EN: starship navigation core -->
+  <DepthRim_StarshipNavCore.label>星舰导航核心</DepthRim_StarshipNavCore.label>
+  <!-- EN: The navigation core of an ancient starship, removed and sealed away for safekeeping. Without it, the ship's computer cannot plot a course, and its reactor will not start. -->
+  <DepthRim_StarshipNavCore.description>一艘古代星舰的导航核心，被拆下来封存保管。少了它，星舰的电脑算不出航线，反应堆也不会启动。</DepthRim_StarshipNavCore.description>
+</LanguageData>

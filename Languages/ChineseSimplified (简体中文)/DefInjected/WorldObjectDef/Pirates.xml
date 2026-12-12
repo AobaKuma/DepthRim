@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: fish school -->
+  <DepthRim_FishSchool.label>鱼群</DepthRim_FishSchool.label>
+  <!-- EN: A large school of fish. On sonar it sounds much like a submarine until you are close enough to tell. -->
+  <DepthRim_FishSchool.description>一大群鱼。在声呐上听起来和潜艇很像，要靠近才分得出来。</DepthRim_FishSchool.description>
+  
+  <!-- EN: pirate submarine -->
+  <DepthRim_PirateSubmarine.label>海盗潜艇</DepthRim_PirateSubmarine.label>
+  <!-- EN: A pirate attack submarine prowling the sea lanes. It fires torpedoes at your ocean maps and shoots down incoming torpedoes with its own interceptors. Wear its hull down with torpedoes until it sinks, or send a boarding craft to take it. -->
+  <DepthRim_PirateSubmarine.description>在航道上巡弋的海盗攻击潜艇。它会朝你的海洋地图发射鱼雷，也会用自己的拦截弹击落来袭的鱼雷。用鱼雷把它的船壳打穿让它沉没，或派突击艇强攻。</DepthRim_PirateSubmarine.description>
+  
+</LanguageData>

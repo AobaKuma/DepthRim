@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: questName->Starship of the Deep -->
+  <DepthRim_EndGame_SeabedStarship.questNameRules.rulesStrings>
+    <li>questName->深海的星舰</li>
+  </DepthRim_EndGame_SeabedStarship.questNameRules.rulesStrings>
+  <!-- EN: questDescription->The signal has been decoded. ... (see Defs) -->
+  <DepthRim_EndGame_SeabedStarship.questDescriptionRules.rulesStrings>
+    <li>questDescription->信号解读出来了。它来自海床上的一座古代机库，里面停着一艘深度休眠中的星舰。位置已经标在世界地图上。\n\n只有耐压到海床的船壳才到得了那里。在那里下锚、进入机库，把导航核心装进星舰的电脑核心。然后启动反应堆：启动要好几天，它的信号会把袭击者一路引下海底、找上机库。守住机库，直到启动完成。\n\n只要星舰发射成功，你们就能离开这颗边缘世界，飞向群星。</li>
+  </DepthRim_EndGame_SeabedStarship.questDescriptionRules.rulesStrings>
+  <!-- EN: Starship located -->
+  <DepthRim_EndGame_SeabedStarship.questAvailableLetterLabel>找到星舰</DepthRim_EndGame_SeabedStarship.questAvailableLetterLabel>
+</LanguageData>

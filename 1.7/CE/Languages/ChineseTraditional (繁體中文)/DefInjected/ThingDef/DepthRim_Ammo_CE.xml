@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Ammo_DepthRim_UnderwaterDart.label>水下鋼鏢</Ammo_DepthRim_UnderwaterDart.label>
+  <Ammo_DepthRim_UnderwaterDart.description>水下步槍用的細長鋼鏢。它的外形讓它在水中也能保持彈道與速度。</Ammo_DepthRim_UnderwaterDart.description>
+  <Bullet_DepthRim_UnderwaterDart.label>水下鋼鏢</Bullet_DepthRim_UnderwaterDart.label>
+  <Bullet_DepthRim_Harpoon.label>魚叉</Bullet_DepthRim_Harpoon.label>
+  <DepthRim_Gun_HarpoonGun.tools.stock.label>握把</DepthRim_Gun_HarpoonGun.tools.stock.label>
+
+</LanguageData>

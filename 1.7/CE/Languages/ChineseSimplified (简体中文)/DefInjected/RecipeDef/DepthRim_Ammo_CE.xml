@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MakeAmmo_DepthRim_UnderwaterDart.label>制作水下钢镖 x200</MakeAmmo_DepthRim_UnderwaterDart.label>
+  <MakeAmmo_DepthRim_UnderwaterDart.description>制作 200 支水下步枪用的钢镖。</MakeAmmo_DepthRim_UnderwaterDart.description>
+  <MakeAmmo_DepthRim_UnderwaterDart.jobString>正在制作水下钢镖。</MakeAmmo_DepthRim_UnderwaterDart.jobString>
+
+</LanguageData>

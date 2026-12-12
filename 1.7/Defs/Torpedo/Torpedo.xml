@@ -87,7 +87,7 @@
     <defName>DepthRim_Torpedo_Guidance_PassiveHoming</defName>
     <label>passive homing seeker</label>
     <designWord>Homing</designWord>
-    <description>A hydrophone seeker that listens for the loudest enemy active sonar and steers straight for it. Passive sonar emits nothing and is invisible to it; without an active sonar to home on, it hits the building drawing the most power, then falls back to running straight.</description>
+    <description>A hydrophone seeker that steers for the loudest enemy active sonar. Without one, it hits the building drawing the most power.</description>
     <category>Guidance</category>
     <compatibleBodies><li>DepthRim_TorpedoBody</li></compatibleBodies>
     <guidanceType Class="Fortified.GuidanceType_AntiRadiation" />
@@ -231,7 +231,7 @@
   <ThingDef ParentName="DMSE_TiltLauncherBase">
     <defName>DepthRim_TorpedoTube</defName>
     <label>torpedo tube</label>
-    <description>A pair of pressure-rated tubes that hold two torpedoes and fire them at targets beyond the map. Torpedoes only travel by sea, so the target must be reachable by water. Anti-torpedo torpedoes loaded here are fired by a fire-control sonar at incoming torpedoes.\n\nRequires power.</description>
+    <description>A pair of pressure-rated tubes that fire torpedoes at targets beyond the map that can be reached by sea. A fire-control sonar fires anti-torpedo torpedoes loaded here.\n\nRequires power.</description>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <thingClass>Fortified.Building_MissileRack</thingClass>
     <graphicData>
@@ -429,8 +429,8 @@
        不用火控、不佔通道，只打以這張地圖為目的地、快抵達的魚雷。彈藥用鋼。 -->
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_SupercavitatingGun</defName>
-    <label>supercavitating point-defence gun</label>
-    <description>A rapid-fire gun whose darts ride in a bubble of vapour, so they keep their speed underwater. It fires on its own at torpedoes in the last moments before they arrive, as long as a sonar on this map can hear them. Each burst has a fair chance of destroying the torpedo.\n\nRequires power and steel darts. Does not need fire control.</description>
+    <label>supercavitating point-defense gun</label>
+    <description>A rapid-fire gun whose darts keep their speed underwater. It shoots down incoming torpedoes that a sonar on this map can hear.\n\nRequires power and steel darts.</description>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <graphicData>
       <texPath>Things/Building/AA_Gun/AntiAirGun_Base</texPath>

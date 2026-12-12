@@ -5,7 +5,7 @@
   <DepthRim_Torpedo_Guidance_Straight.label>直航陀螺儀</DepthRim_Torpedo_Guidance_Straight.label>
   <DepthRim_Torpedo_Guidance_Straight.description>讓魚雷保持航向的陀螺儀。沒有導引頭：抵達目標區中央附近，打到什麼算什麼。</DepthRim_Torpedo_Guidance_Straight.description>
   <DepthRim_Torpedo_Guidance_PassiveHoming.label>被動歸向導引頭</DepthRim_Torpedo_Guidance_PassiveHoming.label>
-  <DepthRim_Torpedo_Guidance_PassiveHoming.description>聆聽最響的敵方主動聲納並直衝過去的水聽器導引頭。被動聲納不發聲，它找不到；沒有主動聲納可以追時，改打耗電最大的建築，再不然就直航。</DepthRim_Torpedo_Guidance_PassiveHoming.description>
+  <DepthRim_Torpedo_Guidance_PassiveHoming.description>朝最吵的敵方主動聲納導引的水聽器導引頭。聽不到主動聲納時，會打耗電最多的建築。</DepthRim_Torpedo_Guidance_PassiveHoming.description>
   <DepthRim_Torpedo_Guidance_Wire.label>線導</DepthRim_Torpedo_Guidance_Wire.label>
   <DepthRim_Torpedo_Guidance_Wire.description>拉著導線連回發射艇，乘員能在發射後操縱魚雷追擊移動中的潛艇。瞄準船上最堅固的敵方結構，其次是最大的生物。</DepthRim_Torpedo_Guidance_Wire.description>
   <DepthRim_Torpedo_Payload_None.label>無酬載</DepthRim_Torpedo_Payload_None.label>

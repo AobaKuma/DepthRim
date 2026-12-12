@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Midwater_Whale.label>鲸鱼</DepthRim_Midwater_Whale.label>
+  <DepthRim_Midwater_Whale.description>在远远下方的黑暗水中滑行的鲸鱼。</DepthRim_Midwater_Whale.description>
+  <DepthRim_Midwater_Whale.passMessage>一个巨大的影子从下方的黑暗水中缓缓滑过。有鲸鱼经过。</DepthRim_Midwater_Whale.passMessage>
+
+  <DepthRim_Midwater_GiantSquid.label>大王鱿鱼</DepthRim_Midwater_GiantSquid.label>
+  <DepthRim_Midwater_GiantSquid.description>在深渊中漂过的大王鱿鱼，眼睛映着最微弱的光。</DepthRim_Midwater_GiantSquid.description>
+  <DepthRim_Midwater_GiantSquid.passMessage>某个庞然大物从下方的深渊漂过。两只苍白的眼睛朝光转了过来，又滑回黑暗里。</DepthRim_Midwater_GiantSquid.passMessage>
+
+  <DepthRim_Midwater_FishSchool.label>鱼群</DepthRim_Midwater_FishSchool.label>
+  <DepthRim_Midwater_FishSchool.description>在黑暗中一齐转向的小鱼群。</DepthRim_Midwater_FishSchool.description>
+
+  <DepthRim_Midwater_Jellyfish.label>水母</DepthRim_Midwater_Jellyfish.label>
+  <DepthRim_Midwater_Jellyfish.description>在深水中漂流、微微发光的水母。</DepthRim_Midwater_Jellyfish.description>
+
+</LanguageData>

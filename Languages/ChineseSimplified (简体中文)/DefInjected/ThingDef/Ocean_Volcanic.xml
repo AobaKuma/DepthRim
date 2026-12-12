@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: basalt boulder -->
+  <DR_Rock.label>玄武岩块</DR_Rock.label>
+  <!-- EN: A lump of black basalt left where lava met the cold sea. Waist-high and wide, it gives some cover, and it can be mined for a chunk of stone. -->
+  <DR_Rock.description>熔岩碰上冰冷海水后留下的黑色玄武岩块。大约到腰的高度，可以当掩体，也能开采出一块石块。</DR_Rock.description>
+  
+  <!-- EN: underwater volcano -->
+  <DR_UnderwaterVolcano.label>海底火山</DR_UnderwaterVolcano.label>
+  <!-- EN: A chimney of black volcanic rock, built up layer by layer by the hot, mineral-laden water pouring out of it. It never stops smoking. Enclosed in a room, it will heat the room fast. -->
+  <DR_UnderwaterVolcano.description>黑色火山岩堆成的烟囱，由喷涌而出、富含矿物的热水一层层堆积而成，从不停止冒烟。如果被围在房间里，会让房间迅速升温。</DR_UnderwaterVolcano.description>
+  
+</LanguageData>

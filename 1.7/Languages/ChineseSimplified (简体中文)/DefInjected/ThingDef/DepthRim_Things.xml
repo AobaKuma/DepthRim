@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_IceShaft.label>升降井</DepthRim_IceShaft.label>
+  <DepthRim_IceShaft.description>装有货运升降机的深井，通往地表之下的海洋。只能通到浅海或变温层。</DepthRim_IceShaft.description>
+
+  <DepthRim_IceShaftBottom.label>井底着陆点</DepthRim_IceShaftBottom.label>
+  <DepthRim_IceShaftBottom.description>升降井的井底平台。笼子会升回地表基地。</DepthRim_IceShaftBottom.description>
+
+  <DepthRim_WatertightDoor.label>水密门</DepthRim_WatertightDoor.label>
+  <DepthRim_WatertightDoor.description>加了密封垫的厚重钢门。门的任一侧水深超过头顶时，没有可用潜水服的殖民者不会自己走过去。受损的水密门渗水量远低于一般墙。</DepthRim_WatertightDoor.description>
+  <DepthRim_PressureHatch.label>耐压舱门</DepthRim_PressureHatch.label>
+  <DepthRim_PressureHatch.description>可承受海床水压的厚重玻璃钢舱门。要潜到变温层以下，所有朝外的门都必须是耐压舱门。</DepthRim_PressureHatch.description>
+  <DepthRim_BilgePump.label>舱底排水泵</DepthRim_BilgePump.label>
+  <DepthRim_BilgePump.description>把所在密闭舱室的积水抽出去的电动泵。抽不了和外海相通的开放水域。</DepthRim_BilgePump.description>
+
+  <DepthRim_DivingSuit.label>潜水服</DepthRim_DivingSuit.label>
+  <DepthRim_DivingSuit.description>密封隔热的潜水服，附集成式氧气瓶。让穿著者在冰层下活下来，但笨重迟缓。离开水面时氧气瓶会自动回充。</DepthRim_DivingSuit.description>
+
+  <DepthRim_PressureHullWall.label>抗压水密墙</DepthRim_PressureHullWall.label>
+  <DepthRim_PressureHullWall.description>钢与玻璃钢构成的厚实肋墙，专门用来挡住海水。即使受损也几乎不渗水，而且非常耐打。</DepthRim_PressureHullWall.description>
+  <DepthRim_CoralRock.label>珊瑚岩</DepthRim_CoralRock.label>
+  <DepthRim_CoralRock.description>浅色礁珊瑚经过数百年长成的坚硬岩脊。可以开采并切成轻巧、好看的石砖。</DepthRim_CoralRock.description>
+  <DepthRim_ChunkCoral.label>珊瑚石块</DepthRim_ChunkCoral.label>
+  <DepthRim_ChunkCoral.description>一块礁珊瑚。可以切成珊瑚砖。</DepthRim_ChunkCoral.description>
+  <DepthRim_BlocksCoral.label>珊瑚砖</DepthRim_BlocksCoral.label>
+  <DepthRim_BlocksCoral.description>切好的礁珊瑚砖。轻巧好看，但比真正的石头软。</DepthRim_BlocksCoral.description>
+  <DepthRim_BlocksCoral.stuffProps.stuffAdjective>珊瑚</DepthRim_BlocksCoral.stuffProps.stuffAdjective>
+  <DepthRim_DarkCoralRock.label>深色珊瑚岩</DepthRim_DarkCoralRock.label>
+  <DepthRim_DarkCoralRock.description>生长缓慢的冷水珊瑚堆成的巨大丘块，像玄武岩一样深色而致密。可以开采并切成厚重的石砖。</DepthRim_DarkCoralRock.description>
+  <DepthRim_ChunkDarkCoral.label>深色珊瑚石块</DepthRim_ChunkDarkCoral.label>
+  <DepthRim_ChunkDarkCoral.description>一块致密的深色珊瑚。可以切成厚重的珊瑚砖。</DepthRim_ChunkDarkCoral.description>
+  <DepthRim_BlocksDarkCoral.label>深色珊瑚砖</DepthRim_BlocksDarkCoral.label>
+  <DepthRim_BlocksDarkCoral.description>致密冷水珊瑚切成的石砖。很重，也非常坚固。</DepthRim_BlocksDarkCoral.description>
+  <DepthRim_BlocksDarkCoral.stuffProps.stuffAdjective>深色珊瑚</DepthRim_BlocksDarkCoral.stuffProps.stuffAdjective>
+  <DepthRim_Kelp.label>海藻</DepthRim_Kelp.label>
+  <DepthRim_Kelp.description>扎根在淤泥里、随水摆动的高大海藻。不需要日光也能在冰冷的近岸海水里生长，可以采收当作食物。</DepthRim_Kelp.description>
+  <DepthRim_RawKelp.label>生海藻</DepthRim_RawKelp.label>
+  <DepthRim_RawKelp.description>刚采收的海藻。又咸又有嚼劲，生吃可以，煮过更好。</DepthRim_RawKelp.description>
+
+  <!-- 潜艇 -->
+  <DepthRim_Keel.label>龙骨框架</DepthRim_Keel.label>
+  <DepthRim_Keel.description>把船体平台结成一体的巨大耐压框架。以钢梁相连的龙骨架组成一艘潜艇，范围内的一切都会跟着它走。\n\n只能盖在船体平台上。</DepthRim_Keel.description>
+  <DepthRim_KeelSmall.label>小型龙骨框架</DepthRim_KeelSmall.label>
+  <DepthRim_KeelSmall.description>用于较小一段船体平台的轻型耐压框架。本身没有链接范围：必须盖在龙骨框架的链接范围内，也只能连到龙骨框架。\n\n只能盖在船体平台上。</DepthRim_KeelSmall.description>
+  <DepthRim_BallastTank.label>压载水舱</DepthRim_BallastTank.label>
+  <DepthRim_BallastTank.description>耐压的水舱：灌水让船体下沉、吹气让它上浮。船体上至少要有一座才能下潜。</DepthRim_BallastTank.description>
+  <DepthRim_Helm.label>潜艇舰桥</DepthRim_Helm.label>
+  <DepthRim_Helm.description>所在潜艇的航行与下潜控制台。在这里规划航程、确认电池存量与整备状态、设置巡航深度，并下令离港。</DepthRim_Helm.description>
+  <DepthRim_Thruster.label>水下推进器</DepthRim_Thruster.label>
+  <DepthRim_Thruster.description>装在潜艇船体上的电动螺旋桨推进器。推力不大，但构造简单、容易维修。只有潜艇航行时才从船上的电池全速取电，运转时的噪音会被被动声呐听见。</DepthRim_Thruster.description>
+  <DepthRim_AdvancedThruster.label>先进水下推进器</DepthRim_AdvancedThruster.label>
+  <DepthRim_AdvancedThruster.description>以磁流体推进的推进器，没有任何转动部件，直接以电磁力推动海水。推力与效率都远胜螺旋桨，运转时几乎不发出声音。</DepthRim_AdvancedThruster.description>
+  <DepthRim_HullCrane.label>船体吊架</DepthRim_HullCrane.label>
+  <DepthRim_HullCrane.description>装在船舷的电动吊臂与绞盘，用来把潜水钟或交通艇放下船舷、再吊回船上。\n\n盖在甲板或月池上，面向海。</DepthRim_HullCrane.description>
+  <DepthRim_DivingBell.label>潜水钟</DepthRim_DivingBell.label>
+  <DepthRim_DivingBell.description>由船体吊架放下的小型开底舱，把潜水员送到海床再带回来。</DepthRim_DivingBell.description>
+  <DepthRim_SurfaceThruster.label>水面推进器</DepthRim_SurfaceThruster.label>
+  <DepthRim_SurfaceThruster.description>让船在水面上航行的柴电螺旋桨推进器。只有船在航行时才从船上的电池取电。在水下没有作用：潜艇下潜之后要靠水下推进器移动。</DepthRim_SurfaceThruster.description>
+
+  <DepthRim_ActiveSonar.label>主动声呐</DepthRim_ActiveSonar.label>
+  <DepthRim_ActiveSonar.description>装在船体上、发出声波脉冲并接收回声的数组。看得远，但每一次发声都会向被动寻的鱼雷暴露位置。</DepthRim_ActiveSonar.description>
+  <DepthRim_PassiveSonar.label>被动声呐</DepthRim_PassiveSonar.label>
+  <DepthRim_PassiveSonar.description>只听不发的水听器数组。不发出任何声音，寻的鱼雷找不到它，但只听得到近处的响亮声音，例如推进器与来袭的鱼雷。\n\n温跃层对被动声呐一样有屏蔽效果。</DepthRim_PassiveSonar.description>
+
+  <DepthRim_Torpedo.label>鱼雷</DepthRim_Torpedo.label>
+  <DepthRim_Torpedo.description>重型鱼雷，装进鱼雷发射管后射向地图外的目标。只能走海路。战斗部、制导与载荷可以在装配分页更换。</DepthRim_Torpedo.description>
+  <DepthRim_TorpedoTube.label>鱼雷发射管</DepthRim_TorpedoTube.label>
+  <DepthRim_TorpedoTube.description>一对耐压发射管，对地图外、走海路到得了的目标发射鱼雷。装在这里的反鱼雷鱼雷由射控声呐发射。\n\n需要电力。</DepthRim_TorpedoTube.description>
+  <DepthRim_AntiTorpedo.label>反鱼雷鱼雷</DepthRim_AntiTorpedo.label>
+  <DepthRim_AntiTorpedo.description>短而快的拦截鱼雷。装进鱼雷发射管后，火控声呐会自动把它射向朝这张地图来的鱼雷。只打鱼雷。</DepthRim_AntiTorpedo.description>
+  <DepthRim_SupercavitatingGun.label>超空泡近防炮</DepthRim_SupercavitatingGun.label>
+  <DepthRim_SupercavitatingGun.description>飞飞镖弹在水中也不减速的速射炮。会击落这张地图上声呐听得到的来袭鱼雷。\n\n需要电力与钢制飞飞镖弹。</DepthRim_SupercavitatingGun.description>
+  <DepthRim_FireControlSonar.label>火控声呐</DepthRim_FireControlSonar.label>
+  <DepthRim_FireControlSonar.description>窄波束声呐，能把来袭的鱼雷追得够紧，引导反鱼雷鱼雷撞上去，一次两枚。需要鱼雷发射管里装着反鱼雷鱼雷，同一张地图上也要有搜索声呐先听到鱼雷。</DepthRim_FireControlSonar.description>
+  <DepthRim_BoardingCraft.label>跳帮突击艇</DepthRim_BoardingCraft.label>
+  <DepthRim_BoardingCraft.description>矮胖的突击艇，切穿船壳时不会破坏密闭，然后放出跳帮小队。它会等他们回来；袭击撤退时，存活的人爬回艇上，艇就离开。\n\n摧毁它，跳帮的人就回不了家。</DepthRim_BoardingCraft.description>
+  <DepthRim_BoardingCraftIncoming.label>跳帮突击艇（来袭中）</DepthRim_BoardingCraftIncoming.label>
+  <DepthRim_BoardingCraftLeaving.label>跳帮突击艇（离开中）</DepthRim_BoardingCraftLeaving.label>
+  <DepthRim_MoonPool.label>月池</DepthRim_MoonPool.label>
+  <DepthRim_MoonPool.description>甲板上一口密封的井，底下直通大海，可以在这里建造、停靠与放出突击艇。在上面建一艘突击艇吧。</DepthRim_MoonPool.description>
+  <DepthRim_PlayerBoardingCraft.label>突击艇</DepthRim_PlayerBoardingCraft.label>
+  <DepthRim_PlayerBoardingCraft.description>我方的跳帮突击艇。载着登舰队前往附近的船舰，切开对方的密封舱而不破坏密封。\n\n必须盖在月池上。</DepthRim_PlayerBoardingCraft.description>
+
+  <DepthRim_PlatformPillar.label>平台支柱</DepthRim_PlatformPillar.label>
+  <DepthRim_PlatformPillar.description>打进海床的巨大支柱，撑起浪头之上的海上平台。柱内的升降机连接下方的水面与上方的平台。\n\n盖在浮船旁边的开放海面上。</DepthRim_PlatformPillar.description>
+
+  <DepthRim_Pressurizer.label>加压机</DepthRim_Pressurizer.label>
+  <DepthRim_Pressurizer.description>设置所在密闭舱室压力的压缩机，让里面的人在下潜前后分段适应。需要电力。</DepthRim_Pressurizer.description>
+  <DepthRim_PlatformPillarTop.label>平台支柱顶</DepthRim_PlatformPillarTop.label>
+  <DepthRim_PlatformPillarTop.description>平台支柱的顶端，里面有通往水面的升降梯。</DepthRim_PlatformPillarTop.description>
+
+  <DR_Rock.label>玄武岩块</DR_Rock.label>
+  <DR_Rock.description>熔岩碰上冰冷海水后留下的黑色玄武岩块。大约到腰的高度，可以当掩体，也能开采出一块石块。</DR_Rock.description>
+  <DR_UnderwaterVolcano.label>海底火山</DR_UnderwaterVolcano.label>
+  <DR_UnderwaterVolcano.description>黑色火山岩堆成的烟囱，由喷涌而出、富含矿物的热水一层层堆积而成，从不停止冒烟。如果被围在房间里，会让房间迅速升温。</DR_UnderwaterVolcano.description>
+
+  <DR_RopeAnchor.label>安全绳锚点</DR_RopeAnchor.label>
+  <DR_RopeAnchor.description>附有安全绳的钢制甲板锚点。航行中或海况恶劣时，附近在舱外工作的人会自动扣上，不会被冲走。</DR_RopeAnchor.description>
+
+  <DR_ColdSeep.label>冷泉</DR_ColdSeep.label>
+  <DR_ColdSeep.description>海床上的裂缝，甲烷与硫化氢从沉积物里慢慢渗出。以这些气体维生的细菌在周围长成灰白色的菌垫，奇特的生物聚集在菌垫上。在旁边架设海底采样器就能研究它。</DR_ColdSeep.description>
+
+  <DR_SeafloorSampler.label>海底采样器</DR_SeafloorSampler.label>
+  <DR_SeafloorSampler.description>架在冷泉、海底火山或热泉旁的钻探传感平台。通电时会采集海床研究，直到该地点采尽。</DR_SeafloorSampler.description>
+
+  <DepthRim_Gangway.label>可收放舷梯</DepthRim_Gangway.label>
+  <DepthRim_Gangway.description>装在浮船甲板边上的折叠钢制步道。伸出时可以跨过开放海面，接到前方的甲板。</DepthRim_Gangway.description>
+
+  <DR_OceanCurrentTurbine.label>洋流发电机</DR_OceanCurrentTurbine.label>
+  <DR_OceanCurrentTurbine.description>固定在海床上、由洋流推动的导管涡轮机。必须完全没入水中，水流路径也要畅通。浅海的洋流最强。</DR_OceanCurrentTurbine.description>
+
+  <DepthRim_ShuttleBoat.label>交通艇</DepthRim_ShuttleBoat.label>
+  <DepthRim_ShuttleBoat.description>往返船舰、平台与岸边或逃生用的小型封闭式船只。烧化合燃料；在水下放开时会自己浮上海面。</DepthRim_ShuttleBoat.description>
+
+</LanguageData>

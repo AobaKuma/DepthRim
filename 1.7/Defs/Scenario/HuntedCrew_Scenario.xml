@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    劇本「深淵逃亡」（設計：Docs/劇本_遠古機械獵殺_機制設計.md）。
+    M1：開局沿用潛艇開局（DepthRim.ScenPart_SubmarineStart），加上 DepthRim.ScenPart_OrbitalHunters：
+    在潛艇正上方的海面放一個平台殘骸地點（DepthRim_WreckedPlatformSite），上浮到那裡才生成地圖。
+    鎖定等級、鎖定、襲擊與上帝之槍在之後的里程碑。
+  -->
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>DepthRim_HuntedCrew</defName>
+    <label>Abyssal Escape</label>
+    <description>The deep-sea ruin survey was a terrible mistake. An ancient mechanoid legion in orbit now hunts your crew: whenever they are exposed to its surveillance satellites, hostile mechanoids come for them, and a planet-wide orbital strike weapon called the God's Gun takes aim.\n\nThe sea platform is gone. The crew has fled beneath the waves aboard a submarine, with almost no chance of surviving on land. Only the vast ocean can hide them while they search for a way out.\n\nPick any site on the planet. The submarine starts in the nearest shallow sea below it, with the wreck of the platform floating on the surface above.</description>
+    <scenario>
+      <summary>Three crew aboard a submarine, hunted by an orbital mechanoid legion. Hard.</summary>
+      <parts>
+
+        <li Class="ScenPart_GameStartDialog">
+          <def>GameStartDialog</def>
+          <text>The deep-sea ruin survey on this rimworld has proven to be a terrible mistake. Your crew is now being hunted by an ancient mechanoid legion in orbit. Whenever they are exposed to its surveillance satellites, hostile mechanoids attack, and a planet-wide orbital strike weapon known as the God's Gun opens fire.\n\nWith the sea platform lost, you and your crew have had to take the submarine and hide beneath the waves. There is almost no hope of escaping to land and surviving there. You can only rely on the vast ocean to evade the hunt and find a way out alive.</text>
+          <closeSound>GameStartSting</closeSound>
+        </li>
+
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+          <def>ConfigPage_ConfigureStartingPawns</def>
+          <pawnCount>3</pawnCount>
+          <pawnChoiceCount>8</pawnChoiceCount>
+        </li>
+
+        <!-- 開局在潛艇上（取代原版的抵達方式） -->
+        <li Class="DepthRim.ScenPart_SubmarineStart">
+          <def>DepthRim_SubmarineStart</def>
+          <structure>DR_Submarine_Test</structure>
+          <mapGenerator>DepthRim_OceanStart</mapGenerator>
+          <maxTier>Shallow</maxTier>
+          <searchRadius>6</searchRadius>
+          <carveShipyard>false</carveShipyard>
+          <shipyardMargin>2</shipyardMargin>
+        </li>
+
+        <!-- 軌道機械追獵（繼承原版奧德賽的機械追兵，原版的計時襲擊不會跑） -->
+        <li Class="DepthRim.ScenPart_OrbitalHunters">
+          <def>DepthRim_OrbitalHunters</def>
+          <lockDaysRange>2~5</lockDaysRange>
+          <startDaysToLockRange>2~3</startDaysToLockRange>
+          <spawnWreckedPlatform>true</spawnWreckedPlatform>
+        </li>
+
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>DepthRim_UnderwaterSurvival</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>DepthRim_CoastalShipbuilding</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>DepthRim_PressureEngineering</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>DepthRim_SubmarineConstruction</project>
+        </li>
+
+        <!-- 剛逃出來：物資比一般潛艇開局少（設計稿 §6） -->
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DepthRim_DivingSuit</thingDef>
+          <count>3</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MealSurvivalPack</thingDef>
+          <count>30</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineIndustrial</thingDef>
+          <count>10</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Chemfuel</thingDef>
+          <count>100</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Steel</thingDef>
+          <count>150</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>ComponentIndustrial</thingDef>
+          <count>10</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Gun_Autopistol</thingDef>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+  <ScenPartDef>
+    <defName>DepthRim_OrbitalHunters</defName>
+    <label>hunted from orbit</label>
+    <category>Rule</category>
+    <scenPartClass>DepthRim.ScenPart_OrbitalHunters</scenPartClass>
+    <selectionWeight>0</selectionWeight>
+    <maxUses>1</maxUses>
+  </ScenPartDef>
+
+  <!-- 平台殘骸：海面地點（和 DepthRim_SeaSurfaceSite 同一個類別，玩家離開、沒留下建築或人時地點與地圖一起移除） -->
+  <WorldObjectDef>
+    <defName>DepthRim_WreckedPlatformSite</defName>
+    <label>platform wreck</label>
+    <description>The wreck of your crew's sea platform, still smoldering on the waves.</description>
+    <worldObjectClass>DepthRim.WorldObject_SeaSurfaceSite</worldObjectClass>
+    <mapGenerator>DepthRim_WreckedPlatform</mapGenerator>
+    <canBePlayerHome>true</canBePlayerHome>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/Gravship</expandingIconTexture>
+    <expandingIconPriority>60</expandingIconPriority>
+    <expandingIconColor>(200,90,70,255)</expandingIconColor>
+    <neverMultiSelect>true</neverMultiSelect>
+    <inspectorTabs>
+      <li>WITab_Terrain</li>
+      <li>WITab_Planet</li>
+    </inspectorTabs>
+  </WorldObjectDef>
+
+  <!-- 平台殘骸地圖：一般海面地圖（全部開放海面）加上殘骸 -->
+  <MapGeneratorDef>
+    <defName>DepthRim_WreckedPlatform</defName>
+    <label>platform wreck</label>
+    <disableCallAid>true</disableCallAid>
+    <ignoreAreaRevealedLetter>true</ignoreAreaRevealedLetter>
+    <genSteps>
+      <li>DepthRim_SeaSurface</li>
+      <li>DepthRim_WreckedPlatform</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>DepthRim_WreckedPlatform</defName>
+    <order>300</order>
+    <genStep Class="DepthRim.GenStep_WreckedPlatform">
+      <mainDeckSize>(16,12)</mainDeckSize>
+      <fragmentCount>2~3</fragmentCount>
+      <roomSize>(8,6)</roomSize>
+      <wallMissingChance>0.4</wallMissingChance>
+      <corpseCount>2~3</corpseCount>
+      <fireCount>3~5</fireCount>
+      <salvage>
+        <Steel>80~140</Steel>
+        <ComponentIndustrial>4~8</ComponentIndustrial>
+        <MedicineIndustrial>4~8</MedicineIndustrial>
+        <MealSurvivalPack>8~14</MealSurvivalPack>
+        <Chemfuel>40~80</Chemfuel>
+        <Gun_BoltActionRifle>1~1</Gun_BoltActionRifle>
+      </salvage>
+    </genStep>
+  </GenStepDef>
+
+  <!-- 追獵的機械襲擊在水下淺海的進場方式（設計稿 §4）：空投艙進不了水下，改成沉到地圖邊緣海床的機械艙 -->
+  <PawnsArrivalModeDef>
+    <defName>DepthRim_SinkingMechPods</defName>
+    <workerClass>DepthRim.PawnsArrivalModeWorker_SinkingMechPods</workerClass>
+    <layerWhitelist>
+      <li>DepthRim_Ocean</li>
+    </layerWhitelist>
+    <textEnemy>Mechanoid pods have sunk to the seabed at the edge of the area. A group of {0} from {1} is walking in!</textEnemy>
+    <textFriendly>Pods carrying friendly {0} from {1} have sunk to the seabed nearby.</textFriendly>
+    <textWillArrive>{0_pawnsPluralDef} will arrive in pods sinking to the seabed.</textWillArrive>
+  </PawnsArrivalModeDef>
+
+  <!-- 把追兵帶進友善據點、據點被機械摧毀（§3.6.1）：好感變化的原因 -->
+  <HistoryEventDef>
+    <defName>DepthRim_BroughtHuntersToSettlement</defName>
+    <label>brought the hunters to the settlement</label>
+  </HistoryEventDef>
+
+</Defs>

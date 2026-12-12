@@ -14,11 +14,11 @@
       <li>DepthRim_SubmarineConstruction</li>
     </researchPrerequisites>
     <label>safety rope anchor</label>
-    <description>A steel deck anchor with two clasps and a coil of safety line. While a submarine is under way, or the sea is rough at the surface, up to two people working outside within 9 cells are clipped on automatically, and the line keeps them from being swept overboard. Walls block the line; doors do not.\n\nIf the anchor is destroyed or removed, the lines part at once.</description>
+    <description>A steel deck anchor with a coil of safety line. While under way or in rough seas, people working outside nearby are clipped on automatically so they are not swept overboard.</description>
     <graphicData>
       <texPath>Thing/DR_RopeAnchor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1,1)</drawSize>
+      <drawSize>(2,2)</drawSize>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
       </damageData>
@@ -56,6 +56,13 @@
     </placeWorkers>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <uiOrder>2300</uiOrder>
+    <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.RopeLines</li>
+        </notes>
+      </li>
+    </comps>
   </ThingDef>
 
   <!-- 航行中掛在安全繩上被水流拖著：每次扣繩掃描補滿嚴重度，解開後約一小時退掉。 -->

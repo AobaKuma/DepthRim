@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_AlgalBloom.label>藻华</DepthRim_AlgalBloom.label>
+  <DepthRim_AlgalBloom.description>箱网周围的水变绿了。藻华消退之前，每座箱网的溶氧都比较低。</DepthRim_AlgalBloom.description>
+  <DepthRim_AlgalBloom.endMessage>藻华消退了。</DepthRim_AlgalBloom.endMessage>
+  <DepthRim_AlgalBloom.letterText>藻华：水变绿了。停止喂食，打开曝气机。</DepthRim_AlgalBloom.letterText>
+  <DepthRim_WarmCurrent.label>暖流</DepthRim_WarmCurrent.label>
+  <DepthRim_WarmCurrent.description>一道暖流正流过这片海。近海面的水变暖、溶氧变低；斜温层以下的深层水不受影响。</DepthRim_WarmCurrent.description>
+  <DepthRim_WarmCurrent.endMessage>暖流离开了。</DepthRim_WarmCurrent.endMessage>
+  <DepthRim_ColdCurrent.label>寒流</DepthRim_ColdCurrent.label>
+  <DepthRim_ColdCurrent.description>一道寒流正流过这片海。近海面的水变冷、溶氧变高；斜温层以下的深层水不受影响。</DepthRim_ColdCurrent.description>
+  <DepthRim_ColdCurrent.endMessage>寒流离开了。</DepthRim_ColdCurrent.endMessage>
+</LanguageData>

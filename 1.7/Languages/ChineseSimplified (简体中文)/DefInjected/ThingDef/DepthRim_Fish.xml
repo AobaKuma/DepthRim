@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Fish_Small.label>小型鱼</DepthRim_Fish_Small.label>
+  <DepthRim_Fish_Small.description>开放水域中敏捷的小鱼。是什么鱼取决于所在的海域与水温。杀死后会变成渔获。</DepthRim_Fish_Small.description>
+  <DepthRim_Fish_Small.tools.mouth.label>嘴</DepthRim_Fish_Small.tools.mouth.label>
+
+  <DepthRim_Fish_Medium.label>鱼</DepthRim_Fish_Medium.label>
+  <DepthRim_Fish_Medium.description>开放水域中的中型鱼。是什么鱼取决于所在的海域与水温。杀死后会变成渔获。</DepthRim_Fish_Medium.description>
+  <DepthRim_Fish_Medium.tools.mouth.label>嘴</DepthRim_Fish_Medium.tools.mouth.label>
+  <DepthRim_Fish_Medium.race.meatLabel>鱼肉</DepthRim_Fish_Medium.race.meatLabel>
+
+  <DepthRim_Fish_Large.label>大型鱼</DepthRim_Fish_Large.label>
+  <DepthRim_Fish_Large.description>开放水域中强壮的大鱼。是什么鱼取决于所在的海域与水温。杀死后会变成大量渔获。</DepthRim_Fish_Large.description>
+  <DepthRim_Fish_Large.tools.mouth.label>嘴</DepthRim_Fish_Large.tools.mouth.label>
+
+</LanguageData>

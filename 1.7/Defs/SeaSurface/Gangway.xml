@@ -16,11 +16,11 @@
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
     <label>retractable gangway</label>
-    <description>A folding steel walkway mounted on the edge of a floating deck. When extended it reaches across up to 6 cells of open sea to the next deck in front of it - another floating platform, a surfaced submarine or a bridge - so people can walk straight across.\n\nIt retracts on command, waiting for anyone still standing on it. If the far side moves away or is taken apart, the gangway drops at once and anyone on it falls into the sea.</description>
+    <description>A folding steel walkway on the edge of a floating deck. When extended, it reaches across open sea to the next deck in front of it.</description>
     <graphicData>
       <texPath>Thing/DR_RopeAnchor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1,1)</drawSize>
+      <drawSize>(2,2)</drawSize>
       <color>(170,180,190)</color>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
@@ -67,6 +67,13 @@
         <deckTerrain>DepthRim_GangwayDeck</deckTerrain>
       </li>
     </modExtensions>
+    <comps>
+      <li Class="DepthRim.CompProperties_InfoNotes">
+        <notes>
+          <li>DepthRim.Info.GangwayReach</li>
+        </notes>
+      </li>
+    </comps>
   </ThingDef>
 
   <!-- 舷梯伸出時鋪的臨時甲板：地基層（和原版的橋一樣蓋在開放海面上），不能建造、不能蓋東西，只能走。 -->

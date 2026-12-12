@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_MakeFishKibble.label>制作鱼肉饲料</DepthRim_MakeFishKibble.label>
+  <DepthRim_MakeFishKibble.description>把杂鱼和快坏的鱼获绞成动物饲料。只收鱼；产量比普通粗饲料略少。</DepthRim_MakeFishKibble.description>
+  <DepthRim_MakeFishKibble.jobString>制作鱼肉饲料。</DepthRim_MakeFishKibble.jobString>
+</LanguageData>
