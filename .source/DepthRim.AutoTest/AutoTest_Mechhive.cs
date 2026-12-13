@@ -12,7 +12,7 @@ namespace DepthRim_AutoTest
     /// M7 路線 B（奧德賽機巢，設計稿 §7.2）：解讀遺跡資料後淺海出現墜毀的機械船（不會被聲納隨機掃到、只有一艘）；
     /// 船上有原版的重力引擎、機械船殘塊與重力石板；檢查引擎後直接生成劇本的機巢任務，機巢放在軌道層（海洋層上的玩家也找得到）；
     /// 原版重力核心任務鏈不再給第二座機巢；重力基座能蓋在海面的浮動船體平台上、不能蓋在開放海面；
-    /// 大腦核心處理掉之後，鎖定與上帝之槍的倒數取消、鎖定等級不再變動，存讀檔後仍然停用。
+    /// 大腦核心處理掉之後，鎖定與耶和華之槍的倒數取消、鎖定等級不再變動，存讀檔後仍然停用。
     /// 這組會結束追獵，所以排在最後。沒有奧德賽時整組跳過。
     /// </summary>
     public static partial class AutoTest
@@ -159,7 +159,7 @@ namespace DepthRim_AutoTest
             {
                 part.StartGodsGun(wreckLock);
             }
-            Check(part.Locks.Count == 2 && wreckLock?.GunCharging == true, "Two maps are locked and God's Gun is charging", part.Locks.Count.ToString());
+            Check(part.Locks.Count == 2 && wreckLock?.GunCharging == true, "Two maps are locked and Jehovah's Gun is charging", part.Locks.Count.ToString());
             int letters = Find.LetterStack.LettersListForReading.Count;
             // 原版 CompCerebrexCore.DeactivateCore 對劇本裡第一個 ScenPart_PursuingMechanoids 呼叫的就是這個
             ((ScenPart_PursuingMechanoids)part).Notify_QuestCompleted();

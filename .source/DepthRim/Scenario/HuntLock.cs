@@ -10,7 +10,7 @@ namespace DepthRim
     /// <summary>
     /// 一個被軌道機械軍團鎖定的地點（設計稿 §3.4）：一張地圖或一支旅隊（§3.6），記下鎖定的時刻與下一次機械襲擊。
     /// 鎖定等級達到上限的殖民者全部離開後鎖定解除，排好但還沒發生的襲擊跟著取消（整筆記錄拿掉）。
-    /// 水面以上的地點鎖定滿 1 天後，上帝之槍開始充能（§5.2）。
+    /// 水面以上的地點鎖定滿 1 天後，耶和華之槍開始充能（§5.2）。
     /// 旅隊進入地圖（伏擊、據點、玩家自己進去）時，鎖定跟著人轉到那張地圖，排程不變。
     /// </summary>
     public class HuntLock : IExposable
@@ -34,10 +34,10 @@ namespace DepthRim
         /// <summary>最近一次襲擊的點數（顯示與測試用）。</summary>
         public float lastRaidPoints;
 
-        /// <summary>上帝之槍可以開始充能的時刻（鎖定滿 1 天，或上次打擊後的冷卻結束）。</summary>
+        /// <summary>耶和華之槍可以開始充能的時刻（鎖定滿 1 天，或上次打擊後的冷卻結束）。</summary>
         public int nextGunTick;
 
-        /// <summary>上帝之槍倒數結束、擊發的時刻；-1 = 沒有在充能。</summary>
+        /// <summary>耶和華之槍倒數結束、擊發的時刻；-1 = 沒有在充能。</summary>
         public int gunFireTick = -1;
 
         /// <summary>打擊過幾次（落空不算）。</summary>

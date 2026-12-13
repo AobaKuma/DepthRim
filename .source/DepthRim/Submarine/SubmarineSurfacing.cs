@@ -121,11 +121,13 @@ namespace DepthRim
             {
                 return block;
             }
-            if (ice.Frozen)
+            MapParent parent = Find.WorldObjects.MapParentAt(above);
+            // 平台殘骸（深淵逃亡劇本）的地圖整張是開放海面：殘骸沉沒時撞開了冰面，結冰也照常上浮。
+            // 不然冰面開局時常規上浮被冰擋、破冰上浮又被殘骸地點判成佔用，殘骸永遠到不了。
+            if (ice.Frozen && parent?.def != DepthRimDefOf.DepthRim_WreckedPlatformSite)
             {
                 return "DepthRim.Surface.Iced".Translate(ice.thickness.ToString("0.0"));
             }
-            MapParent parent = Find.WorldObjects.MapParentAt(above);
             if (parent != null && (!(parent is WorldObject_SeaSurfaceSite) || parent is WorldObject_SurfaceShip { underWay: true }))
             {
                 return "DepthRim.Surface.Occupied".Translate(parent.LabelCap);

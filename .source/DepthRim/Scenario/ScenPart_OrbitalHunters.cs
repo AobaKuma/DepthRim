@@ -19,7 +19,7 @@ namespace DepthRim
     /// <para>M1：開局時在潛艇正上方的海面放一個平台殘骸地點（<see cref="DepthRimDefOf.DepthRim_WreckedPlatformSite"/>）。
     /// M2：每個殖民者的鎖定等級（§3.1–3.2）、鎖定等級將滿的信件、警報與檢視面板（§3.7）。
     /// M3：鎖定等級達到上限的殖民者所在的地圖被鎖定（<see cref="HuntLock"/>），之後機械襲擊陸續到來（§3.4、§4）。
-    /// M4：水面以上被鎖定的地圖，滿 1 天後上帝之槍充能、倒數 6 小時擊發（§5）。水下的地圖絕對不打（<see cref="GodsGun"/>）。
+    /// M4：水面以上被鎖定的地圖，滿 1 天後耶和華之槍充能、倒數 6 小時擊發（§5）。水下的地圖絕對不打（<see cref="GodsGun"/>）。
     /// 旅隊（M5）在之後的里程碑。</para>
     /// </summary>
     public class ScenPart_OrbitalHunters : ScenPart_PursuingMechanoids
@@ -53,18 +53,18 @@ namespace DepthRim
         /// <summary>之後每次襲擊的間隔（天）。</summary>
         public FloatRange raidIntervalDays = new FloatRange(1f, 2f);
 
-        /// <summary>上帝之槍：鎖定後幾天開始充能（§3.4）。</summary>
+        /// <summary>耶和華之槍：鎖定後幾天開始充能（§3.4）。</summary>
         public float godsGunDelayDays = 1f;
 
-        /// <summary>上帝之槍：充能倒數（小時，§5.2）。</summary>
+        /// <summary>耶和華之槍：充能倒數（小時，§5.2）。</summary>
         public float godsGunCountdownHours = 6f;
 
-        /// <summary>上帝之槍：同一地點打擊後的冷卻（天）；陸地乘上 <see cref="godsGunLandCooldownFactor"/>（§5.3）。</summary>
+        /// <summary>耶和華之槍：同一地點打擊後的冷卻（天）；陸地乘上 <see cref="godsGunLandCooldownFactor"/>（§5.3）。</summary>
         public float godsGunCooldownDays = 5f;
 
         public float godsGunLandCooldownFactor = 0.5f;
 
-        /// <summary>上帝之槍：每次打擊的光束數與持續時間（tick）。</summary>
+        /// <summary>耶和華之槍：每次打擊的光束數與持續時間（tick）。</summary>
         public int godsGunBeams = 1;
 
         public int godsGunBeamTicks = 600;
@@ -312,7 +312,7 @@ namespace DepthRim
         }
 
         /// <summary>
-        /// 機巢的大腦核心被摧毀或拿來用（§7.2 第 5 點）：鎖定等級、鎖定與上帝之槍全部停用，排好的追獵襲擊與倒數取消，寄一封信。
+        /// 機巢的大腦核心被摧毀或拿來用（§7.2 第 5 點）：鎖定等級、鎖定與耶和華之槍全部停用，排好的追獵襲擊與倒數取消，寄一封信。
         /// 原版的結局字幕由 <c>CompCerebrexCore</c> 自己播，遊戲照常繼續。
         /// </summary>
         private void EndHunt()
@@ -445,7 +445,7 @@ namespace DepthRim
             Find.LetterStack.ReceiveLetter("DepthRim.HuntedCrew.LockedLabel".Translate(), text, LetterDefOf.ThreatSmall, l.LookTargets);
         }
 
-        /// <summary>上帝之槍打不打得到這個地點：旅隊一定在地表上；地圖看 <see cref="GodsGun.CanTarget"/>。</summary>
+        /// <summary>耶和華之槍打不打得到這個地點：旅隊一定在地表上；地圖看 <see cref="GodsGun.CanTarget"/>。</summary>
         public static bool GunCanTarget(HuntLock l) => l.caravan != null ? l.Valid : GodsGun.CanTarget(l.map);
 
         private void TickLocks()
@@ -477,9 +477,9 @@ namespace DepthRim
             }
         }
 
-        // ---------------------------------------------------------------- God's Gun (§5)
+        // ---------------------------------------------------------------- Jehovah's Gun (§5)
 
-        /// <summary>鎖定等級達到上限、還待在這張地圖上的殖民者（上帝之槍瞄準他們）。</summary>
+        /// <summary>鎖定等級達到上限、還待在這張地圖上的殖民者（耶和華之槍瞄準他們）。</summary>
         public IEnumerable<Pawn> HuntedColonistsOn(Map map)
         {
             foreach (Pawn pawn in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists)

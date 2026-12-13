@@ -15,7 +15,7 @@
   <DepthRim.NetCage.BiomassLine>生物量 {0}/{1} kg · {2}</DepthRim.NetCage.BiomassLine>
   <DepthRim.NetCage.Breach>网破了！{0} 条鱼逃逸。</DepthRim.NetCage.Breach>
   <DepthRim.NetCage.CancelStock>取消放养</DepthRim.NetCage.CancelStock>
-  <DepthRim.NetCage.Disabled>模块设置关闭了箱网养殖。</DepthRim.NetCage.Disabled>
+  <DepthRim.NetCage.Disabled>模组设置关闭了箱网养殖。</DepthRim.NetCage.Disabled>
   <DepthRim.NetCage.DiseaseLine>病害 {0}，12 格内 {1} 座</DepthRim.NetCage.DiseaseLine>
   <DepthRim.NetCage.DiseaseSpread>病害扩散到另外 {0} 座箱网。</DepthRim.NetCage.DiseaseSpread>
   <DepthRim.NetCage.EmergencyHarvest>紧急收成</DepthRim.NetCage.EmergencyHarvest>

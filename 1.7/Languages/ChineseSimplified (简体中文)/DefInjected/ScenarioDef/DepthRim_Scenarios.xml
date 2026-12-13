@@ -2,23 +2,23 @@
 <LanguageData>
 
   <DepthRim_SubmarineStart.label>深渊船员</DepthRim_SubmarineStart.label>
-  <DepthRim_SubmarineStart.description>船員們在一艘巡邏潛艇裡醒來，潛艇就坐在海床上。上面沒有殖民地、沒有降落場，也沒有天空：只有船殼、海水，和船員能從黑暗裡撈回來的東西。
+  <DepthRim_SubmarineStart.description>船员们在一艘巡逻潜艇里醒来，潜艇就停在海床上。头顶没有殖民地、没有着陆场，也没有天空：只有船壳、海水，以及船员能从黑暗里捞回来的东西。
 
-可以選星球上任何地點，潛艇會在它下方最近的淺海開局。</DepthRim_SubmarineStart.description>
+可以选择星球上任何地点，潜艇会在其下方最近的浅海开局。</DepthRim_SubmarineStart.description>
   <DepthRim_SubmarineStart.scenario.summary>三名船员在海床上的潜艇里。DepthRim 的水下开局。</DepthRim_SubmarineStart.scenario.summary>
-  <DepthRim_SubmarineStart.scenario.parts.0.text>壓載艙穩定下來，船殼在海水的重量下吱嘎作響。舷窗外只有漆黑的海水，和船底下海床模糊的輪廓。
+  <DepthRim_SubmarineStart.scenario.parts.0.text>压载舱稳定下来，船壳在海水的重压下嘎吱作响。舷窗外只有漆黑的海水，以及船底下海床模糊的轮廓。
 
-現在潛艇就是你們的家。讓艙室保持乾燥、電池保持充電；準備好之後，就去艦橋掌舵，找個值得上浮的地方。</DepthRim_SubmarineStart.scenario.parts.0.text>
+现在潜艇就是你们的家。让舱室保持干燥、电池保持充电；准备好之后，就去舰桥掌舵，找个值得上浮的地方。</DepthRim_SubmarineStart.scenario.parts.0.text>
 
   <DepthRim_HuntedCrew.label>深渊逃亡</DepthRim_HuntedCrew.label>
-  <DepthRim_HuntedCrew.description>深海遺跡的科研任務是一場糟糕的選擇。軌道上的遠古機械軍團正在獵殺你的船員：一旦暴露在監視衛星的視線下，敵意機械就會來襲，名為「上帝之槍」的全球軌道打擊武器也會瞄準他們。
+  <DepthRim_HuntedCrew.description>深海遗迹的科研任务是一次糟糕的选择。轨道上的远古机械军团正在猎杀你的船员：一旦暴露在监视卫星的视线下，敌对机械就会来袭，名为“耶和华之枪”的全球轨道打击武器也会瞄准他们。
 
-海上平台已經失守。船員們駕駛潛艇逃到水下，幾乎沒有在陸地上活下去的可能，只能依靠廣闊的海洋躲避追獵，尋找逃出生天的方法。
+海上平台已经失守。船员们驾驶潜艇逃到水下，几乎没有在陆地上活下去的可能，只能依靠广阔的海洋躲避追猎，寻找逃出生天的办法。
 
-可以選星球上任何地點，潛艇會在它下方最近的淺海開局，平台的殘骸就漂在正上方的海面。</DepthRim_HuntedCrew.description>
+可以选择星球上任何地点，潜艇会在其下方最近的浅海开局，平台的残骸就漂在正上方的海面。</DepthRim_HuntedCrew.description>
   <DepthRim_HuntedCrew.scenario.summary>三名船员在潜艇上，被轨道上的机械军团追猎。困难。</DepthRim_HuntedCrew.scenario.summary>
-  <DepthRim_HuntedCrew.scenario.parts.0.text>在這顆邊緣星球上實施深海遺跡的科研任務被證實是一場十分糟糕的選擇。你的船員們現在被軌道上的遠古機械軍團所針對性的獵殺，一旦暴露於監視衛星的視線下就會受到敵意機械的襲擊，並受到一種名為「上帝之槍」的全球軌道打擊武器所攻擊。
+  <DepthRim_HuntedCrew.scenario.parts.0.text>在这颗边缘星球上执行深海遗迹的科研任务，事实证明是一个十分糟糕的选择。你的船员们如今正被轨道上的远古机械军团针对性地猎杀：一旦暴露在监视卫星的视线下，就会遭到敌对机械的袭击，还会受到一种名为“耶和华之枪”的全球轨道打击武器的攻击。
 
-在失去海面上的平台基地後，你與你的船員不得不駕駛著潛艇藏匿到水下。你們幾乎沒有逃到陸地上生存的可能性，因此只能依靠著廣闊的海洋來躲避追獵並尋找逃出生天的方法。</DepthRim_HuntedCrew.scenario.parts.0.text>
+失去海面上的平台基地后，你和你的船员不得不驾驶潜艇藏到水下。你们几乎没有逃到陆地上生存的可能，只能依靠广阔的海洋躲避追猎，并寻找逃出生天的办法。</DepthRim_HuntedCrew.scenario.parts.0.text>
 
 </LanguageData>

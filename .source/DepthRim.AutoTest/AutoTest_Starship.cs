@@ -11,7 +11,7 @@ namespace DepthRim_AutoTest
     /// <summary>
     /// M8 路線 A ＝ 終局「海底星艦」（Docs/終局_海底星艦_機制設計.md）：
     /// 解讀遺跡資料就給星艦任務（每局一次），星艦放在海床；機庫有空氣、有屋頂，原版星艦零件完好、屬於玩家、休眠中；
-    /// 沒裝導航核心不能啟動，裝上之後可以；啟動期間這張地圖算水面（鎖定等級上升）但上帝之槍打不到，
+    /// 沒裝導航核心不能啟動，裝上之後可以；啟動期間這張地圖算水面（鎖定等級上升）但耶和華之槍打不到，
     /// 說書人的一般威脅擋掉、改成水下進場的襲擊，追獵襲擊間隔縮短；啟動完成前不能發射。
     /// 一般遊戲用的古代設施：劇本裡不出現，地圖裡有星艦訊號資料與導航核心。
     /// 這組不發射（發射會結束遊戲），所以放在機巢組前面。
@@ -146,7 +146,7 @@ namespace DepthRim_AutoTest
             ShipUtility.StartupHibernatingParts(reactor);
             Check(site.StartingUp, "The reactor is starting up");
             Check(ExposureUtility.ForMap(map) == ExposureKind.Surface, "The starting ship counts as the surface for the lock level", ExposureUtility.ForMap(map).ToString());
-            Check(!GodsGun.CanTarget(map), "The God's Gun still cannot reach the seabed");
+            Check(!GodsGun.CanTarget(map), "Jehovah's Gun still cannot reach the seabed");
             Check(ShipUtility.LaunchFailReasons(reactor).Any(), "It cannot launch before the startup is complete");
 
             IncidentParms storyteller = new IncidentParms { target = map, points = 800f };

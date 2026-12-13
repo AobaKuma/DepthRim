@@ -85,27 +85,27 @@ namespace DepthRim
             part.RunRaid(l);
         }
 
-        [DebugAction("DepthRim", "Hunted: God's Gun charge now", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("DepthRim", "Hunted: Jehovah's Gun charge now", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void GunChargeNow()
         {
             ScenPart_OrbitalHunters part = ScenPart_OrbitalHunters.Current;
             HuntLock l = part?.LockOf(Find.CurrentMap);
             if (l == null || !GodsGun.CanTarget(l.map))
             {
-                Messages.Message("The current map is not locked, or it is underwater (the God's Gun never fires underwater).", MessageTypeDefOf.RejectInput, false);
+                Messages.Message("The current map is not locked, or it is underwater (Jehovah's Gun never fires underwater).", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             part.StartGodsGun(l);
         }
 
-        [DebugAction("DepthRim", "Hunted: God's Gun fire now", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("DepthRim", "Hunted: Jehovah's Gun fire now", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void GunFireNow()
         {
             ScenPart_OrbitalHunters part = ScenPart_OrbitalHunters.Current;
             HuntLock l = part?.LockOf(Find.CurrentMap);
             if (l == null || !l.GunCharging)
             {
-                Messages.Message("The God's Gun is not charging at the current map.", MessageTypeDefOf.RejectInput, false);
+                Messages.Message("Jehovah's Gun is not charging at the current map.", MessageTypeDefOf.RejectInput, false);
                 return;
             }
             part.FireGodsGun(l);
@@ -144,7 +144,7 @@ namespace DepthRim
             part.RunRaid(l);
         }
 
-        [DebugAction("DepthRim", "Hunted: caravan God's Gun charge now", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.Playing)]
+        [DebugAction("DepthRim", "Hunted: caravan Jehovah's Gun charge now", actionType = DebugActionType.Action, allowedGameStates = AllowedGameStates.Playing)]
         private static void CaravanGunChargeNow()
         {
             ScenPart_OrbitalHunters part = ScenPart_OrbitalHunters.Current;

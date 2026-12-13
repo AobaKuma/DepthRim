@@ -15,7 +15,7 @@ namespace DepthRim
     /// <list type="bullet">
     /// <item>停在對玩家不敵對的 NPC 據點：生成那個據點的基地地圖與守軍，旅隊放進中央，機械空投進來（<see cref="TryShelter"/>）。</item>
     /// <item>其他情況（野外、移動中、敵對據點）：原版的旅隊伏擊地圖，機械從邊緣走進來（<see cref="TryAmbush"/>）。</item>
-    /// <item>上帝之槍打中還是旅隊的人：不生成地圖，直接結算燒傷與物品損失（<see cref="StrikeCaravan"/>）。</item>
+    /// <item>耶和華之槍打中還是旅隊的人：不生成地圖，直接結算燒傷與物品損失（<see cref="StrikeCaravan"/>）。</item>
     /// </list>
     /// 地圖生成和原版伏擊一樣排進長事件（載入畫面），生成後鎖定轉到那張地圖，照一般地圖的規則處理。
     /// </summary>
@@ -147,7 +147,7 @@ namespace DepthRim
         }
 
         /// <summary>
-        /// 上帝之槍打中旅隊（§3.6）：每個 pawn 受到數處燒傷，馱獸的傷處較多；攜帶的物品有一部分燒毀；寄信列出損失。
+        /// 耶和華之槍打中旅隊（§3.6）：每個 pawn 受到數處燒傷，馱獸的傷處較多；攜帶的物品有一部分燒毀；寄信列出損失。
         /// 回傳受影響的 pawn 數。
         /// </summary>
         public static int StrikeCaravan(Caravan caravan)

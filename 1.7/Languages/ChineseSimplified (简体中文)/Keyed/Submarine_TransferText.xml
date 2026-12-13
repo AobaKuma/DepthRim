@@ -16,7 +16,7 @@
   <!-- EN: Keep showing this submarine's hull and the thrusters' wash zones. -->
   <DepthRim.Submarine.Console.ShowFootprintDesc>常驻显示这艘潜艇的船体范围与推进器水流区。</DepthRim.Submarine.Console.ShowFootprintDesc>
   <!-- EN: The submarine is already casting off. -->
-  <DepthRim.Submarine.Console.AlreadyLaunching>潜艇已在出港进程中。</DepthRim.Submarine.Console.AlreadyLaunching>
+  <DepthRim.Submarine.Console.AlreadyLaunching>潜艇已在出港程序中。</DepthRim.Submarine.Console.AlreadyLaunching>
   <!-- EN: Not aboard a submarine. -->
   <DepthRim.Submarine.Console.NotOnShip>不在潜艇上。</DepthRim.Submarine.Console.NotOnShip>
   <!-- EN: Main helm -->
@@ -28,11 +28,11 @@
   <!-- EN: Voyage planned: to tile {0}, {1} tiles -->
   <DepthRim.Submarine.Console.PlanSummary>已制定航行计划：前往格子 {0}，{1} 格</DepthRim.Submarine.Console.PlanSummary>
   <!-- EN: Cast off -->
-  <DepthRim.Submarine.Console.Launch>启动出港进程</DepthRim.Submarine.Console.Launch>
+  <DepthRim.Submarine.Console.Launch>启动出港程序</DepthRim.Submarine.Console.Launch>
   <!-- EN: Begin casting off. Once a colonist mans this helm, the submarine counts down and leaves the shipyard. -->
-  <DepthRim.Submarine.Console.LaunchDesc>开始出港进程。殖民者操作此操舵台后，潜艇会倒数并驶离船坞。</DepthRim.Submarine.Console.LaunchDesc>
+  <DepthRim.Submarine.Console.LaunchDesc>开始出港程序。殖民者操作此操舵台后，潜艇会倒数并驶离船坞。</DepthRim.Submarine.Console.LaunchDesc>
   <!-- EN: Casting off: waiting for a helmsman. -->
-  <DepthRim.Submarine.Console.AwaitingOperatorMsg>已开始出港进程，等待舵手。</DepthRim.Submarine.Console.AwaitingOperatorMsg>
+  <DepthRim.Submarine.Console.AwaitingOperatorMsg>已开始出港程序，等待舵手。</DepthRim.Submarine.Console.AwaitingOperatorMsg>
   <!-- EN: Waiting for a helmsman. -->
   <DepthRim.Submarine.Console.StateAwaitingOperator>等待舵手。</DepthRim.Submarine.Console.StateAwaitingOperator>
   <!-- EN: Casting off in {0}. -->

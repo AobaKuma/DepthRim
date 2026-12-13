@@ -6,7 +6,7 @@ using Verse;
 namespace DepthRim_AutoTest
 {
     /// <summary>
-    /// M4 上帝之槍（設計稿 §5、§10 的驗證項目）：
+    /// M4 耶和華之槍（設計稿 §5、§10 的驗證項目）：
     /// 鎖定淺海地圖永遠不打（三道檢查都驗）、海面鎖定滿 1 天後充能 6 小時擊發、冷卻 5 天、
     /// 倒數中鎖定等級達到上限的人離開就落空、倒數中存檔再讀檔照樣只打海面。
     /// 襲擊排到很後面，光束一出現就清掉，免得殖民者被燒死。
@@ -31,7 +31,7 @@ namespace DepthRim_AutoTest
             }
         }
 
-        /// <summary>不讓排好的機械襲擊在測試上帝之槍時插進來。</summary>
+        /// <summary>不讓排好的機械襲擊在測試耶和華之槍時插進來。</summary>
         private static void HoldRaids(HuntLock l) => l.nextRaidTick = int.MaxValue / 2;
 
         /// <summary>逐 tick 跑，直到擊發（或出現光束）；擊發的那一刻馬上把光束清掉前先記下數量。</summary>
@@ -100,7 +100,7 @@ namespace DepthRim_AutoTest
 
         private static void GunNeverUnderwater()
         {
-            Section("God's Gun never fires underwater");
+            Section("Jehovah's Gun never fires underwater");
             ScenPart_OrbitalHunters part = Hunters;
             Map start = StartMap_;
             Map wreck = EnsureWreckMap();
@@ -114,7 +114,7 @@ namespace DepthRim_AutoTest
             {
                 return;
             }
-            Check(l.nextGunTick - l.lockedTick == GenDate.TicksPerDay, "God's Gun is due 1 day after a lock", ((l.nextGunTick - l.lockedTick) / Day).ToString("0.00") + " d");
+            Check(l.nextGunTick - l.lockedTick == GenDate.TicksPerDay, "Jehovah's Gun is due 1 day after a lock", ((l.nextGunTick - l.lockedTick) / Day).ToString("0.00") + " d");
             // 1. 開始充能前：到期了也不排充能
             l.nextGunTick = Find.TickManager.TicksGame;
             TickFor(ScenPart_OrbitalHunters.Interval);
@@ -132,14 +132,14 @@ namespace DepthRim_AutoTest
             // 3. 生成光束之前：直接呼叫打擊也會拒絕並記警告
             int warningsBefore = warnings.Count;
             Check(GodsGun.Strike(start, part, 3, 600) == 0 && Beams(start) == 0, "Check 3: a direct strike on the underwater map spawns nothing");
-            Check(warnings.Skip(warningsBefore).Any(w => w.Contains("God's Gun refused")), "Check 3 logs a warning");
+            Check(warnings.Skip(warningsBefore).Any(w => w.Contains("Jehovah's Gun refused")), "Check 3 logs a warning");
             RestoreStartLevels();
             Check(part.Locks.Count == 0, "The start map is released again", part.Locks.Count.ToString());
         }
 
         private static void GunSurfaceStrike()
         {
-            Section("God's Gun strikes the surface");
+            Section("Jehovah's Gun strikes the surface");
             ScenPart_OrbitalHunters part = Hunters;
             HuntLock l = LockWreck();
             Check(l != null && !l.Underwater, "The wreck is locked");
@@ -182,7 +182,7 @@ namespace DepthRim_AutoTest
 
         private static void GunMissWhenLeaving()
         {
-            Section("God's Gun misses when the target leaves");
+            Section("Jehovah's Gun misses when the target leaves");
             ScenPart_OrbitalHunters part = Hunters;
             HuntLock l = LockWreck();
             if (l == null)
@@ -206,7 +206,7 @@ namespace DepthRim_AutoTest
 
         private static void GunSave()
         {
-            Section("God's Gun countdown survives save and load");
+            Section("Jehovah's Gun countdown survives save and load");
             HuntLock wreckLock = LockWreck();
             HuntLock startLock = LockStartMap();
             if (wreckLock == null || startLock == null)
@@ -228,7 +228,7 @@ namespace DepthRim_AutoTest
 
         private static void GunLoaded()
         {
-            phase = "God's Gun after load";
+            phase = "Jehovah's Gun after load";
             ScenPart_OrbitalHunters part = Hunters;
             Map start = StartMap_;
             Map wreck = EnsureWreckMap();

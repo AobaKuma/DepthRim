@@ -5,19 +5,19 @@
     劇本「深淵逃亡」（設計：Docs/劇本_遠古機械獵殺_機制設計.md）。
     M1：開局沿用潛艇開局（DepthRim.ScenPart_SubmarineStart），加上 DepthRim.ScenPart_OrbitalHunters：
     在潛艇正上方的海面放一個平台殘骸地點（DepthRim_WreckedPlatformSite），上浮到那裡才生成地圖。
-    鎖定等級、鎖定、襲擊與上帝之槍在之後的里程碑。
+    鎖定等級、鎖定、襲擊與耶和華之槍在之後的里程碑。
   -->
   <ScenarioDef ParentName="ScenarioBase">
     <defName>DepthRim_HuntedCrew</defName>
     <label>Abyssal Escape</label>
-    <description>The deep-sea ruin survey was a terrible mistake. An ancient mechanoid legion in orbit now hunts your crew: whenever they are exposed to its surveillance satellites, hostile mechanoids come for them, and a planet-wide orbital strike weapon called the God's Gun takes aim.\n\nThe sea platform is gone. The crew has fled beneath the waves aboard a submarine, with almost no chance of surviving on land. Only the vast ocean can hide them while they search for a way out.\n\nPick any site on the planet. The submarine starts in the nearest shallow sea below it, with the wreck of the platform floating on the surface above.</description>
+    <description>The deep-sea ruin survey was a terrible mistake. An ancient mechanoid legion in orbit now hunts your crew: whenever they are exposed to its surveillance satellites, hostile mechanoids come for them, and a planet-wide orbital strike weapon called Jehovah's Gun takes aim.\n\nThe sea platform is gone. The crew has fled beneath the waves aboard a submarine, with almost no chance of surviving on land. Only the vast ocean can hide them while they search for a way out.\n\nPick any site on the planet. The submarine starts in the nearest shallow sea below it, with the wreck of the platform floating on the surface above.</description>
     <scenario>
       <summary>Three crew aboard a submarine, hunted by an orbital mechanoid legion. Hard.</summary>
       <parts>
 
         <li Class="ScenPart_GameStartDialog">
           <def>GameStartDialog</def>
-          <text>The deep-sea ruin survey on this rimworld has proven to be a terrible mistake. Your crew is now being hunted by an ancient mechanoid legion in orbit. Whenever they are exposed to its surveillance satellites, hostile mechanoids attack, and a planet-wide orbital strike weapon known as the God's Gun opens fire.\n\nWith the sea platform lost, you and your crew have had to take the submarine and hide beneath the waves. There is almost no hope of escaping to land and surviving there. You can only rely on the vast ocean to evade the hunt and find a way out alive.</text>
+          <text>The deep-sea ruin survey on this rimworld has proven to be a terrible mistake. Your crew is now being hunted by an ancient mechanoid legion in orbit. Whenever they are exposed to its surveillance satellites, hostile mechanoids attack, and a planet-wide orbital strike weapon known as Jehovah's Gun opens fire.\n\nWith the sea platform lost, you and your crew have had to take the submarine and hide beneath the waves. There is almost no hope of escaping to land and surviving there. You can only rely on the vast ocean to evade the hunt and find a way out alive.</text>
           <closeSound>GameStartSting</closeSound>
         </li>
 

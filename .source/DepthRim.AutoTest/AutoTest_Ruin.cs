@@ -145,7 +145,7 @@ namespace DepthRim_AutoTest
                 mechs.Count + "; outside: " + string.Join(" ", mechs.Where(m => !ruin.Contains(m.Position)).Select(m => m.def.defName + "@" + m.Position)) + " ruin " + ruin);
             Check(mechs.All(m => m.TryGetComp<CompCanBeDormant>()?.Awake == false), "They are asleep");
             Check(ExposureUtility.ForMap(map) == ExposureKind.Recovering, "The deep ruin counts as hidden (the lock level falls)", ExposureUtility.ForMap(map).ToString());
-            Check(!GodsGun.CanTarget(map), "God's Gun cannot target the ruin");
+            Check(!GodsGun.CanTarget(map), "Jehovah's Gun cannot target the ruin");
             Info("Mechanoids after 500 ticks: " + string.Join("; ", PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead.Where(p => p.Faction == Faction.OfMechanoids && (p.MapHeld == map || p.Corpse?.MapHeld == map || p.Dead))
                 .Select(p => p.def.defName + (p.Dead ? " dead(" + (p.Corpse?.Position.ToString() ?? "-") + ")" : p.Spawned ? "@" + p.Position + (p.TryGetComp<CompCanBeDormant>()?.Awake == true ? " awake" : " asleep") + " job " + p.CurJobDef?.defName : " unspawned"))));
             Info("After 500 ticks: hall [" + Contents(GenStep_AncientRuin.lastHall) + "], vault [" + Contents(GenStep_AncientRuin.lastVault) + "]");

@@ -154,13 +154,13 @@ Over by {3} tier(s).
 The outward walls will be crushed bit by bit: the weakest loses about {4} HP a day. Once they break, the sea comes in.
 
 Dive anyway? -->
-  <DepthRim.HullWarn.Text>目標深度：{0}
-船殼能耐：{1}，最弱的一塊：{2}
-超出 {3} 級
+  <DepthRim.HullWarn.Text>目标深度：{0}
+船壳能耐：{1}，最弱的一块：{2}
+超出 {3} 级
 
-最弱的艙壁每天約損失 {4} HP，直到海水灌進來。
+最弱的舱壁每天约损失 {4} HP，直到海水灌进来。
 
-仍然下潛？</DepthRim.HullWarn.Text>
+仍然下潜？</DepthRim.HullWarn.Text>
   <!-- EN: Hull overloaded -->
   <DepthRim.HullWarn.AlertLabel>船壳超载</DepthRim.HullWarn.AlertLabel>
   <!-- EN: These submarines are deeper than their hull is rated for. Their outward walls are being crushed; rise or rebuild them with stronger walls. -->

@@ -7,7 +7,7 @@
   <DepthRim.Alert.CageNetBreach>箱網破損</DepthRim.Alert.CageNetBreach>
   <DepthRim.Alert.CageNetBreachDesc>這些箱網的網況低於 50%，隨時可能破網、魚逃走。\n\n有建造工作的殖民者會自動修網，也可以下令換網。</DepthRim.Alert.CageNetBreachDesc>
   <DepthRim.Alert.CageNoFeed>箱網斷餌</DepthRim.Alert.CageNoFeed>
-  <DepthRim.Alert.CageNoFeedDesc>這些有魚的箱網沒有 Kibble 了，魚停止成長。\n\n做 Kibble，讓馴獸的殖民者搬去箱網。</DepthRim.Alert.CageNoFeedDesc>
+  <DepthRim.Alert.CageNoFeedDesc>這些有魚的箱網沒有粗飼料了，魚停止成長。\n\n做粗飼料，讓馴獸的殖民者搬去箱網。</DepthRim.Alert.CageNoFeedDesc>
   <DepthRim.Alert.CageDisease>箱網病害</DepthRim.Alert.CageDisease>
   <DepthRim.Alert.CageDiseaseDesc>這些箱網的魚生病了，病害會傳到附近的箱網。\n\n用藥品治療，或收成撲殺。</DepthRim.Alert.CageDiseaseDesc>
   <DepthRim.Alert.CageReady>箱網可收成</DepthRim.Alert.CageReady>
@@ -22,7 +22,7 @@
   <DepthRim.NetCage.EmergencyHarvestDesc>在達到上市體重前先收成。每條魚的魚獲按體重比例打折。在風暴前或水質變差時止損。</DepthRim.NetCage.EmergencyHarvestDesc>
   <DepthRim.NetCage.Empty>空箱</DepthRim.NetCage.Empty>
   <DepthRim.NetCage.Failed>箱網裡的{0}養殖失敗：剩下太少，箱網已清空。</DepthRim.NetCage.Failed>
-  <DepthRim.NetCage.FeedLine>飼料 {0}/{1} Kibble，可撐 {2} 天 · 餵食率 {3}</DepthRim.NetCage.FeedLine>
+  <DepthRim.NetCage.FeedLine>飼料 {0}/{1} 粗飼料，可撐 {2} 天 · 餵食率 {3}</DepthRim.NetCage.FeedLine>
   <DepthRim.NetCage.FeedRate>餵食率：{0}</DepthRim.NetCage.FeedRate>
   <DepthRim.NetCage.FeedRateDesc>切換餵食率。少餵省飼料、降低耗氧，但魚長得慢。</DepthRim.NetCage.FeedRateDesc>
   <DepthRim.NetCage.FishLine>{0} {1} 尾 · 平均 {2} kg，{3}</DepthRim.NetCage.FishLine>

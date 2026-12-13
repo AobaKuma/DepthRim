@@ -10,7 +10,7 @@
   <DepthRim.Pump.RoomLevel>Compartment water level: {0}</DepthRim.Pump.RoomLevel>
   <DepthRim.DivingAir.Label>Air supply</DepthRim.DivingAir.Label>
   <DepthRim.DivingAir.Inspect>Air: {0}, {1} left</DepthRim.DivingAir.Inspect>
-  <DepthRim.DivingAir.StatDesc>How long the wearer can breathe underwater on a full tank: {0}. The tank refills whenever the wearer is out of the water, from empty to full in {1}.</DepthRim.DivingAir.StatDesc>
+  <DepthRim.DivingAir.StatDesc>How long the wearer can breathe underwater on a full tank: {0}. The tank refills automatically out of the water; a full refill takes {1}.</DepthRim.DivingAir.StatDesc>
   <DepthRim.DivingAir.StatRequires>Only sealed when worn together with {0}.</DepthRim.DivingAir.StatRequires>
   <DepthRim.Overlay.Toggle>Show water levels.</DepthRim.Overlay.Toggle>
 
@@ -33,10 +33,10 @@
   <DepthRim.Settings.HullCreak>Hull creak frequency: {0}</DepthRim.Settings.HullCreak>
   <DepthRim.WatertightDoor.Sealed>Flooded side: {0}. Colonists without a diving suit will not pass</DepthRim.WatertightDoor.Sealed>
   <DepthRim.WatertightDoor.Open>Both sides passable, deepest {0}</DepthRim.WatertightDoor.Open>
-  <DepthRim.IceShaft.MidwaterWarning>Too deep to reach the sea floor ({0}). The shaft will stop in empty open water, on a small platform built around the landing.</DepthRim.IceShaft.MidwaterWarning>
+  <DepthRim.IceShaft.MidwaterWarning>Below is {0}. The shaft will stop in the middle of empty open water, with a small platform extending around it.</DepthRim.IceShaft.MidwaterWarning>
   <DepthRim.IceShaft.MidwaterLetterLabel>Shaft in open water</DepthRim.IceShaft.MidwaterLetterLabel>
-  <DepthRim.IceShaft.MidwaterLetterText>The ocean below is too deep for the shaft to reach the sea floor. The elevator stops in the middle of empty, bottomless water.\n\nA small hull platform has been built around the shaft landing. Lay more hull platform outward to expand the base (requires coastal shipbuilding).</DepthRim.IceShaft.MidwaterLetterText>
-  <DepthRim.IceShaft.NoOcean>There is no ocean under land. An ice shaft has to be dug through sea ice.</DepthRim.IceShaft.NoOcean>
+  <DepthRim.IceShaft.MidwaterLetterText>The ocean below is too deep for the shaft to reach the seabed. The elevator stops in the middle of empty, bottomless water.\n\nA small hull platform has been laid around the shaft landing. Lay more hull platform outward to expand the base.</DepthRim.IceShaft.MidwaterLetterText>
+  <DepthRim.IceShaft.NoOcean>There is no ocean beneath land.</DepthRim.IceShaft.NoOcean>
   <DepthRim.IceShaft.Below>Ocean below: {0}</DepthRim.IceShaft.Below>
   <DepthRim.Readout.WaterLevel>Water level: {0}</DepthRim.Readout.WaterLevel>
   <DepthRim.Readout.WaterLevelOpen>Open water: {0}</DepthRim.Readout.WaterLevelOpen>
@@ -58,49 +58,45 @@
 
   <DepthRim.Nav.Label>Navigate</DepthRim.Nav.Label>
   <DepthRim.Nav.LabelDepth>Navigate: {0}</DepthRim.Nav.LabelDepth>
-  <DepthRim.Nav.Desc>Pick a tile, then the depth to end at.
-- This tile: change depth, surface or break the ice
-- A neighboring sea tile: anchor
-- A site: dock
-- Any other sea tile: plan a voyage
+  <DepthRim.Nav.Desc>Choose where the submarine will go and the depth to end at. Select the current tile to change depth, surface or break through the ice; select a neighboring sea tile to anchor there; select a site to dock at it; select any other sea tile to plan a voyage.
 
 Seafloor here: {0}
 Hull rating: {1}</DepthRim.Nav.Desc>
   <DepthRim.Nav.Choose>Choose a destination</DepthRim.Nav.Choose>
-  <DepthRim.Nav.Docked>The depth cannot change while docked. Choose a destination.</DepthRim.Nav.Docked>
+  <DepthRim.Nav.Docked>Cannot change depth while docked.</DepthRim.Nav.Docked>
   <DepthRim.Nav.SailTo>Sail here, ending at {0}</DepthRim.Nav.SailTo>
   <DepthRim.Nav.EndAt>End at {0}</DepthRim.Nav.EndAt>
   <DepthRim.Nav.DiveTo>Dive to {0}</DepthRim.Nav.DiveTo>
   <DepthRim.Nav.Anchor>Anchor here</DepthRim.Nav.Anchor>
   <DepthRim.Nav.Dock>Dock at {0}: {1}</DepthRim.Nav.Dock>
-  <DepthRim.Nav.DockWhenReady>{0} is heading to the {1}; once there, choose where to stop at {2}.</DepthRim.Nav.DockWhenReady>
-  <DepthRim.Nav.PlaceLabel>Choose where to stop</DepthRim.Nav.PlaceLabel>
+  <DepthRim.Nav.DockWhenReady>{0} is heading to the {1}; once there, choose where to dock at {2}.</DepthRim.Nav.DockWhenReady>
+  <DepthRim.Nav.PlaceLabel>Choose where to dock</DepthRim.Nav.PlaceLabel>
   <DepthRim.Nav.PlaceDesc>Choose where the hull comes up.</DepthRim.Nav.PlaceDesc>
   <DepthRim.Nav.PlaceNotOpenSea>must float on open sea</DepthRim.Nav.PlaceNotOpenSea>
   <DepthRim.Anchor.InFlight>Cannot anchor while under way.</DepthRim.Anchor.InFlight>
-  <DepthRim.Anchor.Block.NoBottom>There is no bottom to anchor on at this depth: {0}.</DepthRim.Anchor.Block.NoBottom>
+  <DepthRim.Anchor.Block.NoBottom>Cannot anchor at this depth: {0}.</DepthRim.Anchor.Block.NoBottom>
   <DepthRim.Anchor.Block.NotAtBottom>Bring the submarine down to the seafloor first: {0}.</DepthRim.Anchor.Block.NotAtBottom>
   <DepthRim.Anchor.NoSpot>There is no free stretch of seafloor next to here.</DepthRim.Anchor.NoSpot>
-  <DepthRim.Anchor.Spot.NotAdjacent>Choose a sea tile right next to the submarine.</DepthRim.Anchor.Spot.NotAdjacent>
+  <DepthRim.Anchor.Spot.NotAdjacent>Choose a sea tile next to the submarine.</DepthRim.Anchor.Spot.NotAdjacent>
   <DepthRim.Anchor.Spot.NotOcean>Not open sea.</DepthRim.Anchor.Spot.NotOcean>
   <DepthRim.Anchor.Spot.Occupied>Something is already there.</DepthRim.Anchor.Spot.Occupied>
-  <DepthRim.Anchor.Spot.OtherDepth>The seafloor there is {0}, not {1} like here.</DepthRim.Anchor.Spot.OtherDepth>
+  <DepthRim.Anchor.Spot.OtherDepth>The seafloor there is {0}, not {1}.</DepthRim.Anchor.Spot.OtherDepth>
   <DepthRim.Voyage.Stop>Stop here</DepthRim.Voyage.Stop>
-  <DepthRim.Voyage.StopDesc>Abandon the voyage and stop the submarine where it is now. The thrusters drop back to standby.</DepthRim.Voyage.StopDesc>
+  <DepthRim.Voyage.StopDesc>Abandon the planned voyage and stop the submarine where it is.</DepthRim.Voyage.StopDesc>
   <DepthRim.Voyage.Stopped>{0} has stopped mid-voyage.</DepthRim.Voyage.Stopped>
-  <DepthRim.Voyage.Stalled>{0} has no working thrusters and is drifting in place. Power them back up to continue the voyage.</DepthRim.Voyage.Stalled>
+  <DepthRim.Voyage.Stalled>{0} has no working thrusters and is drifting in place.</DepthRim.Voyage.Stalled>
   <DepthRim.Voyage.Resumed>{0}'s thrusters are running again.</DepthRim.Voyage.Resumed>
   <DepthRim.Voyage.InspectThrust>Thrust: {0}</DepthRim.Voyage.InspectThrust>
-  <DepthRim.Voyage.InspectStalled>Thrust: none, drifting</DepthRim.Voyage.InspectStalled>
+  <DepthRim.Voyage.InspectStalled>Thrust: none</DepthRim.Voyage.InspectStalled>
   <DepthRim.Voyage.ThrusterStandby>Standby</DepthRim.Voyage.ThrusterStandby>
   <DepthRim.Voyage.OverboardLabel>Lost overboard</DepthRim.Voyage.OverboardLabel>
-  <DepthRim.Voyage.OverboardText>These were outside the hull while {0} was under way and have been swept away:\n\n{1}</DepthRim.Voyage.OverboardText>
+  <DepthRim.Voyage.OverboardText>While {0} was under way, these people went outside the hull unprotected and were swept away by the current:\n\n{1}</DepthRim.Voyage.OverboardText>
 
 
   <!-- 魚雷 -->
-  <DepthRim.Torpedo.SeaOnly>Torpedoes can only travel by sea, to an ocean tile.</DepthRim.Torpedo.SeaOnly>
-  <DepthRim.Torpedo.NoSeaRoute>No sea route reaches that tile.</DepthRim.Torpedo.NoSeaRoute>
-  <DepthRim.Torpedo.OutOfRange>Out of range by sea. Range: {0} tiles.</DepthRim.Torpedo.OutOfRange>
+  <DepthRim.Torpedo.SeaOnly>Torpedoes can only travel underwater.</DepthRim.Torpedo.SeaOnly>
+  <DepthRim.Torpedo.NoSeaRoute>No reachable sea route.</DepthRim.Torpedo.NoSeaRoute>
+  <DepthRim.Torpedo.OutOfRange>Out of range. Range: {0} tiles.</DepthRim.Torpedo.OutOfRange>
   <DepthRim.PointDefense.Ready>Point defense: ready</DepthRim.PointDefense.Ready>
   <DepthRim.PointDefense.Cycling>Point defense: cycling, {0}</DepthRim.PointDefense.Cycling>
   <DepthRim.PointDefense.NoAmmo>Point defense: out of darts</DepthRim.PointDefense.NoAmmo>
@@ -258,24 +254,24 @@ Hull rating: {1}</DepthRim.Nav.Desc>
   <DepthRim.HuntedCrew.Unlocked>Broke the orbital lock: {0}</DepthRim.HuntedCrew.Unlocked>
   <DepthRim.Alert.HuntedLocked>Locked on from orbit</DepthRim.Alert.HuntedLocked>
   <DepthRim.Alert.HuntedExposure.Locked>, locked on</DepthRim.Alert.HuntedExposure.Locked>
-  <DepthRim.HuntedCrew.GunChargingLabel>God's Gun charging</DepthRim.HuntedCrew.GunChargingLabel>
-  <DepthRim.HuntedCrew.GunChargingText>The planet-wide orbital strike weapon known as the God's Gun has taken aim at {0}. It will fire in {1} hours.\n\nThe beam cannot pierce the sea: dive before the countdown ends, or get everyone whose lock level is at the limit away from here, and the strike will miss.</DepthRim.HuntedCrew.GunChargingText>
-  <DepthRim.HuntedCrew.GunStrikeLabel>God's Gun fired</DepthRim.HuntedCrew.GunStrikeLabel>
-  <DepthRim.HuntedCrew.GunStrikeText>A beam from the God's Gun has struck {0} from orbit.\n\nIt will need {1} days before it can aim here again.</DepthRim.HuntedCrew.GunStrikeText>
-  <DepthRim.HuntedCrew.GunMissedLabel>God's Gun missed</DepthRim.HuntedCrew.GunMissedLabel>
-  <DepthRim.HuntedCrew.GunMissedText>The God's Gun failed to hit {0}: the target has left or slipped beneath the waves.</DepthRim.HuntedCrew.GunMissedText>
+  <DepthRim.HuntedCrew.GunChargingLabel>Jehovah's Gun charging</DepthRim.HuntedCrew.GunChargingLabel>
+  <DepthRim.HuntedCrew.GunChargingText>The planet-wide orbital strike weapon known as Jehovah's Gun has taken aim at {0}. It will fire in {1} hours.\n\nThe beam cannot pierce the sea: dive before the countdown ends, or get everyone whose lock level is at the limit away from here, and the strike will miss.</DepthRim.HuntedCrew.GunChargingText>
+  <DepthRim.HuntedCrew.GunStrikeLabel>Jehovah's Gun fired</DepthRim.HuntedCrew.GunStrikeLabel>
+  <DepthRim.HuntedCrew.GunStrikeText>A beam from Jehovah's Gun has struck {0} from orbit.\n\nIt will need {1} days before it can aim here again.</DepthRim.HuntedCrew.GunStrikeText>
+  <DepthRim.HuntedCrew.GunMissedLabel>Jehovah's Gun missed</DepthRim.HuntedCrew.GunMissedLabel>
+  <DepthRim.HuntedCrew.GunMissedText>Jehovah's Gun failed to hit {0}: the target has left or slipped beneath the waves.</DepthRim.HuntedCrew.GunMissedText>
   <DepthRim.HuntedCrew.GunMissedNowhere>its target</DepthRim.HuntedCrew.GunMissedNowhere>
   <DepthRim.HuntedCrew.LockedTextCaravan>The ancient mechanoid legion in orbit has locked on to the caravan {0}. There is nowhere to hide on the surface: the mechanoids will find you in about 12 hours. If you stop at a friendly settlement, its defenders will fight beside you; out in the wilds, you are on your own.\n\nTo break the lock, reach a ship, board it and dive below the thermocline.</DepthRim.HuntedCrew.LockedTextCaravan>
   <DepthRim.HuntedCrew.CaravanLocked>Locked on by the mechanoid legion in orbit</DepthRim.HuntedCrew.CaravanLocked>
-  <DepthRim.HuntedCrew.CaravanGunCharging>God's Gun charging: fires in {0}</DepthRim.HuntedCrew.CaravanGunCharging>
+  <DepthRim.HuntedCrew.CaravanGunCharging>Jehovah's Gun charging: fires in {0}</DepthRim.HuntedCrew.CaravanGunCharging>
   <DepthRim.HuntedCrew.AmbushLabel>Mechanoid hunters</DepthRim.HuntedCrew.AmbushLabel>
   <DepthRim.HuntedCrew.AmbushText>Mechanoid hunters have caught the caravan {0} out in the wilds and are closing in.</DepthRim.HuntedCrew.AmbushText>
   <DepthRim.HuntedCrew.RefugeLabel>Hunters at the settlement</DepthRim.HuntedCrew.RefugeLabel>
   <DepthRim.HuntedCrew.RefugeText>Mechanoid hunters have tracked the caravan {0} to {1}. Pods are falling from orbit, and the defenders of {2} will fight beside the caravan.\n\nIf the mechanoids overrun the settlement, {2} will blame you for bringing the hunters to their door.</DepthRim.HuntedCrew.RefugeText>
   <DepthRim.HuntedCrew.RefugeDestroyedLabel>Settlement destroyed by mechanoids</DepthRim.HuntedCrew.RefugeDestroyedLabel>
   <DepthRim.HuntedCrew.RefugeDestroyedText>{0} has been destroyed by the mechanoid hunters. {1} holds you responsible for leading them there.\n\nGoodwill: {2}</DepthRim.HuntedCrew.RefugeDestroyedText>
-  <DepthRim.HuntedCrew.CaravanStrikeLabel>God's Gun hits the caravan</DepthRim.HuntedCrew.CaravanStrikeLabel>
-  <DepthRim.HuntedCrew.CaravanStrikeText>A beam from God's Gun has swept over the caravan {0}.\n\nLosses:\n{1}</DepthRim.HuntedCrew.CaravanStrikeText>
+  <DepthRim.HuntedCrew.CaravanStrikeLabel>Jehovah's Gun hits the caravan</DepthRim.HuntedCrew.CaravanStrikeLabel>
+  <DepthRim.HuntedCrew.CaravanStrikeText>A beam from Jehovah's Gun has swept over the caravan {0}.\n\nLosses:\n{1}</DepthRim.HuntedCrew.CaravanStrikeText>
   <DepthRim.HuntedCrew.CaravanStrikeDied>{0} died</DepthRim.HuntedCrew.CaravanStrikeDied>
   <DepthRim.HuntedCrew.CaravanStrikeDowned>{0} is down</DepthRim.HuntedCrew.CaravanStrikeDowned>
   <DepthRim.HuntedCrew.CaravanStrikeBurned>{0} x{1} burned</DepthRim.HuntedCrew.CaravanStrikeBurned>
@@ -288,10 +284,10 @@ Hull rating: {1}</DepthRim.Nav.Desc>
   <DepthRim.HuntedCrew.CrashSiteLabel>Crashed mechanoid ship</DepthRim.HuntedCrew.CrashSiteLabel>
   <DepthRim.HuntedCrew.CrashSiteText>The coordinates in the ruin data point to the shallows: a mechanoid ship crashed there, and its grav engine still works. The site is marked on the world map.\n\nSend a boarding craft. Once the grav engine has been inspected, it can be uninstalled and brought back to build a gravship on a floating hull platform at the surface. The shallows do not raise the lock level, but do not bring anyone whose lock level is at the limit: the shallows will not hide a target already locked on.</DepthRim.HuntedCrew.CrashSiteText>
   <DepthRim.HuntedCrew.HuntEndedLabel>The hunt is over</DepthRim.HuntedCrew.HuntEndedLabel>
-  <DepthRim.HuntedCrew.HuntEndedText>The legion's heart has been dealt with. The mechanoid legion in orbit no longer hunts you: lock levels, locks and God's Gun are all gone.\n\nAt last, you can live in the sunlight.</DepthRim.HuntedCrew.HuntEndedText>
-  <DepthRim.HuntedCrew.HuntEndedTextGun>The legion's heart has been dealt with. The mechanoid legion in orbit no longer hunts you: lock levels, locks and God's Gun are all gone, and the charging God's Gun has gone dark.\n\nAt last, you can live in the sunlight.</DepthRim.HuntedCrew.HuntEndedTextGun>
-  <DepthRim.Alert.HuntedGunCharging>God's Gun fires in {0}</DepthRim.Alert.HuntedGunCharging>
-  <DepthRim.Alert.HuntedExposure.GunCharging>, God's Gun fires in {0}</DepthRim.Alert.HuntedExposure.GunCharging>
+  <DepthRim.HuntedCrew.HuntEndedText>The legion's heart has been dealt with. The mechanoid legion in orbit no longer hunts you: lock levels, locks and Jehovah's Gun are all gone.\n\nAt last, you can live in the sunlight.</DepthRim.HuntedCrew.HuntEndedText>
+  <DepthRim.HuntedCrew.HuntEndedTextGun>The legion's heart has been dealt with. The mechanoid legion in orbit no longer hunts you: lock levels, locks and Jehovah's Gun are all gone, and the charging Jehovah's Gun has gone dark.\n\nAt last, you can live in the sunlight.</DepthRim.HuntedCrew.HuntEndedTextGun>
+  <DepthRim.Alert.HuntedGunCharging>Jehovah's Gun fires in {0}</DepthRim.Alert.HuntedGunCharging>
+  <DepthRim.Alert.HuntedExposure.GunCharging>, Jehovah's Gun fires in {0}</DepthRim.Alert.HuntedExposure.GunCharging>
 
   <!-- Fish -->
   <DepthRim.FishCatch>Catch when killed: {0} ×{1}~{2}</DepthRim.FishCatch>

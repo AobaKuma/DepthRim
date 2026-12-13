@@ -61,7 +61,7 @@ namespace DepthRim
             {
                 return ExposureKind.Surface;
             }
-            // 海底星艦的反應爐啟動中：訊號穿透到軌道上，無視水深（終局設計稿 §8、劇本路線 A）。上帝之槍照樣打不到（GodsGun.CanTarget 看的是水下）
+            // 海底星艦的反應爐啟動中：訊號穿透到軌道上，無視水深（終局設計稿 §8、劇本路線 A）。耶和華之槍照樣打不到（GodsGun.CanTarget 看的是水下）
             if (SeabedStarship.SiteOf(map)?.StartingUp == true)
             {
                 return ExposureKind.Surface;

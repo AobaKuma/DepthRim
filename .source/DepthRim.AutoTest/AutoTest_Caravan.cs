@@ -9,7 +9,7 @@ namespace DepthRim_AutoTest
 {
     /// <summary>
     /// M5 旅隊（設計稿 §3.6、§3.6.1、§10 的驗證項目）：
-    /// 旅隊有人鎖定等級達到上限就被鎖定；上帝之槍不生成地圖、直接結算；野外襲擊生成伏擊地圖，鎖定轉過去；
+    /// 旅隊有人鎖定等級達到上限就被鎖定；耶和華之槍不生成地圖、直接結算；野外襲擊生成伏擊地圖，鎖定轉過去；
     /// 停在友善據點時生成據點地圖，地圖生成後不會立刻變廢墟（存讀檔後也一樣）；
     /// 守軍全滅時是「被機械摧毀」的信件、只扣據點派系 15 好感、沒有原版的攻陷信件、其他派系好感不變。
     /// 旅隊用另外生成的兩個殖民者和一頭馱獸，不動開局船員；結束時清掉。
@@ -90,7 +90,7 @@ namespace DepthRim_AutoTest
 
         private static void CaravanStrike()
         {
-            Section("God's Gun resolves directly on a caravan");
+            Section("Jehovah's Gun resolves directly on a caravan");
             ScenPart_OrbitalHunters part = Hunters;
             Caravan caravan = TestCaravan;
             HuntLock l = part.LockOf(caravan);
@@ -100,7 +100,7 @@ namespace DepthRim_AutoTest
                 return;
             }
             HoldRaids(l);
-            Check(ScenPart_OrbitalHunters.GunCanTarget(l), "God's Gun can target a caravan");
+            Check(ScenPart_OrbitalHunters.GunCanTarget(l), "Jehovah's Gun can target a caravan");
             List<Map> maps = Find.Maps.ToList();
             int letters = Find.LetterStack.LettersListForReading.Count;
             part.StartGodsGun(l);
@@ -108,7 +108,7 @@ namespace DepthRim_AutoTest
             Check(caravan.GetInspectString().Contains(countdown), "The caravan inspect pane shows the countdown", countdown);
             int start = Find.TickManager.TicksGame;
             TickUntilFired(l, 6 * Hour + 10);
-            Check(!l.GunCharging && Find.TickManager.TicksGame - start <= 6 * Hour + 1, "God's Gun fired at the end of the countdown");
+            Check(!l.GunCharging && Find.TickManager.TicksGame - start <= 6 * Hour + 1, "Jehovah's Gun fired at the end of the countdown");
             Check(l.strikes == 1, "The strike hit the caravan", l.strikes.ToString());
             // 沒人的殘骸地圖可能在這 6 小時裡被移除，所以只看有沒有多出新地圖
             Check(!Find.Maps.Except(maps).Any() && BeamsEverywhere() == 0, "No map and no beam were made", string.Join(", ", Find.Maps.Except(maps)));

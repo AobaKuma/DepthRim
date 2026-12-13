@@ -6,7 +6,7 @@ using Verse;
 namespace DepthRim
 {
     /// <summary>
-    /// 上帝之槍（設計稿 §5）：全球軌道打擊。鐵則是<b>水面下的地圖絕對不打</b>（§5.1），所以有三道檢查：
+    /// 耶和華之槍（設計稿 §5）：全球軌道打擊。鐵則是<b>水面下的地圖絕對不打</b>（§5.1），所以有三道檢查：
     /// <list type="number">
     /// <item>開始充能前 <see cref="CanTarget"/>；</item>
     /// <item>倒數結束時再判定一次（<see cref="ScenPart_OrbitalHunters"/>）；</item>
@@ -53,7 +53,7 @@ namespace DepthRim
             }
             if (OceanRouting.IsOcean(map.Tile) || map.Parent is WorldObject_Submarine)
             {
-                Log.Warning($"[DepthRim] God's Gun refused to strike {map} ({map.Parent?.def?.defName}): it is underwater.");
+                Log.Warning($"[DepthRim] Jehovah's Gun refused to strike {map} ({map.Parent?.def?.defName}): it is underwater.");
                 return false;
             }
             return CanTarget(map);
