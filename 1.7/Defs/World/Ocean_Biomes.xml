@@ -40,6 +40,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_GiantOctopus>0.05</DepthRim_GiantOctopus>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <baseWeatherCommonalities Inherit="False">
@@ -93,6 +94,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_HumboldtSquid>0.08</DepthRim_HumboldtSquid>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <baseWeatherCommonalities Inherit="False">
@@ -146,6 +148,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_HumboldtSquid>0.05</DepthRim_HumboldtSquid>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <baseWeatherCommonalities Inherit="False">
@@ -234,6 +237,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_GiantOctopus>0.12</DepthRim_GiantOctopus>
     </wildAnimals>
     <plantDensity>0.55</plantDensity>
     <wildPlants>
@@ -285,6 +289,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_HorseshoeCrab>0.12</DepthRim_HorseshoeCrab>
     </wildAnimals>
     <plantDensity>0.12</plantDensity>
     <wildPlants>
@@ -335,6 +340,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_HumboldtSquid>0.12</DepthRim_HumboldtSquid>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <forceRockTypes>
@@ -382,6 +388,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_HorseshoeCrab>0.08</DepthRim_HorseshoeCrab>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <forceRockTypes>
@@ -423,6 +430,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_AbyssalVentWorm>0.15</DepthRim_AbyssalVentWorm>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <forceRockTypes>
@@ -478,6 +486,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_AbyssalVentWorm>0.06</DepthRim_AbyssalVentWorm>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <forceRockTypes>
@@ -523,6 +532,7 @@
       <DepthRim_Fish_Small>1</DepthRim_Fish_Small>
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
+      <DepthRim_AbyssalVentWorm>0.1</DepthRim_AbyssalVentWorm>
     </wildAnimals>
     <plantDensity>0</plantDensity>
     <forceRockTypes>

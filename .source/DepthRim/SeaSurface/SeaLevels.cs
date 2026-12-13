@@ -66,10 +66,11 @@ namespace DepthRim
             return IsPlatformLevel(map) ? MapComponent_SeaSurface.SeaDropCells : 0f;
         }
 
-        /// <summary>原版地表地圖（例如海岸殖民地）：在地表圖層上、但不是海面的兩層。</summary>
+        /// <summary>原版地表地圖（例如海岸殖民地）：在地表圖層上、但不是海面的兩層，也不是破冰上浮的冰面地圖（那裡要能下潛，不是港口）。</summary>
         public static bool IsVanillaSurface(Map map)
         {
-            return map != null && !IsAnyLevel(map) && map.Tile.Valid && map.Tile.LayerDef == PlanetLayerDefOf.Surface;
+            return map != null && !IsAnyLevel(map) && !(map.Parent is WorldObject_IceBreachSite)
+                && map.Tile.Valid && map.Tile.LayerDef == PlanetLayerDefOf.Surface;
         }
 
         /// <summary>

@@ -95,6 +95,11 @@ namespace DepthRim_AutoTest
         {
             ("start", StartMap),
             ("start", HuntedScenPart),
+            ("transport", TransportorDefs),
+            ("transport", TransportorDeliver),
+            ("transport", TransportorLanded),
+            ("seaanimals", SeaAnimalDefs),
+            ("seaanimals", SeaAnimalLive),
             ("wreck", WreckSitePlaced),
             ("wreck", WreckMapGenerate),
             ("wreck", WreckMapChecks),

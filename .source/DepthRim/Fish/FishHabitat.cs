@@ -20,6 +20,27 @@ namespace DepthRim
         /// <summary>離水時每次水位結算（250 ticks）加的嚴重度：一離水就倒地，四次結算（約 1000 ticks）後死亡。</summary>
         public const float SuffocationPerUpdate = 0.25f;
 
+        private static readonly Dictionary<ThingDef, bool> aquaticCache = new Dictionary<ThingDef, bool>();
+
+        /// <summary>
+        /// 水生：通用魚（有 <see cref="CompProperties_FishCatch"/>）或其他海洋動物（有 <see cref="AquaticAnimalExtension"/>）。
+        /// 不溺水、不涉水、不受水壓，離水會窒息。每次水位結算都會對地圖上所有 Pawn 呼叫，所以依種族快取。
+        /// </summary>
+        public static bool IsAquatic(Pawn pawn)
+        {
+            ThingDef def = pawn?.def;
+            if (def == null)
+            {
+                return false;
+            }
+            if (!aquaticCache.TryGetValue(def, out bool aquatic))
+            {
+                aquatic = def.GetCompProperties<CompProperties_FishCatch>() != null || def.HasModExtension<AquaticAnimalExtension>();
+                aquaticCache[def] = aquatic;
+            }
+            return aquatic;
+        }
+
         public static bool OutOfWater(float level)
         {
             return level < MinWaterLevel;

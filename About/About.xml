@@ -32,6 +32,7 @@
 		<li>
 			<packageId>Aoba.DeadManSwitch.Expedition</packageId>
 			<displayName>The Dead Man's Switch - Expedition</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3689879335</steamWorkshopUrl>
 		</li>
 	</modDependencies>
 	<loadAfter>

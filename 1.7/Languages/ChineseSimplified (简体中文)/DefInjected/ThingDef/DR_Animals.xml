@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_GiantOctopus.label>巨型章鱼</DepthRim_GiantOctopus.label>
+  <DepthRim_GiantOctopus.description>一种栖息在海洋中的大型章鱼，也是已知最聪明的无脊椎动物之一。它能钻过任何比它的喙更宽的缝隙、打开罐子，还能分辨不同的人类。</DepthRim_GiantOctopus.description>
+  <DepthRim_GiantOctopus.tools.tentacles.label>触手</DepthRim_GiantOctopus.tools.tentacles.label>
+  <DepthRim_GiantOctopus.tools.beak.label>喙</DepthRim_GiantOctopus.tools.beak.label>
+
+  <DepthRim_HumboldtSquid.label>洪堡鱿鱼</DepthRim_HumboldtSquid.label>
+  <DepthRim_HumboldtSquid.description>一种成群狩猎的大型红色鱿鱼，一群可达数十只。它攻击时皮肤会在红白之间闪烁，渔民因此称它为“红魔鬼”。\n\n单挑一只还算公平。只是它们很少落单。</DepthRim_HumboldtSquid.description>
+  <DepthRim_HumboldtSquid.tools.tentacles.label>触手</DepthRim_HumboldtSquid.tools.tentacles.label>
+  <DepthRim_HumboldtSquid.tools.beak.label>喙</DepthRim_HumboldtSquid.tools.beak.label>
+
+  <DepthRim_HorseshoeCrab.label>鲎</DepthRim_HorseshoeCrab.label>
+  <DepthRim_HorseshoeCrab.description>一种外形像螃蟹、实际上跟蜘蛛更亲近的古老生物，因蓝色的血液而广为人知。\n\n人类发现其血液成分能够提炼出中性胺后，大规模人工繁育了它们的种群，使其遍布许多边缘世界的星球。</DepthRim_HorseshoeCrab.description>
+  <DepthRim_HorseshoeCrab.tools.head.label>头</DepthRim_HorseshoeCrab.tools.head.label>
+
+  <DepthRim_AbyssalVentWorm.label>深渊热液蠕虫</DepthRim_AbyssalVentWorm.label>
+  <DepthRim_AbyssalVentWorm.description>一种栖息在深渊热泉旁的巨型分节蠕虫。它肠道里的细菌会把海底火山喷出的有毒化学物质转化为养分，所以它从不需要捕猎或觅食。</DepthRim_AbyssalVentWorm.description>
+  <DepthRim_AbyssalVentWorm.tools.jaws.label>颚</DepthRim_AbyssalVentWorm.tools.jaws.label>
+
+</LanguageData>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ========== 水下運輸艙：空投艙在水下的替代物 ==========
+       水下沒有天空（UnderwaterSkyfallerBlock），原版空投艙（任務獎勵、軌道貿易、援助）改由運輸艙送達。
+       依目的地決定抵達方式（UnderwaterTransportor.Rising）：
+       - 下沉：海洋層的海床地圖，艙從海面直直沉下來。
+       - 上浮：航行中的潛艇，艙靠浮力氣球從下方浮上來。
+       落地後都變成 DR_ActiveTransportor，開艙流程沿用原版空投艙。 -->
+
+  <ThingDef ParentName="ActiveDropPod">
+    <defName>DR_ActiveTransportor</defName>
+    <label>transport capsule</label>
+    <description>A sealed, pressure-proof cargo capsule used to deliver goods and people underwater. It opens on its own shortly after arriving.</description>
+    <graphicData>
+      <texPath>Thing/DR_Transportor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.9</drawSize>
+      <shadowData>
+        <volume>(0.6, 0.6, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef Name="DR_Skyfaller_TransportorBase" ParentName="DropPodIncoming" Abstract="True">
+    <thingClass>DepthRim.TransportorIncoming</thingClass>
+    <uiIconPath>Thing/DR_Transportor</uiIconPath>
+    <skyfaller>
+      <!-- 水下：不打穿屋頂（潛艇船殼、平台），也沒有破空的呼嘯聲 -->
+      <hitRoof>false</hitRoof>
+      <anticipationSound IsNull="True" />
+      <anticipationSoundTicks>0</anticipationSoundTicks>
+      <ticksToImpactRange>200~260</ticksToImpactRange>
+    </skyfaller>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_Skyfaller_TransportorBase">
+    <defName>DR_Skyfaller_Transportor_down</defName>
+    <label>transport capsule (sinking)</label>
+    <graphicData>
+      <texPath>Thing/DR_Skyfaller_Transportor_down</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <!-- 圖是 512px，艙身在下半部：放大兩倍讓艙身和落地後一樣大，再往上移讓艙身對準落點 -->
+      <drawSize>3.8</drawSize>
+      <drawOffset>(0, 0, 0.85)</drawOffset>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.TransportorExtension">
+        <!-- 幾乎垂直地沉下來 -->
+        <angle>-8~8</angle>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_Skyfaller_TransportorBase">
+    <defName>DR_Skyfaller_Transportor_up</defName>
+    <label>transport capsule (rising)</label>
+    <graphicData>
+      <texPath>Thing/DR_Skyfaller_Transportor_up</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>3.8</drawSize>
+      <drawOffset>(0, 0, 0.85)</drawOffset>
+    </graphicData>
+    <skyfaller>
+      <!-- 浮上來的，不會撞出聲響或塵土 -->
+      <impactSound IsNull="True" />
+    </skyfaller>
+    <modExtensions>
+      <li Class="DepthRim.TransportorExtension">
+        <!-- 從畫面下方浮上來（角度 180 = 從正下方） -->
+        <angle>172~188</angle>
+        <rising>true</rising>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

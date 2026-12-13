@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- ========== 魚：CE 近戰相容 ==========
+       CE 的 Verb_MeleeAttackCE 在銳器攻擊（咬）時直接讀 ToolCE，原版 Tool 會丟 NullReferenceException；
+       所以把三種魚的牙齒換成 ToolCE，並補上體型與近戰閃避／暴擊。 -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_FishBase"]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>Serpentine</bodyShape>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_FishBase"]/statBases</xpath>
+    <value>
+      <MeleeDodgeChance>0.2</MeleeDodgeChance>
+      <MeleeCritChance>0.02</MeleeCritChance>
+      <MeleeParryChance>0</MeleeParryChance>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_Fish_Small"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>mouth</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>1</power>
+          <cooldownTime>2</cooldownTime>
+          <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.02</armorPenetrationSharp>
+          <armorPenetrationBlunt>0.05</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_Fish_Medium"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>mouth</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>3</power>
+          <cooldownTime>2</cooldownTime>
+          <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.05</armorPenetrationSharp>
+          <armorPenetrationBlunt>0.15</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_Fish_Large"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>mouth</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>6</power>
+          <cooldownTime>2</cooldownTime>
+          <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.1</armorPenetrationSharp>
+          <armorPenetrationBlunt>0.3</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+</Patch>

@@ -71,9 +71,10 @@ namespace DepthRim
             return "DepthRim.FishCatch".Translate(variant.catchDef.label, variant.catchCount.min, variant.catchCount.max);
         }
 
+        /// <summary>水生（魚或其他海洋動物），見 <see cref="FishHabitat.IsAquatic"/>。</summary>
         public static bool IsAquatic(Pawn pawn)
         {
-            return pawn?.def?.GetCompProperties<CompProperties_FishCatch>() != null;
+            return FishHabitat.IsAquatic(pawn);
         }
     }
 

@@ -6,7 +6,7 @@
   <HediffDef>
     <defName>DepthRim_FishOutOfWater</defName>
     <label>out of water</label>
-    <description>A fish stranded without water. It flops helplessly and will suffocate within minutes unless it gets back into the water.</description>
+    <description>A water creature stranded out of the water. It will suffocate within minutes unless it gets back in.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(0.9, 0.3, 0.3)</defaultLabelColor>
     <makesSickThought>false</makesSickThought>

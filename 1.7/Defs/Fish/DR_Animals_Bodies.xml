@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 頭足類身體（巨型章魚、洪堡魷魚共用，DR_Animals_Races.xml）。
+       原版的觸手部位只在 Anomaly（不是依賴），所以自己做外套膜與觸手；鰓用 Odyssey 的 Gills。 -->
+
+  <BodyPartDef>
+    <defName>DepthRim_Mantle</defName>
+    <label>mantle</label>
+    <hitPoints>30</hitPoints>
+    <skinCovered>true</skinCovered>
+    <executionPartPriority>500</executionPartPriority>
+  </BodyPartDef>
+
+  <BodyPartDef>
+    <defName>DepthRim_Tentacle</defName>
+    <label>tentacle</label>
+    <hitPoints>12</hitPoints>
+    <frostbiteVulnerability>0.1</frostbiteVulnerability>
+    <skinCovered>true</skinCovered>
+    <tags>
+      <li>MovingLimbCore</li>
+      <li>ManipulationLimbCore</li>
+    </tags>
+  </BodyPartDef>
+
+  <BodyPartGroupDef>
+    <defName>DepthRim_Tentacles</defName>
+    <label>tentacles</label>
+    <listOrder>15</listOrder>
+  </BodyPartGroupDef>
+
+  <BodyDef>
+    <defName>DepthRim_Cephalopod</defName>
+    <label>cephalopod</label>
+    <corePart>
+      <def>DepthRim_Mantle</def>
+      <height>Middle</height>
+      <depth>Outside</depth>
+      <parts>
+        <li>
+          <def>Stomach</def>
+          <coverage>0.05</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>InsectHeart</def>
+          <coverage>0.04</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>Gills</def>
+          <coverage>0.08</coverage>
+          <depth>Inside</depth>
+        </li>
+        <li>
+          <def>InsectHead</def>
+          <coverage>0.18</coverage>
+          <groups>
+            <li>HeadAttackTool</li>
+          </groups>
+          <parts>
+            <li>
+              <def>Brain</def>
+              <coverage>0.40</coverage>
+              <depth>Inside</depth>
+            </li>
+            <li>
+              <def>Eye</def>
+              <customLabel>left eye</customLabel>
+              <coverage>0.12</coverage>
+            </li>
+            <li>
+              <def>Eye</def>
+              <customLabel>right eye</customLabel>
+              <coverage>0.12</coverage>
+            </li>
+            <li>
+              <def>Beak</def>
+              <coverage>0.10</coverage>
+              <groups>
+                <li>Beak</li>
+              </groups>
+            </li>
+          </parts>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>first left tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>first right tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>second left tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>second right tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>third left tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>third right tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>fourth left tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+        <li>
+          <def>DepthRim_Tentacle</def>
+          <customLabel>fourth right tentacle</customLabel>
+          <coverage>0.06</coverage>
+          <height>Bottom</height>
+          <groups>
+            <li>DepthRim_Tentacles</li>
+          </groups>
+        </li>
+      </parts>
+    </corePart>
+  </BodyDef>
+
+</Defs>

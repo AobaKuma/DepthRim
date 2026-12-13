@@ -117,6 +117,11 @@ namespace DepthRim
 
         public static ThingDef DepthRim_PlatformPillar;
 
+        // 水下運輸艙（取代空投艙）
+        public static ThingDef DR_ActiveTransportor;
+        public static ThingDef DR_Skyfaller_Transportor_down;
+        public static ThingDef DR_Skyfaller_Transportor_up;
+
         public static WorldObjectDef DepthRim_SeaSurfaceSite;
 
         /// <summary>劇本「深淵逃亡」開局時潛艇正上方的平台殘骸（海面地點）。</summary>

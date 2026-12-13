@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- ========== 海洋動物（DR_Animals_Races.xml）：CE 近戰相容 ==========
+       同魚（DepthRim_Fish_CE.xml）：CE 的近戰直接讀 ToolCE，原版 Tool 會丟 NullReferenceException。
+       體型：CE 沒有無脊椎的體型，章魚、鱟用貼地的 QuadrupedLow，魷魚、蠕蟲用 Serpentine。 -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_SeaAnimalBase"]/statBases</xpath>
+    <value>
+      <MeleeDodgeChance>0.15</MeleeDodgeChance>
+      <MeleeCritChance>0.05</MeleeCritChance>
+      <MeleeParryChance>0</MeleeParryChance>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_GiantOctopus" or defName="DepthRim_HorseshoeCrab"]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>QuadrupedLow</bodyShape>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_HumboldtSquid" or defName="DepthRim_AbyssalVentWorm"]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>Serpentine</bodyShape>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- 鱟的殼：比照 CE 對 Odyssey 寄居蟹的數值 -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_HorseshoeCrab"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_HorseshoeCrab"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_GiantOctopus"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>tentacles</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>5</power>
+          <cooldownTime>1.6</cooldownTime>
+          <linkedBodyPartsGroup>DepthRim_Tentacles</linkedBodyPartsGroup>
+          <armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>beak</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>7</power>
+          <cooldownTime>2</cooldownTime>
+          <linkedBodyPartsGroup>Beak</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.1</armorPenetrationSharp>
+          <armorPenetrationBlunt>0.3</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_HumboldtSquid"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>tentacles</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>5</power>
+          <cooldownTime>1.5</cooldownTime>
+          <linkedBodyPartsGroup>DepthRim_Tentacles</linkedBodyPartsGroup>
+          <armorPenetrationBlunt>0.5</armorPenetrationBlunt>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>beak</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>9</power>
+          <cooldownTime>2</cooldownTime>
+          <linkedBodyPartsGroup>Beak</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.15</armorPenetrationSharp>
+          <armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_HorseshoeCrab"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>head</label>
+          <capacities>
+            <li>Blunt</li>
+          </capacities>
+          <power>2</power>
+          <cooldownTime>2</cooldownTime>
+          <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
+          <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+          <armorPenetrationBlunt>0.2</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_AbyssalVentWorm"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>jaws</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>10</power>
+          <cooldownTime>2.6</cooldownTime>
+          <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.2</armorPenetrationSharp>
+          <armorPenetrationBlunt>0.6</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+</Patch>

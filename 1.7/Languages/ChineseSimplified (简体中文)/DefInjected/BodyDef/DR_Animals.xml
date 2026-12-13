@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Cephalopod.label>头足类</DepthRim_Cephalopod.label>
+  <DepthRim_Cephalopod.corePart.parts.first_left_tentacle.customLabel>左侧第一触手</DepthRim_Cephalopod.corePart.parts.first_left_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.first_right_tentacle.customLabel>右侧第一触手</DepthRim_Cephalopod.corePart.parts.first_right_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.second_left_tentacle.customLabel>左侧第二触手</DepthRim_Cephalopod.corePart.parts.second_left_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.second_right_tentacle.customLabel>右侧第二触手</DepthRim_Cephalopod.corePart.parts.second_right_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.third_left_tentacle.customLabel>左侧第三触手</DepthRim_Cephalopod.corePart.parts.third_left_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.third_right_tentacle.customLabel>右侧第三触手</DepthRim_Cephalopod.corePart.parts.third_right_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.fourth_left_tentacle.customLabel>左侧第四触手</DepthRim_Cephalopod.corePart.parts.fourth_left_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.fourth_right_tentacle.customLabel>右侧第四触手</DepthRim_Cephalopod.corePart.parts.fourth_right_tentacle.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.InsectHead.parts.left_eye.customLabel>左眼</DepthRim_Cephalopod.corePart.parts.InsectHead.parts.left_eye.customLabel>
+  <DepthRim_Cephalopod.corePart.parts.InsectHead.parts.right_eye.customLabel>右眼</DepthRim_Cephalopod.corePart.parts.InsectHead.parts.right_eye.customLabel>
+
+</LanguageData>

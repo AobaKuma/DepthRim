@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_GiantOctopus.label>巨型章魚</DepthRim_GiantOctopus.label>
+  <DepthRim_GiantOctopus.description>一種棲息在海洋中的大型章魚，也是已知最聰明的無脊椎動物之一。牠能鑽過任何比牠的喙寬的縫隙、打開罐子，還能分辨不同的人類。</DepthRim_GiantOctopus.description>
+  <DepthRim_GiantOctopus.tools.tentacles.label>觸手</DepthRim_GiantOctopus.tools.tentacles.label>
+  <DepthRim_GiantOctopus.tools.beak.label>喙</DepthRim_GiantOctopus.tools.beak.label>
+
+  <DepthRim_HumboldtSquid.label>洪堡魷魚</DepthRim_HumboldtSquid.label>
+  <DepthRim_HumboldtSquid.description>一種成群狩獵的大型紅色魷魚，一群可達數十隻。牠攻擊時皮膚會在紅白之間閃爍，漁民因此稱牠為「紅魔鬼」。\n\n單挑一隻還算公平。只是牠們很少落單。</DepthRim_HumboldtSquid.description>
+  <DepthRim_HumboldtSquid.tools.tentacles.label>觸手</DepthRim_HumboldtSquid.tools.tentacles.label>
+  <DepthRim_HumboldtSquid.tools.beak.label>喙</DepthRim_HumboldtSquid.tools.beak.label>
+
+  <DepthRim_HorseshoeCrab.label>鱟</DepthRim_HorseshoeCrab.label>
+  <DepthRim_HorseshoeCrab.description>一種外形像螃蟹、實際上跟蜘蛛更親近的古老生物。牠們由於其藍色的血液而廣為人知。\n\n人類在發現其血液成分能夠提煉中性胺後復育了大量種群使其遍布許多邊緣世界的星球上。</DepthRim_HorseshoeCrab.description>
+  <DepthRim_HorseshoeCrab.tools.head.label>頭</DepthRim_HorseshoeCrab.tools.head.label>
+
+  <DepthRim_AbyssalVentWorm.label>深淵熱液蠕蟲</DepthRim_AbyssalVentWorm.label>
+  <DepthRim_AbyssalVentWorm.description>一種棲息在深淵熱泉旁的巨型分節蠕蟲。牠腸道裡的細菌會把海底火山噴出的有毒化學物質轉化成養分所以從不需要狩獵或覓食。</DepthRim_AbyssalVentWorm.description>
+  <DepthRim_AbyssalVentWorm.tools.jaws.label>顎</DepthRim_AbyssalVentWorm.tools.jaws.label>
+
+</LanguageData>

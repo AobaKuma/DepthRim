@@ -321,6 +321,7 @@
 - **艙外黑暗**（`SectionLayer_VoyageDarkness`、`VoyageView`、`VoyageMotion`）：航行地圖上離船體越遠越接近地圖界外的顏色，畫在原版光照暗化之後；微粒跟著船的前進、上浮、下潛流動；鏡頭有不明顯的週期晃動。
 - **落海**（`VoyageOverboard`）：船在推進時，待在艙外（開放水域，包括沒蓋屋頂的甲板）的我方人員每 250 ticks 檢查一次，跟不上船就失蹤（比照 DMSE 被擊落載具的乘員），寄一封信。停船、漂流、下錨、上浮後不觸發。
 - **水下沒有天空**（`UnderwaterSkyfallerBlock`）：海洋層地圖上原版會從天上掉東西的事件（隕石、空投、飛船殘骸、空投襲擊等）在 `CanFireNow` 最後一關擋掉，forced 也擋。DepthRim 自己的突擊艇不受影響。
+- **水下運輸艙取代空投艙**（`UnderwaterTransportor`）：任務獎勵、軌道貿易、援助等原版走 `DropPodUtility` 的送貨，在水下地圖改由運輸艙送達，落點改為殖民地旁可站立的格子（交易信標 → 通訊台 → 殖民者 → 我方建築）。海床地圖用 `DR_Skyfaller_Transportor_down`（從海面沉下來），航行中的潛艇用 `DR_Skyfaller_Transportor_up`（靠浮力氣球從下方浮上來）；落地後是 `DR_ActiveTransportor`，開艙沿用原版。
 - **觸底揚塵**（`MapComponent_TouchdownDust`）：船體停到海床地圖時揚起沉積物。
 - **抗壓水密牆的斜角**（FFF 的 `SectionLayer_AngledHull`，牆掛 `Fortified.AngledHullExtension`）：外殼轉角補斜角貼圖。
 - **待機耗電**（`IdlePowerUtility`）：排水泵、加壓機沒事做時只吃 XML 的 `idlePowerDraw`。

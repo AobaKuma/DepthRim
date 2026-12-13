@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DR_ActiveTransportor.label>運輸艙</DR_ActiveTransportor.label>
+  <DR_ActiveTransportor.description>密封、耐壓的貨艙，用來在水下運送物資與人員。抵達後不久會自行開啟。</DR_ActiveTransportor.description>
+
+  <DR_Skyfaller_Transportor_down.label>運輸艙（下沉中）</DR_Skyfaller_Transportor_down.label>
+  <DR_Skyfaller_Transportor_up.label>運輸艙（上浮中）</DR_Skyfaller_Transportor_up.label>
+
+</LanguageData>
