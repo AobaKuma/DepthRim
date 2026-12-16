@@ -38,13 +38,13 @@
     </costList>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <uiOrder>2200</uiOrder>
-    <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.BallastLift</li>
-        </notes>
+    <modExtensions>
+      <li Class="Fortified.InfoDisplayExtension">
+        <infos>
+          <li>DepthRim_Info_BallastLift</li>
+        </infos>
       </li>
-    </comps>
+    </modExtensions>
   </ThingDef>
 
 </Defs>

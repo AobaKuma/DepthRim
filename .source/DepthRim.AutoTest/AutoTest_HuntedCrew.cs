@@ -145,6 +145,20 @@ namespace DepthRim_AutoTest
             int fires = map.listerThings.ThingsOfDef(ThingDefOf.Fire).Count;
             Info("Fires burning: " + fires + ", deck cells: " + deckCells + ", walls: " + walls.Count + ", items: " + items.Count);
             Check(fires > 0, "Fires are burning on the wreck", fires.ToString());
+
+            // 暈船只在海面：同樣是暴風雨，海面有暴露量，水下的開局地圖沒有
+            OverboardHazard.debugSeaFactor = SeaSway.MaxWeatherFactor;
+            try
+            {
+                float surface = SeasicknessExposure.Of(map);
+                float underwater = SeasicknessExposure.Of(StartMap_);
+                Check(surface > 0.99f, "A storm causes seasickness on the sea surface", surface.ToString("0.00"));
+                Check(StartMap_ != null && underwater == 0f, "Nothing causes seasickness underwater (start map)", underwater.ToString("0.00"));
+            }
+            finally
+            {
+                OverboardHazard.debugSeaFactor = null;
+            }
         }
 
         private static void CheckSalvage(Map map, ThingDef def, int min)

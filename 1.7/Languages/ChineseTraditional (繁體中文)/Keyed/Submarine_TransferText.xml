@@ -30,7 +30,7 @@
   <!-- EN: Cast off -->
   <DepthRim.Submarine.Console.Launch>啟動出港程序</DepthRim.Submarine.Console.Launch>
   <!-- EN: Begin casting off. Once a colonist mans this helm, the submarine counts down and leaves the shipyard. -->
-  <DepthRim.Submarine.Console.LaunchDesc>開始出港程序。殖民者操作此操舵台後，潛艇會倒數並駛離船塢。</DepthRim.Submarine.Console.LaunchDesc>
+  <DepthRim.Submarine.Console.LaunchDesc>開始出港程序。殖民者在操舵台掌舵後，潛艇將倒數並啟動引擎駛離船塢。</DepthRim.Submarine.Console.LaunchDesc>
   <!-- EN: Casting off: waiting for a helmsman. -->
   <DepthRim.Submarine.Console.AwaitingOperatorMsg>已開始出港程序，等待舵手。</DepthRim.Submarine.Console.AwaitingOperatorMsg>
   <!-- EN: Waiting for a helmsman. -->
@@ -167,7 +167,7 @@
   <!-- EN: {0} keel frames nearby are not linked to this submarine. -->
   <DepthRim.Submarine.Issue.NearbyUnlinkedPiles>附近有 {0} 座龍骨架未與這艘潛艇相連。</DepthRim.Submarine.Issue.NearbyUnlinkedPiles>
   <!-- EN: Will take {0} cells from another submarine: {1} structures, {2} keel frames. -->
-  <DepthRim.Submarine.Issue.Contested>將從其他潛艇帶走 {0} 格：{1} 座建築、{2} 座龍骨架。</DepthRim.Submarine.Issue.Contested>
+  <DepthRim.Submarine.Issue.Contested>將從其他未連接的結構網格帶走 {1} 座建築、{2} 座龍骨架。</DepthRim.Submarine.Issue.Contested>
   <!-- EN: {0} keel frames have unfinished beams. -->
   <DepthRim.Submarine.Issue.PendingBeamOrders>{0} 座龍骨架有未完工的龍骨樑。</DepthRim.Submarine.Issue.PendingBeamOrders>
   <!-- EN: The submarine is under way. -->
@@ -203,7 +203,7 @@
   <!-- EN: No thrust to slow down -->
   <DepthRim.Submarine.Flight.NoThrustLabel>減速無推力</DepthRim.Submarine.Flight.NoThrustLabel>
   <!-- EN: {0} has no working thrusters and will drift to a stop on its rudders and ballast: {1}. -->
-  <DepthRim.Submarine.Flight.NoThrustText>{0} 沒有可用的推進器，將靠舵面與壓艙水慢慢停下：{1}。</DepthRim.Submarine.Flight.NoThrustText>
+  <DepthRim.Submarine.Flight.NoThrustText>{0} 沒有可用的推進器，將靠舵面與壓艙水緩慢停船：{1}。</DepthRim.Submarine.Flight.NoThrustText>
   <!-- EN: Voyage complete -->
   <DepthRim.Submarine.Flight.ArrivedLabel>航行完成</DepthRim.Submarine.Flight.ArrivedLabel>
   <!-- EN: The submarine's thrusters are running. -->
@@ -243,6 +243,6 @@
   <!-- EN: {0} has docked at {1}. -->
   <DepthRim.Submarine.Land.LandedText>{0} 已停泊在{1}。</DepthRim.Submarine.Land.LandedText>
   <!-- EN: The chosen spot was blocked, so it docked at the nearest free spot. -->
-  <DepthRim.Submarine.Land.Moved>選定位置受阻，已改停泊在最近的空位。</DepthRim.Submarine.Land.Moved>
+  <DepthRim.Submarine.Land.Moved>選定位置受阻，將停泊在最近的空位。</DepthRim.Submarine.Land.Moved>
 
 </LanguageData>

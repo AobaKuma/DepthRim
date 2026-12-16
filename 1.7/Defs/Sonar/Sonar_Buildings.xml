@@ -47,12 +47,14 @@
       <ComponentIndustrial>6</ComponentIndustrial>
     </costList>
     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
-    <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.SonarLayer</li>
-        </notes>
+    <modExtensions>
+      <li Class="Fortified.InfoDisplayExtension">
+        <infos>
+          <li>DepthRim_Info_SonarLayer</li>
+        </infos>
       </li>
+    </modExtensions>
+    <comps>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>400</basePowerConsumption>

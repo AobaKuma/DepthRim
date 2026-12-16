@@ -1,6 +1,6 @@
 DepthRim auto test - Hunted from Orbit (DepthRim_HuntedCrew)
-Written 2026-12-14 00:38:46, 44 s after mod load, world seed "depthrimautotest", only "seaanimals"
-FINISHED - 76 passed, 1 failed, 8 errors and 11 warnings logged
+Written 2026-12-16 22:41:13, 39 s after mod load, world seed "depthrimautotest", only "infostats"
+FINISHED - 31 passed, 0 failed, 0 errors and 11 warnings logged
 
 == Start map
 PASS  The start map is a player home on the ocean layer   [DepthRim_Ocean:DepthRim_OceanStart]
@@ -23,90 +23,34 @@ PASS  The crew starts 2~3 days from the limit   [2~3]
 PASS  Summary text is translated
       Summary: 被軌道上的遠古機械軍團追獵。殖民者在水面以上暴露 2～5 天後就會被鎖定。
 
-== Sea animals: defs
-PASS  def loaded: DepthRim_GiantOctopus
-PASS  DepthRim_GiantOctopus has AquaticAnimalExtension
-PASS  DepthRim_GiantOctopus is not a generic fish (keeps its corpse)
-PASS  DepthRim_GiantOctopus only spawns from ocean biomes
-PASS  DepthRim_GiantOctopus texture north   [Thing/DR_Animals/Octopus_north]
-PASS  DepthRim_GiantOctopus texture east   [Thing/DR_Animals/Octopus_east]
-PASS  DepthRim_GiantOctopus texture south   [Thing/DR_Animals/Octopus_south]
-PASS  DepthRim_GiantOctopus has a dessicated graphic
-PASS  DepthRim_GiantOctopus spawns only in ocean biomes   [DepthRim_PolarIceCap, DepthRim_KelpForest]
-PASS  def loaded: DepthRim_HumboldtSquid
-PASS  DepthRim_HumboldtSquid has AquaticAnimalExtension
-PASS  DepthRim_HumboldtSquid is not a generic fish (keeps its corpse)
-PASS  DepthRim_HumboldtSquid only spawns from ocean biomes
-PASS  DepthRim_HumboldtSquid texture north   [Thing/DR_Animals/squid_north]
-PASS  DepthRim_HumboldtSquid texture east   [Thing/DR_Animals/squid_east]
-PASS  DepthRim_HumboldtSquid texture south   [Thing/DR_Animals/squid_south]
-PASS  DepthRim_HumboldtSquid has a dessicated graphic
-PASS  DepthRim_HumboldtSquid spawns only in ocean biomes   [DepthRim_SubglacialThermocline, DepthRim_SubglacialDeep, DepthRim_DeepReef]
-PASS  def loaded: DepthRim_HorseshoeCrab
-PASS  DepthRim_HorseshoeCrab has AquaticAnimalExtension
-PASS  DepthRim_HorseshoeCrab is not a generic fish (keeps its corpse)
-PASS  DepthRim_HorseshoeCrab only spawns from ocean biomes
-PASS  DepthRim_HorseshoeCrab texture north   [Thing/DR_Animals/horseshoeCrab_north]
-PASS  DepthRim_HorseshoeCrab texture east   [Thing/DR_Animals/horseshoeCrab_east]
-PASS  DepthRim_HorseshoeCrab texture south   [Thing/DR_Animals/horseshoeCrab_south]
-PASS  DepthRim_HorseshoeCrab has a dessicated graphic
-PASS  DepthRim_HorseshoeCrab spawns only in ocean biomes   [DepthRim_ShallowReef, DepthRim_SeabedPlain]
-PASS  def loaded: DepthRim_AbyssalVentWorm
-PASS  DepthRim_AbyssalVentWorm has AquaticAnimalExtension
-PASS  DepthRim_AbyssalVentWorm is not a generic fish (keeps its corpse)
-PASS  DepthRim_AbyssalVentWorm only spawns from ocean biomes
-PASS  DepthRim_AbyssalVentWorm texture north   [Thing/DR_Animals/giantWorm_north]
-PASS  DepthRim_AbyssalVentWorm texture east   [Thing/DR_Animals/giantWorm_east]
-PASS  DepthRim_AbyssalVentWorm texture south   [Thing/DR_Animals/giantWorm_south]
-PASS  DepthRim_AbyssalVentWorm has a dessicated graphic
-PASS  DepthRim_AbyssalVentWorm spawns only in ocean biomes   [DepthRim_HydrothermalField, DepthRim_AbyssalTrench, DepthRim_MidOceanRidge]
-PASS  horseshoe crab and vent worm give insect meat   [Meat_Megaspider, Meat_Megaspider]
-PASS  horseshoe crab butchers into neutroamine too
-PASS  vent worm needs no food (chemosynthesis)   [None]
-PASS  generic fish are still aquatic
-PASS  land animals are not aquatic   [Muffalo]
+== infostats
+PASS  DepthRim_NetCage_Shallow info card rows are filled in   [水深: 水下深度至少要超過 10 m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。]
+PASS  DepthRim_NetCage_Midwater info card rows are filled in   [水深: 水下深度至少要超過 180 m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。]
+PASS  DepthRim_NetCage_Deep info card rows are filled in   [水深: 水下深度至少要超過 550 m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。]
+PASS  DepthRim_PlayerBoardingCraft info card rows are filled in   [航程: 可以航行到海路 8 格範圍內的任何區域。目標沒有可突入的密封艙室時會停在外圍的海床上。]
+PASS  DepthRim_HullCrane info card rows are filled in   [收放範圍: 2 格內的潛水鐘與交通艇會隨船出航，並由這座吊架收放。交通艇還在吊架旁的水上時，船不能出航。港口裡不能放潛水鐘。]
+PASS  DepthRim_DivingBell info card rows are filled in   [容量: 最多容納 2 人。潛水鐘本身不耐壓：潛水員能不能在那個深度工作，取決於潛水服與適應程度。吊架沒電時無法收回，鐘內的空氣會開始消耗。潛水鐘被摧毀時，裡面的人與物會留在海床上。]
+PASS  DepthRim_ShuttleBoat info card rows are filled in   [乘員: 最多搭載 6 人。艙室內提供的環境能避免乘員溺水窒息。 | 耗油: 每格耗 4 化學燃料。可移動至海面、具備大型河流或沿海的陸地地塊。在本地地圖中只能沿直線經由通到地圖邊緣的水體駛入與駛離。 | 下水: 在水面以上時，要由 2 格內的船體吊架放到海面上才能出航。在海床上可以從開放水域或月池自己浮上去，不需要燃料。]
+PASS  DepthRim_IceBreakerFrame info card rows are filled in   [破冰: 能頂破多厚的冰由破冰結構決定。每次嘗試都會讓它受損；多蓋幾座可以分攤損傷，但不會增加上浮力。它不屬於船殼，不影響潛航深度。]
+PASS  DepthRim_Pressurizer info card rows are filled in   [艙室上限: 艙室最大 80 格。艙室要有屋頂且封閉，地板全是耐壓甲板或船體平台，門都要是水密門。密閉艙室斷電後仍會保持壓力；開門會洩掉一些。 | 艙壁強度: 牆與門要撐得住壓差，否則會慢慢被壓壞：一般牆撐得住淺海，水密門撐得住變溫層，耐壓艙壁任何深度都行。]
+PASS  DR_RopeAnchor info card rows are filled in   [安全繩: 9 格內最多扣 2 條安全繩。牆會擋住繩子，門不會。錨點被摧毀或拆除時繩子會立刻斷開。]
+PASS  DepthRim_Gangway info card rows are filled in   [跨距: 最多跨過 6 格海面。下令後會收回，會等上面的人離開。對面移走或被拆掉時，步道會立刻收回，上面的人會被拉回舷梯旁。]
+PASS  DepthRim_ActiveSonar info card rows are filled in   [變溫層: 變溫層另一側的目標只能在 50% 的射程內聽到，躲在層內的則是 75%。]
+PASS  DepthRim_BallastTank info card rows are filled in   [浮力: 每座支撐 200 格船體。當船體尺寸大於壓載艙支持的容量時依然能夠下潛，但改變深度的時間會是原先的 4 倍。]
+PASS  The info card follows the def value
+PASS  No errors from DepthRim, DMSE or FFF   [0]
 
-== Sea animals: in and out of water
-PASS  start map has water levels
-PASS  DepthRim_GiantOctopus counts as aquatic
-PASS  DepthRim_HumboldtSquid counts as aquatic
-PASS  DepthRim_HorseshoeCrab counts as aquatic
-PASS  DepthRim_AbyssalVentWorm counts as aquatic
-PASS  found a dry cell inside the hull for the octopus
-PASS  DepthRim_GiantOctopus lives in open water   [(118, 0, 97)]
-PASS  DepthRim_GiantOctopus is not suffocating in water
-PASS  DepthRim_HumboldtSquid lives in open water   [(120, 0, 98)]
-PASS  DepthRim_HumboldtSquid is not suffocating in water
-PASS  DepthRim_HorseshoeCrab lives in open water   [(180, 0, 140)]
-PASS  DepthRim_HorseshoeCrab is not suffocating in water
-PASS  DepthRim_AbyssalVentWorm lives in open water   [(98, 0, 72)]
-PASS  DepthRim_AbyssalVentWorm is not suffocating in water
-PASS  octopus suffocates in the dry hull   [dead]
-PASS  dead octopus leaves a corpse (not a fish catch)
-PASS  butchering a horseshoe crab yields neutroamine   [Meat_Megaspiderx49, Neutroaminex2]
-PASS  butchering a horseshoe crab yields insect meat
-PASS  no errors while sea animals live   [無]
-FAIL  No errors from DepthRim, DMSE or FFF   [2]
-
-== Errors logged (8)
-      [loading mods] XML error: <graphicData><drawOffset>(-0.75,0,0.05)</drawOffset><drawSize>(0.73,0.73)</drawSize></graphicData> doesn't correspond to any field in type AerocraftHardpointSpec. Context: <li><sizeClasses><li>Light</li></sizeClasses><graphicData><drawOffset>(-0.75,0,0.05)</drawOffset><drawSize>(0.73,0.73)</drawSize></graphicData></li>
-      [loading mods] XML error: <graphicData><drawOffset>(0.75,0,0.05)</drawOffset><drawSize>(0.73,0.73)</drawSize></graphicData> doesn't correspond to any field in type AerocraftHardpointSpec. Context: <li><sizeClasses><li>Light</li></sizeClasses><graphicData><drawOffset>(0.75,0,0.05)</drawOffset><drawSize>(0.73,0.73)</drawSize></graphicData></li>
-OURS  [loading mods] XML error: <loadouts><li><label>ground attack</label><slots><li><slot>0</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>1</slot><missile>DMSE_Missile_Maverick</missile></li></slots></li><li><label>air patrol</label><slots><li><slot>0</slot><missile>DMSE_Missile_Stinger</missile></li><li><slot>1</slot><missile>DMSE_Missile_Stinger</missile></li></slots></li></loadouts> doesn't correspond to any field in type AerocraftExtension. Context: <li Class="Fortified.AerocraftExtension"><kind>Launched</kind><worldTicksPerTile>400</worldTicksPerTile><fuelCapacity>40</fuelCapacity><fuelPerTile>1.0</fuelPerTile><fuelPerDayLoiter>15</fuelPerDayLoiter><fuelReserveFactor>0.15</fuelReserveFactor><altitude>3000</altitude><signature>0.5</signature><sensorRangeTiles>3</sensorRangeTiles><launchProjectile>DMSE_Launch_UAVLight</launchProjectile><landingProjectile>DMSE_Landing_UAVLight_Net</landingProjectile><parachuteProjectile>DMSE_Landing_UAVLight_Parachute</parachuteProjectile><missileWorldObjectDef>DMSE_WorldObject_LightMissile</missileWorldObjectDef><hardpoints><li><sizeClasses><li>Light</li></sizeClasses><graphicData><drawOffset>(-0.75,0,0.05)</drawOffset><drawSize>(0.73,0.73)</drawSize></graphicData></li><li><sizeClasses><li>Light</li></sizeClasses><graphicData><drawOffset>(0.75,0,0.05)</drawOffset><drawSize>(0.73,0.73)</drawSize></graphicData></li></hardpoints><loadouts><li><label>ground attack</label><slots><li><slot>0</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>1</slot><missile>DMSE_Missile_Maverick</missile></li></slots></li><li><label>air patrol</label><slots><li><slot>0</slot><missile>DMSE_Missile_Stinger</missile></li><li><slot>1</slot><missile>DMSE_Missile_Stinger</missile></li></slots></li></loadouts><repairCostPerHP>0.1</repairCostPerHP><overhaulMaterial>ComponentIndustrial</overhaulMaterial><overhaulCount>2</overhaulCount></li>
-      [loading mods] XML error: <graphicData><drawOffset>(-1.9,0,0.1)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData> doesn't correspond to any field in type AerocraftHardpointSpec. Context: <li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(-1.9,0,0.1)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li>
-      [loading mods] XML error: <graphicData><drawOffset>(-1.2,0,0.25)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData> doesn't correspond to any field in type AerocraftHardpointSpec. Context: <li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(-1.2,0,0.25)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li>
-      [loading mods] XML error: <graphicData><drawOffset>(1.2,0,0.25)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData> doesn't correspond to any field in type AerocraftHardpointSpec. Context: <li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(1.2,0,0.25)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li>
-      [loading mods] XML error: <graphicData><drawOffset>(1.9,0,0.1)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData> doesn't correspond to any field in type AerocraftHardpointSpec. Context: <li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(1.9,0,0.1)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li>
-OURS  [loading mods] XML error: <loadouts><li><label>ground attack</label><slots><li><slot>0</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>1</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>2</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>3</slot><missile>DMSE_Missile_Maverick</missile></li></slots></li><li><label>close air support</label><slots><li><slot>0</slot><kind>Pod</kind><pod>DMSE_Pod_Gun</pod></li><li><slot>1</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>2</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>3</slot><kind>Pod</kind><pod>DMSE_Pod_Rocket</pod></li></slots></li><li><label>escort relay</label><slots><li><slot>0</slot><missile>DMSE_Missile_Stinger</missile></li><li><slot>1</slot><kind>Pod</kind><pod>DMSE_Pod_Relay</pod></li><li><slot>3</slot><missile>DMSE_Missile_Stinger</missile></li></slots></li></loadouts> doesn't correspond to any field in type AerocraftExtension. Context: <li Class="Fortified.AerocraftExtension"><kind>Runway</kind><takeoffRunCells>20</takeoffRunCells><landingRunCells>24</landingRunCells><worldTicksPerTile>300</worldTicksPerTile><fuelCapacity>80</fuelCapacity><fuelPerTile>1.2</fuelPerTile><fuelPerDayLoiter>20</fuelPerDayLoiter><fuelReserveFactor>0.15</fuelReserveFactor><altitude>6000</altitude><signature>0.8</signature><sensorRangeTiles>5</sensorRangeTiles><launchProjectile>DMSE_Launch_UAVMedium</launchProjectile><takeoffRun>DMSE_Takeoff_UAVMedium</takeoffRun><landingProjectile>DMSE_Landing_UAVMedium</landingProjectile><passFlyBy>DMSE_FlyBy_UAVMedium</passFlyBy><missileWorldObjectDef>DMSE_WorldObject_LightMissile</missileWorldObjectDef><hardpoints><li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(-1.9,0,0.1)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li><li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(-1.2,0,0.25)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li><li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(1.2,0,0.25)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li><li><sizeClasses><li>Light</li></sizeClasses><acceptsPods>true</acceptsPods><graphicData><drawOffset>(1.9,0,0.1)</drawOffset><drawSize>(0.93,0.93)</drawSize></graphicData></li></hardpoints><loadouts><li><label>ground attack</label><slots><li><slot>0</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>1</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>2</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>3</slot><missile>DMSE_Missile_Maverick</missile></li></slots></li><li><label>close air support</label><slots><li><slot>0</slot><kind>Pod</kind><pod>DMSE_Pod_Gun</pod></li><li><slot>1</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>2</slot><missile>DMSE_Missile_Maverick</missile></li><li><slot>3</slot><kind>Pod</kind><pod>DMSE_Pod_Rocket</pod></li></slots></li><li><label>escort relay</label><slots><li><slot>0</slot><missile>DMSE_Missile_Stinger</missile></li><li><slot>1</slot><kind>Pod</kind><pod>DMSE_Pod_Relay</pod></li><li><slot>3</slot><missile>DMSE_Missile_Stinger</missile></li></slots></li></loadouts><podOptions><li>DMSE_Pod_Gun</li><li>DMSE_Pod_Rocket</li><li>DMSE_Pod_Relay</li></podOptions><overhaulMaterial>ComponentIndustrial</overhaulMaterial><overhaulCount>4</overhaulCount></li>
+== Errors logged (0)
 
 == Warnings logged (11)
       [loading mods] Parsed 2.5 as int.
-      [loading mods] Translation data for language Traditional Chinese has 575 errors. Generate translation report for more info.
+      [loading mods] Translation data for language Traditional Chinese has 570 errors. Generate translation report for more info.
 OURS  [loading mods] [Fortified] Blueprint_DepthRim_PlatformPillar uses PlaceWorker_VisibleOnMaps but has no BuildVisibleOnMapsExtension; it is shown on every map.
 OURS  [loading mods] [Fortified] Frame_DepthRim_PlatformPillar uses PlaceWorker_VisibleOnMaps but has no BuildVisibleOnMapsExtension; it is shown on every map.
+      [loading mods] Type MapComponent_TerminalImpactMarkers probably needs a StaticConstructorOnStartup attribute, because it has a field hostileMat of type Material. All assets must be loaded in the main thread.
       [loading mods] Type DiveBellDraw probably needs a StaticConstructorOnStartup attribute, because it has a field cableMat of type Material. All assets must be loaded in the main thread.
       [loading mods] Type SectionLayer_AbyssBackdrop probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.
-      [loading mods] Type MapComponent_TerminalImpactMarkers probably needs a StaticConstructorOnStartup attribute, because it has a field hostileMat of type Material. All assets must be loaded in the main thread.
       [loading mods] Type WaterTierMaterials probably needs a StaticConstructorOnStartup attribute, because it has a field outer of type Material[]. All assets must be loaded in the main thread.
-      [loading mods] Type SectionLayer_LowerLevel probably needs a StaticConstructorOnStartup attribute, because it has a field backgroundShader of type Shader. All assets must be loaded in the main thread.
       [loading mods] Type WorldDrawLayer_OceanBathymetry probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.
+      [loading mods] Type SectionLayer_LowerLevel probably needs a StaticConstructorOnStartup attribute, because it has a field backgroundShader of type Shader. All assets must be loaded in the main thread.
       [loading mods] Type SectionLayer_VoyageDarkness probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.

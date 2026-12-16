@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 資訊卡「特殊機制」條目（FFF 的 InfoDisplay）：建築描述保持簡短，規則細節放這裡。{0}、{1} 由 InfoWorker 帶入（InfoWorkers.cs）。
+       沒有 autoAttachTo 的條目由建築的 Fortified.InfoDisplayExtension 掛上。 -->
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_CageDepth</defName>
+    <label>water depth</label>
+    <description>Must float on sea water at least {0} m deep, with a shore, deck or bridge alongside to work from.</description>
+    <workerClass>DepthRim.InfoWorker_CageDepth</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_NetCage</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_BoardingRange</defName>
+    <label>range</label>
+    <description>Can sail to any area within {0} tiles by sea, using {1} chemfuel per tile. It only launches with enough fuel for the round trip. With no sealed compartments at the target, it settles on the seabed.</description>
+    <workerClass>DepthRim.InfoWorker_BoardingRange</workerClass>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_CraneStow</defName>
+    <label>stow range</label>
+    <description>Diving bells and shuttle boats within {0} cells are carried along when the ship sails, and are lowered and hoisted by this crane. The ship cannot sail while a boat is still in the water at the crane. A bell cannot be lowered in port.</description>
+    <workerClass>DepthRim.InfoWorker_CraneRange</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.Building_HullCrane</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_BellCapacity</defName>
+    <label>capacity</label>
+    <description>Holds up to {0} people. The bell has no pressure rating: whether divers can work at that depth depends on their suits and adaptation. Without power at the crane, the bell cannot be raised and uses up its own air. If it is destroyed, everything inside ends up on the seabed.</description>
+    <workerClass>DepthRim.InfoWorker_BellCapacity</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_BellShuttle</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_BoatPassengers</defName>
+    <label>passengers</label>
+    <description>Carries up to {0} people. The cabin environment keeps its occupants from drowning or suffocating.</description>
+    <workerClass>DepthRim.InfoWorker_BoatPassengers</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_ShuttleBoatShuttle</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_BoatFuel</defName>
+    <label>fuel use</label>
+    <description>Uses {0} chemfuel per tile. Can travel to the sea surface and to land tiles with a large river or a coast. On a local map it can only enter and leave in a straight line through water that reaches the map edge.</description>
+    <workerClass>DepthRim.InfoWorker_BoatFuel</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_ShuttleBoatShuttle</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_BoatLaunch</defName>
+    <label>launching</label>
+    <description>Above water, a hull crane within {0} cells must lower it onto the sea before it can sail. On the seabed it floats up on its own from open water or a moon pool, without fuel.</description>
+    <workerClass>DepthRim.InfoWorker_CraneRange</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_ShuttleBoatShuttle</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_IceFrame</defName>
+    <label>ice breaking</label>
+    <description>How thick the ice can be is limited by the frame. Every attempt damages it; more frames share the damage but do not add lift. It is not part of the hull and does not affect dive depth.</description>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_IceBreakerFrame</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_ChamberSize</defName>
+    <label>max chamber size</label>
+    <description>The chamber can be at most {0} cells. The chamber must be roofed and enclosed, floored with pressure deck or hull platform, and use only watertight doors. A sealed chamber keeps its pressure without power; opening a door lets some out.</description>
+    <workerClass>DepthRim.InfoWorker_ChamberSize</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_Pressurizer</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_ChamberWalls</defName>
+    <label>wall strength</label>
+    <description>Walls and doors must hold the pressure difference or are slowly crushed: an ordinary wall holds the shallows, a watertight door the thermocline, a pressure hull wall any depth.</description>
+    <autoAttachTo>
+      <li>DepthRim.CompProperties_Pressurizer</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_RopeLines</defName>
+    <label>safety lines</label>
+    <description>Holds up to {1} safety lines within {0} cells. Walls block the line; doors do not. If the anchor is destroyed or removed, the lines part at once.</description>
+    <workerClass>DepthRim.InfoWorker_RopeLines</workerClass>
+    <autoAttachTo>
+      <li>DepthRim.Building_RopeAnchor</li>
+    </autoAttachTo>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_GangwayReach</defName>
+    <label>reach</label>
+    <description>Spans up to {0} cells of open sea. It retracts on command, waiting for anyone still on it. If the far side moves away or is taken apart, the gangway folds back at once and anyone on it is pulled back beside it.</description>
+    <workerClass>DepthRim.InfoWorker_GangwayReach</workerClass>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_SonarLayer</defName>
+    <label>thermocline</label>
+    <description>Targets on the other side of the thermocline are heard at {0} of normal range, and anything inside the layer at {1}.</description>
+    <workerClass>DepthRim.InfoWorker_SonarLayer</workerClass>
+  </Fortified.FFF_InfoDef>
+
+  <Fortified.FFF_InfoDef>
+    <defName>DepthRim_Info_BallastLift</defName>
+    <label>lift</label>
+    <description>Each tank supports {0} hull cells. A hull larger than its ballast tanks can support can still dive, but changing depth takes {1} times as long.</description>
+    <workerClass>DepthRim.InfoWorker_BallastLift</workerClass>
+  </Fortified.FFF_InfoDef>
+
+</Defs>

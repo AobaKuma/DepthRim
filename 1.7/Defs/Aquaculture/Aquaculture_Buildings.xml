@@ -67,11 +67,6 @@
       <li>DepthRim_Aquaculture</li>
     </researchPrerequisites>
     <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.CageDepth</li>
-        </notes>
-      </li>
       <li Class="DepthRim.CompProperties_NetCage">
         <layer>Shallow</layer>
         <netDepth>10</netDepth>
@@ -88,7 +83,7 @@
   <ThingDef ParentName="DepthRim_NetCageBase">
     <defName>DepthRim_NetCage_Midwater</defName>
     <label>thermocline net cage</label>
-    <description>A heavy floating frame whose net bag hangs 150 m down, into water that barely changes with the seasons. Storms hurt its fish far less than in a surface net.\n\nOpen sea only, at least 180 m deep, with a deck or bridge alongside.</description>
+    <description>A heavy floating frame whose net bag hangs 150 m down, into water that barely changes with the seasons. Storms hurt its fish far less than in a surface net.\n\nOpen sea only.</description>
     <uiOrder>2501</uiOrder>
     <statBases>
       <MaxHitPoints>360</MaxHitPoints>
@@ -120,7 +115,7 @@
   <ThingDef ParentName="DepthRim_NetCageBase">
     <defName>DepthRim_NetCage_Deep</defName>
     <label>deep net cage</label>
-    <description>A pressure-rated frame and a 500 m net bag anchored in the cold, still deep water. Slow and costly, but the water is steady and the fish fetch the best prices.\n\nOpen sea only, at least 550 m deep, with a deck or bridge alongside.</description>
+    <description>A pressure-rated frame and a 500 m net bag anchored in the cold, still deep water. Slow and costly, but the water is steady and the fish fetch the best prices.\n\nOpen sea only.</description>
     <uiOrder>2502</uiOrder>
     <statBases>
       <MaxHitPoints>420</MaxHitPoints>

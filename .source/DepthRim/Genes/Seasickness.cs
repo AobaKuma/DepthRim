@@ -94,7 +94,7 @@ namespace DepthRim
             return Of(pawn.MapHeld);
         }
 
-        /// <summary>這張地圖上的暴露量：海面看擺動倍率，航行中的潛艇看上浮／下潛與淺海航行。</summary>
+        /// <summary>這張地圖上的暴露量：只有海面的水面層與平台層會晃（看擺動倍率）；水下（含航行、上浮、下潛中的潛艇）感受不到浪，一律 0。</summary>
         public static float Of(Map map)
         {
             if (map == null)
@@ -109,11 +109,6 @@ namespace DepthRim
             {
                 Map sea = SeaLevels.SeaLevelOf(map) ?? map;
                 return SeasicknessMath.SeaExposure(OverboardHazard.SeaFactor(sea));
-            }
-            if (map.Parent is WorldObject_Submarine sub)
-            {
-                bool shallow = VoyageOverboard.Underway(sub) && sub.CurrentDepthTier == DepthTier.Shallow;
-                return SeasicknessMath.VoyageExposure(sub.Diving, shallow);
             }
             return 0f;
         }

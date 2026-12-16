@@ -2,7 +2,7 @@
 <LanguageData>
 
   <DepthRim_Seasick.label>晕船</DepthRim_Seasick.label>
-  <DepthRim_Seasick.description>海的晃动造成的恶心与头晕。在恶劣海况或潜艇换深度时累积，回到平稳的地方几小时内就会消退。在海上待上几天的人会慢慢习惯。</DepthRim_Seasick.description>
+  <DepthRim_Seasick.description>海的晃动造成的恶心与头晕。在海面或海上平台遇到恶劣海况时累积，回到水下或平稳的地方几小时内就会消退。在海上待上几天的人会慢慢习惯。</DepthRim_Seasick.description>
   <DepthRim_Seasick.stages.1.label>头晕</DepthRim_Seasick.stages.1.label>
   <DepthRim_Seasick.stages.2.label>晕船</DepthRim_Seasick.stages.2.label>
   <DepthRim_Seasick.stages.3.label>严重晕船</DepthRim_Seasick.stages.3.label>

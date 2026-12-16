@@ -16,12 +16,6 @@ namespace DepthRim
         /// <summary>擺動倍率從門檻多這麼多時暴露量到 1（2.5 = 暴風雨）。</summary>
         public const float SwaySpan = 1.2f;
 
-        /// <summary>潛艇上浮／下潛中的暴露量。</summary>
-        public const float DivingExposure = 0.5f;
-
-        /// <summary>潛艇在淺海航行中的暴露量（貼近海面，受浪影響）。</summary>
-        public const float ShallowVoyageExposure = 0.2f;
-
         /// <summary>暴露量 1、敏感度 1 時的目標嚴重度。</summary>
         public const float BaseScale = 0.6f;
 
@@ -52,12 +46,6 @@ namespace DepthRim
         public static float SeaExposure(float swayFactor)
         {
             return Clamp01((swayFactor - SwayThreshold) / SwaySpan);
-        }
-
-        /// <summary>航行中潛艇的暴露量（0–1）。</summary>
-        public static float VoyageExposure(bool diving, bool shallowUnderway)
-        {
-            return Clamp01((diving ? DivingExposure : 0f) + (shallowUnderway ? ShallowVoyageExposure : 0f));
         }
 
         /// <summary>目標嚴重度。</summary>

@@ -143,12 +143,6 @@
       <Mass>25</Mass>
     </statBases>
     <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.ChamberSize</li>
-          <li>DepthRim.Info.ChamberWalls</li>
-        </notes>
-      </li>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>400</basePowerConsumption>

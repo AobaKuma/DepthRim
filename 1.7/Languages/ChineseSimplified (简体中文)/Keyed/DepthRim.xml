@@ -635,40 +635,10 @@ Dive below the thermocline to break the lock. -->
   <DepthRim.Sampler.Exhausted>{0}已经采样完毕。找另一处冷泉、海底火山或热液泉，海底采样器才能继续运作。</DepthRim.Sampler.Exhausted>
 
   <!-- 舷梯 -->
-  <!-- EN: Extend gangway -->
-  <DepthRim.Gangway.Extend>伸出舷梯</DepthRim.Gangway.Extend>
-  <!-- EN: Reach across up to {0} cells of open sea in front to the next deck. -->
-  <DepthRim.Gangway.ExtendDesc>往前跨过最多 {0} 格的开放海面，接到对面的甲板。</DepthRim.Gangway.ExtendDesc>
-  <!-- EN: Retract gangway -->
-  <DepthRim.Gangway.Retract>收回舷梯</DepthRim.Gangway.Retract>
-  <!-- EN: Fold the gangway back. It waits for anyone still standing on it; items on it are moved back to the deck. -->
-  <DepthRim.Gangway.RetractDesc>把舷梯收回来。还有人站在上面时会等他离开；上面的物品会移回甲板。</DepthRim.Gangway.RetractDesc>
-  <!-- EN: The gangway is already out. -->
-  <DepthRim.Gangway.AlreadyExtended>舷梯已经伸出去了。</DepthRim.Gangway.AlreadyExtended>
-  <!-- EN: No deck within {0} cells of open sea in front to reach. -->
-  <DepthRim.Gangway.NoLanding>前方 {0} 格开放海面内没有可以接上的甲板。</DepthRim.Gangway.NoLanding>
-  <!-- EN: {0} could not reach the far side and is folding back. -->
-  <DepthRim.Gangway.Interrupted>{0}接不到对岸，正在收回。</DepthRim.Gangway.Interrupted>
-  <!-- EN: {0} is across. -->
-  <DepthRim.Gangway.Connected>{0}已经接上对岸。</DepthRim.Gangway.Connected>
-  <!-- EN: The far side of {0} is gone: the gangway dropped into the sea. -->
-  <DepthRim.Gangway.Collapsed>{0}的对岸不见了，舷梯掉进海里。</DepthRim.Gangway.Collapsed>
-  <!-- EN: Retracted -->
-  <DepthRim.Gangway.State.Retracted>已收回</DepthRim.Gangway.State.Retracted>
-  <!-- EN: Extending: {0}/{1} -->
-  <DepthRim.Gangway.State.Extending>伸出中：{0}/{1}</DepthRim.Gangway.State.Extending>
-  <!-- EN: Extended: {1} cells -->
-  <DepthRim.Gangway.State.Extended>已伸出：{1} 格</DepthRim.Gangway.State.Extended>
-  <!-- EN: Retracting: {0}/{1} -->
-  <DepthRim.Gangway.State.Retracting>收回中：{0}/{1}</DepthRim.Gangway.State.Retracting>
-  <!-- EN: Waiting for {0} to step off. -->
-  <DepthRim.Gangway.WaitingFor>等{0}离开舷梯。</DepthRim.Gangway.WaitingFor>
   <!-- EN: Can only be built at the water level of the sea. -->
   <DepthRim.Gangway.SeaLevelOnly>只能盖在海面的水面层。</DepthRim.Gangway.SeaLevelOnly>
   <!-- EN: Must be placed on a deck. -->
   <DepthRim.Gangway.MustBeOnDeck>只能装在甲板上。</DepthRim.Gangway.MustBeOnDeck>
-  <!-- EN: Must face open sea. -->
-  <DepthRim.Gangway.MustFaceSea>正前方必须是开放海面。</DepthRim.Gangway.MustFaceSea>
   <!-- EN: {0} fell into the sea and climbed back onto a deck. -->
   <DepthRim.Gangway.PawnFell>{0}掉进海里，爬回了甲板。</DepthRim.Gangway.PawnFell>
   <!-- EN: {0} fell into the sea with no deck in reach and was lost. -->

@@ -56,13 +56,6 @@
     </placeWorkers>
     <designationCategory>DepthRim_Underwater</designationCategory>
     <uiOrder>2300</uiOrder>
-    <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.RopeLines</li>
-        </notes>
-      </li>
-    </comps>
   </ThingDef>
 
   <!-- 航行中掛在安全繩上被水流拖著：每次扣繩掃描補滿嚴重度，解開後約一小時退掉。 -->

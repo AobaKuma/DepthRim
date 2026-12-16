@@ -363,7 +363,7 @@ namespace DepthRim
                     for (int k = 1; k <= 2; k++)
                     {
                         IntVec3 x = c + dir * k;
-                        if (x.InBounds(map) && !Building_Gangway.IsWaterForGangway(x, map) && !berth.Contains(x))
+                        if (x.InBounds(map) && !map.terrainGrid.TerrainAt(x).IsWater && !SeaSurface.IsOpenSea(x, map) && !berth.Contains(x))
                         {
                             n++;
                             break;
@@ -412,9 +412,9 @@ namespace DepthRim
                 // 5. 泊位、舷梯
                 colony.GetComponent<MapComponent_Berths>()?.Record(shipName, center, turns, seaTile);
                 int extended = 0;
-                foreach (Building_Gangway g in colony.listerThings.AllThings.OfType<Building_Gangway>().Where(g => berth.Contains(g.Position)).ToList())
+                foreach (Building_RetractableBridge g in colony.listerThings.AllThings.OfType<Building_RetractableBridge>().Where(g => berth.Contains(g.Position)).ToList())
                 {
-                    if (g.CanExtend(out _) && g.Extend())
+                    if (g.AutoExtend && g.CanExtend(out _) && g.Extend())
                     {
                         extended++;
                     }
@@ -627,10 +627,10 @@ namespace DepthRim
             return true;
         }
 
-        /// <summary>泊位外緣往外 6 格（舷梯最長）內有沒有岸（不是水、能走）。只是提示，不擋。</summary>
+        /// <summary>泊位外緣往外、舷梯最長跨距內有沒有岸（不是水、能走）。只是提示，不擋。</summary>
         private bool GangwayCouldReachShore(HashSet<IntVec3> berth)
         {
-            const int reach = 6;
+            int reach = DepthRimDefOf.DepthRim_Gangway.GetModExtension<RetractableBridgeExtension>().maxReach;
             foreach (IntVec3 c in berth)
             {
                 for (int i = 0; i < 4; i++)
@@ -647,11 +647,11 @@ namespace DepthRim
                         {
                             break;
                         }
-                        if (Building_Gangway.IsLanding(x, colony))
+                        if (RetractableBridgeUtility.IsLanding(x, colony))
                         {
                             return true;
                         }
-                        if (!Building_Gangway.IsGap(x, colony))
+                        if (!RetractableBridgeUtility.IsGap(x, colony))
                         {
                             break;
                         }

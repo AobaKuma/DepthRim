@@ -19,9 +19,9 @@
   <!-- EN: Air: {0}, {1} left -->
   <DepthRim.DivingAir.Inspect>氧氣：{0}，剩 {1}</DepthRim.DivingAir.Inspect>
   <!-- EN: How long the wearer can breathe underwater on a full tank: {0}. The tank refills automatically out of the water; a full refill takes {1}. -->
-  <DepthRim.DivingAir.StatDesc>滿瓶時穿著者能在水下呼吸的時間：{0}。離開水面後能夠自動回充，充滿需要 {1}。</DepthRim.DivingAir.StatDesc>
+  <DepthRim.DivingAir.StatDesc>穿著者能在水下呼吸的時間：{0}。離開水面後能夠填充空氣中的氧氣，充滿需要 {1}。</DepthRim.DivingAir.StatDesc>
   <!-- EN: Only sealed when worn together with {0}. -->
-  <DepthRim.DivingAir.StatRequires>必須同時穿著{0}才會密封。</DepthRim.DivingAir.StatRequires>
+  <DepthRim.DivingAir.StatRequires>必須同時穿著{0}才能夠密封。</DepthRim.DivingAir.StatRequires>
   <!-- EN: Show water levels. -->
   <DepthRim.Overlay.Toggle>顯示水位。</DepthRim.Overlay.Toggle>
 
@@ -35,11 +35,11 @@
   <!-- EN: Suspended particles -->
   <DepthRim.Settings.Particles>懸浮物效果</DepthRim.Settings.Particles>
   <!-- EN: Marine snow, bioluminescence and seabed sediment haze. Turning this off saves frame time; water color and ripples are unaffected. -->
-  <DepthRim.Settings.ParticlesTip>海洋雪、生物光、海床沉積霧氣。關掉可以省效能，水色與波紋不受影響。</DepthRim.Settings.ParticlesTip>
+  <DepthRim.Settings.ParticlesTip>海洋雪、生物光、海床沉積霧氣。關閉以節省效能。</DepthRim.Settings.ParticlesTip>
   <!-- EN: Dark-water hints -->
   <DepthRim.Settings.Hints>暗處己方提示</DepthRim.Settings.Hints>
   <!-- EN: Draw a pale cyan outline for your own pawns standing in murky water. -->
-  <DepthRim.Settings.HintsTip>己方角色在濃濁的水裡時，畫一層淡青色輪廓。</DepthRim.Settings.HintsTip>
+  <DepthRim.Settings.HintsTip>己方角色在濃濁的水裡時畫一層淡青色輪廓。</DepthRim.Settings.HintsTip>
   <!-- EN: Hint strength: {0} -->
   <DepthRim.Settings.HintOpacity>提示強度：{0}</DepthRim.Settings.HintOpacity>
   <!-- EN: Murkiness: {0} -->
@@ -63,11 +63,11 @@
   <!-- EN: Both sides passable, deepest {0} -->
   <DepthRim.WatertightDoor.Open>兩側都可通行，最深 {0}</DepthRim.WatertightDoor.Open>
   <!-- EN: Below is {0}. The shaft will stop in the middle of empty open water, with a small platform extending around it. -->
-  <DepthRim.IceShaft.MidwaterWarning>下方是{0}，升降井會停在空無一物的開放水域中央，向外延展一個小平台。</DepthRim.IceShaft.MidwaterWarning>
+  <DepthRim.IceShaft.MidwaterWarning>下方是{0}，升降井會停在空無一物的開放水域中央並向外延展一個可供行走的平台。</DepthRim.IceShaft.MidwaterWarning>
   <!-- EN: Shaft in open water -->
   <DepthRim.IceShaft.MidwaterLetterLabel>升降井停在開放水域</DepthRim.IceShaft.MidwaterLetterLabel>
   <!-- EN: The ocean below is too deep for the shaft to reach the seabed. The elevator stops in the middle of empty, bottomless water.\n\nA small hull platform has been laid around the shaft landing. Lay more hull platform outward to expand the base. -->
-  <DepthRim.IceShaft.MidwaterLetterText>下方的海洋太深因此升降井無法直通海床，升降機停在空無一物、深不見底的水域中央。\n\n井底著陸點周圍已鋪好一小塊船體平台。往外鋪更多船體平台就能擴建基地。</DepthRim.IceShaft.MidwaterLetterText>
+  <DepthRim.IceShaft.MidwaterLetterText>下方海洋的深度遠超升降井能夠向下延伸的距離，升降機停在空無一物、深不見底的水域中央。\n\n井底著陸點周圍已鋪好一小塊船體平台。往外鋪更多船體平台就能擴建基地。</DepthRim.IceShaft.MidwaterLetterText>
   <!-- EN: There is no ocean beneath land. -->
   <DepthRim.IceShaft.NoOcean>陸地下方沒有海洋。</DepthRim.IceShaft.NoOcean>
   <!-- EN: Ocean below: {0} -->
@@ -102,7 +102,7 @@
   <DepthRim.Route.Unreachable>沒有海路能到那裡。</DepthRim.Route.Unreachable>
 
   <!-- EN: {0} is being crushed by the water pressure. Use pressure hull walls at this depth. -->
-  <DepthRim.Pressure.Crushing>{0}正被水壓慢慢壓壞。這個深度要用水密隔牆。</DepthRim.Pressure.Crushing>
+  <DepthRim.Pressure.Crushing>{0}正被水壓慢慢壓壞。這個深度需要更厚或者更加堅固的船殼外壁。</DepthRim.Pressure.Crushing>
 
   <!-- EN: Navigate -->
   <DepthRim.Nav.Label>航行</DepthRim.Nav.Label>
@@ -635,40 +635,10 @@ Dive below the thermocline to break the lock. -->
   <DepthRim.Sampler.Exhausted>{0}已經採樣完畢。找另一處冷泉、海底火山或熱液泉，海底採樣器才能繼續運作。</DepthRim.Sampler.Exhausted>
 
   <!-- 舷梯 -->
-  <!-- EN: Extend gangway -->
-  <DepthRim.Gangway.Extend>伸出舷梯</DepthRim.Gangway.Extend>
-  <!-- EN: Reach across up to {0} cells of open sea in front to the next deck. -->
-  <DepthRim.Gangway.ExtendDesc>往前跨過最多 {0} 格的開放海面，接到對面的甲板。</DepthRim.Gangway.ExtendDesc>
-  <!-- EN: Retract gangway -->
-  <DepthRim.Gangway.Retract>收回舷梯</DepthRim.Gangway.Retract>
-  <!-- EN: Fold the gangway back. It waits for anyone still standing on it; items on it are moved back to the deck. -->
-  <DepthRim.Gangway.RetractDesc>把舷梯收回來。還有人站在上面時會等他離開；上面的物品會移回甲板。</DepthRim.Gangway.RetractDesc>
-  <!-- EN: The gangway is already out. -->
-  <DepthRim.Gangway.AlreadyExtended>舷梯已經伸出去了。</DepthRim.Gangway.AlreadyExtended>
-  <!-- EN: No deck within {0} cells of open sea in front to reach. -->
-  <DepthRim.Gangway.NoLanding>前方 {0} 格開放海面內沒有可以接上的甲板。</DepthRim.Gangway.NoLanding>
-  <!-- EN: {0} could not reach the far side and is folding back. -->
-  <DepthRim.Gangway.Interrupted>{0}接不到對岸，正在收回。</DepthRim.Gangway.Interrupted>
-  <!-- EN: {0} is across. -->
-  <DepthRim.Gangway.Connected>{0}已經接上對岸。</DepthRim.Gangway.Connected>
-  <!-- EN: The far side of {0} is gone: the gangway dropped into the sea. -->
-  <DepthRim.Gangway.Collapsed>{0}的對岸不見了，舷梯掉進海裡。</DepthRim.Gangway.Collapsed>
-  <!-- EN: Retracted -->
-  <DepthRim.Gangway.State.Retracted>已收回</DepthRim.Gangway.State.Retracted>
-  <!-- EN: Extending: {0}/{1} -->
-  <DepthRim.Gangway.State.Extending>伸出中：{0}/{1}</DepthRim.Gangway.State.Extending>
-  <!-- EN: Extended: {1} cells -->
-  <DepthRim.Gangway.State.Extended>已伸出：{1} 格</DepthRim.Gangway.State.Extended>
-  <!-- EN: Retracting: {0}/{1} -->
-  <DepthRim.Gangway.State.Retracting>收回中：{0}/{1}</DepthRim.Gangway.State.Retracting>
-  <!-- EN: Waiting for {0} to step off. -->
-  <DepthRim.Gangway.WaitingFor>等{0}離開舷梯。</DepthRim.Gangway.WaitingFor>
   <!-- EN: Can only be built at the water level of the sea. -->
   <DepthRim.Gangway.SeaLevelOnly>只能蓋在海面的水面層。</DepthRim.Gangway.SeaLevelOnly>
   <!-- EN: Must be placed on a deck. -->
   <DepthRim.Gangway.MustBeOnDeck>只能裝在甲板上。</DepthRim.Gangway.MustBeOnDeck>
-  <!-- EN: Must face open sea. -->
-  <DepthRim.Gangway.MustFaceSea>正前方必須是開放海面。</DepthRim.Gangway.MustFaceSea>
   <!-- EN: {0} fell into the sea and climbed back onto a deck. -->
   <DepthRim.Gangway.PawnFell>{0}掉進海裡，爬回了甲板。</DepthRim.Gangway.PawnFell>
   <!-- EN: {0} fell into the sea with no deck in reach and was lost. -->

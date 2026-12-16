@@ -179,7 +179,7 @@ namespace DepthRim
         // ── 安全繩錨點 ──
         public static ThingDef DR_RopeAnchor;
 
-        /// <summary>可收放的舷梯（<see cref="Building_Gangway"/>）與它伸出時鋪的臨時甲板（地基）。</summary>
+        /// <summary>可收放的舷梯（FFF 的 <see cref="Fortified.Building_RetractableBridge"/>）與它伸出時鋪的臨時甲板（地基）。</summary>
         public static ThingDef DepthRim_Gangway;
 
         public static TerrainDef DepthRim_GangwayDeck;

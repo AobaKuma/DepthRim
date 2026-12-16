@@ -53,11 +53,6 @@
       <li>DepthRim.PlaceWorker_HullCrane</li>
     </placeWorkers>
     <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.CraneStow</li>
-        </notes>
-      </li>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
         <basePowerConsumption>350</basePowerConsumption>
@@ -113,11 +108,6 @@
       <destroySound>BuildingDestroyed_Metal_Big</destroySound>
     </building>
     <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.BellCapacity</li>
-        </notes>
-      </li>
       <!-- 鐘裡的人與貨：原版 CompTransporter 容器（存檔一律 deep-scribe，同突擊艇） -->
       <li Class="DepthRim.CompProperties_UnderwaterTransporter">
         <massCapacity>200</massCapacity>

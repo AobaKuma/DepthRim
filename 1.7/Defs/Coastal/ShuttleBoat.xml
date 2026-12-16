@@ -62,13 +62,6 @@
       <paintable>true</paintable>
     </building>
     <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.BoatPassengers</li>
-          <li>DepthRim.Info.BoatFuel</li>
-          <li>DepthRim.Info.BoatLaunch</li>
-        </notes>
-      </li>
       <!-- 艇上的人與貨：原版 CompTransporter 容器（存檔一律 deep-scribe，同突擊艇） -->
       <li Class="DepthRim.CompProperties_UnderwaterTransporter">
         <massCapacity>400</massCapacity>

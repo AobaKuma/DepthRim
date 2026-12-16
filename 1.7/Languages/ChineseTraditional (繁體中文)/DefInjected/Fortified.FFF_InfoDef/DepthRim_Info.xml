@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DepthRim_Info_CageDepth.label>水深</DepthRim_Info_CageDepth.label>
+  <DepthRim_Info_CageDepth.description>水下深度至少要超過 {0} m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。</DepthRim_Info_CageDepth.description>
+  <DepthRim_Info_BoardingRange.label>航程</DepthRim_Info_BoardingRange.label>
+  <DepthRim_Info_BoardingRange.description>可以航行到海路 {0} 格範圍內的任何區域。目標沒有可突入的密封艙室時會停在外圍的海床上。</DepthRim_Info_BoardingRange.description>
+  <DepthRim_Info_CraneStow.label>收放範圍</DepthRim_Info_CraneStow.label>
+  <DepthRim_Info_CraneStow.description>{0} 格內的潛水鐘與交通艇會隨船出航，並由這座吊架收放。交通艇還在吊架旁的水上時，船不能出航。</DepthRim_Info_CraneStow.description>
+  <DepthRim_Info_BellCapacity.label>容量</DepthRim_Info_BellCapacity.label>
+  <DepthRim_Info_BellCapacity.description>最多容納 {0} 人。潛水鐘本身不耐壓：潛水員能不能在水下工作取決於潛水服與適應程度。吊架沒電時無法收回並會開始消耗鐘內的空氣。當潛水鐘被摧毀時裡面的人與物品會散入水中。</DepthRim_Info_BellCapacity.description>
+  <DepthRim_Info_BoatPassengers.label>乘員</DepthRim_Info_BoatPassengers.label>
+  <DepthRim_Info_BoatPassengers.description>最多搭載 {0} 人。艙室內提供的環境能避免乘員溺水窒息。</DepthRim_Info_BoatPassengers.description>
+  <DepthRim_Info_BoatFuel.label>油耗</DepthRim_Info_BoatFuel.label>
+  <DepthRim_Info_BoatFuel.description>每格耗 {0} 化學燃料。可航行至海面、大型河流或沿海地塊。在本地地圖中只能沿直線經由直通地圖邊緣的水體駛入與駛離。</DepthRim_Info_BoatFuel.description>
+  <DepthRim_Info_BoatLaunch.label>下水</DepthRim_Info_BoatLaunch.label>
+  <DepthRim_Info_BoatLaunch.description>在水面時，需要由船體吊架吊放到水體上才能夠出航。在水下則可以直接從開放區域或月池透過自身浮力浮出水面，上浮不需要消耗燃料。</DepthRim_Info_BoatLaunch.description>
+  <DepthRim_Info_IceFrame.label>破冰</DepthRim_Info_IceFrame.label>
+  <DepthRim_Info_IceFrame.description>能頂破多厚的冰由破冰結構決定。每次使用都會讓其受損；多蓋幾座可以分攤破冰期間的損傷，但不會增加上浮力。破冰結構不屬於船殼因此不影響潛航深度。</DepthRim_Info_IceFrame.description>
+  <DepthRim_Info_ChamberSize.label>加壓艙室上限</DepthRim_Info_ChamberSize.label>
+  <DepthRim_Info_ChamberSize.description>單一加壓艙室最大的尺寸為 {0} 格。需要有屋頂加蓋且完全封閉，地板由耐壓甲板或船體平台填充，並以水密艙門連接。密閉艙室在斷電後仍會保持壓力；但會因為開門通過而緩慢洩壓。</DepthRim_Info_ChamberSize.description>
+  <DepthRim_Info_ChamberWalls.label>艙壁強度</DepthRim_Info_ChamberWalls.label>
+  <DepthRim_Info_ChamberWalls.description>在不同的水深中會對於存在壓差的房間牆壁形成壓力，水壓越高的環境要建築艙室則對於牆體耐久與密封性的要求越高。</DepthRim_Info_ChamberWalls.description>
+  <DepthRim_Info_RopeLines.label>安全繩</DepthRim_Info_RopeLines.label>
+  <DepthRim_Info_RopeLines.description>{0} 格內最多扣 {1} 條安全繩。牆體會阻斷繩子的連結。當錨點被摧毀或拆除時繩子會立刻斷開。</DepthRim_Info_RopeLines.description>
+  <DepthRim_Info_GangwayReach.label>跨距</DepthRim_Info_GangwayReach.label>
+  <DepthRim_Info_GangwayReach.description>最多跨過 {0} 格海面。能夠被控制收回。對岸移走或本體被拆掉時會立刻收回，而上面滯留的人會被拉回舷梯旁。</DepthRim_Info_GangwayReach.description>
+  <DepthRim_Info_SonarLayer.label>變溫層</DepthRim_Info_SonarLayer.label>
+  <DepthRim_Info_SonarLayer.description>變溫層另一側的目標只能在 {0} 的射程內聽到，躲在層內的則是 {1}。</DepthRim_Info_SonarLayer.description>
+  <DepthRim_Info_BallastLift.label>浮力</DepthRim_Info_BallastLift.label>
+  <DepthRim_Info_BallastLift.description>每座支撐 {0} 格船體。當船體尺寸大於壓載艙支持的容量時依然能夠下潛，但改變深度所需的時間會是原先的 {1} 倍。</DepthRim_Info_BallastLift.description>
+</LanguageData>

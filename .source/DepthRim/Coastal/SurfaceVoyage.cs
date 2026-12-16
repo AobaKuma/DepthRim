@@ -408,12 +408,12 @@ namespace DepthRim
                 Messages.Message(block, helm, MessageTypeDefOf.RejectInput, historical: false);
                 return false;
             }
-            List<Building_Gangway> gangways = GangwaysOut(helm.Map, plan.footprint);
+            List<Building_RetractableBridge> gangways = GangwaysOut(helm.Map, plan.footprint);
             if (gangways.Count > 0)
             {
-                foreach (Building_Gangway g in gangways)
+                foreach (Building_RetractableBridge g in gangways)
                 {
-                    if (g.State != GangwayState.Retracting)
+                    if (g.State != RetractableBridgeState.Retracting)
                     {
                         g.Retract();
                     }
@@ -426,9 +426,9 @@ namespace DepthRim
             return true;
         }
 
-        public static List<Building_Gangway> GangwaysOut(Map map, ICollection<IntVec3> footprint)
+        public static List<Building_RetractableBridge> GangwaysOut(Map map, ICollection<IntVec3> footprint)
         {
-            return map.listerThings.AllThings.OfType<Building_Gangway>().Where(g => footprint.Contains(g.Position) && g.State != GangwayState.Retracted).ToList();
+            return map.listerThings.AllThings.OfType<Building_RetractableBridge>().Where(g => footprint.Contains(g.Position) && g.State != RetractableBridgeState.Retracted).ToList();
         }
 
         /// <summary>出航（檢查都過了）：船體搬進新的船地圖，開始沿海路走。</summary>

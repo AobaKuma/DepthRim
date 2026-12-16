@@ -62,11 +62,6 @@
       <destroySound>BuildingDestroyed_Metal_Big</destroySound>
     </building>
     <comps>
-      <li Class="DepthRim.CompProperties_InfoNotes">
-        <notes>
-          <li>DepthRim.Info.IceFrame</li>
-        </notes>
-      </li>
       <li Class="DepthRim.CompProperties_IceBreakerFrame">
         <maxThickness>2.0</maxThickness>
       </li>

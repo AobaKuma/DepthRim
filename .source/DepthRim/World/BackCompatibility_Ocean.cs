@@ -64,6 +64,11 @@ namespace DepthRim
             {
                 return typeof(Building_HullCrane);
             }
+            // 2026-12-16：舷梯改用 FFF 的可收放臨時橋（存檔欄位同名）
+            if (providedClassName == "DepthRim.Building_Gangway")
+            {
+                return typeof(Fortified.Building_RetractableBridge);
+            }
             return null;
         }
 

@@ -16,7 +16,7 @@
 | 出艙水壓傷害 | `FloodingMath.PressureShortfall(tier, 抗性, 適應值)` → `DepthRim_Barotrauma` | 不耐壓：傷害 × 1.5 |
 | 壓力適應 | `PressureAdaptationMath`：容許差 `Tolerance = 1`、每級 `1 ÷ 血液過濾` 天（0.5～2 天）、上限 3 | 容許差、適應速度、可適應的上限改成每個人的參數 |
 | 水密門通行 | `PressureAdaptationMath.DoorAllows` 用 `Mismatch` | 跟著容許差一起改 |
-| 海況 | `SeaSway.WeatherFactor`（1～2.5）、`SeaStateExtension`、`VoyageMotion.DiveMix` | 暈船的暴露量來源 |
+| 海況 | `SeaSway.WeatherFactor`（1～2.5）、`SeaStateExtension` | 暈船的暴露量來源 |
 | 光照 | 原版 `GlowGrid`；潛水服頭燈 `CompSuitLamp`（半徑 4.5） | 畏光的判定；畏光者的頭燈 |
 | 涉水 | `DepthRim_Wading` 的 Moving 減益 | 善泳：減益減半 |
 
@@ -61,9 +61,7 @@
 - 新 hediff `DepthRim_Seasick`，每 250 ticks 由 `MapComponent_Seasickness` 對地圖上的血肉人形更新：
   - **暴露量** `exposure`：
     - 海面地圖的水面層／平台層：`max(0, SeaSway.WeatherFactor − 1.3) ÷ 1.2`（平靜海 0、惡劣海況 2.0 約 0.58、暴風雨 2.5 為 1）；
-    - 航行地圖：上浮／下潛中 `VoyageMotion.DiveMix × 0.5`；淺海層航行另加 0.2；
-    - 破冰上浮演出期間固定 0.8；
-    - 其他地圖 0。
+    - 其他地圖 0。水下（淺海層以下，含航行、上浮、下潛中的潛艇）感受不到浪，不會暈船（2026-12-16 決定）。
   - 嚴重度每天往 `exposure × 敏感度` 移動（上升每天 2、下降每天 4，離開暴露後半天內恢復）。睡著時上升速度減半。
   - 每個人另有「適應」：連續暴露 3 天以上，敏感度 × 0.7（存在 hediff 上，離開海面 5 天後重置）。
 - 階段：
@@ -261,7 +259,7 @@
 - **屏息的倍率乘在淨增量上**：溺水 hediff 本身每天消退 12，每次更新加 0.15、淨增約 0.1。直接把 0.15 × 0.35 會小於消退量，等於不會溺水；改成「消退量 + 淨增 × 倍率」（`FloodingMath.DrowningAdded`），屏息撐約 2.9 倍久。
 - **畏光門檻**：原版 `GlowGrid.GroundGlowAt` 把人造光夾在 0.5，只有日光與過曝範圍到 1。所以畏光 = 光照 ≥ 0.51（日光、過曝、太陽燈），強烈畏光 = ≥ 0.45（一般的燈就算）。暗紅光頭燈沒有過曝，畏光的人用它不刺眼；強烈畏光的人連暗紅光也刺眼，所以自動模式直接關燈。
 - **冷水體質不免疫失溫**：原版 `HediffGiver_Hypothermia` 不經過 `TryApply`，`hediffGiversCannotGive` 對它沒有效果（§9 Q8 的退路）。只給 ComfyTemperatureMin −15、ComfyTemperatureMax −5。
-- **暈船沒有破冰上浮的暴露量**：破冰演出很短，沒有接。航行的暴露量讀潛艇的 `Diving` 與 `VoyageOverboard.Underway`，不讀渲染用的 `VoyageMotion`（只在畫面上的地圖才有值）。
+- **暈船只在海面的水面層與平台層發生**：潛艇航行、換深度與破冰上浮都沒有暴露量（原本的航行暴露量已於 2026-12-16 移除）。
 - **暈船的心情**：用自己的 `ThoughtWorker_Seasick`（hediff 階段 1–3 → 想法階段 0–2），不用原版 `ThoughtWorker_Hediff`，因為第 0 階段不該有心情。嚴重暈船的「食慾 −30%」做成 `hungerRateFactor 0.7`。
 - **善泳**改用 `ConditionalStatAffecter_Submerged` 的 MoveSpeed × 1.4（§6.0 B），沒有做 HediffComp。
 - **鯨脂取消**（和冷水體質重疊）；**第二批（§6.2）沒做**，等相關系統。

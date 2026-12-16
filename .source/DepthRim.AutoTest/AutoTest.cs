@@ -95,6 +95,7 @@ namespace DepthRim_AutoTest
         {
             ("start", StartMap),
             ("start", HuntedScenPart),
+            ("infostats", InfoStats),
             ("transport", TransportorDefs),
             ("transport", TransportorDeliver),
             ("transport", TransportorLanded),
@@ -103,6 +104,9 @@ namespace DepthRim_AutoTest
             ("wreck", WreckSitePlaced),
             ("wreck", WreckMapGenerate),
             ("wreck", WreckMapChecks),
+            ("gangway", GangwaySetup),
+            ("gangway", GangwaySave),
+            ("gangway", GangwayLoaded),
             ("level", LevelStart),
             ("level", LevelClassification),
             ("level", LevelRise),

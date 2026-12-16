@@ -107,8 +107,8 @@ namespace DepthRim
                 return "DepthRim.Launch.NoPower".Translate();
             }
             HashSet<IntVec3> footprint = net.Footprint;
-            Building_Gangway gangway = map.listerThings.AllThings.OfType<Building_Gangway>()
-                .FirstOrDefault(g => footprint.Contains(g.Position) && g.State != GangwayState.Retracted);
+            Building_RetractableBridge gangway = map.listerThings.AllThings.OfType<Building_RetractableBridge>()
+                .FirstOrDefault(g => footprint.Contains(g.Position) && g.State != RetractableBridgeState.Retracted);
             if (gangway != null)
             {
                 return "DepthRim.Launch.GangwayOut".Translate();
