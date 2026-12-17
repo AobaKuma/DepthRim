@@ -1,6 +1,6 @@
 DepthRim auto test - Hunted from Orbit (DepthRim_HuntedCrew)
-Written 2026-12-16 22:41:13, 39 s after mod load, world seed "depthrimautotest", only "infostats"
-FINISHED - 31 passed, 0 failed, 0 errors and 11 warnings logged
+Written 2026-12-17 00:54:01, 47 s after mod load, world seed "depthrimautotest", only "builtin"
+FINISHED - 52 passed, 0 failed, 0 errors and 11 warnings logged
 
 == Start map
 PASS  The start map is a player home on the ocean layer   [DepthRim_Ocean:DepthRim_OceanStart]
@@ -23,21 +23,43 @@ PASS  The crew starts 2~3 days from the limit   [2~3]
 PASS  Summary text is translated
       Summary: 被軌道上的遠古機械軍團追獵。殖民者在水面以上暴露 2～5 天後就會被鎖定。
 
-== infostats
-PASS  DepthRim_NetCage_Shallow info card rows are filled in   [水深: 水下深度至少要超過 10 m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。]
-PASS  DepthRim_NetCage_Midwater info card rows are filled in   [水深: 水下深度至少要超過 180 m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。]
-PASS  DepthRim_NetCage_Deep info card rows are filled in   [水深: 水下深度至少要超過 550 m 深，周圍的堤岸、甲板或橋梁可以讓作業人員行走。]
-PASS  DepthRim_PlayerBoardingCraft info card rows are filled in   [航程: 可以航行到海路 8 格範圍內的任何區域。目標沒有可突入的密封艙室時會停在外圍的海床上。]
-PASS  DepthRim_HullCrane info card rows are filled in   [收放範圍: 2 格內的潛水鐘與交通艇會隨船出航，並由這座吊架收放。交通艇還在吊架旁的水上時，船不能出航。港口裡不能放潛水鐘。]
-PASS  DepthRim_DivingBell info card rows are filled in   [容量: 最多容納 2 人。潛水鐘本身不耐壓：潛水員能不能在那個深度工作，取決於潛水服與適應程度。吊架沒電時無法收回，鐘內的空氣會開始消耗。潛水鐘被摧毀時，裡面的人與物會留在海床上。]
-PASS  DepthRim_ShuttleBoat info card rows are filled in   [乘員: 最多搭載 6 人。艙室內提供的環境能避免乘員溺水窒息。 | 耗油: 每格耗 4 化學燃料。可移動至海面、具備大型河流或沿海的陸地地塊。在本地地圖中只能沿直線經由通到地圖邊緣的水體駛入與駛離。 | 下水: 在水面以上時，要由 2 格內的船體吊架放到海面上才能出航。在海床上可以從開放水域或月池自己浮上去，不需要燃料。]
-PASS  DepthRim_IceBreakerFrame info card rows are filled in   [破冰: 能頂破多厚的冰由破冰結構決定。每次嘗試都會讓它受損；多蓋幾座可以分攤損傷，但不會增加上浮力。它不屬於船殼，不影響潛航深度。]
-PASS  DepthRim_Pressurizer info card rows are filled in   [艙室上限: 艙室最大 80 格。艙室要有屋頂且封閉，地板全是耐壓甲板或船體平台，門都要是水密門。密閉艙室斷電後仍會保持壓力；開門會洩掉一些。 | 艙壁強度: 牆與門要撐得住壓差，否則會慢慢被壓壞：一般牆撐得住淺海，水密門撐得住變溫層，耐壓艙壁任何深度都行。]
-PASS  DR_RopeAnchor info card rows are filled in   [安全繩: 9 格內最多扣 2 條安全繩。牆會擋住繩子，門不會。錨點被摧毀或拆除時繩子會立刻斷開。]
-PASS  DepthRim_Gangway info card rows are filled in   [跨距: 最多跨過 6 格海面。下令後會收回，會等上面的人離開。對面移走或被拆掉時，步道會立刻收回，上面的人會被拉回舷梯旁。]
-PASS  DepthRim_ActiveSonar info card rows are filled in   [變溫層: 變溫層另一側的目標只能在 50% 的射程內聽到，躲在層內的則是 75%。]
-PASS  DepthRim_BallastTank info card rows are filled in   [浮力: 每座支撐 200 格船體。當船體尺寸大於壓載艙支持的容量時依然能夠下潛，但改變深度的時間會是原先的 4 倍。]
-PASS  The info card follows the def value
+== Vanilla / FFF replacements
+PASS  Old PlanetLayerDef DepthRim_IceOcean becomes DepthRim_Ocean   [DepthRim_Ocean]
+PASS  Old BiomeDef DepthRim_IceOcean becomes DepthRim_PolarIceCap   [DepthRim_PolarIceCap]
+PASS  Old MapGeneratorDef DepthRim_IceOcean becomes DepthRim_Ocean   [DepthRim_Ocean]
+PASS  Old PlanetLayerSettingsDef DepthRim_IceOcean_Settings becomes DepthRim_Ocean_Settings   [DepthRim_Ocean_Settings]
+PASS  Old WorldObjectDef DepthRim_IceOceanSite becomes DepthRim_OceanSite   [DepthRim_OceanSite]
+PASS  Old WorldGenStepDef DepthRim_IceOceanTiles becomes DepthRim_OceanTiles   [DepthRim_OceanTiles]
+PASS  Old GenStepDef DepthRim_IceOceanFog becomes DepthRim_OceanFog   [DepthRim_OceanFog]
+PASS  Old ThingDef DepthRim_BellDavit becomes DepthRim_HullCrane   [DepthRim_HullCrane]
+PASS  Old class DepthRim.WorldObject_IceOceanSite becomes WorldObject_OceanSite   [DepthRim.WorldObject_OceanSite]
+PASS  Old class DepthRim.Building_BellDavit becomes Building_HullCrane   [DepthRim.Building_HullCrane]
+PASS  Old class DepthRim.Building_Gangway becomes Building_RetractableBridge   [Fortified.Building_RetractableBridge]
+PASS  Storyteller Cassandra schedules the boarding raid once   [1]
+PASS  Storyteller Phoebe schedules the boarding raid once   [1]
+PASS  Storyteller Randy schedules the boarding raid once   [1]
+PASS  Storyteller Tutor schedules the boarding raid once   [1]
+PASS  Storyteller OperatorGreysia schedules the boarding raid once   [1]
+PASS  The running storyteller has the boarding raid comp
+      start map (Settlement) is a boarding raid target: False
+PASS  The start map has an active sonar
+PASS  The boarding raid can fire on a tagged ocean map
+PASS  SingleMTB schedules it about once per 12 days   [21 in 20000 intervals]
+PASS  Cutting power silences the sonar
+PASS  No boarding raid without active sonar   [0]
+PASS  Drop arrival EdgeDrop cannot be used underwater
+PASS  Drop arrival EdgeDropGroups cannot be used underwater
+PASS  Drop arrival CenterDrop cannot be used underwater
+PASS  Drop arrival RandomDrop cannot be used underwater
+PASS  Drop arrival MechClusterDrop cannot be used underwater
+PASS  Drop arrival SpecificDropDebug cannot be used underwater
+PASS  Seasick thought has one stage per hediff stage, the first hidden and without mood
+PASS  Every shown seasick stage has text   [, 頭暈, 暈船, 嚴重暈船]
+PASS  No seasick thought without the hediff
+PASS  Seasick hediff stage 0 gives mood 0   [0 0]
+PASS  Seasick hediff stage 1 gives mood -3   [1 -3]
+PASS  Seasick hediff stage 2 gives mood -6   [2 -6]
+PASS  Seasick hediff stage 3 gives mood -10   [3 -10]
 PASS  No errors from DepthRim, DMSE or FFF   [0]
 
 == Errors logged (0)
@@ -47,10 +69,10 @@ PASS  No errors from DepthRim, DMSE or FFF   [0]
       [loading mods] Translation data for language Traditional Chinese has 570 errors. Generate translation report for more info.
 OURS  [loading mods] [Fortified] Blueprint_DepthRim_PlatformPillar uses PlaceWorker_VisibleOnMaps but has no BuildVisibleOnMapsExtension; it is shown on every map.
 OURS  [loading mods] [Fortified] Frame_DepthRim_PlatformPillar uses PlaceWorker_VisibleOnMaps but has no BuildVisibleOnMapsExtension; it is shown on every map.
-      [loading mods] Type MapComponent_TerminalImpactMarkers probably needs a StaticConstructorOnStartup attribute, because it has a field hostileMat of type Material. All assets must be loaded in the main thread.
       [loading mods] Type DiveBellDraw probably needs a StaticConstructorOnStartup attribute, because it has a field cableMat of type Material. All assets must be loaded in the main thread.
       [loading mods] Type SectionLayer_AbyssBackdrop probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.
       [loading mods] Type WaterTierMaterials probably needs a StaticConstructorOnStartup attribute, because it has a field outer of type Material[]. All assets must be loaded in the main thread.
-      [loading mods] Type WorldDrawLayer_OceanBathymetry probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.
       [loading mods] Type SectionLayer_LowerLevel probably needs a StaticConstructorOnStartup attribute, because it has a field backgroundShader of type Shader. All assets must be loaded in the main thread.
       [loading mods] Type SectionLayer_VoyageDarkness probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.
+      [loading mods] Type MapComponent_TerminalImpactMarkers probably needs a StaticConstructorOnStartup attribute, because it has a field hostileMat of type Material. All assets must be loaded in the main thread.
+      [loading mods] Type WorldDrawLayer_OceanBathymetry probably needs a StaticConstructorOnStartup attribute, because it has a field material of type Material. All assets must be loaded in the main thread.

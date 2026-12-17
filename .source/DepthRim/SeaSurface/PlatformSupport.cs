@@ -46,38 +46,16 @@ namespace DepthRim
         }
     }
 
-    /// <summary>柱身位置、入水處、支撐範圍：純函式，可單元測試。</summary>
+    /// <summary>支柱的水面落差與升降點：純函式。柱身、入水處、支撐範圍、水花的計算用 FFF 的 <see cref="Fortified.SeaPlatformGeometry"/>。</summary>
     public static class PlatformPillarGeometry
     {
-        /// <summary>柱身貼圖裡混凝土基座中段（入水處）在從上往下的幾成位置（貼圖 75%～97% 是混凝土）。</summary>
-        public const float WaterlineFraction = 0.86f;
-
-        /// <summary>柱身四邊形（世界座標，格）：x0, z0, x1, z1。</summary>
-        public static Rect PillarRect(float centerX, float centerZ, Vector2 size, float offsetZ)
-        {
-            return new Rect(centerX - size.x / 2f, centerZ + offsetZ - size.y / 2f, size.x, size.y);
-        }
-
         /// <summary>
         /// 入水處離基座中心往南幾格：海面在甲板下方這麼多格（<see cref="MapComponent_SeaSurface.SeaDropCells"/> 要等於這個值）。
         /// </summary>
         public static float SeaDrop(float offsetZ, float height)
         {
             float top = offsetZ + height / 2f;
-            return -(top - height * WaterlineFraction);
-        }
-
-        /// <summary>入水處在海面座標裡的格子：基座正下方，寬 <paramref name="width"/>、兩排。</summary>
-        public static IEnumerable<IntVec3> WaterlineCells(IntVec3 basePos, int width)
-        {
-            int minX = basePos.x - width / 2;
-            for (int z = basePos.z - 1; z <= basePos.z; z++)
-            {
-                for (int x = minX; x < minX + width; x++)
-                {
-                    yield return new IntVec3(x, 0, z);
-                }
-            }
+            return -(top - height * Fortified.SeaPlatformGeometry.WaterlineFraction);
         }
 
         /// <summary>
@@ -100,60 +78,6 @@ namespace DepthRim
                 cells.Add(new IntVec3(rect.maxX + 1, 0, z));
             }
             return cells.OrderBy(c => (c - preferred).LengthHorizontalSquared).ThenBy(c => c.z).ThenBy(c => c.x).ToList();
-        }
-
-        /// <summary>崩塌水花分塊的邊長（格）。</summary>
-        public const int SplashChunk = 5;
-
-        /// <summary>
-        /// 把塌掉的格子分成 <paramref name="chunk"/>×<paramref name="chunk"/> 的塊：每塊回傳格子中心的平均（世界座標 XZ）與格數。
-        /// </summary>
-        public static List<(Vector2 center, int count)> SplashGroups(IEnumerable<IntVec3> cells, int chunk)
-        {
-            Dictionary<(int, int), (Vector2 sum, int count)> groups = new Dictionary<(int, int), (Vector2, int)>();
-            foreach (IntVec3 c in cells)
-            {
-                (int, int) key = (Mathf.FloorToInt(c.x / (float)chunk), Mathf.FloorToInt(c.z / (float)chunk));
-                groups.TryGetValue(key, out (Vector2 sum, int count) g);
-                groups[key] = (g.sum + new Vector2(c.x + 0.5f, c.z + 0.5f), g.count + 1);
-            }
-            return groups.Values.Select(g => (g.sum / g.count, g.count)).ToList();
-        }
-
-        /// <summary>一塊的水花放大倍率：√格數 / 2，介於 1（零星幾格）與 2.5（整塊 5×5）之間。</summary>
-        public static float SplashScale(int count)
-        {
-            return Mathf.Clamp(Mathf.Sqrt(count) / 2f, 1f, 2.5f);
-        }
-
-        /// <summary>格子中心是否在基座的圓形支撐範圍內。</summary>
-        public static bool Supports(Vector3 baseCenter, IntVec3 cell, float radius)
-        {
-            float dx = cell.x + 0.5f - baseCenter.x;
-            float dz = cell.z + 0.5f - baseCenter.z;
-            return dx * dx + dz * dz <= radius * radius;
-        }
-
-        /// <summary>
-        /// 把柱身四邊形裁進一個區塊（世界座標 [x0,x1)×[z0,z1)），回傳裁過的四邊形與對應的貼圖範圍；沒有交集時回 false。
-        /// 長柱身會跨好幾個區塊，每個區塊只畫自己那一段，鏡頭只看到下半截時柱子也不會消失。
-        /// </summary>
-        public static bool Clip(Rect pillar, Rect section, out Rect quad, out Rect uv)
-        {
-            float x0 = Mathf.Max(pillar.xMin, section.xMin);
-            float x1 = Mathf.Min(pillar.xMax, section.xMax);
-            float z0 = Mathf.Max(pillar.yMin, section.yMin);
-            float z1 = Mathf.Min(pillar.yMax, section.yMax);
-            if (x1 <= x0 || z1 <= z0)
-            {
-                quad = default;
-                uv = default;
-                return false;
-            }
-            quad = Rect.MinMaxRect(x0, z0, x1, z1);
-            uv = Rect.MinMaxRect((x0 - pillar.xMin) / pillar.width, (z0 - pillar.yMin) / pillar.height,
-                (x1 - pillar.xMin) / pillar.width, (z1 - pillar.yMin) / pillar.height);
-            return true;
         }
     }
 
@@ -204,13 +128,13 @@ namespace DepthRim
             {
                 PlatformPillarExtension ext = Ext;
                 Vector3 c = this.TrueCenter();
-                return PlatformPillarGeometry.PillarRect(c.x, c.z, ext.pillarDrawSize, ext.pillarOffsetZ);
+                return Fortified.SeaPlatformGeometry.PillarRect(c.x, c.z, ext.pillarDrawSize, ext.pillarOffsetZ);
             }
         }
 
         public bool Supports(IntVec3 cell)
         {
-            return PlatformPillarGeometry.Supports(this.TrueCenter(), cell, Ext.supportRadius);
+            return Fortified.SeaPlatformGeometry.Supports(this.TrueCenter(), cell, Ext.supportRadius);
         }
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
@@ -328,7 +252,7 @@ namespace DepthRim
             {
                 PlatformPillarExtension ext = Ext;
                 Vector3 c = this.TrueCenter();
-                return PlatformPillarGeometry.PillarRect(c.x, c.z + MapComponent_SeaSurface.SeaDropCells, ext.pillarDrawSize, ext.pillarOffsetZ);
+                return Fortified.SeaPlatformGeometry.PillarRect(c.x, c.z + MapComponent_SeaSurface.SeaDropCells, ext.pillarDrawSize, ext.pillarOffsetZ);
             }
         }
 
@@ -605,8 +529,8 @@ namespace DepthRim
         public const int CollapseDelayTicks = 900;
 
         /// <summary>
-        /// 一次崩塌最多濺幾個水花。塌掉的格子先分成 <see cref="PlatformPillarGeometry.SplashChunk"/>×<see cref="PlatformPillarGeometry.SplashChunk"/> 的塊，
-        /// 每塊一個放大的水花（<see cref="PlatformPillarGeometry.SplashScale"/>），而不是每格一個小水花。
+        /// 一次崩塌最多濺幾個水花。塌掉的格子先分成 <see cref="Fortified.SeaPlatformGeometry.SplashChunk"/>×<see cref="Fortified.SeaPlatformGeometry.SplashChunk"/> 的塊，
+        /// 每塊一個放大的水花（<see cref="Fortified.SeaPlatformGeometry.SplashScale"/>），而不是每格一個小水花。
         /// </summary>
         public const int MaxSplashes = 12;
 
@@ -931,10 +855,10 @@ namespace DepthRim
             }
             // 一塊一個放大的水花：大面積崩塌時畫的水花少，但每個都大；最大的幾塊優先
             int splashes = 0;
-            foreach ((Vector2 center, int count) in PlatformPillarGeometry.SplashGroups(cells, PlatformPillarGeometry.SplashChunk)
+            foreach ((Vector2 center, int count) in Fortified.SeaPlatformGeometry.SplashGroups(cells, Fortified.SeaPlatformGeometry.SplashChunk)
                          .OrderByDescending(g => g.count).Take(MaxSplashes))
             {
-                if (Splash(center, PlatformPillarGeometry.SplashScale(count)))
+                if (Splash(center, Fortified.SeaPlatformGeometry.SplashScale(count)))
                 {
                     splashes++;
                 }
@@ -1118,7 +1042,7 @@ namespace DepthRim
             float y = AltitudeLayer.Terrain.AltitudeFor();
             foreach ((Rect body, IntVec3 foot, Material mat) in bodies)
             {
-                if (!PlatformPillarGeometry.Clip(body, sectionRect, out Rect quad, out Rect uv))
+                if (!Fortified.SeaPlatformGeometry.Clip(body, sectionRect, out Rect quad, out Rect uv))
                 {
                     continue;
                 }

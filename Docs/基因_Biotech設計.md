@@ -260,7 +260,7 @@
 - **畏光門檻**：原版 `GlowGrid.GroundGlowAt` 把人造光夾在 0.5，只有日光與過曝範圍到 1。所以畏光 = 光照 ≥ 0.51（日光、過曝、太陽燈），強烈畏光 = ≥ 0.45（一般的燈就算）。暗紅光頭燈沒有過曝，畏光的人用它不刺眼；強烈畏光的人連暗紅光也刺眼，所以自動模式直接關燈。
 - **冷水體質不免疫失溫**：原版 `HediffGiver_Hypothermia` 不經過 `TryApply`，`hediffGiversCannotGive` 對它沒有效果（§9 Q8 的退路）。只給 ComfyTemperatureMin −15、ComfyTemperatureMax −5。
 - **暈船只在海面的水面層與平台層發生**：潛艇航行、換深度與破冰上浮都沒有暴露量（原本的航行暴露量已於 2026-12-16 移除）。
-- **暈船的心情**：用自己的 `ThoughtWorker_Seasick`（hediff 階段 1–3 → 想法階段 0–2），不用原版 `ThoughtWorker_Hediff`，因為第 0 階段不該有心情。嚴重暈船的「食慾 −30%」做成 `hungerRateFactor 0.7`。
+- **暈船的心情**：用原版 `ThoughtWorker_Hediff`，想法階段與 hediff 階段 0–3 一一對應；第 0 階段設 `visible=false`，沒有心情。嚴重暈船的「食慾 −30%」做成 `hungerRateFactor 0.7`。
 - **善泳**改用 `ConditionalStatAffecter_Submerged` 的 MoveSpeed × 1.4（§6.0 B），沒有做 HediffComp。
 - **鯨脂取消**（和冷水體質重疊）；**第二批（§6.2）沒做**，等相關系統。
 - **Odyssey 的 breathless** 用補丁加上同一個 `GeneExtension_DepthRim`（溺水 × 0.35、耗氣 × 0.6），不寫程式。

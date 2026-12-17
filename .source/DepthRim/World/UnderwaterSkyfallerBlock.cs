@@ -121,20 +121,8 @@ namespace DepthRim
         }
     }
 
-    /// <summary>敵襲、友軍支援在水下不能用空投艙進場。</summary>
-    [HarmonyPatch(typeof(PawnsArrivalModeWorker), nameof(PawnsArrivalModeWorker.CanUseWith))]
-    public static class Patch_PawnsArrivalModeWorker_CanUseWith_Underwater
-    {
-        public static void Postfix(PawnsArrivalModeWorker __instance, IncidentParms parms, ref bool __result)
-        {
-            if (__result && UnderwaterSkyfallerBlock.IsUnderwater(parms?.target) && UnderwaterSkyfallerBlock.IsDropArrival(__instance.def))
-            {
-                __result = false;
-            }
-        }
-    }
-
     /// <summary>
+    /// 一般情況不用補丁：海洋層的 <c>onlyAllowWhitelistedArrivalModes</c> 已經讓原版的空投方式不能選。
     /// 事先指定了空投到達方式的襲擊（任務、開發者選單）先清掉指定，讓原版重新挑；
     /// 原版在「快速軍事支援」找不到可用方式時會硬塞 EdgeDrop／CenterDrop，這時直接讓襲擊失敗。
     /// </summary>

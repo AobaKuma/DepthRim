@@ -3,7 +3,7 @@
 
   <!--
     潛水鐘與船體吊架 M5（Docs/海岸船舶與潛水鐘_機制設計.md §7）。
-    - 船體吊架（DepthRim.Building_HullCrane，原「潛水鐘吊架」DepthRim_BellDavit，舊存檔由 BackCompatibility_Ocean 對應）：3×1（可旋轉），同時收放潛水鐘與交通艇，蓋在船體平台（船甲板）或月池上（碼頭不行），接船上的電網。
+    - 船體吊架（DepthRim.Building_HullCrane，原「潛水鐘吊架」DepthRim_BellDavit，舊存檔由 World/DefRenames.xml 對應）：3×1（可旋轉），同時收放潛水鐘與交通艇，蓋在船體平台（船甲板）或月池上（碼頭不行），接船上的電網。
       狀態 Stowed／Deploying／Deployed／Retracting；收放依深度計時（淺海 20 秒、最深 60 秒，一倍速），**只在通電時前進**。
       鐘不在 Stowed 時，船與潛艇都不能出航、下潛、上浮、離港、靠岸。
     - 潛水鐘（DepthRim.Building_DivingBell）：2×2 載具建築，人與貨在原版 CompTransporter 容器裡（最多 2 人）。

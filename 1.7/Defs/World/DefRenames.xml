@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 改過名字的 Def 與類別：讓舊存檔讀得到（FFF 的 DefRenameDef，遊戲版本與模組清單都沒變時也會套用）。
+       每一筆都要直接指向最終名稱，對照不會串接。 -->
+  <Fortified.DefRenameDef>
+    <defName>DepthRim_Renames</defName>
+    <renames>
+      <!-- 冰洋層改成海洋層。同一個舊名字當過三種 Def：圖層、生態區、地圖生成器 -->
+      <li>
+        <defType>PlanetLayerDef</defType>
+        <oldDefName>DepthRim_IceOcean</oldDefName>
+        <newDefName>DepthRim_Ocean</newDefName>
+      </li>
+      <li>
+        <defType>BiomeDef</defType>
+        <oldDefName>DepthRim_IceOcean</oldDefName>
+        <newDefName>DepthRim_PolarIceCap</newDefName>
+      </li>
+      <li>
+        <defType>MapGeneratorDef</defType>
+        <oldDefName>DepthRim_IceOcean</oldDefName>
+        <newDefName>DepthRim_Ocean</newDefName>
+      </li>
+      <li>
+        <defType>PlanetLayerSettingsDef</defType>
+        <oldDefName>DepthRim_IceOcean_Settings</oldDefName>
+        <newDefName>DepthRim_Ocean_Settings</newDefName>
+      </li>
+      <li>
+        <defType>WorldObjectDef</defType>
+        <oldDefName>DepthRim_IceOceanSite</oldDefName>
+        <newDefName>DepthRim_OceanSite</newDefName>
+      </li>
+      <li>
+        <defType>WorldGenStepDef</defType>
+        <oldDefName>DepthRim_IceOceanTiles</oldDefName>
+        <newDefName>DepthRim_OceanTiles</newDefName>
+      </li>
+      <li>
+        <defType>GenStepDef</defType>
+        <oldDefName>DepthRim_IceOceanFog</oldDefName>
+        <newDefName>DepthRim_OceanFog</newDefName>
+      </li>
+      <!-- 2026-12-12：潛水鐘吊架改名為船體吊架（同時收放潛水鐘與交通艇） -->
+      <li>
+        <defType>ThingDef</defType>
+        <oldDefName>DepthRim_BellDavit</oldDefName>
+        <newDefName>DepthRim_HullCrane</newDefName>
+      </li>
+    </renames>
+    <typeRenames>
+      <li>
+        <oldTypeName>DepthRim.WorldObject_IceOceanSite</oldTypeName>
+        <newType>DepthRim.WorldObject_OceanSite</newType>
+      </li>
+      <li>
+        <oldTypeName>DepthRim.Building_BellDavit</oldTypeName>
+        <newType>DepthRim.Building_HullCrane</newType>
+      </li>
+      <!-- 2026-12-16：舷梯改用 FFF 的可收放臨時橋（存檔欄位同名） -->
+      <li>
+        <oldTypeName>DepthRim.Building_Gangway</oldTypeName>
+        <newType>Fortified.Building_RetractableBridge</newType>
+      </li>
+    </typeRenames>
+  </Fortified.DefRenameDef>
+
+</Defs>

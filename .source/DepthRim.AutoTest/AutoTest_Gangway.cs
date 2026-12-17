@@ -88,8 +88,7 @@ namespace DepthRim_AutoTest
             string path = GenFilePaths.FilePathForSavedGame(name);
             string text = File.ReadAllText(path);
             string old = text.Replace("Class=\"Fortified.Building_RetractableBridge\"", "Class=\"DepthRim.Building_Gangway\"");
-            // 版本與模組清單都相同時，原版跳過轉換器、改用 def 的 thingClass（一樣讀得到，但會記一次錯誤）；把版號改掉，測轉換器
-            old = System.Text.RegularExpressions.Regex.Replace(old, @"<gameVersion>(\d+\.\d+)\.(\d+)", m => "<gameVersion>" + m.Groups[1].Value + "." + (int.Parse(m.Groups[2].Value) - 1));
+            // 版本與模組清單不改：原版這時跳過轉換器，要靠 FFF 的 DefRenameDef 轉換（而且不記錯誤）
             Check(old.Contains("DepthRim.Building_Gangway") && !old.Contains("Class=\"Fortified.Building_RetractableBridge\"") && old != text, "The save was rewritten to the old class name");
             File.WriteAllText(path, old);
             phase = "loading";

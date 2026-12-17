@@ -96,6 +96,7 @@ namespace DepthRim_AutoTest
             ("start", StartMap),
             ("start", HuntedScenPart),
             ("infostats", InfoStats),
+            ("builtin", BuiltinReplacements),
             ("transport", TransportorDefs),
             ("transport", TransportorDeliver),
             ("transport", TransportorLanded),

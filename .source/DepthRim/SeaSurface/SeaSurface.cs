@@ -357,7 +357,7 @@ namespace DepthRim
                 {
                     mat.SetColor("_Color", Color.white);
                     // 柱身貼圖：入水處在貼圖從下往上的幾成、貼圖高幾格（片段的高度 = (v − x) × y）
-                    mat.SetVector("_Pillar", new Vector4(1f - PlatformPillarGeometry.WaterlineFraction, ext.pillarDrawSize.y, 0f, 0f));
+                    mat.SetVector("_Pillar", new Vector4(1f - Fortified.SeaPlatformGeometry.WaterlineFraction, ext.pillarDrawSize.y, 0f, 0f));
                 }
                 pillarMaterials[ext.pillarTexPath] = mat;
             }
@@ -695,7 +695,7 @@ namespace DepthRim
             int pillarCells = 0;
             foreach ((IntVec3 pos, PlatformPillarExtension ext) in PillarsOf(map, platformLevel))
             {
-                foreach (IntVec3 c in PlatformPillarGeometry.WaterlineCells(pos, ext.waterlineWidth))
+                foreach (IntVec3 c in Fortified.SeaPlatformGeometry.WaterlineCells(pos, ext.waterlineWidth))
                 {
                     if (c.InBounds(map) && !pillar[c.z * w + c.x])
                     {

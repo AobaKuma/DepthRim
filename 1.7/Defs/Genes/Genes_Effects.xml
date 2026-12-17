@@ -86,9 +86,14 @@
 
   <ThoughtDef>
     <defName>DepthRim_Seasick</defName>
-    <workerClass>DepthRim.ThoughtWorker_Seasick</workerClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>DepthRim_Seasick</hediff>
     <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <!-- 階段與 hediff 一一對應；第 0 階段（還沒有症狀）不顯示、沒有心情 -->
     <stages>
+      <li>
+        <visible>false</visible>
+      </li>
       <li>
         <label>queasy</label>
         <description>The deck won't stop moving. My stomach doesn't like it.</description>

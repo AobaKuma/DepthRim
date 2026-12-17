@@ -468,41 +468,4 @@ namespace DepthRim
             return base.TryExecuteWorker(parms);
         }
     }
-
-    public class StorytellerCompProperties_BoardingRaids : StorytellerCompProperties
-    {
-        public IncidentDef incident;
-
-        /// <summary>每張符合條件的地圖平均幾天一次。</summary>
-        public float mtbDays = 12f;
-
-        public StorytellerCompProperties_BoardingRaids()
-        {
-            compClass = typeof(StorytellerComp_BoardingRaids);
-        }
-    }
-
-    /// <summary>海洋層地圖不吃原版說書人的襲擊（圖層白名單），跳幫襲擊由這個說書人元件另外排。</summary>
-    public class StorytellerComp_BoardingRaids : StorytellerComp
-    {
-        private StorytellerCompProperties_BoardingRaids Props => (StorytellerCompProperties_BoardingRaids)props;
-
-        public override IEnumerable<FiringIncident> MakeIntervalIncidents(IIncidentTarget target)
-        {
-            if (Props.incident == null || GenDate.DaysPassedSinceSettleFloat < props.minDaysPassed
-                || !(target is Map map) || !BoardingUtility.RaidableOceanMap(map))
-            {
-                yield break;
-            }
-            if (!Rand.MTBEventOccurs(Props.mtbDays, GenDate.TicksPerDay, 1000f))
-            {
-                yield break;
-            }
-            IncidentParms parms = GenerateParms(IncidentCategoryDefOf.ThreatBig, target);
-            if (Props.incident.Worker.CanFireNow(parms))
-            {
-                yield return new FiringIncident(Props.incident, this, parms);
-            }
-        }
-    }
 }

@@ -188,7 +188,7 @@
     </selectionWeightPerPointsCurve>
   </RaidStrategyDef>
 
-  <!-- baseChance 0：原版說書人的循環不會挑它，由 DepthRim.StorytellerComp_BoardingRaids 另外排（只排開著主動聲納的海洋地圖）。 -->
+  <!-- baseChance 0：原版說書人的循環不會挑它，由 Patches/Boarding_Storyteller.xml 加的 StorytellerCompProperties_SingleMTB 另外排（主動聲納由工作類別檢查）。 -->
   <IncidentDef>
     <defName>DepthRim_BoardingRaid</defName>
     <label>boarding raid</label>

@@ -167,20 +167,6 @@ namespace DepthRim
         }
     }
 
-    /// <summary>暈船的心情：hediff 的階段 1–3（頭暈、暈船、嚴重暈船）對應想法的階段 0–2。</summary>
-    public class ThoughtWorker_Seasick : ThoughtWorker
-    {
-        protected override ThoughtState CurrentStateInternal(Pawn p)
-        {
-            Hediff h = p.health?.hediffSet?.GetFirstHediffOfDef(DepthRimDefOf.DepthRim_Seasick);
-            if (h == null || h.CurStageIndex <= 0)
-            {
-                return ThoughtState.Inactive;
-            }
-            return ThoughtState.ActiveAtStage(System.Math.Min(h.CurStageIndex - 1, def.stages.Count - 1));
-        }
-    }
-
     /// <summary>畏光（基因設計稿 §5）：刺眼。階段 0 畏光、1 強烈畏光。</summary>
     public class ThoughtWorker_BrightLight : ThoughtWorker
     {
