@@ -64,15 +64,10 @@ namespace DepthRim_AutoTest
             Check(comp != null, "The running storyteller has the boarding raid comp");
             if (comp != null)
             {
-                // 劇本開局地圖的父物件是原版據點，沒有 DepthRim_OceanMap 標籤，說書人不會對它排跳幫襲擊；暫時加上標籤測排程
-                Info("start map (" + map.Parent.def.defName + ") is a boarding raid target: " + raid.TargetAllowed(map));
-                IncidentTargetTagDef tag = DefDatabase<IncidentTargetTagDef>.GetNamed("DepthRim_OceanMap");
-                bool add = !raid.TargetAllowed(map);
-                List<IncidentTargetTagDef> before = map.Parent.def.IncidentTargetTags;
-                if (add)
-                {
-                    map.Parent.def.IncidentTargetTags = (before ?? new List<IncidentTargetTagDef>()).Append(tag).ToList();
-                }
+                // 劇本開局地圖的父物件是原版據點：靠 WorldObjectComp_OceanMapTag 帶海洋地圖標籤
+                Check(map.Parent.def.defName == "Settlement" && raid.TargetAllowed(map), "The start settlement on the ocean layer is a boarding raid target", map.Parent.def.defName);
+                Settlement land = Find.WorldObjects.Settlements.FirstOrDefault(x => x.Tile.Valid && !OceanRouting.IsOcean(x.Tile));
+                Check(land?.GetComponent<WorldObjectComp_OceanMapTag>() != null && !land.GetComponent<WorldObjectComp_OceanMapTag>().IncidentTargetTags().Any(), "Settlements on other layers do not get the ocean tag", land?.Label);
                 Check(BoardingUtility.RaidableOceanMap(map), "The start map has an active sonar");
                 // 原版開局約 3.3 天內不發大威脅：測試時跳過
                 int wanderers = Find.GameEnder.newWanderersCreatedTick;
@@ -91,7 +86,6 @@ namespace DepthRim_AutoTest
                 fired = RollRaids(comp, map, raid);
                 Check(fired == 0, "No boarding raid without active sonar", fired.ToString());
                 powered.ForEach(x => x.PowerOn = true);
-                map.Parent.def.IncidentTargetTags = before;
                 Find.GameEnder.newWanderersCreatedTick = wanderers;
             }
 

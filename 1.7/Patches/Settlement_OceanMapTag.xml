@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- 海洋層上的原版據點（劇本的潛艇開局地圖）帶 DepthRim_OceanMap 標籤，說書人才會對它排跳幫襲擊。
+       標籤由 DepthRim.WorldObjectComp_OceanMapTag 依所在圖層決定，其他圖層的據點不受影響。 -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/WorldObjectDef[defName="Settlement"]/comps</xpath>
+    <value>
+      <li Class="DepthRim.WorldObjectCompProperties_OceanMapTag">
+        <tag>DepthRim_OceanMap</tag>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

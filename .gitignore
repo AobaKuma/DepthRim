@@ -1,0 +1,2 @@
+# 遊戲內自動測試的執行資料（存檔、設定、報告），由 run_autotest.ps1 產生
+.source/DepthRim.AutoTest/bin/

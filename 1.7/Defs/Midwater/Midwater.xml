@@ -26,7 +26,7 @@
     <shaderPath>Map/DepthRim_Midwater</shaderPath>
   </ShaderTypeDef>
 
-  <!-- 只有 DepthRim 的海洋地圖帶這個標籤（WorldObjectDef DepthRim_OceanSite），原版說書人不會用它挑目標。 -->
+  <!-- 只有 DepthRim 的海洋地圖帶這個標籤（DepthRim_OceanSite、DepthRim_Submarine，以及海洋層上的原版據點，見 Patches/Settlement_OceanMapTag.xml），原版說書人不會用它挑目標。 -->
   <IncidentTargetTagDef>
     <defName>DepthRim_OceanMap</defName>
   </IncidentTargetTagDef>
