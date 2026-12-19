@@ -21,7 +21,7 @@
     <description>A powered boom and winch on a ship's side, for lowering a diving bell or a shuttle boat over the side and hauling it back aboard.\n\nBuild it on a deck or a moon pool, facing the sea.</description>
     <!-- 船舷吊架：3×1，貼圖 320×192（5×3 格），吊臂朝向 = 建築朝向（朝海那一側）；東向用西向貼圖翻轉 -->
     <graphicData>
-      <texPath>Thing/DR_HullRack/DR_HullRack</texPath>
+      <texPath>Things/Building/Furniture/DR_HullRack/HullRack</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(5,3)</drawSize>
       <damageData>
@@ -74,7 +74,7 @@
     <label>diving bell</label>
     <description>A small open-bottomed chamber lowered from a hull crane, carrying divers down to the seabed and back.</description>
     <graphicData>
-      <texPath>Thing/DR_Boarding/BoardingCraft</texPath>
+      <texPath>Things/Building/Misc/DR_BoardingCraft</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2.6,2.2)</drawSize>
       <color>(210,190,140)</color>

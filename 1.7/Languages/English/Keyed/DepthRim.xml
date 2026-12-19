@@ -291,6 +291,7 @@ Hull rating: {1}</DepthRim.Nav.Desc>
 
   <!-- Fish -->
   <DepthRim.FishCatch>Catch when killed: {0} ×{1}~{2}</DepthRim.FishCatch>
+  <DepthRim.ParasitesFromFood>{PAWN_labelShort} has contracted {1} from eating raw {2}.</DepthRim.ParasitesFromFood>
 
   <!-- 安全繩錨點 -->
   <DepthRim.Rope.Standby>Standing by</DepthRim.Rope.Standby>

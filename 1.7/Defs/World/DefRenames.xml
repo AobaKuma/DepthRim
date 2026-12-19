@@ -48,6 +48,33 @@
         <oldDefName>DepthRim_BellDavit</oldDefName>
         <newDefName>DepthRim_HullCrane</newDefName>
       </li>
+      <!-- 2026-12-19：潛水服改名為重型潛水服（配方 Make_ 由 recipeMaker 自動產生，工作台上的帳單會用到） -->
+      <li>
+        <defType>ThingDef</defType>
+        <oldDefName>DepthRim_DivingSuit</oldDefName>
+        <newDefName>DepthRim_HeavyDiveSuit</newDefName>
+      </li>
+      <li>
+        <defType>RecipeDef</defType>
+        <oldDefName>Make_DepthRim_DivingSuit</oldDefName>
+        <newDefName>Make_DepthRim_HeavyDiveSuit</newDefName>
+      </li>
+      <!-- 2026-12-19：自動產生的魚肉、章魚肉、魷魚肉改成自訂的通用魚肉 -->
+      <li>
+        <defType>ThingDef</defType>
+        <oldDefName>Meat_DepthRim_Fish_Medium</oldDefName>
+        <newDefName>DepthRim_MeatFish</newDefName>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <oldDefName>Meat_DepthRim_GiantOctopus</oldDefName>
+        <newDefName>DepthRim_MeatFish</newDefName>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <oldDefName>Meat_DepthRim_HumboldtSquid</oldDefName>
+        <newDefName>DepthRim_MeatFish</newDefName>
+      </li>
     </renames>
     <typeRenames>
       <li>

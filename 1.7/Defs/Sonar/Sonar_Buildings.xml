@@ -31,7 +31,7 @@
     <label>active sonar</label>
     <description>A detector array mounted on an underwater platform or submarine that actively sends out sound pulses and listens for the echoes. It sees far and clearly, but gives away its own position.</description>
     <graphicData>
-      <texPath>Thing/DR_Sonar/ActiveSonar</texPath>
+      <texPath>Things/Building/Misc/DR_Sonar/ActiveSonar</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3.5,3.5)</drawSize>
     </graphicData>
@@ -77,7 +77,7 @@
     <label>passive sonar</label>
     <description>A hydrophone array that passively listens to the noise of the sea and picks out anything unusual. It can analyze nearby sounds, such as thrusters and incoming torpedoes, without giving itself away.</description>
     <graphicData>
-      <texPath>Thing/DR_Sonar/PassiveSonar</texPath>
+      <texPath>Things/Building/Misc/DR_Sonar/PassiveSonar</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2.5,2.5)</drawSize>
     </graphicData>
@@ -117,7 +117,7 @@
     <label>fire-control sonar</label>
     <description>A narrow-beam sonar that pins down the exact position of an incoming torpedo and can guide anti-torpedo interceptors onto it.</description>
     <graphicData>
-      <texPath>Thing/DR_Sonar/PassiveSonar</texPath>
+      <texPath>Things/Building/Misc/DR_Sonar/PassiveSonar</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3.5,3.5)</drawSize>
     </graphicData>

@@ -3,7 +3,7 @@
 
   <!--
     海底火山生態（中洋脊、熱液噴口區）：
-    - DR_RockFloor：年輕玄武岩裸露的岩床地形（貼圖 Textures/DR_RockFloor），取代大部分碎石。
+    - DR_RockFloor：年輕玄武岩裸露的岩床地形（貼圖 Textures/Terrain/Surfaces/DR_RockFloor），取代大部分碎石。
     - DR_Rock：散落在岩床上的玄武岩塊（2×2，三種外觀隨機），可當掩體、可開採出板岩石塊（板岩在這兩個生態區代表玄武岩）。
     - DR_UnderwaterVolcano：海底火山的煙囪狀噴口（3×3，畫成 4.5 格高），不能通過、不能摧毀，持續冒煙並加熱密閉空間。
     散佈數量由生態區的 WaterMapExtension.seafloorFeatures 決定（GenStep_OceanFeatures）。
@@ -15,7 +15,7 @@
     <defName>DR_RockFloor</defName>
     <label>volcanic rock floor</label>
     <description>Bare, young basalt on the sea floor, cracked as it cooled. Hardly any sediment has settled on it yet.</description>
-    <texturePath>DR_RockFloor</texturePath>
+    <texturePath>Terrain/Surfaces/DR_RockFloor</texturePath>
     <renderPrecedence>330</renderPrecedence>
     <pathCost>2</pathCost>
     <scatterType>Rocky</scatterType>
@@ -35,7 +35,7 @@
     <description>A lump of black basalt left where lava met the cold sea. Waist-high and wide, it gives some cover, and it can be mined for a chunk of stone.</description>
     <thingClass>Mineable</thingClass>
     <graphicData>
-      <texPath>Thing/DR_Rock</texPath>
+      <texPath>Things/Building/Natural/DR_Rock</texPath>
       <graphicClass>Graphic_Random</graphicClass>
       <drawSize>(2.4,2.4)</drawSize>
     </graphicData>
@@ -79,7 +79,7 @@
     <description>A chimney of black volcanic rock, built up layer by layer by the hot, mineral-laden water pouring out of it. It never stops smoking. Enclosed in a room, it will heat the room fast.</description>
     <thingClass>Building</thingClass>
     <graphicData>
-      <texPath>Thing/DR_UnderwaterVolcano</texPath>
+      <texPath>Things/Building/Natural/DR_UnderwaterVolcano</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <!-- 貼圖是高瘦的煙囪：佔地 3×3，畫成 4.5×4.5、往上移 0.75 格，讓底部貼齊佔地 -->
       <drawSize>(4.5,4.5)</drawSize>

@@ -89,7 +89,7 @@
     </researchPrerequisites>
     <label>pressure deck</label>
     <description>A floor made for pressure compartments. A room floored entirely with it and closed with watertight doors can be held at a set pressure by a pressurizer.</description>
-    <texturePath>Thing/DR_LightPlatform/Platform</texturePath>
+    <texturePath>Terrain/Surfaces/DR_LightPlatform/LightPlatform</texturePath>
     <edgeType>Hard</edgeType>
     <renderPrecedence>240</renderPrecedence>
     <constructEffect>ConstructMetal</constructEffect>
@@ -119,7 +119,7 @@
     <label>pressurizer</label>
     <description>A compressor that sets the pressure of the sealed chamber it stands in, so the people inside can adapt in steps before or after a dive. Requires power.</description>
     <graphicData>
-      <texPath>Thing/DR_Pressurizer</texPath>
+      <texPath>Things/Building/Misc/DR_Pressurizer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2,2)</drawSize>
     </graphicData>

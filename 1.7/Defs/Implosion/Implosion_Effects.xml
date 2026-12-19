@@ -69,19 +69,19 @@
     <randomGraphics>
       <li>
         <graphicClass>Graphic_Fleck</graphicClass>
-        <texPath>DepthRim/Implosion/BubbleSmall_A</texPath>
+        <texPath>Things/Mote/DR_Implosion/BubbleSmall_A</texPath>
         <shaderType>TransparentPostLight</shaderType>
         <renderQueue>3185</renderQueue>
       </li>
       <li>
         <graphicClass>Graphic_Fleck</graphicClass>
-        <texPath>DepthRim/Implosion/BubbleSmall_B</texPath>
+        <texPath>Things/Mote/DR_Implosion/BubbleSmall_B</texPath>
         <shaderType>TransparentPostLight</shaderType>
         <renderQueue>3185</renderQueue>
       </li>
       <li>
         <graphicClass>Graphic_Fleck</graphicClass>
-        <texPath>DepthRim/Implosion/BubbleSmall_C</texPath>
+        <texPath>Things/Mote/DR_Implosion/BubbleSmall_C</texPath>
         <shaderType>TransparentPostLight</shaderType>
         <renderQueue>3185</renderQueue>
       </li>
@@ -99,19 +99,19 @@
     <randomGraphics>
       <li>
         <graphicClass>Graphic_Fleck</graphicClass>
-        <texPath>DepthRim/Implosion/BubbleSmall_A</texPath>
+        <texPath>Things/Mote/DR_Implosion/BubbleSmall_A</texPath>
         <shaderType>TransparentPostLight</shaderType>
         <renderQueue>3185</renderQueue>
       </li>
       <li>
         <graphicClass>Graphic_Fleck</graphicClass>
-        <texPath>DepthRim/Implosion/BubbleSmall_B</texPath>
+        <texPath>Things/Mote/DR_Implosion/BubbleSmall_B</texPath>
         <shaderType>TransparentPostLight</shaderType>
         <renderQueue>3185</renderQueue>
       </li>
       <li>
         <graphicClass>Graphic_Fleck</graphicClass>
-        <texPath>DepthRim/Implosion/BubbleSmall_C</texPath>
+        <texPath>Things/Mote/DR_Implosion/BubbleSmall_C</texPath>
         <shaderType>TransparentPostLight</shaderType>
         <renderQueue>3185</renderQueue>
       </li>

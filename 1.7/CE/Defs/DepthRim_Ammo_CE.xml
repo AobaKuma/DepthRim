@@ -27,7 +27,7 @@
     <label>underwater dart</label>
     <description>A long, thin steel dart for the underwater rifle. Its shape keeps it on course and at speed underwater.</description>
     <graphicData>
-      <texPath>Thing/Weapons/DR_Ammo_underwaterRifle</texPath>
+      <texPath>Things/Ammo/DR_UnderwaterRifle</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <statBases>
@@ -51,7 +51,7 @@
     <defName>Bullet_DepthRim_UnderwaterDart</defName>
     <label>underwater dart</label>
     <graphicData>
-      <texPath>Thing/Weapons/DR_ProjectileRifle</texPath>
+      <texPath>Things/Projectile/DR_ProjectileRifle</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>TransparentPostLight</shaderType>
     </graphicData>
@@ -68,7 +68,7 @@
     <defName>Bullet_DepthRim_Harpoon</defName>
     <label>harpoon</label>
     <graphicData>
-      <texPath>Thing/Weapons/DR_ProjectileHarpoon</texPath>
+      <texPath>Things/Projectile/DR_ProjectileHarpoon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.5</drawSize>
     </graphicData>

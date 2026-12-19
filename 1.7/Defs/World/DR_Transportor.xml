@@ -13,7 +13,7 @@
     <label>transport capsule</label>
     <description>A sealed, pressure-proof cargo capsule used to deliver goods and people underwater. It opens on its own shortly after arriving.</description>
     <graphicData>
-      <texPath>Thing/DR_Transportor</texPath>
+      <texPath>Things/Special/DR_Transportor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.9</drawSize>
       <shadowData>
@@ -24,7 +24,7 @@
 
   <ThingDef Name="DR_Skyfaller_TransportorBase" ParentName="DropPodIncoming" Abstract="True">
     <thingClass>DepthRim.TransportorIncoming</thingClass>
-    <uiIconPath>Thing/DR_Transportor</uiIconPath>
+    <uiIconPath>Things/Special/DR_Transportor</uiIconPath>
     <skyfaller>
       <!-- 水下：不打穿屋頂（潛艇船殼、平台），也沒有破空的呼嘯聲 -->
       <hitRoof>false</hitRoof>
@@ -38,7 +38,7 @@
     <defName>DR_Skyfaller_Transportor_down</defName>
     <label>transport capsule (sinking)</label>
     <graphicData>
-      <texPath>Thing/DR_Skyfaller_Transportor_down</texPath>
+      <texPath>Things/Special/DR_Skyfaller_Transportor_down</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>CutoutFlying</shaderType>
       <!-- 圖是 512px，艙身在下半部：放大兩倍讓艙身和落地後一樣大，再往上移讓艙身對準落點 -->
@@ -57,7 +57,7 @@
     <defName>DR_Skyfaller_Transportor_up</defName>
     <label>transport capsule (rising)</label>
     <graphicData>
-      <texPath>Thing/DR_Skyfaller_Transportor_up</texPath>
+      <texPath>Things/Special/DR_Skyfaller_Transportor_up</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>CutoutFlying</shaderType>
       <drawSize>3.8</drawSize>

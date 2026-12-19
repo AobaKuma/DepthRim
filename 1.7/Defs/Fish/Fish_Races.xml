@@ -62,7 +62,7 @@
       <canFlyIntoMap>true</canFlyIntoMap>
       <flightStartChanceOnJobStart>0</flightStartChanceOnJobStart>
       <lifeExpectancy>6</lifeExpectancy>
-      <meatLabel>fish meat</meatLabel>
+      <specificMeatDef>DepthRim_MeatFish</specificMeatDef>
       <deathAction>
         <workerClass>DepthRim.DeathActionWorker_FishCatch</workerClass>
       </deathAction>
@@ -104,7 +104,6 @@
     <race>
       <baseBodySize>0.2</baseBodySize>
       <baseHealthScale>0.25</baseHealthScale>
-      <useMeatFrom>DepthRim_Fish_Medium</useMeatFrom>
     </race>
   </ThingDef>
 
@@ -163,7 +162,6 @@
     <race>
       <baseBodySize>1.1</baseBodySize>
       <baseHealthScale>1.1</baseHealthScale>
-      <useMeatFrom>DepthRim_Fish_Medium</useMeatFrom>
     </race>
   </ThingDef>
 
@@ -178,7 +176,7 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/Fish/fish_s</texPath>
+          <texPath>Things/Pawn/Animal/DR_Fish/Fish_S</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>0.9</drawSize>
         </bodyGraphicData>
@@ -197,7 +195,7 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/Fish/fish_m</texPath>
+          <texPath>Things/Pawn/Animal/DR_Fish/Fish_M</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.4</drawSize>
         </bodyGraphicData>
@@ -216,7 +214,7 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/Fish/fish_l</texPath>
+          <texPath>Things/Pawn/Animal/DR_Fish/Fish_L</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>2.2</drawSize>
         </bodyGraphicData>

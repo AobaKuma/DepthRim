@@ -5,4 +5,7 @@
   <DepthRim_FishOutOfWater.description>搁浅在无水区域的水生生物。除非回到水中，否则将在几分钟内窒息。</DepthRim_FishOutOfWater.description>
   <DepthRim_FishOutOfWater.stages.0.label>窒息中</DepthRim_FishOutOfWater.stages.0.label>
 
+  <DepthRim_MarineParasites.label>海洋寄生虫</DepthRim_MarineParasites.label>
+  <DepthRim_MarineParasites.description>来自生鱼的寄生蠕虫，会钻过肠道进入肌肉，造成疼痛、虚弱和动作不协调。持续治疗最终能将它们清除。</DepthRim_MarineParasites.description>
+
 </LanguageData>

@@ -10,7 +10,7 @@ namespace DepthRim
     /// <summary>
     /// 海盜潛艇的船體地圖（§11 M7 7.3）：在深淵上鋪一塊船體平台，耐壓牆圍成三個艙室，艙壁之間用水密門相通，
     /// 全部蓋屋頂，所以三個艙室都是密閉的；水位初始化時設成乾的（<see cref="MapComponent_Flooding.MarkDry"/>）。
-    /// 船員穿潛水服守在船上（<see cref="LordJob_DefendPoint"/>），最後一個艙室放戰利品。
+    /// 船員穿重型潛水服守在船上（<see cref="LordJob_DefendPoint"/>），最後一個艙室放戰利品。
     /// </summary>
     public class GenStep_PirateSubHull : GenStep
     {
@@ -110,7 +110,7 @@ namespace DepthRim
             foreach (Pawn pawn in crew)
             {
                 MarineXenotypes.TryAssignCrew(pawn);
-                BoardingUtility.GiveDivingGear(pawn);
+                BoardingUtility.GiveDivingGear(pawn, heavy: true);
                 IntVec3 cell = interior.Where(c => c.Standable(map) && c.GetFirstPawn(map) == null).RandomElementWithFallback(inner.CenterCell);
                 GenSpawn.Spawn(pawn, cell, map);
             }

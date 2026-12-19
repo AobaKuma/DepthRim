@@ -3,7 +3,7 @@
 
   <!--
     潛艇建築（DMSE 轉移飛行換皮）：龍骨樁界定船體、艦橋控制航行與下潛、電動推進器靠船上的電池供能。
-    貼圖暫時從 DMSE 複製改名（Textures/Thing/DR_Keel、DR_Helm、DR_Thruster）。
+    貼圖暫時從 DMSE 複製改名（Textures/Things/Building/Ship 的 DR_Keel、DR_Helm、DR_Thruster）。
     - 龍骨樁的 allowedTerrains 只有船體平台：船體 = 樁覆蓋範圍內的船體平台格（與上面的東西），海床不會被帶走；
       樁本身也只能蓋在船體平台上；船體平台鋪在水上（深淵、開放海面、海床、原版海水），所以船與潛艇只能在水上建造。
       spaceMapOnly = false：海岸造船（M1）在原版海岸地圖上也要能蓋龍骨，限制交給 allowedTerrains。
@@ -48,7 +48,7 @@
     <label>keel frame</label>
     <description>A massive pressure frame that binds hull platform into one rigid body. Keel frames joined by girders form a submarine.\n\nCan only be built on a hull platform.</description>
     <graphicData>
-      <texPath>Thing/DR_Keel/Keel</texPath>
+      <texPath>Things/Building/Ship/DR_Keel/Keel</texPath>
       <drawSize>(5,5)</drawSize>
     </graphicData>
     <size>(3,3)</size>
@@ -95,7 +95,7 @@
     <label>small keel frame</label>
     <description>A lighter pressure frame for a smaller section of hull platform. It has no link range of its own: it must be built within the link range of a keel frame and can only be joined to one.\n\nCan only be built on a hull platform.</description>
     <graphicData>
-      <texPath>Thing/DR_Keel/KeelSmall</texPath>
+      <texPath>Things/Building/Ship/DR_Keel/KeelSmall</texPath>
       <drawSize>(2,2)</drawSize>
     </graphicData>
     <size>(1,1)</size>
@@ -143,7 +143,7 @@
     <label>submarine helm</label>
     <description>A console for the submarine's navigation and diving. Here the crew can plan a voyage, check battery charge and readiness, set the cruising depth, and give the order to cast off.</description>
     <graphicData>
-      <texPath>Thing/DR_Helm/Helm</texPath>
+      <texPath>Things/Building/Ship/DR_Helm/Helm</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(4,3)</drawSize>
     </graphicData>
@@ -207,7 +207,7 @@
     <label>underwater thruster</label>
     <description>An electric propeller pod mounted on the hull. Low thrust, but simple and easy to repair. It draws its full power from the batteries aboard only while the submarine is under way, and its noise can be heard by passive sonar.</description>
     <graphicData>
-      <texPath>Thing/DR_Thruster/Thruster</texPath>
+      <texPath>Things/Building/Ship/DR_Thruster/Thruster</texPath>
     </graphicData>
     <statBases>
       <MaxHitPoints>400</MaxHitPoints>
@@ -255,7 +255,7 @@
     <label>advanced underwater thruster</label>
     <description>A magnetohydrodynamic drive with no moving parts: it pushes seawater directly with electromagnetic force. Much stronger and more efficient than a propeller pod, and almost silent.</description>
     <graphicData>
-      <texPath>Thing/DR_Thruster/AdvancedThruster</texPath>
+      <texPath>Things/Building/Ship/DR_Thruster/AdvancedThruster</texPath>
     </graphicData>
     <statBases>
       <MaxHitPoints>500</MaxHitPoints>

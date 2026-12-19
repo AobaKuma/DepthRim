@@ -87,6 +87,7 @@
     </tools>
     <race>
       <body>DepthRim_Cephalopod</body>
+      <specificMeatDef>DepthRim_MeatFish</specificMeatDef>
       <baseBodySize>0.6</baseBodySize>
       <baseHealthScale>0.6</baseHealthScale>
       <baseHungerRate>0.25</baseHungerRate>
@@ -107,12 +108,12 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/DR_Animals/Octopus</texPath>
+          <texPath>Things/Pawn/Animal/DR_Octopus/Octopus</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.5</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>Thing/DR_Animals/Octopus</texPath>
+          <texPath>Things/Pawn/Animal/DR_Octopus/Octopus</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.5</drawSize>
           <color>(0.55, 0.5, 0.45)</color>
@@ -153,6 +154,7 @@
     </tools>
     <race>
       <body>DepthRim_Cephalopod</body>
+      <specificMeatDef>DepthRim_MeatFish</specificMeatDef>
       <baseBodySize>0.7</baseBodySize>
       <baseHealthScale>0.7</baseHealthScale>
       <baseHungerRate>0.35</baseHungerRate>
@@ -176,12 +178,12 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/DR_Animals/squid</texPath>
+          <texPath>Things/Pawn/Animal/DR_Squid/Squid</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.7</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>Thing/DR_Animals/squid</texPath>
+          <texPath>Things/Pawn/Animal/DR_Squid/Squid</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.7</drawSize>
           <color>(0.55, 0.5, 0.45)</color>
@@ -251,12 +253,12 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/DR_Animals/horseshoeCrab</texPath>
+          <texPath>Things/Pawn/Animal/DR_HorseshoeCrab/HorseshoeCrab</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.1</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>Thing/DR_Animals/horseshoeCrab</texPath>
+          <texPath>Things/Pawn/Animal/DR_HorseshoeCrab/HorseshoeCrab</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.1</drawSize>
           <color>(0.6, 0.58, 0.55)</color>
@@ -310,12 +312,12 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/DR_Animals/giantWorm</texPath>
+          <texPath>Things/Pawn/Animal/DR_GiantWorm/GiantWorm</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.8</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>Thing/DR_Animals/giantWorm</texPath>
+          <texPath>Things/Pawn/Animal/DR_GiantWorm/GiantWorm</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>1.8</drawSize>
           <color>(0.5, 0.48, 0.45)</color>

@@ -314,7 +314,6 @@
     <race>
       <baseBodySize>2.0</baseBodySize>
       <baseHealthScale>2.0</baseHealthScale>
-      <useMeatFrom>DepthRim_Fish_Medium</useMeatFrom>
     </race>
   </ThingDef>
 
@@ -328,7 +327,7 @@
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Thing/Fish/fish_l</texPath>
+          <texPath>Things/Pawn/Animal/DR_Fish/Fish_L</texPath>
           <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>3.0</drawSize>
         </bodyGraphicData>

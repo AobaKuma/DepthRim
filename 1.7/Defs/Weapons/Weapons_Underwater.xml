@@ -5,7 +5,7 @@
     <defName>DepthRim_Bullet_UnderwaterDart</defName>
     <label>underwater dart</label>
     <graphicData>
-      <texPath>Thing/Weapons/DR_ProjectileRifle</texPath>
+      <texPath>Things/Projectile/DR_ProjectileRifle</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <shaderType>TransparentPostLight</shaderType>
     </graphicData>
@@ -22,7 +22,7 @@
     <label>underwater rifle</label>
     <description>An assault rifle that fires long steel darts instead of bullets. Its darts keep their line and speed underwater, where ordinary guns lose three quarters of their range, but out of the water it reaches noticeably less far than a regular assault rifle.</description>
     <graphicData>
-      <texPath>Thing/Weapons/DR_Rifle</texPath>
+      <texPath>Things/Item/Equipment/WeaponRanged/DR_Rifle</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <!-- 512px 貼圖、槍身斜跨整張：1.1 時槍長約和原版突擊步槍（drawSize 1，水平）相同 -->
       <drawSize>1.1</drawSize>
@@ -97,7 +97,7 @@
     <defName>DepthRim_Bullet_Harpoon</defName>
     <label>harpoon</label>
     <graphicData>
-      <texPath>Thing/Weapons/DR_ProjectileHarpoon</texPath>
+      <texPath>Things/Projectile/DR_ProjectileHarpoon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <!-- 512px 貼圖、魚叉約占 2/3 高：1.5 時飛行中的魚叉約一格長 -->
       <drawSize>1.5</drawSize>
@@ -116,7 +116,7 @@
     <label>harpoon gun</label>
     <description>A pneumatic gun that fires a single barbed steel harpoon from a compressed-air tank. The heavy harpoon cuts through water without losing range and hits hard, but every shot needs a long reload.</description>
     <graphicData>
-      <texPath>Thing/Weapons/DR_HarpoonGun</texPath>
+      <texPath>Things/Item/Equipment/WeaponRanged/DR_HarpoonGun</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <!-- 貼圖水平朝右、槍身幾乎橫跨整張 512px：1.2 時槍長和水下步槍相近 -->
       <drawSize>1.2</drawSize>
@@ -186,7 +186,7 @@
     <label>harpoon</label>
     <description>A long steel harpoon with a barbed head. Thrust from the shaft, it keeps its reach underwater where swinging a blade is slow and clumsy.</description>
     <graphicData>
-      <texPath>Thing/Weapons/DR_WeaponHarpoon</texPath>
+      <texPath>Things/Item/Equipment/WeaponMelee/DR_Harpoon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1.3</drawSize>
     </graphicData>

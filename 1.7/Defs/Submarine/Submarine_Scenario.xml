@@ -63,7 +63,17 @@
         <!-- Player starting things (placed inside the hull) -->
         <li Class="ScenPart_StartingThing_Defined">
           <def>StartingThing_Defined</def>
-          <thingDef>DepthRim_DivingSuit</thingDef>
+          <thingDef>DepthRim_DiveSuit</thingDef>
+          <count>3</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DepthRim_DiveRig</thingDef>
+          <count>3</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DepthRim_DiveFullMask</thingDef>
           <count>3</count>
         </li>
         <li Class="ScenPart_StartingThing_Defined">

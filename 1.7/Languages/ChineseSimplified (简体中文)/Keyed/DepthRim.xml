@@ -553,6 +553,7 @@ Dive below the thermocline to break the lock. -->
   <!-- Fish -->
   <!-- EN: Catch when killed: {0} ×{1}~{2} -->
   <DepthRim.FishCatch>死后渔获：{0} ×{1}~{2}</DepthRim.FishCatch>
+  <DepthRim.ParasitesFromFood>{PAWN_labelShort}因为生吃{2}而感染了{1}。</DepthRim.ParasitesFromFood>
 
   <!-- 安全绳锚点 -->
   <!-- EN: Standing by -->

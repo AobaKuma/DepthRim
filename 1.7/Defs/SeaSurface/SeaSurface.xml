@@ -82,7 +82,7 @@
     </researchPrerequisites>
     <label>ocean platform</label>
     <description>A steel deck raised above the water on pillars, the foundation of every offshore platform and base. It collapses into the sea if no platform pillar supports it.</description>
-    <texturePath>Thing/DR_OceanPlatform/Platform</texturePath>
+    <texturePath>Terrain/Surfaces/DR_OceanPlatform/OceanPlatform</texturePath>
     <renderPrecedence>241</renderPrecedence>
     <preventCraters>true</preventCraters>
     <layerable>false</layerable>
@@ -126,16 +126,16 @@
         </mapGenerators>
       </li>
       <li Class="DepthRim.HullPlatformPropsExtension">
-        <oShapeTexPath>Thing/DR_OceanPlatform/BorderInside_OShape</oShapeTexPath>
-        <uShapeTexPath>Thing/DR_OceanPlatform/BorderInside_UShape</uShapeTexPath>
-        <cornerInnerTexPath>Thing/DR_OceanPlatform/BorderInside_CornerInner</cornerInnerTexPath>
-        <cornerOuterTexPath>Thing/DR_OceanPlatform/BorderInside_CornerOuter</cornerOuterTexPath>
-        <flatTexPath>Thing/DR_OceanPlatform/BorderInside_Flat</flatTexPath>
-        <sideLeftTexPath>Thing/DR_OceanPlatform/Edge_Left</sideLeftTexPath>
-        <sideRightTexPath>Thing/DR_OceanPlatform/Edge_Right</sideRightTexPath>
-        <sideSingleTexPath>Thing/DR_OceanPlatform/Single</sideSingleTexPath>
+        <oShapeTexPath>Terrain/Surfaces/DR_OceanPlatform/BorderInside/OceanPlatformBorderInside_OShape</oShapeTexPath>
+        <uShapeTexPath>Terrain/Surfaces/DR_OceanPlatform/BorderInside/OceanPlatformBorderInside_UShape</uShapeTexPath>
+        <cornerInnerTexPath>Terrain/Surfaces/DR_OceanPlatform/BorderInside/OceanPlatformBorderInside_CornerInner</cornerInnerTexPath>
+        <cornerOuterTexPath>Terrain/Surfaces/DR_OceanPlatform/BorderInside/OceanPlatformBorderInside_CornerOuter</cornerOuterTexPath>
+        <flatTexPath>Terrain/Surfaces/DR_OceanPlatform/BorderInside/OceanPlatformBorderInside_Flat</flatTexPath>
+        <sideLeftTexPath>Terrain/Surfaces/DR_OceanPlatform/OceanPlatformEdge_Left</sideLeftTexPath>
+        <sideRightTexPath>Terrain/Surfaces/DR_OceanPlatform/OceanPlatformEdge_Right</sideRightTexPath>
+        <sideSingleTexPath>Terrain/Surfaces/DR_OceanPlatform/OceanPlatformEdge_Single</sideSingleTexPath>
         <sideLoopTexPaths>
-          <li>Thing/DR_OceanPlatform/Edge_Loop</li>
+          <li>Terrain/Surfaces/DR_OceanPlatform/Loop/OceanPlatformEdge_Loop</li>
         </sideLoopTexPaths>
       </li>
       <li Class="Fortified.RemovablePlatformExtension">
@@ -161,12 +161,12 @@
 Build it on open sea beside a floating platform.</description>
     <graphicData>
       <!-- 藍圖與圖示用；蓋好後不畫（柱身由背景層畫） -->
-      <texPath>Thing/DR_PlatformPillarBase</texPath>
+      <texPath>Things/Building/Misc/DR_PlatformPillarBase</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3,3)</drawSize>
     </graphicData>
     <drawerType>None</drawerType>
-    <uiIconPath>Thing/DR_PlatformPillarBase</uiIconPath>
+    <uiIconPath>Things/Building/Misc/DR_PlatformPillarBase</uiIconPath>
     <size>(9,9)</size>
     <!-- 升降點：9×9 四邊外側緊貼的任一格浮船（Building_PillarFoot.LandingCell，正南中間優先）；至少要有一格（PlaceWorker_PillarFoot） -->
     <rotatable>false</rotatable>
@@ -224,7 +224,7 @@ Build it on open sea beside a floating platform.</description>
         </mapParentClasses>
       </li>
       <li Class="DepthRim.PlatformPillarExtension">
-        <pillarTexPath>Thing/DR_PlatformPillar</pillarTexPath>
+        <pillarTexPath>Things/Building/Misc/DR_PlatformPillar</pillarTexPath>
         <pillarDrawSize>(11,18.333)</pillarDrawSize>
         <pillarOffsetZ>-10</pillarOffsetZ>
         <supportRadius>27.9</supportRadius>
@@ -241,7 +241,7 @@ Build it on open sea beside a floating platform.</description>
     <label>platform pillar top</label>
     <description>The top of a platform pillar, with the elevator down to the water.</description>
     <graphicData>
-      <texPath>Thing/DR_PlatformPillarBase</texPath>
+      <texPath>Things/Building/Misc/DR_PlatformPillarBase</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(5,5)</drawSize>
     </graphicData>
@@ -287,7 +287,7 @@ Build it on open sea beside a floating platform.</description>
     </building>
     <modExtensions>
       <li Class="DepthRim.PlatformPillarExtension">
-        <pillarTexPath>Thing/DR_PlatformPillar</pillarTexPath>
+        <pillarTexPath>Things/Building/Misc/DR_PlatformPillar</pillarTexPath>
         <pillarDrawSize>(11,18.333)</pillarDrawSize>
         <pillarOffsetZ>-10</pillarOffsetZ>
         <supportRadius>27.9</supportRadius>

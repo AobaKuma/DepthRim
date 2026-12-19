@@ -4,17 +4,17 @@ using Verse;
 namespace DepthRim
 {
     /// <summary>
-    /// 潛艇指令圖示（Textures/UI，2026-11-16）：航行指令用「航線規劃」，停船與下錨、停靠用「下錨」，
+    /// 潛艇指令圖示（Textures/UI/Commands，2026-11-16）：航行指令用「航線規劃」，停船與下錨、停靠用「下錨」，
     /// 選單裡的深度選項依目標比目前淺／深／相同用「上浮」「下潛」「巡航」。
     /// </summary>
     [StaticConstructorOnStartup]
     public static class SubmarineIcons
     {
-        public static readonly Texture2D RoutePlanning = Load("UI/Route Planning");
-        public static readonly Texture2D Anchoring = Load("UI/Anchoring");
-        public static readonly Texture2D Ascent = Load("UI/Ascent");
-        public static readonly Texture2D Descent = Load("UI/Descent");
-        public static readonly Texture2D Cruising = Load("UI/Cruising");
+        public static readonly Texture2D RoutePlanning = Load("UI/Commands/DR_RoutePlanning");
+        public static readonly Texture2D Anchoring = Load("UI/Commands/DR_Anchoring");
+        public static readonly Texture2D Ascent = Load("UI/Commands/DR_Ascent");
+        public static readonly Texture2D Descent = Load("UI/Commands/DR_Descent");
+        public static readonly Texture2D Cruising = Load("UI/Commands/DR_Cruising");
 
         private static Texture2D Load(string path) => ContentFinder<Texture2D>.Get(path, reportFailure: false) ?? BaseContent.BadTex;
 

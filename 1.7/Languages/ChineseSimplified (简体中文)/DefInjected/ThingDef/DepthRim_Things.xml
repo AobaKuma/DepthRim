@@ -14,8 +14,14 @@
   <DepthRim_BilgePump.label>舱底排水泵</DepthRim_BilgePump.label>
   <DepthRim_BilgePump.description>把所在密闭舱室的积水抽出去的电动泵。抽不了和外海相通的开放水域。</DepthRim_BilgePump.description>
 
-  <DepthRim_DivingSuit.label>潜水服</DepthRim_DivingSuit.label>
-  <DepthRim_DivingSuit.description>密封隔热的重型潜水服，附集成式氧气瓶。让穿着者能在恶劣的水下环境中活下来，但笨重迟缓。离开水面时氧气瓶会自动回充。</DepthRim_DivingSuit.description>
+  <DepthRim_HeavyDiveSuit.label>重型潜水服</DepthRim_HeavyDiveSuit.label>
+  <DepthRim_HeavyDiveSuit.description>密封隔热的重型潜水服，附集成式氧气瓶。让穿着者能在恶劣的水下环境中活下来，但笨重迟缓。离开水面时氧气瓶会自动回充。</DepthRim_HeavyDiveSuit.description>
+  <DepthRim_DiveSuit.label>潜水服</DepthRim_DiveSuit.label>
+  <DepthRim_DiveSuit.description>柔软保暖的湿式潜水服，几乎不妨碍行动。能抵挡浅海与变温层的水压；身体已适应压力的潜水员也能穿着它下到深海。\n\n本身没有供氧，需要搭配潜水背架与全罩式潜水面镜。</DepthRim_DiveSuit.description>
+  <DepthRim_DiveRig.label>潜水背架</DepthRim_DiveRig.label>
+  <DepthRim_DiveRig.description>装有双气瓶与配重袋的背架。搭配全罩式潜水面镜就能在水下呼吸。戴着面镜离开水面时气瓶会自动回充。\n\n不提供任何水压防护。</DepthRim_DiveRig.description>
+  <DepthRim_DiveFullMask.label>全罩式潜水面镜</DepthRim_DiveFullMask.label>
+  <DepthRim_DiveFullMask.description>由泳镜与呼吸面罩组成，从潜水背架取得空气；没有背架时在水下毫无用处。离开水面后，穿戴者会把泳镜推到额头上。</DepthRim_DiveFullMask.description>
 
   <DepthRim_PressureHullWall.label>抗压水密墙</DepthRim_PressureHullWall.label>
   <DepthRim_PressureHullWall.description>由钢铁与玻璃钢构成的厚实肋墙，具有极高的抗压性与耐久度，用来挡住海水。即使受损也几乎不渗水。</DepthRim_PressureHullWall.description>

@@ -20,7 +20,7 @@
     <defName>DepthRim_Seabed</defName>
     <label>seabed</label>
     <color>(0.35, 0.75, 0.85, 1)</color>
-    <texPath>UI/Descent</texPath>
+    <texPath>UI/Commands/DR_Descent</texPath>
   </KnowledgeCategoryDef>
 
   <ResearchTabDef>

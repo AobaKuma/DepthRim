@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- 海洋寄生蟲比照原版肌肉寄生蟲：完美免疫基因（Biotech）免疫、生體雕塑艙醫療週期（Ideology）可治癒。沒有該 DLC 時略過。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/GeneDef/makeImmuneTo[li="MuscleParasites"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/GeneDef/makeImmuneTo[li="MuscleParasites"]</xpath>
+      <value>
+        <li>DepthRim_MarineParasites</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef/comps/li/conditionsToPossiblyCure[li="MuscleParasites"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef/comps/li/conditionsToPossiblyCure[li="MuscleParasites"]</xpath>
+      <value>
+        <li>DepthRim_MarineParasites</li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

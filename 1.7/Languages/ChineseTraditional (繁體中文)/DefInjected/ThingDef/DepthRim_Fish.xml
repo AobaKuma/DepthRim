@@ -8,10 +8,12 @@
   <DepthRim_Fish_Medium.label>魚</DepthRim_Fish_Medium.label>
   <DepthRim_Fish_Medium.description>開放水域中的中型魚。是什麼魚取決於所在的海域與水溫</DepthRim_Fish_Medium.description>
   <DepthRim_Fish_Medium.tools.mouth.label>嘴</DepthRim_Fish_Medium.tools.mouth.label>
-  <DepthRim_Fish_Medium.race.meatLabel>魚肉</DepthRim_Fish_Medium.race.meatLabel>
 
   <DepthRim_Fish_Large.label>大型魚</DepthRim_Fish_Large.label>
   <DepthRim_Fish_Large.description>開放水域中強壯的大魚。是什麼魚取決於所在的海域與水溫。</DepthRim_Fish_Large.description>
   <DepthRim_Fish_Large.tools.mouth.label>嘴</DepthRim_Fish_Large.tools.mouth.label>
+
+  <DepthRim_MeatFish.label>魚肉</DepthRim_MeatFish.label>
+  <DepthRim_MeatFish.description>從魚、章魚或魷魚身上切下的新鮮肉片。和其他肉類不同，直接生吃也很美味，但生魚有時帶有海洋寄生蟲。煮熟就安全了。</DepthRim_MeatFish.description>
 
 </LanguageData>

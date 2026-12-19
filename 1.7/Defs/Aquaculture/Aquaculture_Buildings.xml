@@ -6,9 +6,9 @@
     <!-- 每幀畫：浮框跟著海面漂移、起伏（Building_NetCage.DrawAt）。平台層往下看的快照另外用 Print 印，不受影響 -->
     <drawerType>RealtimeOnly</drawerType>
     <graphicData>
-      <texPath>Thing/DR_NetCase</texPath>
+      <texPath>Things/Building/Production/DR_NetCase</texPath>
       <!-- 遮罩（DR_NetCase_m）紅色的部分是浮球：只有浮球吃 Building_NetCage.DrawColor（灣內綠、外海藍，網層越深越暗），鋼架保留原色 -->
-      <maskPath>Thing/DR_NetCase_m</maskPath>
+      <maskPath>Things/Building/Production/DR_NetCase_m</maskPath>
       <shaderType>CutoutComplex</shaderType>
       <graphicClass>Graphic_Single</graphicClass>
       <!-- 貼圖 1024 px，浮框只畫在中間 58～966 px（908 px）：放大到 7 × 1024 / 908 ≈ 7.89，浮框外緣正好貼齊 7×7 佔地 -->
@@ -151,7 +151,7 @@
     <description>A compressor that bubbles air into the nearby net cages. Each aerator raises the dissolved oxygen of cages within 4.9 cells; a cage benefits from at most two. No power, no air.</description>
     <thingClass>DepthRim.Building_Aerator</thingClass>
     <graphicData>
-      <texPath>Thing/DR_PumpSmall</texPath>
+      <texPath>Things/Building/Misc/DR_PumpSmall</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(1,1)</drawSize>
       <color>(0.75, 0.9, 0.95)</color>

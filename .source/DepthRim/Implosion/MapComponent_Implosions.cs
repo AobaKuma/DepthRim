@@ -406,9 +406,9 @@ namespace DepthRim
 
         /// <summary>壓力波：一般透明混合（不是加色），貼圖裡的暗線才看得出來。</summary>
         /// <summary>崩塌後的白色泡沫團（花椰菜狀的小泡堆）。</summary>
-        public static readonly Material FoamMat = Above(MaterialPool.MatFrom("DepthRim/Implosion/Foam", ShaderDatabase.TransparentPostLight), "DepthRim_ImplosionFoam");
+        public static readonly Material FoamMat = Above(MaterialPool.MatFrom("Things/Mote/DR_Implosion/Foam", ShaderDatabase.TransparentPostLight), "DepthRim_ImplosionFoam");
 
-        public static readonly Material RingMat = Above(MaterialPool.MatFrom("DepthRim/Implosion/ShockRing", ShaderDatabase.TransparentPostLight), "DepthRim_ImplosionRing");
+        public static readonly Material RingMat = Above(MaterialPool.MatFrom("Things/Mote/DR_Implosion/ShockRing", ShaderDatabase.TransparentPostLight), "DepthRim_ImplosionRing");
 
         private static Material Above(Material source, string name)
         {

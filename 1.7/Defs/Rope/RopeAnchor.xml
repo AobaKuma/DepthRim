@@ -16,7 +16,7 @@
     <label>safety rope anchor</label>
     <description>A steel deck anchor with a coil of safety line. While under way or in rough seas, people working outside nearby are clipped on automatically so they are not swept overboard.</description>
     <graphicData>
-      <texPath>Thing/DR_RopeAnchor</texPath>
+      <texPath>Things/Building/Misc/DR_RopeAnchor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2,2)</drawSize>
       <damageData>

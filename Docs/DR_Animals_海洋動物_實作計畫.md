@@ -3,7 +3,7 @@
 > 狀態（2026-12-14）：第一期已實作。
 > 已有：`Fish/AquaticAnimalExtension.cs`、`FishHabitat.IsAquatic`（依種族快取）、`Defs/Fish/DR_Animals_Races.xml`、`DR_Animals_Bodies.xml`、生態區權重、`CE/Patches/DR_Animals_CE.xml`、繁簡中翻譯、AutoTest `seaanimals` 組（`AutoTest_SeaAnimals.cs`）。
 > 與計畫不同：CE 沒有無脊椎體型，章魚、鱟用 `QuadrupedLow`，魷魚、蠕蟲用 `Serpentine`。鱟的攻擊用頭（`Crab` 身體沒有尾巴部位）。
-> 來源：`Textures/Thing/DR_Animals/` 新增的 12 張貼圖（四種動物 × 三個方向，全部 256×256）。
+> 來源：新增的 12 張貼圖（四種動物 × 三個方向，全部 256×256）。2026-12-19 起依原版規範放在 `Textures/Things/Pawn/Animal/` 的 `DR_Octopus`、`DR_Squid`、`DR_HorseshoeCrab`、`DR_GiantWorm`；下文的小寫檔名是整理前的舊名。
 > 目標：把這四種做成**能在水下生存、由海洋生態區生成的普通動物**（`ThingDef` + `PawnKindDef`）。不加特殊機制，差別只在數值、生態區與屠宰產物。
 
 ---
@@ -14,7 +14,7 @@
 
 | 檔案 | 內容 | 問題 |
 |---|---|---|
-| `Octopus_east/north/south.png` | 紅褐色章魚 | 檔名大寫開頭，texPath 要寫 `Thing/DR_Animals/Octopus` |
+| `Octopus_east/north/south.png` | 紅褐色章魚 | 檔名大寫開頭，texPath 要寫 `Things/Pawn/Animal/DR_Octopus/Octopus` |
 | `squid_east/north/south.png` | 紅色魷魚 | 東向圖觸手在右、鰭在左，要在遊戲裡確認移動方向看起來對不對 |
 | `horseshoeCrab_east/south.png`、`horseshoeNorth.png` | 鱟 | **北向檔名錯誤**：`Graphic_Multi` 找的是 `horseshoeCrab_north.png`，要改名，否則北向會退回南向圖並在日誌報錯 |
 | `giantWorm_east/north/south.png` | 深灰色分節蠕蟲 | 無 |
@@ -51,8 +51,8 @@
 
 | 貼圖 | 物種 | defName | 生態區 | 體型 | 移動 | 屠宰產物 |
 |---|---|---|---|---|---|---|
-| Octopus | 北太平洋巨型章魚 *Enteroctopus dofleini* | `DepthRim_GiantOctopus` | 海藻林、極地冰蓋（淺海） | 0.6 | 游（可游離地圖） | 章魚肉（自己的肉） |
-| squid | 洪堡魷魚（「紅魔鬼」）*Dosidicus gigas* | `DepthRim_HumboldtSquid` | 深珊瑚礁、冰下變溫層、冰下深海 | 0.7 | 游（可游離地圖） | 魷魚肉（自己的肉） |
+| Octopus | 北太平洋巨型章魚 *Enteroctopus dofleini* | `DepthRim_GiantOctopus` | 海藻林、極地冰蓋（淺海） | 0.6 | 游（可游離地圖） | 通用魚肉 `DepthRim_MeatFish` |
+| squid | 洪堡魷魚（「紅魔鬼」）*Dosidicus gigas* | `DepthRim_HumboldtSquid` | 深珊瑚礁、冰下變溫層、冰下深海 | 0.7 | 游（可游離地圖） | 通用魚肉 `DepthRim_MeatFish` |
 | horseshoeCrab | 三棘鱟 *Tachypleus tridentatus* | `DepthRim_HorseshoeCrab` | 淺珊瑚礁、海床平原 | 0.35 | 爬（走邊緣離開） | 昆蟲肉＋中性胺 |
 | giantWorm | 深淵熱液蠕蟲（虛構，原型參考龐貝蟲、巨型管蟲） | `DepthRim_AbyssalVentWorm` | 熱液噴口區、中洋脊、深淵海溝 | 0.8 | 爬（走邊緣離開） | 昆蟲肉 |
 

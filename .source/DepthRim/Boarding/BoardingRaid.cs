@@ -138,11 +138,17 @@ namespace DepthRim
                     && t.MarketValue * t.stackCount >= 200f && pawn.CanReserve(t));
         }
 
-        /// <summary>突擊隊員都穿潛水服（水下襲擊，艙外是開放水域）。</summary>
-        public static void GiveDivingGear(Pawn pawn)
+        private static readonly string[] LightDivingGear = { "DepthRim_DiveSuit", "DepthRim_DiveRig", "DepthRim_DiveFullMask" };
+
+        private static readonly string[] HeavyDivingGear = { "DepthRim_HeavyDiveSuit" };
+
+        /// <summary>
+        /// 水下的敵人都穿潛水裝備（艙外是開放水域）。跳幫突擊隊員穿輕型的潛水服、背架與面鏡——其他陣營視為已適應當地水壓，
+        /// 深海也撐得住；<paramref name="heavy"/> = 重型潛水服（守在海盜潛艇上的船員）。
+        /// </summary>
+        public static void GiveDivingGear(Pawn pawn, bool heavy = false)
         {
-            ThingDef suitDef = DefDatabase<ThingDef>.GetNamedSilentFail("DepthRim_DivingSuit");
-            if (suitDef == null || pawn.apparel == null || !pawn.RaceProps.Humanlike)
+            if (pawn.apparel == null || !pawn.RaceProps.Humanlike)
             {
                 return;
             }
@@ -151,8 +157,12 @@ namespace DepthRim
             {
                 return;
             }
-            Apparel suit = (Apparel)ThingMaker.MakeThing(suitDef, suitDef.MadeFromStuff ? GenStuff.DefaultStuffFor(suitDef) : null);
-            pawn.apparel.Wear(suit, dropReplacedApparel: false);
+            foreach (string defName in heavy ? HeavyDivingGear : LightDivingGear)
+            {
+                ThingDef def = DefDatabase<ThingDef>.GetNamed(defName);
+                Apparel gear = (Apparel)ThingMaker.MakeThing(def, def.MadeFromStuff ? GenStuff.DefaultStuffFor(def) : null);
+                pawn.apparel.Wear(gear, dropReplacedApparel: false);
+            }
         }
 
         /// <summary>適合跳幫的敵方：敵對、有人形、工業以上、組得出戰鬥隊。</summary>

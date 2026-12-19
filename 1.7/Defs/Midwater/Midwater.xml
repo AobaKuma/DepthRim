@@ -49,7 +49,7 @@
     <defName>DepthRim_Midwater_Whale</defName>
     <label>whale</label>
     <description>A whale gliding through the dark water far below.</description>
-    <texPath>DepthRim/Midwater/Whale</texPath>
+    <texPath>Things/Mote/DR_Midwater/Whale</texPath>
     <drawSize>(34, 12.75)</drawSize>
     <color>(0.10, 0.14, 0.20, 0.78)</color>
     <speed>2.2~3.0</speed>
@@ -68,7 +68,7 @@
     <defName>DepthRim_Midwater_GiantSquid</defName>
     <label>giant squid</label>
     <description>A giant squid drifting through the abyss, its eyes catching the faintest light.</description>
-    <texPath>DepthRim/Midwater/GiantSquid</texPath>
+    <texPath>Things/Mote/DR_Midwater/GiantSquid</texPath>
     <drawSize>(30, 11.25)</drawSize>
     <color>(0.16, 0.10, 0.14, 0.80)</color>
     <speed>1.6~2.4</speed>
@@ -90,7 +90,7 @@
     <defName>DepthRim_Midwater_FishSchool</defName>
     <label>school of fish</label>
     <description>A school of small fish turning together in the dark.</description>
-    <texPath>DepthRim/Midwater/FishSchool</texPath>
+    <texPath>Things/Mote/DR_Midwater/FishSchool</texPath>
     <drawSize>(9, 9)</drawSize>
     <color>(0.14, 0.20, 0.26, 0.45)</color>
     <speed>1.5~2.5</speed>
@@ -108,7 +108,7 @@
     <defName>DepthRim_Midwater_Jellyfish</defName>
     <label>jellyfish</label>
     <description>A faintly glowing jellyfish drifting in the deep.</description>
-    <texPath>DepthRim/Midwater/Jellyfish</texPath>
+    <texPath>Things/Mote/DR_Midwater/Jellyfish</texPath>
     <drawSize>(3.2, 3.2)</drawSize>
     <color>(0.30, 0.55, 0.62, 0.45)</color>
     <speed>0.3~0.6</speed>

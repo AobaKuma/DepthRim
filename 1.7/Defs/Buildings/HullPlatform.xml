@@ -46,7 +46,7 @@
     </researchPrerequisites>
     <label>hull platform</label>
     <description>A steel lattice deck laid over water or the seabed. Ships and submarines are built on it.</description>
-    <texturePath>Thing/DR_LightPlatform/Platform</texturePath>
+    <texturePath>Terrain/Surfaces/DR_LightPlatform/LightPlatform</texturePath>
     <renderPrecedence>240</renderPrecedence>
     <preventCraters>true</preventCraters>
     <layerable>false</layerable>
@@ -83,20 +83,20 @@
       <li Class="DepthRim.HullPlatformPropsExtension">
         <!-- 海面地圖上浮在水面、或坐在海床上：側面只露出半格乾舷 -->
         <seaSurfaceFreeboard>0.5</seaSurfaceFreeboard>
-        <oShapeTexPath>Thing/DR_LightPlatform/BorderInside_OShape</oShapeTexPath>
-        <uShapeTexPath>Thing/DR_LightPlatform/BorderInside_UShape</uShapeTexPath>
-        <cornerInnerTexPath>Thing/DR_LightPlatform/BorderInside_CornerInner</cornerInnerTexPath>
-        <cornerOuterTexPath>Thing/DR_LightPlatform/BorderInside_CornerOuter</cornerOuterTexPath>
-        <flatTexPath>Thing/DR_LightPlatform/BorderInside_Flat</flatTexPath>
-        <sideLeftTexPath>Thing/DR_LightPlatform/Edge_Left</sideLeftTexPath>
-        <sideRightTexPath>Thing/DR_LightPlatform/Edge_Right</sideRightTexPath>
-        <sideSingleTexPath>Thing/DR_LightPlatform/Single</sideSingleTexPath>
+        <oShapeTexPath>Terrain/Surfaces/DR_LightPlatform/BorderInside/LightPlatformBorderInside_OShape</oShapeTexPath>
+        <uShapeTexPath>Terrain/Surfaces/DR_LightPlatform/BorderInside/LightPlatformBorderInside_UShape</uShapeTexPath>
+        <cornerInnerTexPath>Terrain/Surfaces/DR_LightPlatform/BorderInside/LightPlatformBorderInside_CornerInner</cornerInnerTexPath>
+        <cornerOuterTexPath>Terrain/Surfaces/DR_LightPlatform/BorderInside/LightPlatformBorderInside_CornerOuter</cornerOuterTexPath>
+        <flatTexPath>Terrain/Surfaces/DR_LightPlatform/BorderInside/LightPlatformBorderInside_Flat</flatTexPath>
+        <sideLeftTexPath>Terrain/Surfaces/DR_LightPlatform/LightPlatformEdge_Left</sideLeftTexPath>
+        <sideRightTexPath>Terrain/Surfaces/DR_LightPlatform/LightPlatformEdge_Right</sideRightTexPath>
+        <sideSingleTexPath>Terrain/Surfaces/DR_LightPlatform/LightPlatformEdge_Single</sideSingleTexPath>
         <sideLoopTexPaths>
-          <li>Thing/DR_LightPlatform/Edge_Loop1</li>
-          <li>Thing/DR_LightPlatform/Edge_Loop2</li>
-          <li>Thing/DR_LightPlatform/Edge_Loop3</li>
-          <li>Thing/DR_LightPlatform/Edge_Loop4</li>
-          <li>Thing/DR_LightPlatform/Edge_Loop5</li>
+          <li>Terrain/Surfaces/DR_LightPlatform/Loop/LightPlatformEdge_Loop1</li>
+          <li>Terrain/Surfaces/DR_LightPlatform/Loop/LightPlatformEdge_Loop2</li>
+          <li>Terrain/Surfaces/DR_LightPlatform/Loop/LightPlatformEdge_Loop3</li>
+          <li>Terrain/Surfaces/DR_LightPlatform/Loop/LightPlatformEdge_Loop4</li>
+          <li>Terrain/Surfaces/DR_LightPlatform/Loop/LightPlatformEdge_Loop5</li>
         </sideLoopTexPaths>
       </li>
       <li Class="Fortified.RemovablePlatformExtension">

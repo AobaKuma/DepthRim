@@ -5,7 +5,7 @@ using Verse;
 
 namespace DepthRim
 {
-    /// <summary>通用魚類生物的體型：小、中、大三種貼圖（Textures/Thing/Fish/fish_s|m|l）。</summary>
+    /// <summary>通用魚類生物的體型：小、中、大三種貼圖（Textures/Things/Pawn/Animal/DR_Fish/Fish_S|M|L）。</summary>
     public enum FishSize
     {
         Small,

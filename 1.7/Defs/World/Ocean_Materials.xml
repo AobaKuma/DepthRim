@@ -8,7 +8,7 @@
     <label>coral rock</label>
     <description>A ridge of pale reef coral, grown over centuries into solid stone. It can be quarried and cut into light, decorative blocks.</description>
     <graphicData>
-      <texPath>Thing/coralWall</texPath>
+      <texPath>Things/Building/Linked/DR_CoralWall</texPath>
       <color>(232,178,160)</color>
     </graphicData>
     <statBases>
@@ -97,7 +97,7 @@
     <label>dark coral rock</label>
     <description>A massive mound of slow-growing cold-water coral, dark and dense as basalt. It can be quarried and cut into heavy blocks.</description>
     <graphicData>
-      <texPath>Thing/coralWallDark</texPath>
+      <texPath>Things/Building/Linked/DR_CoralWallDark</texPath>
       <color>(150,118,140)</color>
     </graphicData>
     <statBases>

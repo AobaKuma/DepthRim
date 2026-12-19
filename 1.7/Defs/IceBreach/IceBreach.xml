@@ -30,7 +30,7 @@
     <label>ice-breaker frame</label>
     <description>A heavy structure of reinforcing ribs and hydraulic jacks that lets a submarine under sea ice break through and surface.\n\nMust be built inside a roofed cabin on a hull platform.</description>
     <graphicData>
-      <texPath>Thing/DR_Keel/Keel</texPath>
+      <texPath>Things/Building/Ship/DR_Keel/Keel</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3.4,3.4)</drawSize>
       <color>(170,200,225)</color>

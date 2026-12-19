@@ -10,7 +10,7 @@
       所以同一塊海床上擠一排發電機會互相干擾（和原版水車「太近會互相干擾」同一個概念）。
     - 電力靠原版的電力網傳輸，拉電線穿過艙壁即可（水密門、船殼牆都照原版電力規則）。
     - 水下不能使用風力發電：原版風力發電機在水下地圖輸出歸零並擋住放置，見 1.7/Patches/Power_WindTurbineUnderwater.xml。
-    - 貼圖：Textures/Thing/DR_CurrentTurbine/（四向，暫為程式產生的管狀水輪機）。
+    - 貼圖：Textures/Things/Building/Power/DR_CurrentTurbine/（四向，暫為程式產生的管狀水輪機）。
   -->
   <ThingDef ParentName="BuildingBase">
     <defName>DR_OceanCurrentTurbine</defName>
@@ -18,7 +18,7 @@
     <description>A ducted turbine anchored to the seabed and driven by the ocean current. It must be fully underwater with a clear current path. Currents are strongest in the shallows.</description>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
-      <texPath>Thing/DR_CurrentTurbine/CurrentTurbine</texPath>
+      <texPath>Things/Building/Power/DR_CurrentTurbine/CurrentTurbine</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <drawSize>(3,3)</drawSize>
       <shadowData>

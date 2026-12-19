@@ -15,7 +15,7 @@
     <label>shuttle boat</label>
     <description>A small enclosed boat for travel between ships, platforms and the shore, or for emergency escape. It runs on chemfuel; released underwater, it rises to the surface on its own buoyancy.</description>
     <graphicData>
-      <texPath>Thing/DR_Lifeboat/Lifeboat</texPath>
+      <texPath>Things/Building/Misc/DR_Lifeboat/Lifeboat</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <shaderType>CutoutComplex</shaderType>
       <drawSize>(2.6,3.9)</drawSize>
@@ -115,7 +115,7 @@
     <selectable>false</selectable>
     <drawOffscreen>true</drawOffscreen>
     <graphicData>
-      <texPath>Thing/DR_Lifeboat/Lifeboat</texPath>
+      <texPath>Things/Building/Misc/DR_Lifeboat/Lifeboat</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <shaderType>CutoutComplex</shaderType>
       <drawSize>(2.2,3.3)</drawSize>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 通用魚肉：魚類種族屠宰都得到這一種（race.specificMeatDef 指到這裡；DepthRim_FishBase 已經設好，
+       新的魚類種族不繼承它時要自己填）。漁獲（Odyssey 的 Fish 分類）維持原樣，不會變成魚肉：
+       通用魚死後直接變成漁獲，魚肉給會留下屍體的魚，以及章魚與魷魚（DR_Animals_Races.xml）。
+       數值比照原版自動產生的肉（ThingDefGenerator_Meat），差別是生吃：心情是正面的，但可能感染海洋寄生蟲。 -->
+  <ThingDef ParentName="ResourceBase">
+    <defName>DepthRim_MeatFish</defName>
+    <label>fish meat</label>
+    <description>Fresh fillets cut from fish, octopus or squid. Unlike other meat, it is a treat when eaten raw, but raw fish sometimes carries marine parasites. Cooking makes it safe.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>Things/Item/Resource/DR_MeatFish</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <tickerType>Rare</tickerType>
+    <stackLimit>75</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <alwaysHaulable>true</alwaysHaulable>
+    <socialPropernessMatters>true</socialPropernessMatters>
+    <pathCost>14</pathCost>
+    <thingCategories>
+      <li>MeatRaw</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <MarketValue>2</MarketValue>
+      <Mass>0.03</Mass>
+      <Beauty>-4</Beauty>
+      <DeteriorationRate>6</DeteriorationRate>
+      <Flammability>0.5</Flammability>
+      <Nutrition>0.05</Nutrition>
+      <FoodPoisonChanceFixedHuman>0.02</FoodPoisonChanceFixedHuman>
+    </statBases>
+    <ingestible>
+      <foodType>Meat</foodType>
+      <preferability>RawTasty</preferability>
+      <tasteThought>DepthRim_AteRawFishMeat</tasteThought>
+      <ingestEffect>EatMeat</ingestEffect>
+      <ingestSound>RawMeat_Eat</ingestSound>
+      <!-- 原版用它判斷肉的來源（人肉、昆蟲肉、受崇敬的動物） -->
+      <sourceDef>DepthRim_Fish_Medium</sourceDef>
+      <outcomeDoers>
+        <!-- 每次直接食用判定一次，與吃幾份無關；煮成餐點就不會觸發 -->
+        <li Class="DepthRim.IngestionOutcomeDoer_Parasites">
+          <hediffDef>DepthRim_MarineParasites</hediffDef>
+          <chance>0.03</chance>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>2</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+      <li>
+        <compClass>CompHarbingerTreeConsumable</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThoughtDef>
+    <defName>DepthRim_AteRawFishMeat</defName>
+    <thoughtClass>Thought_FoodEaten</thoughtClass>
+    <showBubble>true</showBubble>
+    <icon>Things/Mote/ThoughtSymbol/Food</icon>
+    <durationDays>1</durationDays>
+    <stages>
+      <li>
+        <label>ate fresh raw fish</label>
+        <description>Cold, clean and a little sweet. Fish this fresh doesn't need cooking.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 比照原版 MuscleParasites：不致命，靠反覆照料清除 -->
+  <HediffDef>
+    <defName>DepthRim_MarineParasites</defName>
+    <label>marine parasites</label>
+    <description>Parasitic worms from raw fish, burrowing through the gut and into the muscles. They cause pain, weakness and a lack of coordination. Regular tending eventually clears them out.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <makesSickThought>true</makesSickThought>
+    <tendable>true</tendable>
+    <stages>
+      <li>
+        <painOffset>0.2</painOffset>
+        <statOffsets>
+          <RestFallRateFactor>1</RestFallRateFactor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Manipulation</capacity>
+            <offset>-0.3</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.3</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_TendDuration">
+        <baseTendDurationHours>48</baseTendDurationHours>
+        <disappearsAtTotalTendQuality>3</disappearsAtTotalTendQuality>
+      </li>
+    </comps>
+  </HediffDef>
+
+</Defs>

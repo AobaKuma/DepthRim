@@ -37,6 +37,8 @@ namespace DepthRim_AutoTest
                 (typeof(WorldGenStepDef), "DepthRim_IceOceanTiles", "DepthRim_OceanTiles"),
                 (typeof(GenStepDef), "DepthRim_IceOceanFog", "DepthRim_OceanFog"),
                 (typeof(ThingDef), "DepthRim_BellDavit", "DepthRim_HullCrane"),
+                (typeof(ThingDef), "DepthRim_DivingSuit", "DepthRim_HeavyDiveSuit"),
+                (typeof(RecipeDef), "Make_DepthRim_DivingSuit", "Make_DepthRim_HeavyDiveSuit"),
             })
             {
                 string got = BackCompatibility.BackCompatibleDefName(type, old);

@@ -1,5 +1,5 @@
 """
-產生抗壓水密牆（Textures/Thing/ShipHull.png）風格的斜角貼圖，給 FFF 的 Fortified.SectionLayer_AngledHull 用。
+產生抗壓水密牆（Textures/Things/Building/Linked/DR_ShipHull.png）風格的斜角貼圖，給 FFF 的 Fortified.SectionLayer_AngledHull 用。
 
 做法比照原版重力船斜角船體（SectionLayer_GravshipHull）：每張圖覆蓋 2×2 格，貼在缺口格旁邊，蓋過相鄰兩段船體的端點。
 貼圖不是手繪，而是用 ShipHull 圖集的「偽 3D」量測重畫：
@@ -42,8 +42,8 @@ C_FACE_TOP = 180
 C_FACE_BOT = 220
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-OUT_DIR = os.path.join(ROOT, "Textures", "Thing", "ShipHullAngled")
-ATLAS = os.path.join(ROOT, "Textures", "Thing", "ShipHull.png")
+OUT_DIR = os.path.join(ROOT, "Textures", "Things", "Building", "Linked", "DR_ShipHullAngled")
+ATLAS = os.path.join(ROOT, "Textures", "Things", "Building", "Linked", "DR_ShipHull.png")
 
 PAD = 1              # 畫布四周多留一格：區塊外的牆（往下延伸、斜接下一段）平移上來會進到區塊裡
 N = (2 + 2 * PAD) * CELL * SS

@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 輕型潛水裝備（2026-12-19）：潛水服＋潛水背架＋全罩面鏡，淺海與變溫層用。
+       - 水壓：潛水服 +1（撐到變溫層）。適應值會加在抗性上，所以壓力適應達 1 級的潛水員也能下到深海；海床仍要重型潛水服或更高的適應值。
+       - 供氧：氣瓶在背架上，requiredApparel 要求同時戴全罩面鏡；少了任一件都不能在水中呼吸。
+       - 貼圖：潛水服與背架走原版身體衣物（_體型_方向，useWornGraphicMask 讀 m 遮罩）。遮罩紅色吃衣物顏色。
+         物品圖：背架的氣瓶不染色，遮罩是 DiveRig_m（原版 Graphic_Single 染色後只認 X_m，maskPath 會遺失）；另外兩件整件染色，不需要遮罩。 -->
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>DepthRim_DiveSuit</defName>
+    <label>diving suit</label>
+    <description>A flexible, insulated wetsuit that barely hinders movement. It protects the wearer from the water pressure of the shallows and the thermocline. Divers whose bodies have adapted to pressure can also wear it into the deep sea.\n\nIt has no air supply of its own: wear it with a diving rig and a full-face diving mask.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveSuit/DiveSuit</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/DR_DiveSuit/DiveSuit</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>OnSkin</li>
+        <li>Middle</li>
+      </layers>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>3</weight>
+          <only>(0.36,0.40,0.46)</only>
+        </li>
+        <li>
+          <weight>1</weight>
+          <only>(0.28,0.40,0.56)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <costList>
+      <Cloth>50</Cloth>
+      <Chemfuel>20</Chemfuel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToMake>8000</WorkToMake>
+      <Mass>3</Mass>
+      <Flammability>0.6</Flammability>
+      <ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+      <Insulation_Cold>30</Insulation_Cold>
+      <EquipDelay>4</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <DepthRim_PressureResistance>1</DepthRim_PressureResistance>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisite>DepthRim_UnderwaterSurvival</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>ElectricTailoringBench</li>
+        <li>HandTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="ApparelBase">
+    <defName>DepthRim_DiveRig</defName>
+    <label>diving rig</label>
+    <description>Twin air tanks on a harness with weight pouches. Together with a full-face diving mask it lets the wearer breathe underwater. The tanks refill automatically whenever the wearer is out of the water with the mask on.\n\nIt gives no protection from water pressure.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveRig/DiveRig</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/DR_DiveRig/DiveRig</wornGraphicPath>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <only>(0.50,0.52,0.55)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <costList>
+      <Steel>50</Steel>
+      <Cloth>10</Cloth>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToMake>8000</WorkToMake>
+      <Mass>8</Mass>
+      <Flammability>0.4</Flammability>
+      <EquipDelay>3</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.2</MoveSpeed>
+    </equippedStatOffsets>
+    <comps>
+      <!-- 18 小時；回充倍率 ×15，從空到滿同樣約 1.2 小時（JobDriver_SeekAir.MaxRefillTicks 之內） -->
+      <li Class="DepthRim.CompProperties_DivingAir">
+        <capacityTicks>45000</capacityTicks>
+        <refillPerTick>15</refillPerTick>
+        <requiredApparel>
+          <li>DepthRim_DiveFullMask</li>
+        </requiredApparel>
+      </li>
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>DepthRim_UnderwaterSurvival</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedPack</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>ApparelUtility</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- 面鏡：wornGraphicPath 留空，改由自訂節點依「是否在水中」切換（DepthRim.CompDiveMask）。
+       水中：DiveFullMask；水外：DiveMask（呼吸面罩）＋ DiveGogglesRaised（推到額頭的泳鏡）。 -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>DepthRim_DiveFullMask</defName>
+    <label>full-face diving mask</label>
+    <description>Diving goggles and a breathing mask. It feeds air from a diving rig, and is useless underwater without one. Out of the water, the wearer pushes the goggles up onto the forehead.</description>
+    <techLevel>Industrial</techLevel>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveMask/DiveFullMask</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <renderNodeProperties>
+        <li Class="DepthRim.PawnRenderNodeProperties_DiveMask">
+          <debugLabel>DepthRim dive mask (in water)</debugLabel>
+          <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveMask/DiveFullMask</texPath>
+          <parentTagDef>ApparelHead</parentTagDef>
+          <baseLayer>71</baseLayer>
+          <inWater>true</inWater>
+        </li>
+        <li Class="DepthRim.PawnRenderNodeProperties_DiveMask">
+          <debugLabel>DepthRim dive mask (out of water)</debugLabel>
+          <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveMask/DiveMask</texPath>
+          <parentTagDef>ApparelHead</parentTagDef>
+          <baseLayer>71</baseLayer>
+          <inWater>false</inWater>
+        </li>
+        <li Class="DepthRim.PawnRenderNodeProperties_DiveMask">
+          <debugLabel>DepthRim raised goggles (out of water)</debugLabel>
+          <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveMask/DiveGogglesRaised</texPath>
+          <parentTagDef>ApparelHead</parentTagDef>
+          <baseLayer>72</baseLayer>
+          <inWater>false</inWater>
+        </li>
+      </renderNodeProperties>
+      <!-- 頭髮、鬍子、眼睛照常畫 -->
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <only>(0.50,0.52,0.55)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <costList>
+      <Steel>15</Steel>
+      <Chemfuel>10</Chemfuel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>0.8</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <Insulation_Cold>2</Insulation_Cold>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <comps>
+      <li Class="DepthRim.CompProperties_DiveMask" />
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>DepthRim_UnderwaterSurvival</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedMask</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+  </ThingDef>
+
+</Defs>

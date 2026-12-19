@@ -51,7 +51,7 @@
 - **對 Pawn 的影響**（每 250 ticks 結算）：
   - 涉水減速。
   - 沒入水中（站著 ≥ 75%、躺著 ≥ 30%）又沒有潛水服氧氣時會溺水，約 1 小時致死。
-  - 水下呼吸裝備（`CompDivingAir`）：潛水服 36 小時（每 tick 回充 30）；原版 Odyssey 真空服頭盔配真空服身體（`requiredApparel`）12 小時、不給水壓抗性，只適合淺海。
+  - 水下呼吸裝備（`CompDivingAir`）：重型潛水服 36 小時（每 tick 回充 30）、水壓抗性 +2；輕型的潛水服（抗性 +1）＋潛水背架＋全罩面鏡 18 小時（氣瓶在背架上，要配面鏡），開局物資與跳幫突擊隊員用這套；原版 Odyssey 真空服頭盔配真空服身體（`requiredApparel`）12 小時、不給水壓抗性，只適合淺海。
   - 水壓抗性不足時累積水壓傷害。
 - **Pawn 水位渲染**（`PawnWaterRendering`）：在水中時，每個渲染節點的材質換成原版 CutoutComplex 著色器，配一張垂直漸層遮罩。水線以上是遮罩紅色（主色 = 原色），水線以下是綠色（第二色 = 原色 × 水色）。人形身體節點約佔全身高度 0–72%、頭部約 62–100%；躺著時水位到 30% 就整個上色。不需要自訂著色器。
   - 限制：雙色衣物在水中會失去第二色；遮罩顏色慣例（紅 = 主色）要進遊戲確認。
@@ -238,7 +238,7 @@
 
 | 類別 | 項目 | 功能 |
 |---|---|---|
-| 結構 | 船體平台（`DepthRim_HullPlatform`，已實作） | 潛艇的基礎甲板，比照 DMSE 軌道平台：只能鋪在帶 `DepthRim_HullBase` 承載力的地形上（水下地圖的深淵、海面地圖的開放海面、海床，2026-11-13 起）。海面地圖上它浮在水面，不需要平台支柱：側面只畫 `seaSurfaceFreeboard`（0.5 格）的乾舷，海面遮罩記在 b 通道，著色器把它的影子與水線白沫畫在甲板下 0.5 格（`_Hull`），不像海上平台高出海面 14.1 格。其餘照舊：承載 Heavy（水密隔牆與水密艙門都能蓋）、邊框與下方側面由 `SectionLayer_HullPlatformProps` 畫（比照 Odyssey 的 `SectionLayer_SubstructureProps`，貼圖 `Textures/Thing/DR_LightPlatform`，路徑在 `HullPlatformPropsExtension`）：側面只畫進深淵格，往下第二格是實地時只畫上半。不用原版 `spaceEdgeGraphicData`，因為原版側面一律畫滿兩格、靠地形蓋掉落在實地上的部分，和不透明的深淵背景互相衝突。拆除沿用 DMSE 的「拆除平台」，海洋層上拆完露出深淵（DMSE 讀海洋層 `TransferEnvironmentExtension` 的 `voidTerrain`），返還一半鋼材。**2026-11-19：加上原版深水**——`WaterOceanDeep`／`WaterOceanShallow` 也帶 `DepthRim_HullBase`，所以船體平台可以鋪在原版海岸地圖的海灣裡；離港後那幾格要鋪回原本的水域地形，不是太空（§4.9） |
+| 結構 | 船體平台（`DepthRim_HullPlatform`，已實作） | 潛艇的基礎甲板，比照 DMSE 軌道平台：只能鋪在帶 `DepthRim_HullBase` 承載力的地形上（水下地圖的深淵、海面地圖的開放海面、海床，2026-11-13 起）。海面地圖上它浮在水面，不需要平台支柱：側面只畫 `seaSurfaceFreeboard`（0.5 格）的乾舷，海面遮罩記在 b 通道，著色器把它的影子與水線白沫畫在甲板下 0.5 格（`_Hull`），不像海上平台高出海面 14.1 格。其餘照舊：承載 Heavy（水密隔牆與水密艙門都能蓋）、邊框與下方側面由 `SectionLayer_HullPlatformProps` 畫（比照 Odyssey 的 `SectionLayer_SubstructureProps`，貼圖 `Textures/Terrain/Surfaces/DR_LightPlatform`，路徑在 `HullPlatformPropsExtension`）：側面只畫進深淵格，往下第二格是實地時只畫上半。不用原版 `spaceEdgeGraphicData`，因為原版側面一律畫滿兩格、靠地形蓋掉落在實地上的部分，和不透明的深淵背景互相衝突。拆除沿用 DMSE 的「拆除平台」，海洋層上拆完露出深淵（DMSE 讀海洋層 `TransferEnvironmentExtension` 的 `voidTerrain`），返還一半鋼材。**2026-11-19：加上原版深水**——`WaterOceanDeep`／`WaterOceanShallow` 也帶 `DepthRim_HullBase`，所以船體平台可以鋪在原版海岸地圖的海灣裡；離港後那幾格要鋪回原本的水域地形，不是太空（§4.9） |
 | 結構 | 水密隔牆 | 船殼不分等級，水密隔牆可撐到淵底；水壓損傷依牆兩側壓力差判定（§5.1） |
 | 結構 | 水密艙門 / 隔艙 | 把進水限制在單一艙室 |
 | 動力 | 反應爐 / 電池組 | 推進、照明、維生 |
@@ -283,7 +283,7 @@
 
 **海底採樣器**（`DR_SeafloorSampler`，2×1，水下生存解鎖，`1.7/Defs/Buildings/SeafloorSampler.xml`）：海底研究點數的唯一來源。只能蓋在海洋地圖、緊貼（含斜角）冷泉、海底火山或熱液泉。通電時每天 360 點（乘難度研究速度）經 `Fortified.KnowledgeUtility.AddKnowledge` 注入海底研究；每處冷泉 1200、海底火山 2500、熱液泉 1200 點，採完就停（同一地標旁多台共用），會自動換到旁邊另一個還有剩的地標。沒有可推進的海底研究或沒東西可採時只吃 20 W 待機電力。剩餘量記在 `MapComponent_SeafloorResearch`（熱液泉是原版間歇泉，所以不用 FFF 的 CompOccultechSource）。冷泉（`DR_ColdSeep`，`Ocean_ColdSeep.xml`）每張淺海／變溫層地圖 2~3 處，讓只有升降井的前期也拿得到海底研究。貼圖暫借原版大型引擎缸體與蒸汽間歇泉。
 
-**洋流發電機**（`DR_OceanCurrentTurbine`，3×3，水下生存解鎖，`1.7/Defs/Buildings/OceanCurrentTurbine.xml`）：水下版的風力發電機。建築佔的 9 格每一格水位都要至少 0.5 才會運轉，抽乾的艙室或陸地上輸出 0 W（檢視面板會寫原因）。額定 2500 W，滿流時最多 1.4 倍（3500 W）。輸出＝額定 × 洋流強度 × 通道倍率（`OceanCurrentMath`，每 250 ticks 重算）：強度看水深層級（淺海 1、變溫層 0.85、深海 0.7、海床 0.55）、天氣（越深越不受風浪影響，各層受影響的比例 0.8／0.5／0.3／0.15，暴風最多 +35%）、潮汐漲落（5000 ticks 一輪的 ±15%，相位由 `thingIDNumber` 決定，整排發電機不會同步起伏）。建築前後各 2 格是水流通道（比照原版風力發電機的風道），每被牆、石頭、其他建築或乾掉的格子擋住一格就 −20%，最低剩 20%；放置時畫出通道，被擋住時滑鼠旁直接顯示會少幾 %。貼圖是四向的管狀水輪（`Textures/Thing/DR_CurrentTurbine`，由 `.tmp/make_current_turbine.py` 產生），頂端有發電量條。
+**洋流發電機**（`DR_OceanCurrentTurbine`，3×3，水下生存解鎖，`1.7/Defs/Buildings/OceanCurrentTurbine.xml`）：水下版的風力發電機。建築佔的 9 格每一格水位都要至少 0.5 才會運轉，抽乾的艙室或陸地上輸出 0 W（檢視面板會寫原因）。額定 2500 W，滿流時最多 1.4 倍（3500 W）。輸出＝額定 × 洋流強度 × 通道倍率（`OceanCurrentMath`，每 250 ticks 重算）：強度看水深層級（淺海 1、變溫層 0.85、深海 0.7、海床 0.55）、天氣（越深越不受風浪影響，各層受影響的比例 0.8／0.5／0.3／0.15，暴風最多 +35%）、潮汐漲落（5000 ticks 一輪的 ±15%，相位由 `thingIDNumber` 決定，整排發電機不會同步起伏）。建築前後各 2 格是水流通道（比照原版風力發電機的風道），每被牆、石頭、其他建築或乾掉的格子擋住一格就 −20%，最低剩 20%；放置時畫出通道，被擋住時滑鼠旁直接顯示會少幾 %。貼圖是四向的管狀水輪（`Textures/Things/Building/Power/DR_CurrentTurbine`，由 `.tmp/make_current_turbine.py` 產生），頂端有發電量條。
 
 **水下不能用風力發電**（`1.7/Patches/Power_WindTurbineUnderwater.xml`＋`Power/Patch_WindTurbineUnderwater.cs`）：水下地圖（`FloodingUtility.IsWaterMap`）上原版風力發電機（`CompPowerPlantWind`）的輸出固定 0、不畫扇葉與發電量條，檢視面板用紅字寫明水下沒有風；放置時（`PlaceWorker_NoWindUnderwater`）直接擋下，不用蓋了才知道。海面地圖（浮在海上的平台）不算水下地圖，風力發電照常。兩個補丁都不改原版 Def 的數值，只在水下地圖生效。
 
@@ -484,7 +484,7 @@
 - 實作上艇是 `Building_BoardingCraft`，乘員與容器直接掛奧德賽穿梭機的 `CompShuttle`＋`CompTransporter`（`DepthRim.CompUnderwaterShuttle`／`CompUnderwaterTransporter`）：玩家艇的登艇選單、載入清單、艇上內容物都走原版；敵方襲擊者仍走 lord 的 `JobDriver_BoardCraft`。艇自己的海路航行、水下切殼、回程與遭遇對話留在 `Building_BoardingCraft`。
 
 ### 6.3 下錨時的襲擊（淺海 / 海床）
-- 突擊艇不直接穿入船艙，而是降落在海床上，放下**穿重型潛水服的海盜突擊隊員**。
+- 突擊艇不直接穿入船艙，而是降落在海床上，放下**穿輕型潛水裝備的海盜突擊隊員**（守在海盜潛艇上的船員穿重型潛水服）。
 - 突擊隊員從艙外推進，可能攻擊外殼（造成受損進水，甚至破口）或嘗試從氣閘 / 對接艙門突入。
 - 出艙作業中的殖民者會直接暴露在交戰中，所以下錨時的出艙安排本身就有風險。
 - 撤退時，突擊隊員回到海床上的突擊艇脫離。

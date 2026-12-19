@@ -16,7 +16,7 @@
     <label>surface thruster</label>
     <description>A diesel-electric propeller pod for a ship sailing on the surface. It runs on the batteries aboard while the ship is under way. It does nothing underwater: a submarine needs underwater thrusters to move once it has dived.</description>
     <graphicData>
-      <texPath>Thing/DR_Thruster/Thruster</texPath>
+      <texPath>Things/Building/Ship/DR_Thruster/Thruster</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3,4)</drawSize>
     </graphicData>

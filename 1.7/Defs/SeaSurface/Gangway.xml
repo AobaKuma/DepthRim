@@ -18,7 +18,7 @@
     <label>retractable gangway</label>
     <description>A folding steel walkway on the edge of a floating deck. When extended, it reaches across open sea to the next deck in front of it.</description>
     <graphicData>
-      <texPath>Thing/DR_RopeAnchor</texPath>
+      <texPath>Things/Building/Misc/DR_RopeAnchor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2,2)</drawSize>
       <color>(170,180,190)</color>
