@@ -14,6 +14,7 @@ namespace DepthRim
     /// <para><b>Def 沒有定義的參數</b>（B.4 的全域值）在這裡以常數提供：<c>_FogAlpha</c>、<c>_LightMin</c>、
     /// <c>_LightMax</c>、<c>_LightTint</c>、<c>_RippleContrast</c>、<c>_RippleSpeed</c>、光紋顏色。</para>
     /// </summary>
+    [StaticConstructorOnStartup]
     public static class WaterTierMaterials
     {
         public const int TierCount = 4;

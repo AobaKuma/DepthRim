@@ -310,6 +310,7 @@ namespace DepthRim
         }
     }
 
+    [StaticConstructorOnStartup]
     public static class DiveBellDraw
     {
         private static Material cableMat;

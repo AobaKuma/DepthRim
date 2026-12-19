@@ -13,6 +13,7 @@ namespace DepthRim
     /// g = 光照（與水面同一套 <see cref="WaterLight.At"/>）。迷霧格不畫——迷霧由原版覆蓋，
     /// 深淵不該洩漏迷霧底下的資訊。</para>
     /// </summary>
+    [StaticConstructorOnStartup]
     public class SectionLayer_AbyssBackdrop : SectionLayer
     {
         /// <summary>離崖壁幾格以內算「還看得到崖壁」。</summary>

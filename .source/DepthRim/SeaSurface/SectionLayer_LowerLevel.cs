@@ -8,6 +8,7 @@ using Verse;
 
 namespace DepthRim
 {
+    [StaticConstructorOnStartup]
     public class SectionLayer_LowerLevel : SectionLayer
     {
         /// <summary>遠在下方的東西略暗、略偏藍。</summary>

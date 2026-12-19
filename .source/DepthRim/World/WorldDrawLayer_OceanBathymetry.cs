@@ -62,6 +62,7 @@ namespace DepthRim
     /// 頂點顏色取「共用這個頂點的所有格子」的平均深度，所以格子之間是平滑的漸層，而不是一格一格的色塊。
     /// 只在選到海洋層時畫（理由同 <see cref="WorldDrawLayer_OceanTerrain"/>）；不建碰撞體，滑鼠選格交給地形層。
     /// </summary>
+    [StaticConstructorOnStartup]
     public class WorldDrawLayer_OceanBathymetry : WorldDrawLayer
     {
         /// <summary>在地形（3500）之後、海丘圖示（3510）之前。</summary>

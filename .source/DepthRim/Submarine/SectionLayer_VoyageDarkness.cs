@@ -13,6 +13,7 @@ namespace DepthRim
     ///
     /// <para>船體格：不是深淵的地形、有屋頂、或有建築。頂點 a = 四個相鄰格離船體距離平均後的覆蓋程度。</para>
     /// </summary>
+    [StaticConstructorOnStartup]
     public class SectionLayer_VoyageDarkness : SectionLayer
     {
         private static readonly Vector3[] CornerOffsets =
