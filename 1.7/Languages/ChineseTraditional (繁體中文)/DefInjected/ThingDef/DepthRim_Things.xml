@@ -17,11 +17,16 @@
   <DepthRim_HeavyDiveSuit.label>重型潛水服</DepthRim_HeavyDiveSuit.label>
   <DepthRim_HeavyDiveSuit.description>密封隔熱的重型潛水服，附整合式氧氣瓶。讓穿著者能夠在惡劣的水下環境活下來，但笨重遲緩。離開水面時氧氣瓶會自動回充。</DepthRim_HeavyDiveSuit.description>
   <DepthRim_DiveSuit.label>潛水服</DepthRim_DiveSuit.label>
-  <DepthRim_DiveSuit.description>柔軟保暖的濕式潛水服，幾乎不妨礙行動。能抵擋淺海與變溫層的水壓；身體已適應壓力的潛水員也能穿著它下到深海。\n\n本身沒有供氧，需要搭配潛水背架與全罩式潛水面鏡。</DepthRim_DiveSuit.description>
+  <DepthRim_DiveSuit.description>柔軟保暖的濕式潛水服，幾乎不妨礙行動。能抵擋淺海與變溫層的水壓；身體已適應壓力的潛水員也能穿著它下到深海。\n\n本身沒有供氧，需要搭配潛水背架，以及全罩式潛水面鏡或裝甲潛水頭盔。</DepthRim_DiveSuit.description>
   <DepthRim_DiveRig.label>潛水背架</DepthRim_DiveRig.label>
-  <DepthRim_DiveRig.description>裝有雙氣瓶與配重袋的背架。搭配全罩式潛水面鏡就能在水下呼吸。戴著面鏡離開水面時氣瓶會自動回充。\n\n不提供任何水壓防護。</DepthRim_DiveRig.description>
+  <DepthRim_DiveRig.description>裝有雙氣瓶與配重袋的背架。搭配全罩式潛水面鏡或裝甲潛水頭盔就能在水下呼吸。戴著面鏡或頭盔離開水面時氣瓶會自動回充。\n\n不提供任何水壓防護。</DepthRim_DiveRig.description>
   <DepthRim_DiveFullMask.label>全罩式潛水面鏡</DepthRim_DiveFullMask.label>
   <DepthRim_DiveFullMask.description>由泳鏡與呼吸面罩組成，從潛水背架取得空氣；沒有背架時在水下毫無用處。離開水面後，穿戴者會把泳鏡推到額頭上。</DepthRim_DiveFullMask.description>
+  <DepthRim_FullHelmet.label>裝甲潛水頭盔</DepthRim_FullHelmet.label>
+  <DepthRim_FullHelmet.description>密封的潛水頭盔，配有裝甲面板與兩個呼吸濾罐，從潛水背架取得空氣；沒有背架時在水下毫無用處。比全罩式潛水面鏡沉重，但擋得住子彈，濾罐在水面上也能過濾有毒空氣。</DepthRim_FullHelmet.description>
+  <DepthRim_WraithVeil.label>幽影面紗</DepthRim_WraithVeil.label>
+  <DepthRim_WraithVeil.description>披在頭部與肩膀上的偽裝網，是趁夜從海裡摸上來的襲擊者的最愛。它會打散穿戴者的輪廓，讓人在近身戰中難以捉摸，可以罩在潛水面鏡或頭盔外面。網子會妨礙瞄準。</DepthRim_WraithVeil.description>
+  <DepthRim_SeaDisturbance.label>水面異動</DepthRim_SeaDisturbance.label>
 
   <DepthRim_PressureHullWall.label>抗壓水密牆</DepthRim_PressureHullWall.label>
   <DepthRim_PressureHullWall.description>由鋼鐵與塑鋼構成的厚實肋牆，具有極高的抗壓性與耐久用來擋住海水。即使受損也幾乎不滲水。</DepthRim_PressureHullWall.description>

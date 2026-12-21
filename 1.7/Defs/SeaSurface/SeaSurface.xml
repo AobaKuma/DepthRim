@@ -478,6 +478,9 @@ Build it on open sea beside a floating platform.</description>
     <description>A platform on the open sea.</description>
     <worldObjectClass>DepthRim.WorldObject_SeaSurfaceSite</worldObjectClass>
     <mapGenerator>DepthRim_SeaSurface</mapGenerator>
+    <IncidentTargetTags>
+      <li>DepthRim_SeaSurfaceMap</li>
+    </IncidentTargetTags>
     <canBePlayerHome>true</canBePlayerHome>
     <useDynamicDrawer>true</useDynamicDrawer>
     <!-- 拉近時原版 WorldObject.Draw 畫的是 texture（沒設就什麼都不畫）；拉遠才換成 expandingIconTexture。 -->

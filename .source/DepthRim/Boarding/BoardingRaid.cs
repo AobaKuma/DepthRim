@@ -142,13 +142,16 @@ namespace DepthRim
 
         private static readonly string[] HeavyDivingGear = { "DepthRim_HeavyDiveSuit" };
 
+        /// <summary>兒童穿不下潛水服，改穿兒童真空服（Odyssey 是必要相依；有兒童就有 Biotech）。</summary>
+        private static readonly string[] ChildDivingGear = { "Apparel_VacsuitChildren", "Apparel_VacsuitHelmet" };
+
         /// <summary>
         /// 水下的敵人都穿潛水裝備（艙外是開放水域）。跳幫突擊隊員穿輕型的潛水服、背架與面鏡——其他陣營視為已適應當地水壓，
         /// 深海也撐得住；<paramref name="heavy"/> = 重型潛水服（守在海盜潛艇上的船員）。
         /// </summary>
         public static void GiveDivingGear(Pawn pawn, bool heavy = false)
         {
-            if (pawn.apparel == null || !pawn.RaceProps.Humanlike)
+            if (pawn.apparel == null || !pawn.RaceProps.Humanlike || pawn.DevelopmentalStage.Baby())
             {
                 return;
             }
@@ -157,13 +160,42 @@ namespace DepthRim
             {
                 return;
             }
-            foreach (string defName in heavy ? HeavyDivingGear : LightDivingGear)
+            string[] set = pawn.DevelopmentalStage.Child() ? ChildDivingGear : heavy ? HeavyDivingGear : LightDivingGear;
+            foreach (string defName in set)
             {
                 ThingDef def = DefDatabase<ThingDef>.GetNamed(defName);
                 Apparel gear = (Apparel)ThingMaker.MakeThing(def, def.MadeFromStuff ? GenStuff.DefaultStuffFor(def) : null);
                 pawn.apparel.Wear(gear, dropReplacedApparel: false);
             }
         }
+
+        /// <summary>從海裡浮現的襲擊者：輕型潛水裝備，部分人把面鏡換成裝甲潛水頭盔、披上幽影面紗。</summary>
+        public static void GiveEmergenceGear(Pawn pawn)
+        {
+            // 海盜水鬼的裝備由 PawnKindDef 配好了
+            if (CompDivingAir.WornBy(pawn) != null)
+            {
+                return;
+            }
+            GiveDivingGear(pawn);
+            if (pawn.apparel == null || !pawn.RaceProps.Humanlike || !pawn.DevelopmentalStage.Adult())
+            {
+                return;
+            }
+            // 只換掉 DepthRim 的面鏡；穿原版真空服的人頭盔是氣密的一部分，不能換
+            if (Rand.Chance(EmergenceHelmetChance) && pawn.apparel.WornApparel.Any(a => a.def.defName == "DepthRim_DiveFullMask"))
+            {
+                pawn.apparel.Wear((Apparel)ThingMaker.MakeThing(SeaEmergenceDefOf.DepthRim_FullHelmet), dropReplacedApparel: false);
+            }
+            if (Rand.Chance(EmergenceVeilChance))
+            {
+                pawn.apparel.Wear((Apparel)ThingMaker.MakeThing(SeaEmergenceDefOf.DepthRim_WraithVeil), dropReplacedApparel: false);
+            }
+        }
+
+        public const float EmergenceHelmetChance = 0.5f;
+
+        public const float EmergenceVeilChance = 0.6f;
 
         /// <summary>適合跳幫的敵方：敵對、有人形、工業以上、組得出戰鬥隊。</summary>
         public static bool TryFindRaidFaction(float points, out Faction faction)

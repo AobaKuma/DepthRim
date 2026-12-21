@@ -15,6 +15,15 @@
           <li>DepthRim_OceanMap</li>
         </allowedTargetTags>
       </li>
+      <!-- 水中浮現襲擊：海面地圖的水面層（平台層不會被打） -->
+      <li Class="StorytellerCompProperties_SingleMTB">
+        <incident>DepthRim_SeaEmergenceRaid</incident>
+        <mtbDays>14</mtbDays>
+        <minDaysPassed>10</minDaysPassed>
+        <allowedTargetTags>
+          <li>DepthRim_SeaSurfaceMap</li>
+        </allowedTargetTags>
+      </li>
     </value>
   </Operation>
 

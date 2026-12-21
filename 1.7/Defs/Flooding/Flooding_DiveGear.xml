@@ -3,14 +3,14 @@
 
   <!-- 輕型潛水裝備（2026-12-19）：潛水服＋潛水背架＋全罩面鏡，淺海與變溫層用。
        - 水壓：潛水服 +1（撐到變溫層）。適應值會加在抗性上，所以壓力適應達 1 級的潛水員也能下到深海；海床仍要重型潛水服或更高的適應值。
-       - 供氧：氣瓶在背架上，requiredApparel 要求同時戴全罩面鏡；少了任一件都不能在水中呼吸。
+       - 供氧：氣瓶在背架上，requiredApparel 要求同時戴全罩面鏡或裝甲潛水頭盔（擇一）；少了任一件都不能在水中呼吸。
        - 貼圖：潛水服與背架走原版身體衣物（_體型_方向，useWornGraphicMask 讀 m 遮罩）。遮罩紅色吃衣物顏色。
          物品圖：背架的氣瓶不染色，遮罩是 DiveRig_m（原版 Graphic_Single 染色後只認 X_m，maskPath 會遺失）；另外兩件整件染色，不需要遮罩。 -->
 
   <ThingDef ParentName="ApparelBase">
     <defName>DepthRim_DiveSuit</defName>
     <label>diving suit</label>
-    <description>A flexible, insulated wetsuit that barely hinders movement. It protects the wearer from the water pressure of the shallows and the thermocline. Divers whose bodies have adapted to pressure can also wear it into the deep sea.\n\nIt has no air supply of its own: wear it with a diving rig and a full-face diving mask.</description>
+    <description>A flexible, insulated wetsuit that barely hinders movement. It protects the wearer from the water pressure of the shallows and the thermocline. Divers whose bodies have adapted to pressure can also wear it into the deep sea.\n\nIt has no air supply of its own: wear it with a diving rig and a full-face diving mask or an armored diving helmet.</description>
     <techLevel>Industrial</techLevel>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveSuit/DiveSuit</texPath>
@@ -82,7 +82,7 @@
   <ThingDef ParentName="ApparelBase">
     <defName>DepthRim_DiveRig</defName>
     <label>diving rig</label>
-    <description>Twin air tanks on a harness with weight pouches. Together with a full-face diving mask it lets the wearer breathe underwater. The tanks refill automatically whenever the wearer is out of the water with the mask on.\n\nIt gives no protection from water pressure.</description>
+    <description>Twin air tanks on a harness with weight pouches. Together with a full-face diving mask or an armored diving helmet it lets the wearer breathe underwater. The tanks refill automatically whenever the wearer is out of the water with the mask or helmet on.\n\nIt gives no protection from water pressure.</description>
     <techLevel>Industrial</techLevel>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/DR_DiveRig/DiveRig</texPath>
@@ -131,6 +131,7 @@
         <refillPerTick>15</refillPerTick>
         <requiredApparel>
           <li>DepthRim_DiveFullMask</li>
+          <li>DepthRim_FullHelmet</li>
         </requiredApparel>
       </li>
     </comps>
@@ -238,6 +239,166 @@
     </recipeMaker>
     <thingCategories>
       <li>ArmorHeadgear</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- 裝甲潛水頭盔（2026-12-21）：全罩面鏡的戰鬥版，同樣接背架供氣；和面鏡同一層，只能擇一。
+       貼圖沒有遮罩，整件吃衣物顏色；頭髮、鬍子、眼睛由 FullHead 自動隱藏。 -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>DepthRim_FullHelmet</defName>
+    <label>armored diving helmet</label>
+    <description>A sealed diving helmet with an armored faceplate and twin respirator canisters. It feeds air from a diving rig, and is useless underwater without one. Heavier than a full-face diving mask, but it stops bullets, and its canisters filter bad air above the surface.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/DR_FullHelmet/FullHelmet_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/DR_FullHelmet/FullHelmet</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <useDeflectMetalEffect>true</useDeflectMetalEffect>
+      <tags>
+        <li>DepthRim_FrogmanHelmet</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>3</weight>
+          <only>(0.50,0.52,0.55)</only>
+        </li>
+        <li>
+          <weight>1</weight>
+          <only>(0.36,0.42,0.46)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <costList>
+      <Steel>50</Steel>
+      <Plasteel>10</Plasteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToMake>14000</WorkToMake>
+      <Mass>2.5</Mass>
+      <Flammability>0.3</Flammability>
+      <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+      <Insulation_Cold>4</Insulation_Cold>
+      <EquipDelay>3</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.05</MoveSpeed>
+      <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisite>DepthRim_UnderwaterCombat</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedMask</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <skillRequirements>
+        <Crafting>5</Crafting>
+      </skillRequirements>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>ArmorHeadgear</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- 幽影面紗（2026-12-21）：披在頭上的偽裝網。用 EyeCover 層，所以能罩在面鏡或頭盔外面；
+       圖層固定在面鏡的自訂節點（71、72）之上，背面在潛水背架（Shell 北面 88）之上。 -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>DepthRim_WraithVeil</defName>
+    <label>wraith veil</label>
+    <description>Camouflage netting draped over the head and shoulders, favored by raiders who rise out of the sea at night. It breaks up the wearer's outline, making them hard to pin down in close combat, and can be worn over a diving mask or a helmet. The mesh gets in the way when aiming.</description>
+    <techLevel>Industrial</techLevel>
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/DR_WraithVeil/WraithVeil_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <apparel>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/DR_WraithVeil/WraithVeil</wornGraphicPath>
+      <drawData>
+        <defaultData>
+          <layer>76</layer>
+        </defaultData>
+        <dataNorth>
+          <layer>89</layer>
+        </dataNorth>
+      </drawData>
+      <layers>
+        <li>EyeCover</li>
+      </layers>
+      <tags>
+        <li>DepthRim_FrogmanVeil</li>
+      </tags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>3</weight>
+          <only>(0.42,0.50,0.50)</only>
+        </li>
+        <li>
+          <weight>1</weight>
+          <only>(0.46,0.48,0.38)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <costList>
+      <Cloth>35</Cloth>
+    </costList>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <WorkToMake>3500</WorkToMake>
+      <Mass>0.6</Mass>
+      <Flammability>0.8</Flammability>
+      <Insulation_Cold>3</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MeleeDodgeChance>5</MeleeDodgeChance>
+      <ShootingAccuracyPawn>-1</ShootingAccuracyPawn>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisite>DepthRim_UnderwaterCombat</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Tailor</effectWorking>
+      <soundWorking>Recipe_Tailor</soundWorking>
+      <recipeUsers>
+        <li>ElectricTailoringBench</li>
+        <li>HandTailoringBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>ApparelMisc</li>
     </thingCategories>
   </ThingDef>
 

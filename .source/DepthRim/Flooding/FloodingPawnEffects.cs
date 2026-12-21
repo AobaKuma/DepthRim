@@ -138,6 +138,13 @@ namespace DepthRim
             {
                 return;
             }
+            // 和平訪客不會自己找地方補氣：氣量降到下限就不再扣（停留加上進出場可能超過氣瓶的容量，兒童真空服只有 30000 ticks）。
+            // 他們帶來的動物（訪客商人的貨、其他模組的馱獸）穿不了裝備，視為由隊伍供氧。
+            if (ArrivalDivingGear.IsPeacefulVisitor(pawn)
+                && (pawn.RaceProps.Animal || (air != null && air.AirPercent <= MinAirToLeave)))
+            {
+                return;
+            }
             if (air != null && air.TryConsume(MapComponent_Flooding.UpdateInterval, genes.airUseFactor))
             {
                 FloodingAudio.PlayDiverBreath(pawn, air);

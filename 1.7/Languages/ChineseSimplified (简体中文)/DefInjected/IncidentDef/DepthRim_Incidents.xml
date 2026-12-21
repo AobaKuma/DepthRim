@@ -11,4 +11,5 @@
   <DepthRim_PirateSubmarine.letterLabel>海盗潜艇</DepthRim_PirateSubmarine.letterLabel>
   <DepthRim_PirateSubmarine.letterText>声呐员报告：一艘海盗潜艇在{0}附近的航道上巡弋，会不间断地发射鱼雷。\n\n用鱼雷反击，或者派穿梭艇进行跳帮突袭。</DepthRim_PirateSubmarine.letterText>
   <DepthRim_FishSchool.label>鱼群</DepthRim_FishSchool.label>
+  <DepthRim_SeaEmergenceRaid.label>水中浮现袭击</DepthRim_SeaEmergenceRaid.label>
 </LanguageData>

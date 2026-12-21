@@ -6,13 +6,15 @@
   the scenario by itself, runs the checks, writes the report and quits.
 
   Report: .source\DepthRim.AutoTest\bin\run\DepthRim_AutoTest_Report.txt
-  Usage:  powershell -ExecutionPolicy Bypass -File .source\DepthRim.AutoTest\run_autotest.ps1 [-Seed abc] [-TimeoutMinutes 15] [-Only wreck]
+  Usage:  powershell -ExecutionPolicy Bypass -File .source\DepthRim.AutoTest\run_autotest.ps1 [-Seed abc] [-TimeoutMinutes 15] [-Only wreck] [-CE]
+  -CE also loads Combat Extended, to check the 1.7/CE patches.
 #>
 param(
     [string]$Seed = "depthrimautotest",
     [int]$TimeoutMinutes = 15,
     [string]$Only = "",
-    [switch]$NoModBuild
+    [switch]$NoModBuild,
+    [switch]$CE
 )
 
 $ErrorActionPreference = 'Stop'
@@ -55,6 +57,7 @@ $mods = @(
     'aoba.framework', 'aoba.deadmanswitch.core', 'aoba.deadmanswitch.expedition',
     'depthrim.core', 'depthrim.autotest'
 )
+if ($CE) { $mods = $mods[0..6] + 'ceteam.combatextended' + $mods[7..($mods.Count - 1)] }
 $dlcs = @('ludeon.rimworld.royalty', 'ludeon.rimworld.ideology', 'ludeon.rimworld.biotech', 'ludeon.rimworld.anomaly', 'ludeon.rimworld.odyssey')
 
 $xml = @('<?xml version="1.0" encoding="utf-8"?>', '<ModsConfigData>', "  <version>$version</version>", '  <activeMods>')

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- 潛水裝備的 CE 數值。CE 的護甲單位是毫米（RHA）與 MPa，不是原版的百分比；沒有補丁時護甲等於零，
+       而且 CE 的自動補丁只看 Bulk／WornBulk 有沒有值，套不套用取決於玩家設定。
+       對照：CE 的太空衣 3.5／7、複合頭盔 8／12、偵察頭盔 12／26。 -->
+
+  <!-- ========== 潛水服：布料等級 ========== -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveSuit"]/statBases</xpath>
+    <value>
+      <Bulk>8</Bulk>
+      <WornBulk>3</WornBulk>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveSuit"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveSuit"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveSuit"]</xpath>
+    <value>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isSoftArmor>true</isSoftArmor>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ========== 潛水背架：比照噴射背包，氣瓶較大。微量護甲避免中彈時跳出缺護甲的警告（同 CE 防毒面具） ========== -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveRig"]/statBases</xpath>
+    <value>
+      <Bulk>10</Bulk>
+      <WornBulk>4</WornBulk>
+      <ArmorRating_Sharp>0.01</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.01</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <!-- 背帶上的袋子：整套潛水裝備加水下步槍會佔滿 CE 的基本攜帶體積（20），不補就一發備彈都帶不了 -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveRig"]/equippedStatOffsets</xpath>
+    <value>
+      <CarryBulk>8</CarryBulk>
+    </value>
+  </Operation>
+
+  <!-- ========== 全罩面鏡：隔絕煙霧，幾乎不擋子彈 ========== -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveFullMask"]/statBases</xpath>
+    <value>
+      <Bulk>3</Bulk>
+      <WornBulk>1</WornBulk>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveFullMask"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveFullMask"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveFullMask"]</xpath>
+    <value>
+      <equippedStatOffsets>
+        <SmokeSensitivity>-1</SmokeSensitivity>
+      </equippedStatOffsets>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_DiveFullMask"]</xpath>
+    <value>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isSoftArmor>true</isSoftArmor>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ========== 裝甲潛水頭盔：介於複合頭盔與偵察頭盔之間；全罩式，不能再疊防毒面具 ========== -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/statBases</xpath>
+    <value>
+      <Bulk>5</Bulk>
+      <WornBulk>1</WornBulk>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/statBases/Mass</xpath>
+    <value>
+      <Mass>3.5</Mass>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>10</ArmorRating_Sharp>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>18</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/costList/Plasteel</xpath>
+    <value>
+      <Plasteel>20</Plasteel>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/equippedStatOffsets</xpath>
+    <value>
+      <SmokeSensitivity>-1</SmokeSensitivity>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]/apparel/layers</xpath>
+    <value>
+      <li>OnHead</li>
+      <li>StrappedHead</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_FullHelmet"]</xpath>
+    <value>
+      <li Class="CombatExtended.PartialArmorExt">
+        <stats>
+          <li>
+            <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+            <parts>
+              <li>Eye</li>
+            </parts>
+          </li>
+          <li>
+            <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+            <parts>
+              <li>Eye</li>
+            </parts>
+          </li>
+          <li>
+            <ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+            <parts>
+              <li>Nose</li>
+              <li>Jaw</li>
+            </parts>
+          </li>
+          <li>
+            <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+            <parts>
+              <li>Nose</li>
+              <li>Jaw</li>
+            </parts>
+          </li>
+        </stats>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ========== 幽影面紗：CE 的閃避是 0～1 的倍率（原版的 +5 會直接頂到上限），武器操控每級射擊 0.2 ========== -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_WraithVeil"]/statBases</xpath>
+    <value>
+      <Bulk>1</Bulk>
+      <WornBulk>0.5</WornBulk>
+      <ArmorRating_Sharp>0.01</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.01</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_WraithVeil"]/equippedStatOffsets/MeleeDodgeChance</xpath>
+    <value>
+      <MeleeDodgeChance>0.25</MeleeDodgeChance>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_WraithVeil"]/equippedStatOffsets/ShootingAccuracyPawn</xpath>
+    <value>
+      <ShootingAccuracyPawn>-0.2</ShootingAccuracyPawn>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_WraithVeil"]</xpath>
+    <value>
+      <li Class="CombatExtended.ApparelDefExtension">
+        <isSoftArmor>true</isSoftArmor>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ========== 重型潛水服：比太空衣厚重；密封式，連手腳一起保護 ========== -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_HeavyDiveSuit"]/statBases</xpath>
+    <value>
+      <Bulk>80</Bulk>
+      <WornBulk>12</WornBulk>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_HeavyDiveSuit"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>5</ArmorRating_Sharp>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_HeavyDiveSuit"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>12</ArmorRating_Blunt>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_HeavyDiveSuit"]/equippedStatOffsets</xpath>
+    <value>
+      <MeleeDodgeChance>-0.15</MeleeDodgeChance>
+      <SmokeSensitivity>-1</SmokeSensitivity>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DepthRim_HeavyDiveSuit"]/apparel/bodyPartGroups</xpath>
+    <value>
+      <li>Hands</li>
+      <li>Feet</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="DepthRim_HeavyDiveSuit"]</xpath>
+    <value>
+      <li Class="CombatExtended.PartialArmorExt">
+        <stats>
+          <li>
+            <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+            <parts>
+              <li>Eye</li>
+            </parts>
+          </li>
+          <li>
+            <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+            <parts>
+              <li>Eye</li>
+            </parts>
+          </li>
+          <li>
+            <ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+            <parts>
+              <li>Hand</li>
+              <li>Foot</li>
+            </parts>
+          </li>
+          <li>
+            <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+            <parts>
+              <li>Hand</li>
+              <li>Foot</li>
+            </parts>
+          </li>
+        </stats>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

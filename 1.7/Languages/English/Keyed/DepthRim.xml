@@ -383,4 +383,7 @@ Hull rating: {1}</DepthRim.Nav.Desc>
   <DepthRim.Starship.NavCoreInstalled>{0} installed the navigation core in the starship's computer core. The reactor can be started now.</DepthRim.Starship.NavCoreInstalled>
   <DepthRim.Starship.SignalAlready>The starship has already been located</DepthRim.Starship.SignalAlready>
   <DepthRim.Starship.SignalFailed>The signal was decoded, but the place it points to could not be found on the nearby seabed.</DepthRim.Starship.SignalFailed>
+  <DepthRim.SeaEmergence.RetreatLosses>The {0} of {1} have taken heavy losses and are diving back into the sea.</DepthRim.SeaEmergence.RetreatLosses>
+  <DepthRim.SeaEmergence.RetreatTimeout>The {0} of {1} have given up and are diving back into the sea.</DepthRim.SeaEmergence.RetreatTimeout>
+  <DepthRim.SeaEmergence.RetreatSatisfied>The {0} of {1} are satisfied with the damage and are diving back into the sea.</DepthRim.SeaEmergence.RetreatSatisfied>
 </LanguageData>

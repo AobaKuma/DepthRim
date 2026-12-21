@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 浮現襲擊專用的編組。Patches/SeaEmergence_PirateGroups.xml 把它加進海盜陣營；其他陣營的 pawnGroupMakers 加上同一個 kindDef 也會被選用。 -->
+  <PawnGroupKindDef>
+    <defName>DepthRim_FrogmanRaid</defName>
+    <workerClass>PawnGroupKindWorker_Normal</workerClass>
+  </PawnGroupKindDef>
+
+  <!-- 海盜水鬼：從海裡浮現的襲擊者。
+       - 裝備：潛水服＋背架固定；頭盔、面紗憑機率（標籤在 Flooding_DiveGear.xml）。沒抽到頭盔的人由 apparelRequired 補上面鏡
+         （先處理 specificApparelRequirements，再處理 apparelRequired，圖層重疊的會略過）。
+       - 武器：weaponMoney 決定拿近戰魚叉、魚叉槍或水下步槍；下限高於近戰魚叉的價格，不會空手。
+       - apparelMoney 0：不另外買衣服；不看季節與汙染，免得再被塞一件大衣或防毒面具。 -->
+  <PawnKindDef ParentName="PirateBase">
+    <defName>DepthRim_PirateFrogman</defName>
+    <label>pirate frogman</label>
+    <labelPlural>pirate frogmen</labelPlural>
+    <combatPower>80</combatPower>
+    <minGenerationAge>18</minGenerationAge>
+    <maxGenerationAge>55</maxGenerationAge>
+    <!-- 只在浮現襲擊出現，不混進陸上的隨機隊伍 -->
+    <appearsRandomlyInCombatGroups>false</appearsRandomlyInCombatGroups>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>4~11</range>
+      </li>
+      <li>
+        <skill>Melee</skill>
+        <range>4~11</range>
+      </li>
+    </skills>
+    <itemQuality>Normal</itemQuality>
+    <gearHealthRange>0.7~1.5</gearHealthRange>
+    <apparelMoney>0</apparelMoney>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelIgnorePollution>true</apparelIgnorePollution>
+    <specificApparelRequirements>
+      <li>
+        <alternateTagChoices>
+          <li>
+            <tag>DepthRim_FrogmanHelmet</tag>
+            <chance>0.5</chance>
+          </li>
+        </alternateTagChoices>
+      </li>
+      <li>
+        <alternateTagChoices>
+          <li>
+            <tag>DepthRim_FrogmanVeil</tag>
+            <chance>0.6</chance>
+          </li>
+        </alternateTagChoices>
+      </li>
+    </specificApparelRequirements>
+    <apparelRequired>
+      <li>DepthRim_DiveSuit</li>
+      <li>DepthRim_DiveRig</li>
+      <li>DepthRim_DiveFullMask</li>
+    </apparelRequired>
+    <weaponMoney>200~650</weaponMoney>
+    <weaponTags>
+      <li>DepthRim_UnderwaterGun</li>
+      <li>DepthRim_UnderwaterMelee</li>
+    </weaponTags>
+    <techHediffsChance>0.04</techHediffsChance>
+    <techHediffsMoney>50~800</techHediffsMoney>
+    <techHediffsTags>
+      <li>Poor</li>
+      <li>Simple</li>
+      <li>ImplantEmpireCommon</li>
+    </techHediffsTags>
+    <inventoryOptions>
+      <skipChance>0.9</skipChance>
+      <subOptionsChooseOne>
+        <li>
+          <thingDef>MedicineIndustrial</thingDef>
+          <countRange>1</countRange>
+        </li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+    <initialWillRange>2~4</initialWillRange>
+    <initialResistanceRange>10~18</initialResistanceRange>
+  </PawnKindDef>
+
+</Defs>

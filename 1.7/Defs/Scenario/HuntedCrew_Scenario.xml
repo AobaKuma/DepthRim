@@ -128,6 +128,9 @@
     <description>The wreck of your crew's sea platform.</description>
     <worldObjectClass>DepthRim.WorldObject_SeaSurfaceSite</worldObjectClass>
     <mapGenerator>DepthRim_WreckedPlatform</mapGenerator>
+    <IncidentTargetTags>
+      <li>DepthRim_SeaSurfaceMap</li>
+    </IncidentTargetTags>
     <canBePlayerHome>true</canBePlayerHome>
     <useDynamicDrawer>true</useDynamicDrawer>
     <texture>World/WorldObjects/Camp</texture>

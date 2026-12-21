@@ -37,8 +37,6 @@
       <ammoSet>AmmoSet_DepthRim_UnderwaterDart</ammoSet>
     </AmmoUser>
     <FireModes>
-      <aimedBurstShotCount>3</aimedBurstShotCount>
-      <aiUseBurstMode>TRUE</aiUseBurstMode>
       <aiAimMode>AimedShot</aiAimMode>
     </FireModes>
     <weaponTags>

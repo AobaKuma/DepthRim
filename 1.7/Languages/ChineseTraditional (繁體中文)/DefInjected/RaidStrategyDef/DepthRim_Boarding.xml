@@ -4,4 +4,8 @@
   <DepthRim_Boarding.letterLabelFriendly>友軍</DepthRim_Boarding.letterLabelFriendly>
   <DepthRim_Boarding.arrivalTextEnemy>他們會一路打穿各個艙室，然後撤回突擊艇離開。摧毀突擊艇，他們就走不了。</DepthRim_Boarding.arrivalTextEnemy>
   <DepthRim_Boarding.arrivalTextFriendly>他們正趕來幫你。</DepthRim_Boarding.arrivalTextFriendly>
+  <DepthRim_SeaEmergence.letterLabelEnemy>水中浮現襲擊</DepthRim_SeaEmergence.letterLabelEnemy>
+  <DepthRim_SeaEmergence.letterLabelFriendly>友軍</DepthRim_SeaEmergence.letterLabelFriendly>
+  <DepthRim_SeaEmergence.arrivalTextEnemy>他們會從水面翻騰的地方躍上甲板邊緣，並在打夠了或傷亡慘重時跳回海裡逃走。</DepthRim_SeaEmergence.arrivalTextEnemy>
+  <DepthRim_SeaEmergence.arrivalTextFriendly>他們正趕來幫你。</DepthRim_SeaEmergence.arrivalTextFriendly>
 </LanguageData>

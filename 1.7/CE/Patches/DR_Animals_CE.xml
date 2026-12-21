@@ -6,7 +6,7 @@
        體型：CE 沒有無脊椎的體型，章魚、鱟用貼地的 QuadrupedLow，魷魚、蠕蟲用 Serpentine。 -->
 
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="DepthRim_SeaAnimalBase"]/statBases</xpath>
+    <xpath>Defs/ThingDef[@Name="DepthRim_SeaAnimalBase"]/statBases</xpath>
     <value>
       <MeleeDodgeChance>0.15</MeleeDodgeChance>
       <MeleeCritChance>0.05</MeleeCritChance>

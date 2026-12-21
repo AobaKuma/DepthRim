@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- 海盜水鬼的編組。原版的亞塔金與廢土海盜用 Inherit="False" 重寫 pawnGroupMakers，所以子陣營也要各自加。 -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[@Name="PirateBandBase" or @ParentName="PirateBandBase"]/pawnGroupMakers</xpath>
+    <value>
+      <li>
+        <kindDef>DepthRim_FrogmanRaid</kindDef>
+        <options>
+          <DepthRim_PirateFrogman>10</DepthRim_PirateFrogman>
+        </options>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    水中浮現襲擊（2026-12-21）：參考原版巨坑／地穴（PitGate、PitBurrow）——先有預兆，再一隻隻跳出來。
+    海面地圖水面層（不含平台層）的甲板邊緣外，海面下出現黑影並翻騰，預兆結束後襲擊者逐一躍出水面跳上甲板。
+    打夠了就跑到甲板邊緣跳回海裡（海面地圖沒有可以走出去的地圖邊）。程式：.source/DepthRim/SeaSurface/SeaEmergence.cs
+  -->
+
+  <IncidentTargetTagDef>
+    <defName>DepthRim_SeaSurfaceMap</defName>
+  </IncidentTargetTagDef>
+
+  <!-- 水面異動：裝著還沒跳出來的人，不能選取、不能攻擊 -->
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>DepthRim_SeaDisturbance</defName>
+    <label>disturbed water</label>
+    <thingClass>DepthRim.SeaDisturbance</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <alwaysFlee>true</alwaysFlee>
+  </ThingDef>
+
+  <!-- 跳得比原版高、落地只踉蹌一下 -->
+  <ThingDef ParentName="PawnFlyerBase">
+    <defName>DepthRim_PawnFlyer_SeaLeap</defName>
+    <pawnFlyer>
+      <flightDurationMin>0.8</flightDurationMin>
+      <flightSpeed>8</flightSpeed>
+      <heightFactor>3</heightFactor>
+      <stunDurationTicksRange>30~60</stunDurationTicksRange>
+    </pawnFlyer>
+  </ThingDef>
+
+  <JobDef>
+    <defName>DepthRim_DiveIntoSea</defName>
+    <driverClass>DepthRim.JobDriver_DiveIntoSea</driverClass>
+    <reportString>diving into the sea.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <DutyDef>
+    <defName>DepthRim_DiveAway</defName>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <thinkNode Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="DepthRim.JobGiver_DiveIntoSea" />
+        <!-- 到不了甲板邊緣就繼續打 -->
+        <li Class="JobGiver_AIFightEnemies">
+          <targetAcquireRadius>30</targetAcquireRadius>
+          <targetKeepRadius>35</targetKeepRadius>
+        </li>
+        <li Class="JobGiver_AIGotoNearestHostile" />
+      </subNodes>
+    </thinkNode>
+  </DutyDef>
+
+  <!-- 權重 0：原版襲擊不會自己挑到，只由下面的事件指定 -->
+  <PawnsArrivalModeDef>
+    <defName>DepthRim_SeaEmergenceArrival</defName>
+    <workerClass>DepthRim.PawnsArrivalModeWorker_SeaEmergence</workerClass>
+    <!-- 預設是 true：任務送來的友方會被當成浮現的襲擊者 -->
+    <canBeBackup>false</canBeBackup>
+    <minTechLevel>Industrial</minTechLevel>
+    <selectionWeightCurve>
+      <points>
+        <li>(0, 0)</li>
+      </points>
+    </selectionWeightCurve>
+    <textEnemy>Dark shapes are gathering beneath the waves! A group of {0} from {1} are rising out of the water, about to leap onto your deck!</textEnemy>
+    <textFriendly>A group of friendly {0} from {1} are rising out of the water.</textFriendly>
+    <textWillArrive>{0_pawnsPluralDef} will rise out of the water.</textWillArrive>
+  </PawnsArrivalModeDef>
+
+  <RaidStrategyDef>
+    <defName>DepthRim_SeaEmergence</defName>
+    <workerClass>DepthRim.RaidStrategyWorker_SeaEmergence</workerClass>
+    <letterLabelEnemy>Raid from the sea</letterLabelEnemy>
+    <letterLabelFriendly>Friendlies</letterLabelFriendly>
+    <arrivalTextEnemy>They will leap onto the edge of the deck where the water is churning. Once they have done enough damage or lost too many, they will dive back into the sea and escape.</arrivalTextEnemy>
+    <arrivalTextFriendly>They are moving in to help you.</arrivalTextFriendly>
+    <arriveModes>
+      <li>DepthRim_SeaEmergenceArrival</li>
+    </arriveModes>
+    <pointsFactorCurve>
+      <points>
+        <li>0, 1</li>
+      </points>
+    </pointsFactorCurve>
+    <selectionWeightPerPointsCurve>
+      <points>
+        <li>(0, 0)</li>
+      </points>
+    </selectionWeightPerPointsCurve>
+  </RaidStrategyDef>
+
+  <!-- baseChance 0：由 Patches/Boarding_Storyteller.xml 加的 SingleMTB 另外排 -->
+  <IncidentDef>
+    <defName>DepthRim_SeaEmergenceRaid</defName>
+    <label>raid from the sea</label>
+    <category>ThreatBig</category>
+    <targetTags>
+      <li>DepthRim_SeaSurfaceMap</li>
+    </targetTags>
+    <workerClass>DepthRim.IncidentWorker_SeaEmergence</workerClass>
+    <baseChance>0</baseChance>
+    <minRefireDays>5</minRefireDays>
+    <pointsScaleable>true</pointsScaleable>
+    <tale>Raid</tale>
+  </IncidentDef>
+
+</Defs>

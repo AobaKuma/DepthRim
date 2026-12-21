@@ -722,4 +722,7 @@ Dive below the thermocline to break the lock. -->
   <DepthRim.Starship.SignalAlready>已经找到星舰了</DepthRim.Starship.SignalAlready>
   <!-- EN: The signal was decoded, but the place it points to could not be found on the nearby seabed. -->
   <DepthRim.Starship.SignalFailed>信号解读出来了，但附近的海床上找不到它指向的地方。</DepthRim.Starship.SignalFailed>
+  <DepthRim.SeaEmergence.RetreatLosses>{1}的{0}损失惨重，正跳回海里撤退。</DepthRim.SeaEmergence.RetreatLosses>
+  <DepthRim.SeaEmergence.RetreatTimeout>{1}的{0}放弃了，正跳回海里撤退。</DepthRim.SeaEmergence.RetreatTimeout>
+  <DepthRim.SeaEmergence.RetreatSatisfied>{1}的{0}破坏得够了，正跳回海里撤退。</DepthRim.SeaEmergence.RetreatSatisfied>
 </LanguageData>

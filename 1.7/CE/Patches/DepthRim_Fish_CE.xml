@@ -6,7 +6,7 @@
        所以把三種魚的牙齒換成 ToolCE，並補上體型與近戰閃避／暴擊。 -->
 
   <Operation Class="PatchOperationAddModExtension">
-    <xpath>Defs/ThingDef[defName="DepthRim_FishBase"]</xpath>
+    <xpath>Defs/ThingDef[@Name="DepthRim_FishBase"]</xpath>
     <value>
       <li Class="CombatExtended.RacePropertiesExtensionCE">
         <bodyShape>Serpentine</bodyShape>
@@ -15,7 +15,7 @@
   </Operation>
 
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="DepthRim_FishBase"]/statBases</xpath>
+    <xpath>Defs/ThingDef[@Name="DepthRim_FishBase"]/statBases</xpath>
     <value>
       <MeleeDodgeChance>0.2</MeleeDodgeChance>
       <MeleeCritChance>0.02</MeleeCritChance>
@@ -75,6 +75,26 @@
           <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
           <armorPenetrationSharp>0.1</armorPenetrationSharp>
           <armorPenetrationBlunt>0.3</armorPenetrationBlunt>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+
+  <!-- 睡鯊（Aquaculture_Content.xml）：繼承魚的基底，但牙齒是自己的 -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="DepthRim_SleeperShark"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>jaws</label>
+          <capacities>
+            <li>Bite</li>
+          </capacities>
+          <power>14</power>
+          <cooldownTime>2.2</cooldownTime>
+          <linkedBodyPartsGroup>Mouth</linkedBodyPartsGroup>
+          <armorPenetrationSharp>0.3</armorPenetrationSharp>
+          <armorPenetrationBlunt>1</armorPenetrationBlunt>
         </li>
       </tools>
     </value>

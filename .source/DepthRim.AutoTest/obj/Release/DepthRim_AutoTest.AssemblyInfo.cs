@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DepthRim_AutoTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2a32e7d72cc9f2be62fbb736b3e8c5d556fc60a1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0042ac109e95db8d6d82b7fed41461eb4f8d431b")]
 [assembly: System.Reflection.AssemblyProductAttribute("DepthRim_AutoTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DepthRim_AutoTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
