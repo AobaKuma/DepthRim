@@ -35,7 +35,7 @@
   <!-- EN: The submarine is not on the surface. -->
   <DepthRim.Surface.NotSurfaced>潛艇不在水面上。</DepthRim.Surface.NotSurfaced>
   <!-- EN: The helm is not on a hull held by keel frames. -->
-  <DepthRim.Surface.NotOnHull>艦橋不在龍骨框架撐住的船體上。</DepthRim.Surface.NotOnHull>
+  <DepthRim.Surface.NotOnHull>船舶控制台不在龍骨框架撐住的船體上。</DepthRim.Surface.NotOnHull>
   <!-- EN: There is no free, navigable ocean below. -->
   <DepthRim.Surface.NoSeaBelow>下面沒有空著、可以航行的海。</DepthRim.Surface.NoSeaBelow>
   <!-- EN: Diving -->
@@ -180,7 +180,7 @@ Dive anyway? -->
   <!-- EN: The ship is not in a coastal colony. -->
   <DepthRim.Launch.NotInPort>船不在海岸殖民地。</DepthRim.Launch.NotInPort>
   <!-- EN: The helm has no power. -->
-  <DepthRim.Launch.NoPower>艦橋沒有電。</DepthRim.Launch.NoPower>
+  <DepthRim.Launch.NoPower>船舶控制台沒有電。</DepthRim.Launch.NoPower>
   <!-- EN: Retract the gangway first. -->
   <DepthRim.Launch.GangwayOut>需要先收起舷梯。</DepthRim.Launch.GangwayOut>
   <!-- EN: There is no open sea next to the colony to sail out to. -->
@@ -365,7 +365,7 @@ Dive anyway? -->
   <!-- EN: No gangway reaches the shore: build one on the deck facing land to walk on and off. -->
   <DepthRim.Dock.NoGangwayAshore>沒有可連接到岸上的舷梯，在甲板上蓋一座舷梯才能夠靈活的上下船。</DepthRim.Dock.NoGangwayAshore>
   <!-- EN: {0} is off {1}. Use Dock on the helm to choose a berth. -->
-  <DepthRim.Dock.ArrivedOffColony>{0}到了{1}外海。用艦橋的「靠岸」來靠近海岸選擇泊位。</DepthRim.Dock.ArrivedOffColony>
+  <DepthRim.Dock.ArrivedOffColony>{0}到了{1}外海。用船舶控制台的「靠岸」來靠近海岸選擇泊位。</DepthRim.Dock.ArrivedOffColony>
   <!-- EN: Docking canceled: {0} waits in the sea off {1}. -->
   <DepthRim.Dock.Cancelled>取消靠岸：{0}停在{1}外海。</DepthRim.Dock.Cancelled>
 

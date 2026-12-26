@@ -12,10 +12,13 @@ namespace DepthRim
     /// </summary>
     public class WorldObject_OceanSite : SpaceMapParent
     {
+        /// <summary>這座玩家建築算不算「基地」（有它在就保留地圖）。</summary>
+        protected virtual bool KeepsMap(Building building) => true;
+
         public override bool ShouldRemoveMapNow(out bool alsoRemoveWorldObject)
         {
             alsoRemoveWorldObject = false;
-            if (HasMap && (Map.listerBuildings.allBuildingsColonist.Count > 0 || Map.listerThings.AllThings.Any(t => t is PocketMapExit)))
+            if (HasMap && (Map.listerBuildings.allBuildingsColonist.Any(KeepsMap) || Map.listerThings.AllThings.Any(t => t is PocketMapExit)))
             {
                 return false;
             }

@@ -50,7 +50,7 @@ namespace DepthRim
         {
             CompPowerTrader power = thruster.TryGetComp<CompPowerTrader>();
             CompBreakdownable breakdown = thruster.TryGetComp<CompBreakdownable>();
-            return (power == null || power.PowerOn) && (breakdown == null || !breakdown.BrokenDown);
+            return (power == null || power.PowerOn) && (breakdown == null || !breakdown.BrokenDown) && TorqueUtility.Ready(thruster);
         }
 
         /// <summary>現在的水面推力（只算能運作的水面推進器；<paramref name="footprint"/> = null 時整張地圖）。</summary>
@@ -89,7 +89,7 @@ namespace DepthRim
             {
                 CompBreakdownable breakdown = b.TryGetComp<CompBreakdownable>();
                 CompPowerTrader power = b.TryGetComp<CompPowerTrader>();
-                if ((breakdown != null && breakdown.BrokenDown) || (power != null && !power.PowerOn))
+                if ((breakdown != null && breakdown.BrokenDown) || (power != null && !power.PowerOn) || !TorqueUtility.Ready(b))
                 {
                     continue;
                 }
@@ -104,7 +104,7 @@ namespace DepthRim
                 }
             }
             plan.hoursPerTile = SurfaceVoyageMath.HoursPerTile(plan.thrust, plan.footprint.Count);
-            plan.range = SurfaceVoyageMath.RangeTiles(plan.storedWd, plan.watts, plan.hoursPerTile);
+            plan.range = TorqueUtility.DriveFor(map, plan.footprint, TorquePropulsion.Surface).RangeTiles(plan.storedWd, plan.watts, 0f, plan.hoursPerTile);
             return plan;
         }
 

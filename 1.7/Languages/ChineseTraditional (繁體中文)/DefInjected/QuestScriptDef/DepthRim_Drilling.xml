@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Quest_DrillRepair.questNameRules.rulesStrings>
+    <li>questName->水下鑽井維修</li>
+    <li>questName->沉默的油井</li>
+    <li>questName->壓力下降</li>
+  </DepthRim_Quest_DrillRepair.questNameRules.rulesStrings>
+  <DepthRim_Quest_DrillRepair.questDescriptionRules.rulesStrings>
+    <li>questDescription->[clientFaction_name]的[asker_nameFull]來信說，他們在海床上的一座重油鑽井停止運作了。當地的潛水員抽不開身，所以想委託你們處理。\n\n將井口、管路與控制站的耐久全部修滿（可以一般維修，也可以用零件維修），然後在控制站重啟鑽井。重啟屬於研究工作。[raidWarning]\n\n地點的水深：[siteDepth]，請派裝備承受得了當地水壓的潛水員前往。你們有 [timeoutTicks_duration] 的時間可以抵達。</li>
+    <li>raidWarning(raid==1)->\n\n有人在附近看到海盜出沒。重啟鑽井的途中他們很可能會來襲，必須先擊退他們才能完成工作。</li>
+    <li>raidWarning(raid==0)-></li>
+  </DepthRim_Quest_DrillRepair.questDescriptionRules.rulesStrings>
+  <DepthRim_Quest_BlackBox.questNameRules.rulesStrings>
+    <li>questName->回收黑匣子</li>
+    <li>questName->最後的紀錄</li>
+    <li>questName->沉船知道的事</li>
+  </DepthRim_Quest_BlackBox.questNameRules.rulesStrings>
+  <DepthRim_Quest_BlackBox.questDescriptionRules.rulesStrings>
+    <li>questDescription->[clientFaction_name]的一艘船沉沒了，但船上的黑匣子一直沒有浮上來。[asker_nameFull]希望你們把它找回來，好調查沉船的原因。\n\n在水下殘骸裡找到黑匣子，搬到戶外的開放水域後將它釋放，讓它上浮到海面，他們的人會在那裡接收。\n\n地點的水深：[siteDepth]，請派裝備承受得了當地水壓的潛水員前往。你們有 [timeoutTicks_duration] 的時間可以抵達。</li>
+  </DepthRim_Quest_BlackBox.questDescriptionRules.rulesStrings>
+
+</LanguageData>

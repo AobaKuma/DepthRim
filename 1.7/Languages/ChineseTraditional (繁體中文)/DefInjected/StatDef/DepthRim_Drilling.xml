@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_DrillControlEfficiency.label>鑽井控制效率</DepthRim_DrillControlEfficiency.label>
+  <DepthRim_DrillControlEfficiency.description>鑽井控制站管理鑽井的能力，影響附近重油鑽井增加的產量，以及重啟井口的速度。連接到控制站的重油鑽井管路會提高這個數值。</DepthRim_DrillControlEfficiency.description>
+
+</LanguageData>

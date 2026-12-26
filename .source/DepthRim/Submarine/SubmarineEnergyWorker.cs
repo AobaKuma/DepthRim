@@ -26,12 +26,13 @@ namespace DepthRim
         {
             float watts = SubmarineEnergy.ThrusterWatts(survey);
             float fixedHours = estimate.burnHours + estimate.arrivalBurnHours;
-            int range = VoyageMath.RangeTiles(estimate.fuelAvailable * BatteryFuelSource.WattDaysPerFuel, watts, fixedHours, TransferFlightMath.Tuning.coastHoursPerTile);
+            DriveEstimate drive = TorqueUtility.DriveFor(survey.network.map, survey.network.Footprint, TorquePropulsion.Underwater);
+            int range = drive.RangeTiles(estimate.fuelAvailable * BatteryFuelSource.WattDaysPerFuel, watts, fixedHours, TransferFlightMath.Tuning.coastHoursPerTile);
             // 規劃畫面會畫出航程圈：太大的圈很慢，也沒有意義
-            estimate.maxDistance = Math.Min(range, MaxRangeTiles);
+            estimate.maxDistance = survey.totalThrust > 0f ? Math.Min(range, MaxRangeTiles) : -1;
             if (estimate.HasDestination)
             {
-                estimate.fuelRequired = VoyageMath.EnergyWd(watts, estimate.totalHours) / BatteryFuelSource.WattDaysPerFuel;
+                estimate.fuelRequired = drive.EnergyWd(estimate.totalHours, watts) / BatteryFuelSource.WattDaysPerFuel;
             }
         }
     }

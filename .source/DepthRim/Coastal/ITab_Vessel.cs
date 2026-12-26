@@ -298,6 +298,13 @@ namespace DepthRim
                         ? "DepthRim.VesselTab.RangeTiles".Translate(estimate.maxDistance).ToString()
                         : "DepthRim.VesselTab.CannotGo".Translate().ToString(), estimate.maxDistance < 1 ? Error : (Color?)null);
                 }
+                bool loud = BoardingUtility.RaidableOceanMap(map);
+                Row(listing, "DepthRim.Noise.Label".Translate(), ShipNoise.Of(map).ToString("0.#"), loud ? Warning : (Color?)null);
+                Row(listing, "DepthRim.Noise.HeardWithin".Translate(), ShipNoise.RangeLabel(map), loud ? Warning : (Color?)null);
+                if (loud)
+                {
+                    Colored(listing, "DepthRim.Noise.Loud".Translate(), Faint, Indent);
+                }
                 return;
             }
             SurfaceVoyage.Plan plan = SurfaceVoyage.PlanFor(helm);

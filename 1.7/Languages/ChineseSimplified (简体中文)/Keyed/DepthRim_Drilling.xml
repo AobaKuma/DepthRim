@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim.Torque.NotOnShip>不在船上（需要龙骨网络）</DepthRim.Torque.NotOnShip>
+  <DepthRim.Torque.Supplies>供应扭矩：{0} TD</DepthRim.Torque.Supplies>
+  <DepthRim.Torque.Uses>获得扭矩：{0} / {1} TD</DepthRim.Torque.Uses>
+  <DepthRim.Torque.Network>全船扭矩：供应 {0} TD，使用 {1} TD</DepthRim.Torque.Network>
+  <DepthRim.Torque.NotEnough>扭矩不足，主轴无法转动</DepthRim.Torque.NotEnough>
+  <DepthRim.Torque.MustBeOnHull>必须完全盖在船体平台上。</DepthRim.Torque.MustBeOnHull>
+  <DepthRim.Torque.Standby>待命，有水可抽时使用 {0} TD</DepthRim.Torque.Standby>
+  <DepthRim.Torque.Priority>扭矩优先级：{0}</DepthRim.Torque.Priority>
+  <DepthRim.Torque.PriorityDesc>扭矩不够分时，优先级高的设备先拿到扭矩。同一级里航行中的螺旋桨先拿，其余按建造先后。\n\n把其他设备排在螺旋桨前面，航行时可能会减速或停下。</DepthRim.Torque.PriorityDesc>
+  <DepthRim.Torque.Priority.High>高</DepthRim.Torque.Priority.High>
+  <DepthRim.Torque.Priority.Normal>一般</DepthRim.Torque.Priority.Normal>
+  <DepthRim.Torque.Priority.Low>低</DepthRim.Torque.Priority.Low>
+  <DepthRim.Torque.Priority.Mixed>混合</DepthRim.Torque.Priority.Mixed>
+  <DepthRim.Torque.MotorOutput>输出扭矩：{0} / {1} TD</DepthRim.Torque.MotorOutput>
+  <DepthRim.Noise.Engine>噪音：{0}</DepthRim.Noise.Engine>
+  <DepthRim.Noise.Label>噪音</DepthRim.Noise.Label>
+  <DepthRim.Noise.HeardWithin>敌方可侦测距离</DepthRim.Noise.HeardWithin>
+  <DepthRim.Noise.Exposed>已暴露（主动声呐）</DepthRim.Noise.Exposed>
+  <DepthRim.Noise.Loud>太吵了：跳帮袭击会循声而来。</DepthRim.Noise.Loud>
+  <DepthRim.Noise.Inspect>噪音：{0}（敌方可侦测距离：{1}）</DepthRim.Noise.Inspect>
+  <DepthRim.MethaneIce.Stable>水压使其保持固态</DepthRim.MethaneIce.Stable>
+  <DepthRim.MethaneIce.Frozen>冰冻</DepthRim.MethaneIce.Frozen>
+  <DepthRim.MethaneIce.Melting>{0}后融化成化合燃料</DepthRim.MethaneIce.Melting>
+  <DepthRim.OilRig.Reached>{0}已经打通重油层，开始泵油。</DepthRim.OilRig.Reached>
+  <DepthRim.OilRig.Drilling>钻井进度：{0}（还需要钢铁：{1}）</DepthRim.OilRig.Drilling>
+  <DepthRim.OilRig.Pumping>每日泵出 {0} {1}</DepthRim.OilRig.Pumping>
+  <DepthRim.OilRig.MustBeSeabed>必须盖在水下地图的天然海床上。</DepthRim.OilRig.MustBeSeabed>
+  <DepthRim.Drill.NotRepaired>必须先将井口、管路与控制站完全修好</DepthRim.Drill.NotRepaired>
+  <DepthRim.Drill.UnderAttack>附近还有敌人</DepthRim.Drill.UnderAttack>
+  <DepthRim.Drill.Restarted>钻井已经重新运作。</DepthRim.Drill.Restarted>
+  <DepthRim.Drill.RepairWithComponent>用零部件维修{0}</DepthRim.Drill.RepairWithComponent>
+  <DepthRim.Drill.NoComponent>没有可用的零部件</DepthRim.Drill.NoComponent>
+  <DepthRim.BlackBox.Release>上浮回收</DepthRim.BlackBox.Release>
+  <DepthRim.BlackBox.ReleaseDesc>解开固定架，让黑匣子上浮到海面以便回收。必须放在上方没有屋顶的开放水域。</DepthRim.BlackBox.ReleaseDesc>
+  <DepthRim.BlackBox.NeedsOpenWater>必须放在上方没有屋顶的开放水域。</DepthRim.BlackBox.NeedsOpenWater>
+  <DepthRim.BlackBox.Released>黑匣子正在上浮至海面。</DepthRim.BlackBox.Released>
+  <DepthRim.BlackBox.Ready>可以上浮</DepthRim.BlackBox.Ready>
+  <DepthRim.BlackBox.Stuck>卡住了：需要搬到开放水域</DepthRim.BlackBox.Stuck>
+  <DepthRim.BlackBox.CarryOut>搬到舱外的开放水域</DepthRim.BlackBox.CarryOut>
+
+</LanguageData>

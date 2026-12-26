@@ -56,8 +56,8 @@
   <DepthRim_KeelSmall.description>用於較小一段船體平台的輕型耐壓框架。本身沒有連結範圍：必須蓋在龍骨框架的連結範圍內，也只能連到龍骨框架。\n\n只能蓋在船體平台上。</DepthRim_KeelSmall.description>
   <DepthRim_BallastTank.label>壓載水艙</DepthRim_BallastTank.label>
   <DepthRim_BallastTank.description>用於控制潛艇整體浮力來進行上浮及下潛的封閉水艙，在船體上至少要有一座才能下潛。</DepthRim_BallastTank.description>
-  <DepthRim_Helm.label>潛艇艦橋</DepthRim_Helm.label>
-  <DepthRim_Helm.description>用於控制潛艇航行與下潛的控制台。船員能在這裡規劃航程、確認電池存量與整備狀態、設定巡航深度以及下令離港。</DepthRim_Helm.description>
+  <DepthRim_Helm.label>船舶控制台</DepthRim_Helm.label>
+  <DepthRim_Helm.description>用於控制船舶航行與下潛的控制台。船員能在這裡規劃航程、確認電池存量與整備狀態、設定巡航深度以及下令離港。</DepthRim_Helm.description>
   <DepthRim_Thruster.label>水下推進器</DepthRim_Thruster.label>
   <DepthRim_Thruster.description>裝在潛艇船體上的電動螺旋槳推進器。推力不大，但構造簡單、容易維修。只有潛艇航行時才從船上的電池全速取電，運轉時的噪音會被被動聲納聽見。</DepthRim_Thruster.description>
   <DepthRim_AdvancedThruster.label>先進水下推進器</DepthRim_AdvancedThruster.label>

@@ -173,7 +173,7 @@ namespace DepthRim
             edifice?.Destroy();
         }
 
-        private static TerrainDef SeabedTerrain(Map map, CellRect around)
+        internal static TerrainDef SeabedTerrain(Map map, CellRect around)
         {
             return around.ExpandedBy(8).ClipInsideMap(map).Cells
                 .Select(c => map.terrainGrid.TerrainAt(c))
@@ -182,7 +182,7 @@ namespace DepthRim
         }
 
         /// <summary>地圖中央附近、深淵與岩體最少的位置。</summary>
-        private static CellRect FindSpot(Map map, int w, int h)
+        internal static CellRect FindSpot(Map map, int w, int h)
         {
             CellRect best = CellRect.CenteredOn(map.Center, w / 2, h / 2);
             int bestScore = int.MaxValue;

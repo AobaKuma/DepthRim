@@ -477,6 +477,7 @@ namespace DepthRim
             if (HasMap)
             {
                 int tanks = BallastTanks(out int cells);
+                depth += "\n" + "DepthRim.Noise.Inspect".Translate(ShipNoise.Of(Map).ToString("0.#"), ShipNoise.RangeLabel(Map));
                 depth += "\n" + Ballast.Describe(tanks, cells);
                 if (HullOverloaded)
                 {

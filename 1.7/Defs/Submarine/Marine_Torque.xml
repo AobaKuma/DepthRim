@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    船舶扭矩動力（邊淵世界）：引擎供應扭矩（TD），同一艘船（龍骨網路）上的推進器軸承與發電機分用，見 Torque.cs。
+    全部只能蓋在船體平台上（引擎靠外部水體冷卻）。貼圖都是佔位符（.source/Tools/gen_abyss_placeholders.py）。
+  -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_MarineReactor</defName>
+    <label>marine nuclear reactor</label>
+    <description>A nuclear reactor and steam turbine set that puts out torque for propulsion, which can also be shared with generators. It relies on the water around the hull for cooling, so it cannot be used on land.\n\nSupplies 4 torque-days (TD) of torque without using any fuel, but gives off a great deal of heat. The coolant pumps can be heard whenever it is running.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/Reactor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,4)</drawSize>
+    </graphicData>
+    <size>(3,4)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <uiOrder>2210</uiOrder>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+      <li>DepthRim_AbyssalNavigation</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>30000</WorkToBuild>
+      <Mass>250</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-20</Beauty>
+    </statBases>
+    <costList>
+      <Steel>400</Steel>
+      <Plasteel>100</Plasteel>
+      <Uranium>50</Uranium>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>4</torque>
+        <noise>2</noise>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_HeatPusher">
+        <compClass>DepthRim.CompHeatPusherTorque</compClass>
+        <heatPerSecond>45</heatPerSecond>
+        <heatPushMaxTemperature>120</heatPushMaxTemperature>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_MarineDiesel</defName>
+    <label>marine diesel engine</label>
+    <description>A heavy engine whose torque goes straight to the propeller shafts and can also be shared with generators. Like the reactor it is cooled by the water outside, so it cannot be used on land.\n\nBurns 20 chemfuel a day to supply 2 torque-days (TD) of torque. It is loud whenever it is running: enemy vessels can find the submarine from further away, and raiders are drawn to it.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/Diesel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,5)</drawSize>
+    </graphicData>
+    <size>(1,5)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <uiOrder>2211</uiOrder>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>9000</WorkToBuild>
+      <Mass>120</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>2</torque>
+        <noise>3</noise>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_HeatPusher">
+        <compClass>DepthRim.CompHeatPusherTorque</compClass>
+        <heatPerSecond>12</heatPerSecond>
+        <heatPushMaxTemperature>70</heatPushMaxTemperature>
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>20</fuelConsumptionRate>
+        <fuelCapacity>100</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </fuelFilter>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <targetFuelLevelConfigurable>true</targetFuelLevelConfigurable>
+        <initialConfigurableTargetFuelLevel>100</initialConfigurableTargetFuelLevel>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- 電動馬達：耗電由 CompTorque.SetLoad 依負載設定；扭矩不供應發電機（見 MapComponent_Torque.Allocate） -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_MarineMotor</defName>
+    <label>marine electric motor</label>
+    <description>Drives the ship's shafts from battery power, for running quietly with the engines switched off.\n\nUses up to 1000 watts to supply 1 torque-day (TD) of torque. It only steps in when the engines cannot supply enough, draws power in proportion to its load, and cannot drive generators.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/Motor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <size>(1,2)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <uiOrder>2211</uiOrder>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>5000</WorkToBuild>
+      <Mass>60</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1000</basePowerConsumption>
+        <idlePowerDraw>50</idlePowerDraw>
+      </li>
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>1</torque>
+        <electric>true</electric>
+        <noise>0.5</noise>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_MarineGenerator</defName>
+    <label>marine generator</label>
+    <description>Turns shaft torque into electricity: 1 torque-day (TD) makes 2000 watt-days of power. When there is not enough torque to go round, output drops in proportion to its share. By default, propellers under way are served first.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/Generator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3,1)</drawSize>
+    </graphicData>
+    <size>(3,1)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <uiOrder>2212</uiOrder>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Mass>50</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>DepthRim.CompPowerPlantTorque</compClass>
+        <basePowerConsumption>-2000</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>-1</torque>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+  </ThingDef>
+
+  <!-- 動力水泵：扭矩版的排水泵（CompFloodPump 有 CompTorque 時依分到的比例抽水）。PassThroughOnly：泵要屬於所在的艙室 -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_TorquePump</defName>
+    <label>shaft-driven pump</label>
+    <description>A heavy pump driven directly by the ship's engines. It drains the sealed compartment it stands in five times as fast as a bilge pump and needs no electricity. It cannot drain open water.\n\nUses 1 torque-day (TD) of torque, only while there is water to pump. By default, propellers under way are served first; raise its torque priority to keep it pumping at the cost of speed.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/TorquePump</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.4</staticSunShadowHeight>
+    <tickerType>Rare</tickerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <uiOrder>2213</uiOrder>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Mass>50</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>-1</torque>
+      </li>
+      <li Class="DepthRim.CompProperties_FloodPump">
+        <cellsPerSecond>10</cellsPerSecond>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>DepthRim_SurfaceShaft</defName>
+    <label>surface propeller shaft</label>
+    <description>A mount that couples the power of a surface ship's engines to its propeller shaft, the usual way of driving a large surface vessel.\n\nUses 1 torque-day (TD) of torque to produce thrust. It does nothing once a submarine has dived.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/SurfaceShaft</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,3)</drawSize>
+    </graphicData>
+    <size>(1,3)</size>
+    <rotatable>true</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>DepthRim_Underwater</designationCategory>
+    <uiOrder>2213</uiOrder>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>5000</WorkToBuild>
+      <Mass>60</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>-10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>140</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>-1</torque>
+        <propulsion>Surface</propulsion>
+      </li>
+      <li Class="DepthRim.CompProperties_SurfaceThruster">
+        <thrust>8</thrust>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ThrusterBase">
+    <defName>DepthRim_UnderwaterShaft</defName>
+    <label>underwater propeller shaft</label>
+    <description>A propeller shaft mount often used on submarines and other underwater vessels. It resists water pressure exceptionally well and keeps working normally at deep-sea pressures.\n\nUses 2 torque-days (TD) of torque to produce thrust.</description>
+    <graphicData>
+      <texPath>Things/Building/Ship/DR_Marine/UnderwaterShaft</texPath>
+      <drawSize>(3,3)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <researchPrerequisites>
+      <li>DepthRim_MarineEngines</li>
+      <li>DepthRim_SubmarineConstruction</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>DepthRim.PlaceWorker_OnHullPlatform</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>12000</WorkToBuild>
+      <Mass>120</Mass>
+    </statBases>
+    <costList>
+      <Steel>250</Steel>
+      <Plasteel>40</Plasteel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="DepthRim.CompProperties_Torque">
+        <torque>-2</torque>
+        <propulsion>Underwater</propulsion>
+      </li>
+      <li Class="Fortified.CompProperties_TransferEngine">
+        <thrust>14</thrust>
+        <fuelFactor>0.5</fuelFactor>
+        <exclusionAreaSize>(0, 0, 0)</exclusionAreaSize>
+        <exclusionAreaOffset>(0, 0, 0)</exclusionAreaOffset>
+        <flameSize>0</flameSize>
+        <exhaustSettings>
+          <exhaustFleckDef>AirPuff</exhaustFleckDef>
+          <emissionsPerSecond>12.0</emissionsPerSecond>
+          <spawnRadiusRange>0.0~0.8</spawnRadiusRange>
+          <velocity>(0.0,0.0,-3.0)</velocity>
+          <velocityRotationRange>-20.0~20.0</velocityRotationRange>
+          <velocityMultiplierRange>0.6~1.2</velocityMultiplierRange>
+          <rotationOverTimeRange>-90.0~90.0</rotationOverTimeRange>
+          <scaleRange>0.6~1.2</scaleRange>
+        </exhaustSettings>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <uiOrder>2214</uiOrder>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    邊淵世界的兩個任務：水下鑽井維修、回收黑匣子。根節點 QuestNode_Root_OceanSite 在玩家的海域附近放任務地點；
+    地點標在海圖上，不用聲納辨識。
+  -->
+
+  <DepthRim.OceanLandmarkDef>
+    <defName>DR_Landmark_DrillSite</defName>
+    <label>underwater well</label>
+    <description>A heavy oil wellhead, its pipes and a control station on the sea floor, shut down after long corrosion by seawater.\n\nRepair every part, then restart the well at the control station.</description>
+    <kind>Site</kind>
+    <worldObjectDef>DR_LandmarkSite_DrillSite</worldObjectDef>
+    <depthTiers>
+      <li>Shallow</li>
+      <li>Thermocline</li>
+      <li>Deep</li>
+    </depthTiers>
+    <commonality>0</commonality>
+    <lifetimeDays>0~0</lifetimeDays>
+    <siteMapSize>(100,1,100)</siteMapSize>
+  </DepthRim.OceanLandmarkDef>
+
+  <WorldObjectDef>
+    <defName>DR_LandmarkSite_DrillSite</defName>
+    <label>underwater well</label>
+    <description>A damaged heavy oil well on the sea floor.</description>
+    <worldObjectClass>DepthRim.WorldObject_DrillSite</worldObjectClass>
+    <mapGenerator>DR_DrillSiteSite</mapGenerator>
+    <canBePlayerHome>false</canBePlayerHome>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/DestroyedSettlement</expandingIconTexture>
+    <expandingIconColor>(255,170,90,255)</expandingIconColor>
+    <expandingIconPriority>62</expandingIconPriority>
+    <neverMultiSelect>true</neverMultiSelect>
+    <IncidentTargetTags>
+      <li>DepthRim_OceanMap</li>
+    </IncidentTargetTags>
+    <inspectorTabs>
+      <li>WITab_Terrain</li>
+      <li>WITab_Planet</li>
+    </inspectorTabs>
+  </WorldObjectDef>
+
+  <MapGeneratorDef ParentName="DepthRim_OceanBase">
+    <defName>DR_DrillSiteSite</defName>
+    <label>underwater well</label>
+    <genSteps>
+      <li>DR_DrillSite</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>DR_DrillSite</defName>
+    <order>1480</order>
+    <genStep Class="DepthRim.GenStep_DrillSite" />
+  </GenStepDef>
+
+  <DepthRim.OceanLandmarkDef>
+    <defName>DR_Landmark_BlackBoxSite</defName>
+    <label>wreck with black box</label>
+    <description>A sunken ship whose black box should have broken free and floated up, but never did. It is probably damaged, or stuck in a sealed compartment.\n\nFind it, carry it out into open water and release it.</description>
+    <kind>Site</kind>
+    <worldObjectDef>DR_LandmarkSite_BlackBoxSite</worldObjectDef>
+    <depthTiers>
+      <li>Shallow</li>
+      <li>Thermocline</li>
+      <li>Deep</li>
+    </depthTiers>
+    <commonality>0</commonality>
+    <lifetimeDays>0~0</lifetimeDays>
+    <siteMapSize>(100,1,100)</siteMapSize>
+  </DepthRim.OceanLandmarkDef>
+
+  <WorldObjectDef>
+    <defName>DR_LandmarkSite_BlackBoxSite</defName>
+    <label>wreck with black box</label>
+    <description>A sunken ship with its black box still aboard.</description>
+    <worldObjectClass>DepthRim.WorldObject_BlackBoxSite</worldObjectClass>
+    <mapGenerator>DR_BlackBoxSiteSite</mapGenerator>
+    <canBePlayerHome>false</canBePlayerHome>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/DestroyedSettlement</expandingIconTexture>
+    <expandingIconColor>(255,120,70,255)</expandingIconColor>
+    <expandingIconPriority>62</expandingIconPriority>
+    <neverMultiSelect>true</neverMultiSelect>
+    <IncidentTargetTags>
+      <li>DepthRim_OceanMap</li>
+    </IncidentTargetTags>
+    <inspectorTabs>
+      <li>WITab_Terrain</li>
+      <li>WITab_Planet</li>
+    </inspectorTabs>
+  </WorldObjectDef>
+
+  <MapGeneratorDef ParentName="DepthRim_OceanBase">
+    <defName>DR_BlackBoxSiteSite</defName>
+    <label>wreck with black box</label>
+    <genSteps>
+      <li>DR_BlackBoxSite</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <GenStepDef>
+    <defName>DR_BlackBoxSite</defName>
+    <order>1480</order>
+    <genStep Class="DepthRim.GenStep_BlackBoxWreck" />
+  </GenStepDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>DepthRim_BlackBox</defName>
+    <label>black box</label>
+    <description>An instrument in a tough waterproof casing, normally used to store a ship's operating data and its maritime communication records. Its mount releases automatically, so that when a ship sinks it can break away from the hull and float up to be recovered for the investigation.\n\nThis one did not open as intended, perhaps because it is damaged or stuck in a sealed compartment.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>Things/Item/Special/DR_BlackBox</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <MarketValue>1</MarketValue>
+      <Mass>15</Mass>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>Items</li>
+    </thingCategories>
+    <comps>
+      <li Class="DepthRim.CompProperties_BlackBox" />
+    </comps>
+  </ThingDef>
+
+  <JobDef>
+    <defName>DepthRim_RestartDrill</defName>
+    <driverClass>DepthRim.JobDriver_RestartDrill</driverClass>
+    <reportString>restarting the well at TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>DepthRim_RepairWithComponent</defName>
+    <driverClass>DepthRim.JobDriver_RepairWithComponent</driverClass>
+    <reportString>repairing TargetA with TargetB.</reportString>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>DepthRim_RestartDrill</defName>
+    <label>restart underwater wells</label>
+    <giverClass>DepthRim.WorkGiver_RestartDrill</giverClass>
+    <workType>Research</workType>
+    <verb>restart</verb>
+    <gerund>restarting</gerund>
+    <priorityInType>200</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <QuestScriptDef>
+    <defName>DepthRim_Quest_DrillRepair</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <rootEarliestDay>10</rootEarliestDay>
+    <minRefireDays>15</minRefireDays>
+    <expireDaysRange>4~8</expireDaysRange>
+    <defaultChallengeRating>2</defaultChallengeRating>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Underwater Well Repair</li>
+        <li>questName->The Silent Well</li>
+        <li>questName->Pressure Drop</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->[asker_nameFull] of [clientFaction_name] writes that one of their heavy oil wells on the sea floor has shut down. The local divers cannot be spared, so they are asking you to do the work.\n\nRestore the wellhead, its pipes and the control station to full condition, by ordinary repair or by using components, then restart the well at the control station. Restarting counts as research work.[raidWarning]\n\nThe site lies at this depth: [siteDepth]. Send divers whose gear can withstand the pressure there. You have [timeoutTicks_duration] to get there.</li>
+        <li>raidWarning(raid==1)->\n\nPirates have been seen around the site. Expect them to attack while the well is being restarted, and drive them off before finishing.</li>
+        <li>raidWarning(raid==0)-></li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="DepthRim.QuestNode_Root_OceanSite">
+      <worldObjectDef>DR_LandmarkSite_DrillSite</worldObjectDef>
+      <raidMinPoints>1000</raidMinPoints>
+      <rewardFactor>1.1</rewardFactor>
+    </root>
+  </QuestScriptDef>
+
+  <QuestScriptDef>
+    <defName>DepthRim_Quest_BlackBox</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <rootEarliestDay>10</rootEarliestDay>
+    <minRefireDays>15</minRefireDays>
+    <expireDaysRange>4~8</expireDaysRange>
+    <defaultChallengeRating>1</defaultChallengeRating>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Black Box Recovery</li>
+        <li>questName->Last Log</li>
+        <li>questName->What the Ship Knew</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->A ship belonging to [clientFaction_name] has sunk, and its black box never floated up. [asker_nameFull] wants it recovered so that the sinking can be investigated.\n\nSearch the wreck for the black box and carry it outdoors into open water, then release it so that it floats to the surface, where their people will collect it.\n\nThe site lies at this depth: [siteDepth]. Send divers whose gear can withstand the pressure there. You have [timeoutTicks_duration] to get there.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="DepthRim.QuestNode_Root_OceanSite">
+      <worldObjectDef>DR_LandmarkSite_BlackBoxSite</worldObjectDef>
+    </root>
+  </QuestScriptDef>
+
+</Defs>

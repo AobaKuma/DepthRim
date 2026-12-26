@@ -140,8 +140,8 @@
     <researchPrerequisites>
       <li>DepthRim_CoastalShipbuilding</li>
     </researchPrerequisites>
-    <label>submarine helm</label>
-    <description>A console for the submarine's navigation and diving. Here the crew can plan a voyage, check battery charge and readiness, set the cruising depth, and give the order to cast off.</description>
+    <label>ship control console</label>
+    <description>A console for a ship's navigation and diving. Here the crew can plan a voyage, check battery charge and readiness, set the cruising depth, and give the order to cast off.</description>
     <graphicData>
       <texPath>Things/Building/Ship/DR_Helm/Helm</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

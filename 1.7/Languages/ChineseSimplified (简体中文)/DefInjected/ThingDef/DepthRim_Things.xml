@@ -56,8 +56,8 @@
   <DepthRim_KeelSmall.description>用于较小一段船体平台的轻型耐压框架。本身没有链接范围：必须盖在龙骨框架的链接范围内，也只能连到龙骨框架。\n\n只能盖在船体平台上。</DepthRim_KeelSmall.description>
   <DepthRim_BallastTank.label>压载水舱</DepthRim_BallastTank.label>
   <DepthRim_BallastTank.description>用于控制潜艇整体浮力、实现上浮与下潜的封闭水舱。船体上至少要有一座才能下潜。</DepthRim_BallastTank.description>
-  <DepthRim_Helm.label>潜艇舰桥</DepthRim_Helm.label>
-  <DepthRim_Helm.description>用于控制潜艇航行与下潜的控制台。船员能在这里规划航程、确认电池电量与整备状态、设置巡航深度以及下令离港。</DepthRim_Helm.description>
+  <DepthRim_Helm.label>船舶控制台</DepthRim_Helm.label>
+  <DepthRim_Helm.description>用于控制船舶航行与下潜的控制台。船员能在这里规划航程、确认电池电量与整备状态、设置巡航深度以及下令离港。</DepthRim_Helm.description>
   <DepthRim_Thruster.label>水下推进器</DepthRim_Thruster.label>
   <DepthRim_Thruster.description>装在潜艇船体上的电动螺旋桨推进器。推力不大，但构造简单、容易维修。只有潜艇航行时才从船上的电池全速取电，运转时的噪音会被被动声呐听见。</DepthRim_Thruster.description>
   <DepthRim_AdvancedThruster.label>先进水下推进器</DepthRim_AdvancedThruster.label>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DR_LandmarkSite_DrillSite.label>水下钻井</DR_LandmarkSite_DrillSite.label>
+  <DR_LandmarkSite_DrillSite.description>海床上一座受损的重油钻井。</DR_LandmarkSite_DrillSite.description>
+  <DR_LandmarkSite_BlackBoxSite.label>载有黑匣子的沉船</DR_LandmarkSite_BlackBoxSite.label>
+  <DR_LandmarkSite_BlackBoxSite.description>一艘沉船，黑匣子仍在船上。</DR_LandmarkSite_BlackBoxSite.description>
+
+</LanguageData>

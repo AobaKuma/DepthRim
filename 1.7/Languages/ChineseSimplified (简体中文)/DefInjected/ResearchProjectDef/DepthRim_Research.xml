@@ -5,7 +5,7 @@
   <DepthRim_UnderwaterSurvival.description>建造升降井钻穿海冰，并制作潜水服、水密门、排水泵等让殖民者能在水下作业的基本设备。建造海底采样器，从海底收集进一步研究所需的海底研究点数。</DepthRim_UnderwaterSurvival.description>
 
   <DepthRim_CoastalShipbuilding.label>海岸造船</DepthRim_CoastalShipbuilding.label>
-  <DepthRim_CoastalShipbuilding.description>从岸边往海上铺设船体平台，装上舰桥与推进器，在海湾里造出能开往外海的船。也可以架设吊架来吊放潜水钟。</DepthRim_CoastalShipbuilding.description>
+  <DepthRim_CoastalShipbuilding.description>从岸边往海上铺设船体平台，装上船舶控制台与推进器，在海湾里造出能开往外海的船。也可以架设吊架来吊放潜水钟。</DepthRim_CoastalShipbuilding.description>
 
   <DepthRim_PressureEngineering.label>耐压工程</DepthRim_PressureEngineering.label>
   <DepthRim_PressureEngineering.description>建造能承受变温层以下水压的抗压水密墙与耐压甲板，以及架设在开放海面上的海上平台。普通的墙在这个深度会被水压慢慢压坏。</DepthRim_PressureEngineering.description>

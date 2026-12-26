@@ -22,6 +22,6 @@
   <DepthRim.Landmark.Attracted>Something is heading for {0}.</DepthRim.Landmark.Attracted>
   <DepthRim.Landmark.Returning>The boarding craft is heading back to {0}.</DepthRim.Landmark.Returning>
   <DepthRim.Landmark.Investigate>Investigate landmark</DepthRim.Landmark.Investigate>
-  <DepthRim.Landmark.InvestigateDesc>Investigate {0} with everyone aboard the submarine. Recovered items are left beside the helm.</DepthRim.Landmark.InvestigateDesc>
+  <DepthRim.Landmark.InvestigateDesc>Investigate {0} with everyone aboard the submarine. Recovered items are left beside the control console.</DepthRim.Landmark.InvestigateDesc>
 
 </LanguageData>

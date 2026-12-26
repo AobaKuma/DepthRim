@@ -20,9 +20,9 @@
   <!-- EN: Not aboard a submarine. -->
   <DepthRim.Submarine.Console.NotOnShip>不在潛艇上。</DepthRim.Submarine.Console.NotOnShip>
   <!-- EN: Main helm -->
-  <DepthRim.Submarine.Console.Primary>主操舵台</DepthRim.Submarine.Console.Primary>
+  <DepthRim.Submarine.Console.Primary>主控制台</DepthRim.Submarine.Console.Primary>
   <!-- EN: Backup helm -->
-  <DepthRim.Submarine.Console.Backup>備援操舵台</DepthRim.Submarine.Console.Backup>
+  <DepthRim.Submarine.Console.Backup>備援控制台</DepthRim.Submarine.Console.Backup>
   <!-- EN: Submarine: {0} keel frames, {1} working thrusters, thrust/mass {2}, power {3} -->
   <DepthRim.Submarine.Console.ShipSummary>潛艇：{0} 座龍骨架、可用推進器 {1} 具、推重比 {2}、電力 {3}</DepthRim.Submarine.Console.ShipSummary>
   <!-- EN: Voyage planned: to tile {0}, {1} tiles -->
@@ -30,7 +30,7 @@
   <!-- EN: Cast off -->
   <DepthRim.Submarine.Console.Launch>啟動出港程序</DepthRim.Submarine.Console.Launch>
   <!-- EN: Begin casting off. Once a colonist mans this helm, the submarine counts down and leaves the shipyard. -->
-  <DepthRim.Submarine.Console.LaunchDesc>開始出港程序。殖民者在操舵台掌舵後，潛艇將倒數並啟動引擎駛離船塢。</DepthRim.Submarine.Console.LaunchDesc>
+  <DepthRim.Submarine.Console.LaunchDesc>開始出港程序。殖民者在控制台掌舵後，潛艇將倒數並啟動引擎駛離船塢。</DepthRim.Submarine.Console.LaunchDesc>
   <!-- EN: Casting off: waiting for a helmsman. -->
   <DepthRim.Submarine.Console.AwaitingOperatorMsg>已開始出港程序，等待舵手。</DepthRim.Submarine.Console.AwaitingOperatorMsg>
   <!-- EN: Waiting for a helmsman. -->
@@ -40,7 +40,7 @@
   <!-- EN: Name submarine -->
   <DepthRim.Submarine.Console.Rename>命名潛艇</DepthRim.Submarine.Console.Rename>
   <!-- EN: Name this submarine. The name is kept on every helm aboard and used on every voyage. -->
-  <DepthRim.Submarine.Console.RenameDesc>為這艘潛艇命名。名稱會保存在艇上所有操舵台，之後每次航行都沿用。</DepthRim.Submarine.Console.RenameDesc>
+  <DepthRim.Submarine.Console.RenameDesc>為這艘潛艇命名。名稱會保存在艇上所有控制台，之後每次航行都沿用。</DepthRim.Submarine.Console.RenameDesc>
   <!-- EN: Unnamed -->
   <DepthRim.Submarine.Console.Unnamed>未命名</DepthRim.Submarine.Console.Unnamed>
   <!-- EN: Casting off -->
@@ -151,9 +151,9 @@
   <!-- EN: The submarine must be at sea. -->
   <DepthRim.Submarine.Issue.NotInSpace>潛艇必須位於海中。</DepthRim.Submarine.Issue.NotInSpace>
   <!-- EN: The helm is not aboard the submarine. -->
-  <DepthRim.Submarine.Issue.ConsoleNotOnShip>操舵台不在潛艇上。</DepthRim.Submarine.Issue.ConsoleNotOnShip>
+  <DepthRim.Submarine.Issue.ConsoleNotOnShip>控制台不在潛艇上。</DepthRim.Submarine.Issue.ConsoleNotOnShip>
   <!-- EN: The helm is unpowered, switched off or broken. -->
-  <DepthRim.Submarine.Issue.ConsoleUnavailable>操舵台斷電、關閉或損壞。</DepthRim.Submarine.Issue.ConsoleUnavailable>
+  <DepthRim.Submarine.Issue.ConsoleUnavailable>控制台斷電、關閉或損壞。</DepthRim.Submarine.Issue.ConsoleUnavailable>
   <!-- EN: No working thrusters. -->
   <DepthRim.Submarine.Issue.NoEngines>沒有可用的推進器。</DepthRim.Submarine.Issue.NoEngines>
   <!-- EN: Thrust/mass {0} is below {1}. -->

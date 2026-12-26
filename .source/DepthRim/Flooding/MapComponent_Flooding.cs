@@ -696,7 +696,7 @@ namespace DepthRim
                 {
                     continue;
                 }
-                roomDelta[room] -= pump.Props.cellsPerSecond * SecondsPerUpdate;
+                roomDelta[room] -= pump.CellsPerSecond * SecondsPerUpdate;
             }
         }
 

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DR_Landmark_DrillSite.label>水下钻井</DR_Landmark_DrillSite.label>
+  <DR_Landmark_DrillSite.description>海床上的重油钻井口、管路与控制站，长期受海水侵蚀后停止运作。\n\n将所有设施修好，再到控制站重启钻井。</DR_Landmark_DrillSite.description>
+  <DR_Landmark_BlackBoxSite.label>载有黑匣子的沉船</DR_Landmark_BlackBoxSite.label>
+  <DR_Landmark_BlackBoxSite.description>一艘沉船，它的黑匣子原本应该脱离船体并上浮，却一直没有出现，可能是破损了，或是卡在封闭舱室当中。\n\n找到它，搬到开放水域后释放。</DR_Landmark_BlackBoxSite.description>
+
+</LanguageData>

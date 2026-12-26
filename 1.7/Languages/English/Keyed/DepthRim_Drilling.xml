@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim.Torque.NotOnShip>Not on a ship (needs a keel network)</DepthRim.Torque.NotOnShip>
+  <DepthRim.Torque.Supplies>Supplying torque: {0} TD</DepthRim.Torque.Supplies>
+  <DepthRim.Torque.Uses>Torque received: {0} / {1} TD</DepthRim.Torque.Uses>
+  <DepthRim.Torque.Network>Ship torque: {0} TD supplied, {1} TD in use</DepthRim.Torque.Network>
+  <DepthRim.Torque.NotEnough>Not enough torque to turn the shaft</DepthRim.Torque.NotEnough>
+  <DepthRim.Torque.MustBeOnHull>Must be placed entirely on hull platform.</DepthRim.Torque.MustBeOnHull>
+  <DepthRim.Torque.Standby>On standby; uses {0} TD while there is water to pump</DepthRim.Torque.Standby>
+  <DepthRim.Torque.Priority>Torque priority: {0}</DepthRim.Torque.Priority>
+  <DepthRim.Torque.PriorityDesc>When there is not enough torque to go round, equipment with higher priority is served first. Within the same level, propellers under way come first, then whatever was built earliest.\n\nPutting other equipment ahead of the propellers can slow or stop the ship under way.</DepthRim.Torque.PriorityDesc>
+  <DepthRim.Torque.Priority.High>high</DepthRim.Torque.Priority.High>
+  <DepthRim.Torque.Priority.Normal>normal</DepthRim.Torque.Priority.Normal>
+  <DepthRim.Torque.Priority.Low>low</DepthRim.Torque.Priority.Low>
+  <DepthRim.Torque.Priority.Mixed>mixed</DepthRim.Torque.Priority.Mixed>
+  <DepthRim.Torque.MotorOutput>Torque output: {0} / {1} TD</DepthRim.Torque.MotorOutput>
+  <DepthRim.Noise.Engine>Noise: {0}</DepthRim.Noise.Engine>
+  <DepthRim.Noise.Label>Noise</DepthRim.Noise.Label>
+  <DepthRim.Noise.HeardWithin>Enemy detection range</DepthRim.Noise.HeardWithin>
+  <DepthRim.Noise.Exposed>Exposed (active sonar)</DepthRim.Noise.Exposed>
+  <DepthRim.Noise.Loud>Too loud: boarding raiders will follow the sound.</DepthRim.Noise.Loud>
+  <DepthRim.Noise.Inspect>Noise: {0} (enemy detection range: {1})</DepthRim.Noise.Inspect>
+  <DepthRim.MethaneIce.Stable>Kept solid by water pressure</DepthRim.MethaneIce.Stable>
+  <DepthRim.MethaneIce.Frozen>Frozen</DepthRim.MethaneIce.Frozen>
+  <DepthRim.MethaneIce.Melting>Melts into chemfuel in {0}</DepthRim.MethaneIce.Melting>
+  <DepthRim.OilRig.Reached>The {0} has reached the heavy oil layer and started pumping.</DepthRim.OilRig.Reached>
+  <DepthRim.OilRig.Drilling>Drilling: {0} (steel still needed: {1})</DepthRim.OilRig.Drilling>
+  <DepthRim.OilRig.Pumping>Pumping {0} {1} per day</DepthRim.OilRig.Pumping>
+  <DepthRim.OilRig.MustBeSeabed>Must be placed on natural seabed in an underwater map.</DepthRim.OilRig.MustBeSeabed>
+  <DepthRim.Drill.NotRepaired>the well, its pipes and the control station must be fully repaired first</DepthRim.Drill.NotRepaired>
+  <DepthRim.Drill.UnderAttack>hostiles are still active nearby</DepthRim.Drill.UnderAttack>
+  <DepthRim.Drill.Restarted>The well is running again.</DepthRim.Drill.Restarted>
+  <DepthRim.Drill.RepairWithComponent>Repair {0} with a component</DepthRim.Drill.RepairWithComponent>
+  <DepthRim.Drill.NoComponent>no component available</DepthRim.Drill.NoComponent>
+  <DepthRim.BlackBox.Release>Release to surface</DepthRim.BlackBox.Release>
+  <DepthRim.BlackBox.ReleaseDesc>Unlock the mount so the black box floats to the surface to be recovered. It must lie in open water with no roof overhead.</DepthRim.BlackBox.ReleaseDesc>
+  <DepthRim.BlackBox.NeedsOpenWater>Must lie in open water with no roof overhead.</DepthRim.BlackBox.NeedsOpenWater>
+  <DepthRim.BlackBox.Released>The black box is floating up to the surface.</DepthRim.BlackBox.Released>
+  <DepthRim.BlackBox.Ready>Ready to be released</DepthRim.BlackBox.Ready>
+  <DepthRim.BlackBox.Stuck>Stuck: carry it out into open water</DepthRim.BlackBox.Stuck>
+  <DepthRim.BlackBox.CarryOut>Carry out into open water</DepthRim.BlackBox.CarryOut>
+
+</LanguageData>

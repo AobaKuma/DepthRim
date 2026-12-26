@@ -3,7 +3,7 @@
 
   <!--
     DepthRim 研究（設計見 Google 文件「科技」段落）：
-    - 「水下」分頁（一般研究點數）：只有初始科技「水下生存」，解鎖升降井與海底採樣器等。
+    - 「海洋」分頁（一般研究點數）：只有初始科技「水下生存」，解鎖升降井與海底採樣器等。
     - 「海底研究」分頁（2026-11-17，FFF 的知識類別分頁 Fortified.ModExtension_UniqueResearchTab）：其餘水下科技都改用
       海底研究點數（KnowledgeCategoryDef DepthRim_Seabed），研究台做不出來，只能靠海底採樣器從冷泉、海底火山、熱液泉提取
       （DepthRim.CompSeafloorSampler → Fortified.KnowledgeUtility.AddKnowledge）。
@@ -12,7 +12,7 @@
   -->
   <ResearchTabDef>
     <defName>DepthRim_ResearchTab</defName>
-    <label>underwater</label>
+    <label>ocean</label>
   </ResearchTabDef>
 
   <!-- 海底研究點數：只有海底採樣器產出 -->
@@ -57,7 +57,7 @@
   <ResearchProjectDef>
     <defName>DepthRim_CoastalShipbuilding</defName>
     <label>coastal shipbuilding</label>
-    <description>Laying hull platform out from the shore and fitting it with a helm and propellers to build a ship in the bay that can sail onto the open sea. Also allows building a crane to lower and raise a diving bell.</description>
+    <description>Laying hull platform out from the shore and fitting it with a control console and propellers to build a ship in the bay that can sail onto the open sea. Also allows building a crane to lower and raise a diving bell.</description>
     <baseCost>600</baseCost>
     <techLevel>Industrial</techLevel>
     <tab>DepthRim_ResearchTab</tab>
@@ -127,6 +127,35 @@
     </prerequisites>
     <researchViewX>2.00</researchViewX>
     <researchViewY>1.00</researchViewY>
+  </ResearchProjectDef>
+
+  <!-- 邊淵世界：扭矩動力（Submarine/Marine_Torque.xml）與重油開採（Drilling/Drilling.xml） -->
+  <ResearchProjectDef>
+    <defName>DepthRim_MarineEngines</defName>
+    <label>marine engines</label>
+    <description>Build heavy marine diesel engines cooled by seawater, the shafts that carry their torque to the propellers of surface ships, and the electric motors, generators and pumps that share them.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>DepthRim_ResearchTab</tab>
+    <prerequisites>
+      <li>DepthRim_CoastalShipbuilding</li>
+    </prerequisites>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>DepthRim_HeavyOilDrilling</defName>
+    <label>heavy oil drilling</label>
+    <description>Build rigs that bore through the seabed into the heavy oil below, with control stations and pipes to run them, and refine the oil into chemfuel.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>DepthRim_ResearchTab</tab>
+    <prerequisites>
+      <li>DepthRim_MarineEngines</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
   </ResearchProjectDef>
 
 </Defs>

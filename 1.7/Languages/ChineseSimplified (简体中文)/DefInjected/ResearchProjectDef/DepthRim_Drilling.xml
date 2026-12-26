@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_MarineEngines.label>船用引擎</DepthRim_MarineEngines.label>
+  <DepthRim_MarineEngines.description>建造以海水冷却的重型船用柴油机、将扭矩传到水面舰船螺旋桨的轴承，以及共用这套动力的电动马达、发电机与水泵。</DepthRim_MarineEngines.description>
+  <DepthRim_HeavyOilDrilling.label>重油开采</DepthRim_HeavyOilDrilling.label>
+  <DepthRim_HeavyOilDrilling.description>建造能钻穿海床、直达重油层的钻井，以及运作所需的控制站与管路，并将重油提炼成化合燃料。</DepthRim_HeavyOilDrilling.description>
+
+</LanguageData>

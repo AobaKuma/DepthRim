@@ -2,7 +2,7 @@
 <Defs>
 
   <!-- ═══ 研究（Docs/箱網養殖_內容設計.md §9）═══
-       箱網養殖與水質管理用一般研究點數（水面上的事，掛在「水下」分頁）；深水箱網要下海，用海底研究點數。 -->
+       箱網養殖與水質管理用一般研究點數（水面上的事，掛在「海洋」分頁）；深水箱網要下海，用海底研究點數。 -->
   <ResearchProjectDef>
     <defName>DepthRim_Aquaculture</defName>
     <label>net cage aquaculture</label>

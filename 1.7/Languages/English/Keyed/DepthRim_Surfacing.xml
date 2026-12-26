@@ -14,12 +14,12 @@
   <DepthRim.Surface.NoRoom>There is no room for the hull at {0}.</DepthRim.Surface.NoRoom>
   <DepthRim.Surface.Surfacing>Surfacing</DepthRim.Surface.Surfacing>
   <DepthRim.Surface.LetterLabel>Surfaced</DepthRim.Surface.LetterLabel>
-  <DepthRim.Surface.LetterText>{0} blew its ballast and broke the surface. The hull is riding the open sea.\n\nDive again from the helm when you are ready.</DepthRim.Surface.LetterText>
+  <DepthRim.Surface.LetterText>{0} blew its ballast and broke the surface. The hull is riding the open sea.\n\nDive again from the control console when you are ready.</DepthRim.Surface.LetterText>
 
   <!-- Diving from the surface -->
   <DepthRim.Surface.DiveDesc>Flood the ballast and sink back into the ocean below, then on down to the chosen depth. Everything on the hull goes with it; whatever is off the hull stays behind.</DepthRim.Surface.DiveDesc>
   <DepthRim.Surface.NotSurfaced>The submarine is not on the surface.</DepthRim.Surface.NotSurfaced>
-  <DepthRim.Surface.NotOnHull>The helm is not on a hull held by keel frames.</DepthRim.Surface.NotOnHull>
+  <DepthRim.Surface.NotOnHull>The control console is not on a hull held by keel frames.</DepthRim.Surface.NotOnHull>
   <DepthRim.Surface.NoSeaBelow>There is no free, navigable ocean below.</DepthRim.Surface.NoSeaBelow>
   <DepthRim.Surface.Diving>Diving</DepthRim.Surface.Diving>
   <DepthRim.Surface.Dived>{0} slipped beneath the surface and is resting in the shallows.</DepthRim.Surface.Dived>
@@ -93,9 +93,9 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Surface.Ascending>{0} is rising from the {1} and will surface once it reaches the shallows.</DepthRim.Surface.Ascending>
   <DepthRim.Surface.AscendBlocked>{0} reached the shallows but cannot surface: {1}</DepthRim.Surface.AscendBlocked>
   <DepthRim.Launch.Label>Launch</DepthRim.Launch.Label>
-  <DepthRim.Launch.Desc>Take the ship out of the bay onto the open sea, with everyone and everything aboard. Dock at the helm to come back.</DepthRim.Launch.Desc>
+  <DepthRim.Launch.Desc>Take the ship out of the bay onto the open sea, with everyone and everything aboard. Dock at the control console to come back.</DepthRim.Launch.Desc>
   <DepthRim.Launch.NotInPort>The ship is not in a coastal colony.</DepthRim.Launch.NotInPort>
-  <DepthRim.Launch.NoPower>The helm has no power.</DepthRim.Launch.NoPower>
+  <DepthRim.Launch.NoPower>The control console has no power.</DepthRim.Launch.NoPower>
   <DepthRim.Launch.GangwayOut>Retract the gangway first.</DepthRim.Launch.GangwayOut>
   <DepthRim.Launch.NoSea>There is no open sea next to the colony to sail out to.</DepthRim.Launch.NoSea>
   <DepthRim.Launch.Launching>Launching</DepthRim.Launch.Launching>
@@ -191,7 +191,7 @@ Dive anyway?</DepthRim.HullWarn.Text>
   <DepthRim.Dock.LetterLabel>Ship docked</DepthRim.Dock.LetterLabel>
   <DepthRim.Dock.LetterText>{0} has berthed at {1}.</DepthRim.Dock.LetterText>
   <DepthRim.Dock.NoGangwayAshore>No gangway reaches the shore: build one on the deck facing land to walk on and off.</DepthRim.Dock.NoGangwayAshore>
-  <DepthRim.Dock.ArrivedOffColony>{0} is off {1}. Use Dock on the helm to choose a berth.</DepthRim.Dock.ArrivedOffColony>
+  <DepthRim.Dock.ArrivedOffColony>{0} is off {1}. Use Dock on the control console to choose a berth.</DepthRim.Dock.ArrivedOffColony>
   <DepthRim.Dock.Cancelled>Docking canceled: {0} waits in the sea off {1}.</DepthRim.Dock.Cancelled>
 
 </LanguageData>

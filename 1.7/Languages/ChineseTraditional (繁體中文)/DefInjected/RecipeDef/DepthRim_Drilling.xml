@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_ChemfuelFromHeavyOil.label>用重油提煉化合燃料</DepthRim_ChemfuelFromHeavyOil.label>
+  <DepthRim_ChemfuelFromHeavyOil.description>將一批重油提煉成化合燃料。</DepthRim_ChemfuelFromHeavyOil.description>
+  <DepthRim_ChemfuelFromHeavyOil.jobString>正在用重油提煉化合燃料。</DepthRim_ChemfuelFromHeavyOil.jobString>
+
+</LanguageData>

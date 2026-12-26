@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_RestartDrill.reportString>正在TargetA重启钻井。</DepthRim_RestartDrill.reportString>
+  <DepthRim_RepairWithComponent.reportString>正在用TargetB维修TargetA。</DepthRim_RepairWithComponent.reportString>
+
+</LanguageData>

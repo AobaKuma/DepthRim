@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_MarineReactor.label>船用核能反应堆</DepthRim_MarineReactor.label>
+  <DepthRim_MarineReactor.description>输出推进用扭矩的核反应堆与蒸气轮机组，产生的扭矩也可以分配给发电机。冷却依赖船体外部的水体，因此无法在地面上使用。\n\n不消耗燃料，供应 4 扭矩日（TD）的扭矩，但会产生大量高温。运转时冷却水泵的声音会被听见。</DepthRim_MarineReactor.description>
+  <DepthRim_MarineDiesel.label>船用柴油机</DepthRim_MarineDiesel.label>
+  <DepthRim_MarineDiesel.description>一种重型引擎，产生的扭矩会直接提供给螺旋桨主轴，也可以分配给发电机。和反应堆一样依赖外部水体冷却，无法在地面上使用。\n\n每日消耗 20 化合燃料，供应 2 扭矩日（TD）的扭矩。运转时噪音很大：敌艇在更远处就能找到潜艇，也会引来袭击者。</DepthRim_MarineDiesel.description>
+  <DepthRim_MarineMotor.label>船用电动马达</DepthRim_MarineMotor.label>
+  <DepthRim_MarineMotor.description>用电池的电力带动船上的主轴，可以关掉引擎安静航行。\n\n最多使用 1000 瓦电力，供应 1 扭矩日（TD）的扭矩。只在引擎的扭矩不够时才出力，耗电随负载增减，而且不能带动发电机。</DepthRim_MarineMotor.description>
+  <DepthRim_MarineGenerator.label>船用发电机</DepthRim_MarineGenerator.label>
+  <DepthRim_MarineGenerator.description>消耗轴承扭力产生电力：1 扭矩日（TD）产生 2000 瓦日的电力。扭矩不够分时，输出按分到的比例减少。默认由航行中的螺旋桨优先取得扭矩。</DepthRim_MarineGenerator.description>
+  <DepthRim_TorquePump.label>动力水泵</DepthRim_TorquePump.label>
+  <DepthRim_TorquePump.description>由船上引擎直接带动的重型水泵。抽干所在密闭舱室的速度是排水泵的五倍，而且不需要电力。无法抽干开放水域。\n\n只在有水可抽时消耗 1 扭矩日（TD）的扭矩。默认由航行中的螺旋桨优先取得扭矩；调高它的扭矩优先级就能持续抽水，代价是航速。</DepthRim_TorquePump.description>
+  <DepthRim_SurfaceShaft.label>水面推进器轴承</DepthRim_SurfaceShaft.label>
+  <DepthRim_SurfaceShaft.description>将水面舰船的引擎动力连接至螺旋桨主轴的基座，是主流大型水面船舶的推进方式。\n\n消耗 1 扭矩日（TD）的扭矩产生推力。潜艇下潜后没有作用。</DepthRim_SurfaceShaft.description>
+  <DepthRim_UnderwaterShaft.label>水下推进器轴承</DepthRim_UnderwaterShaft.label>
+  <DepthRim_UnderwaterShaft.description>常用于潜艇等水下船舶的螺旋桨主轴基座，具有优秀的水压抗性，在深海压强下也能正常工作。\n\n消耗 2 扭矩日（TD）的扭矩产生推力。</DepthRim_UnderwaterShaft.description>
+  <DepthRim_OilRig.label>重油钻井</DepthRim_OilRig.label>
+  <DepthRim_OilRig.description>开采海底重油的大型钻井与泵油设备。通过消耗钢铁来组装钻管，在海床上打出直通重油层的井口，取得源源不绝的重油。\n\n必须盖在天然海床上。附近有钻井控制站时产量会增加。</DepthRim_OilRig.description>
+  <DepthRim_OilRig.comps.CompRefuelable.fuelLabel>组装钻管用的钢铁</DepthRim_OilRig.comps.CompRefuelable.fuelLabel>
+  <DepthRim_OilRig.comps.CompRefuelable.fuelGizmoLabel>钢铁</DepthRim_OilRig.comps.CompRefuelable.fuelGizmoLabel>
+  <DepthRim_Wellhead.label>重油钻井口</DepthRim_Wellhead.label>
+  <DepthRim_Wellhead.description>位于海底的钻井口，易受海水侵蚀，需要经常进行水下作业来维护管道。在边缘世界，这种工作除了当地能源公司训练的潜水员之外，也可能委托当地的海上游牧民来做。</DepthRim_Wellhead.description>
+  <DepthRim_DrillStation.label>重油钻井控制站</DepthRim_DrillStation.label>
+  <DepthRim_DrillStation.description>监控水下井口压力与流量的自动化传感器。提高 12 格内重油钻井的产量；连接重油钻井管路可以提高它的工作效率。同一座钻井附近有多座控制站时不会叠加，只采用效率最高的一座。</DepthRim_DrillStation.description>
+  <DepthRim_DrillPipe.label>重油钻井管路</DepthRim_DrillPipe.label>
+  <DepthRim_DrillPipe.description>连接控制站与井口的油路管道，能增加钻井控制站的工作效率。每座控制站最多连接四段。</DepthRim_DrillPipe.description>
+  <DepthRim_HeavyOil.label>重油</DepthRim_HeavyOil.label>
+  <DepthRim_HeavyOil.description>从海洋深处开采出来的黏稠液体，由被广泛投放的基因改造微生物群死亡后堆积在海底降解产生。\n\n本身的应用不多，但经过加工处理可以变成使用面更广的化合燃料。</DepthRim_HeavyOil.description>
+  <DepthRim_MethaneIce.label>可燃冰</DepthRim_MethaneIce.label>
+  <DepthRim_MethaneIce.description>甲烷在深海高压下形成的固态化合物，外观与性质接近冰块，融化后的液体是无需任何处理就能直接使用的化合燃料。\n\n由于深海作业难度极高，矿脉的分布也不固定，除了长期生活在深海的渔民之外，没多少人会去开发这些海底冰山。离开深水后，在零度以上会慢慢融化成化合燃料。</DepthRim_MethaneIce.description>
+  <DepthRim_MineableMethaneIce.label>可燃冰矿脉</DepthRim_MineableMethaneIce.label>
+  <DepthRim_MineableMethaneIce.description>被深海压力冻成固体的甲烷。开采可以得到可燃冰。</DepthRim_MineableMethaneIce.description>
+  <DepthRim_BlackBox.label>黑匣子</DepthRim_BlackBox.label>
+  <DepthRim_BlackBox.description>装在坚固防水外壳里的仪器，通常用于保存船舶的运行数据及海事通信记录。它具有自动释放的固定架系统，沉船时能够脱离船体并上浮，以便回收调查。\n\n不过这个黑匣子并没有按预期打开，可能是因为破损，或是卡在封闭舱室当中。</DepthRim_BlackBox.description>
+
+</LanguageData>

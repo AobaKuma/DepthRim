@@ -56,12 +56,11 @@ namespace DepthRim
         /// <summary>地圖上的水面推進器（蓋好的）的推力方向，見 <see cref="ThrustHeading(IEnumerable{Rot4})"/>。</summary>
         public static Vector2? ThrustHeading(Map map)
         {
-            ThingDef def = DepthRimDefOf.DepthRim_SurfaceThruster;
-            if (map == null || def == null)
+            if (map == null)
             {
                 return null;
             }
-            return ThrustHeading(map.listerThings.ThingsOfDef(def).Where(t => t.Spawned).Select(t => t.Rotation));
+            return ThrustHeading(map.listerBuildings.allBuildingsColonist.Where(t => t.Spawned && t.GetComp<CompSurfaceThruster>() != null).Select(t => t.Rotation));
         }
 
         /// <summary>航向的右手邊（地圖上順時針轉 90°）。</summary>

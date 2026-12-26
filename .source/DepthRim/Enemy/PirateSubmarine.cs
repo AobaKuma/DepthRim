@@ -84,7 +84,7 @@ namespace DepthRim
             }
         }
 
-        /// <summary>巡弋一格：往可通行的鄰格走，盡量保持在玩家海洋地圖的海路距離範圍內，不離開海洋。</summary>
+        /// <summary>巡弋一格：往可通行的鄰格走，盡量保持在聽得到的玩家海洋地圖的海路距離範圍內，不離開海洋；什麼都聽不到就隨意遊蕩。</summary>
         public void Patrol()
         {
             if (HasMap)
@@ -93,7 +93,7 @@ namespace DepthRim
             }
             List<PlanetTile> neighbors = new List<PlanetTile>();
             Find.WorldGrid.GetTileNeighbors(Tile, neighbors);
-            List<MapParent> targets = EnemyTorpedoBoatUtility.PlayerOceanTargets().ToList();
+            List<MapParent> targets = EnemyTorpedoBoatUtility.PlayerOceanTargets().Where(t => ShipNoise.Hears(this, t)).ToList();
             IntRange band = Ext.stalkDistance;
             int Score(PlanetTile t)
             {

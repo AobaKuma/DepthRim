@@ -16,13 +16,15 @@ namespace DepthRim
 
     /// <summary>
     /// 排水泵（設計稿 §4.3）：抽乾所在的密閉艙室。在開放水域裡沒有效果（抽不完整片海）。
-    /// 需要通電；有開關時要打開。實際抽水由 <see cref="MapComponent_Flooding"/> 每次更新統一結算。
+    /// 需要通電（動力水泵則是船上的扭矩，抽水速度隨分到的比例）；有開關時要打開。實際抽水由 <see cref="MapComponent_Flooding"/> 每次更新統一結算。
     /// </summary>
     public class CompFloodPump : ThingComp
     {
         private CompPowerTrader power;
 
         private CompFlickable flickable;
+
+        private CompTorque torque;
 
         public CompProperties_FloodPump Props => (CompProperties_FloodPump)props;
 
@@ -38,9 +40,12 @@ namespace DepthRim
                 {
                     return false;
                 }
-                return flickable == null || flickable.SwitchIsOn;
+                return (flickable == null || flickable.SwitchIsOn) && (torque == null || torque.Share > 0f);
             }
         }
+
+        /// <summary>目前每秒抽走的水量。</summary>
+        public float CellsPerSecond => Props.cellsPerSecond * (torque?.Share ?? 1f);
 
         /// <summary>被抽水的艙室：泵本身所在的房間（牆掛式則取交互格的房間）。</summary>
         public Room DrainedRoom
@@ -65,6 +70,7 @@ namespace DepthRim
             base.PostSpawnSetup(respawningAfterLoad);
             power = parent.GetComp<CompPowerTrader>();
             flickable = parent.GetComp<CompFlickable>();
+            torque = parent.GetComp<CompTorque>();
             parent.Map.Flooding()?.Register(this);
             RefreshPowerDraw();
         }

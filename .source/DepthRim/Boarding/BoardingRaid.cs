@@ -13,11 +13,11 @@ namespace DepthRim
     {
         public static readonly IntVec2 CraftSize = new IntVec2(3, 2);
 
-        /// <summary>水下襲擊的條件（設計稿 §6、§11 4.5）：玩家在海洋層上的地圖，而且開著主動聲納。</summary>
+        /// <summary>水下襲擊的條件（設計稿 §6、§11 4.5）：玩家在海洋層上的地圖，而且開著主動聲納或引擎太吵。</summary>
         public static bool RaidableOceanMap(Map map)
         {
             return map?.Parent != null && map.Parent.Faction == Faction.OfPlayer && OceanRouting.IsOcean(map.Tile)
-                && SonarUtility.HasActiveSonar(map, Faction.OfPlayer);
+                && (SonarUtility.HasActiveSonar(map, Faction.OfPlayer) || ShipNoise.Loud(map));
         }
 
         public static Building_BoardingCraft CraftOf(Lord lord)
@@ -475,7 +475,7 @@ namespace DepthRim
     }
 
     /// <summary>
-    /// 跳幫襲擊事件：玩家開著主動聲納的海洋地圖。襲擊方式固定為突擊艇＋回艇撤退，敵方陣營自己挑
+    /// 跳幫襲擊事件：玩家開著主動聲納或引擎太吵的海洋地圖。襲擊方式固定為突擊艇＋回艇撤退，敵方陣營自己挑
     /// （原版的陣營篩選會看陣營的抵達圖層白名單，海洋層一般不在裡面）。
     /// </summary>
     public class IncidentWorker_BoardingRaid : IncidentWorker_RaidEnemy

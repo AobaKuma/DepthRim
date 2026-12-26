@@ -12,17 +12,17 @@
   <DepthRim.Submarine.Console.ShowFootprintDesc>Keep showing this submarine's hull and the thrusters' wash zones.</DepthRim.Submarine.Console.ShowFootprintDesc>
   <DepthRim.Submarine.Console.AlreadyLaunching>The submarine is already casting off.</DepthRim.Submarine.Console.AlreadyLaunching>
   <DepthRim.Submarine.Console.NotOnShip>Not aboard a submarine.</DepthRim.Submarine.Console.NotOnShip>
-  <DepthRim.Submarine.Console.Primary>Main helm</DepthRim.Submarine.Console.Primary>
-  <DepthRim.Submarine.Console.Backup>Backup helm</DepthRim.Submarine.Console.Backup>
+  <DepthRim.Submarine.Console.Primary>Main control console</DepthRim.Submarine.Console.Primary>
+  <DepthRim.Submarine.Console.Backup>Backup control console</DepthRim.Submarine.Console.Backup>
   <DepthRim.Submarine.Console.ShipSummary>Submarine: {0} keel frames, {1} working thrusters, thrust/mass {2}, power {3}</DepthRim.Submarine.Console.ShipSummary>
   <DepthRim.Submarine.Console.PlanSummary>Voyage planned: to tile {0}, {1} tiles</DepthRim.Submarine.Console.PlanSummary>
   <DepthRim.Submarine.Console.Launch>Cast off</DepthRim.Submarine.Console.Launch>
-  <DepthRim.Submarine.Console.LaunchDesc>Begin casting off. Once a colonist mans this helm, the submarine counts down and leaves the shipyard.</DepthRim.Submarine.Console.LaunchDesc>
+  <DepthRim.Submarine.Console.LaunchDesc>Begin casting off. Once a colonist mans this control console, the submarine counts down and leaves the shipyard.</DepthRim.Submarine.Console.LaunchDesc>
   <DepthRim.Submarine.Console.AwaitingOperatorMsg>Casting off: waiting for a helmsman.</DepthRim.Submarine.Console.AwaitingOperatorMsg>
   <DepthRim.Submarine.Console.StateAwaitingOperator>Waiting for a helmsman.</DepthRim.Submarine.Console.StateAwaitingOperator>
   <DepthRim.Submarine.Console.StateCountdown>Casting off in {0}.</DepthRim.Submarine.Console.StateCountdown>
   <DepthRim.Submarine.Console.Rename>Name submarine</DepthRim.Submarine.Console.Rename>
-  <DepthRim.Submarine.Console.RenameDesc>Name this submarine. The name is kept on every helm aboard and used on every voyage.</DepthRim.Submarine.Console.RenameDesc>
+  <DepthRim.Submarine.Console.RenameDesc>Name this submarine. The name is kept on every control console aboard and used on every voyage.</DepthRim.Submarine.Console.RenameDesc>
   <DepthRim.Submarine.Console.Unnamed>Unnamed</DepthRim.Submarine.Console.Unnamed>
   <DepthRim.Submarine.Separating>Casting off</DepthRim.Submarine.Separating>
 
@@ -82,8 +82,8 @@
   <DepthRim.Submarine.UI.GracePeriod>Unnoticed after arrival</DepthRim.Submarine.UI.GracePeriod>
 
   <DepthRim.Submarine.Issue.NotInSpace>The submarine must be at sea.</DepthRim.Submarine.Issue.NotInSpace>
-  <DepthRim.Submarine.Issue.ConsoleNotOnShip>The helm is not aboard the submarine.</DepthRim.Submarine.Issue.ConsoleNotOnShip>
-  <DepthRim.Submarine.Issue.ConsoleUnavailable>The helm is unpowered, switched off or broken.</DepthRim.Submarine.Issue.ConsoleUnavailable>
+  <DepthRim.Submarine.Issue.ConsoleNotOnShip>The control console is not aboard the submarine.</DepthRim.Submarine.Issue.ConsoleNotOnShip>
+  <DepthRim.Submarine.Issue.ConsoleUnavailable>The control console is unpowered, switched off or broken.</DepthRim.Submarine.Issue.ConsoleUnavailable>
   <DepthRim.Submarine.Issue.NoEngines>No working thrusters.</DepthRim.Submarine.Issue.NoEngines>
   <DepthRim.Submarine.Issue.LowTWR>Thrust/mass {0} is below {1}.</DepthRim.Submarine.Issue.LowTWR>
   <DepthRim.Submarine.Issue.NotEnoughFuel>Not enough stored power: {0}/{1}.</DepthRim.Submarine.Issue.NotEnoughFuel>

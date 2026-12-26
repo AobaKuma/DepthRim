@@ -43,6 +43,6 @@
   <!-- EN: Investigate landmark -->
   <DepthRim.Landmark.Investigate>調查地標</DepthRim.Landmark.Investigate>
   <!-- EN: Investigate {0} with everyone aboard the submarine. Recovered items are left beside the helm. -->
-  <DepthRim.Landmark.InvestigateDesc>由潛艇上所有人一起調查{0}。取得的物品會放在艦橋旁邊。</DepthRim.Landmark.InvestigateDesc>
+  <DepthRim.Landmark.InvestigateDesc>由潛艇上所有人一起調查{0}。取得的物品會放在船舶控制台旁邊。</DepthRim.Landmark.InvestigateDesc>
 
 </LanguageData>
