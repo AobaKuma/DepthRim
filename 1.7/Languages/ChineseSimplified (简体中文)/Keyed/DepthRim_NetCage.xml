@@ -12,25 +12,20 @@
   <DepthRim.Alert.CageDiseaseDesc>这些箱网的鱼生病了，病害会传到附近的箱网。\n\n用医药治疗，或收成扑杀。</DepthRim.Alert.CageDiseaseDesc>
   <DepthRim.Alert.CageReady>箱网可收成</DepthRim.Alert.CageReady>
   <DepthRim.Alert.CageReadyDesc>这些箱网已经达到上市体重好几天了。过熟的鱼会开始死亡、每天少收一些。\n\n选取箱网并下令收成。</DepthRim.Alert.CageReadyDesc>
-  <DepthRim.NetCage.BiomassLine>生物量 {0}/{1} kg · {2}</DepthRim.NetCage.BiomassLine>
   <DepthRim.NetCage.Breach>网破了！{0} 条鱼逃逸。</DepthRim.NetCage.Breach>
   <DepthRim.NetCage.CancelStock>取消放养</DepthRim.NetCage.CancelStock>
   <DepthRim.NetCage.Disabled>模组设置关闭了箱网养殖。</DepthRim.NetCage.Disabled>
-  <DepthRim.NetCage.DiseaseLine>病害 {0}，12 格内 {1} 座</DepthRim.NetCage.DiseaseLine>
   <DepthRim.NetCage.DiseaseSpread>病害扩散到另外 {0} 座箱网。</DepthRim.NetCage.DiseaseSpread>
   <DepthRim.NetCage.EmergencyHarvest>紧急收成</DepthRim.NetCage.EmergencyHarvest>
   <DepthRim.NetCage.EmergencyHarvestDesc>在达到上市体重前先收成。每条鱼的鱼获按体重比例打折。在风暴前或水质变差时止损。</DepthRim.NetCage.EmergencyHarvestDesc>
   <DepthRim.NetCage.Empty>空箱</DepthRim.NetCage.Empty>
   <DepthRim.NetCage.Failed>箱网里的{0}养殖失败：剩下太少，箱网已清空。</DepthRim.NetCage.Failed>
-  <DepthRim.NetCage.FeedLine>饲料 {0}/{1} 粗饲料，可撑 {2} 天 · 喂食率 {3}</DepthRim.NetCage.FeedLine>
   <DepthRim.NetCage.FeedRate>喂食率：{0}</DepthRim.NetCage.FeedRate>
   <DepthRim.NetCage.FeedRateDesc>切换喂食率。少喂省饲料、降低耗氧，但鱼长得慢。</DepthRim.NetCage.FeedRateDesc>
-  <DepthRim.NetCage.FishLine>{0} {1} 尾 · 平均 {2} kg，{3}</DepthRim.NetCage.FishLine>
   <DepthRim.NetCage.Harvest>收成</DepthRim.NetCage.Harvest>
-  <DepthRim.NetCage.HarvestDesc>鱼达到上市体重后收成。驯兽的殖民者会从旁边的岸边、甲板或桥上作业。</DepthRim.NetCage.HarvestDesc>
+  <DepthRim.NetCage.HarvestDesc>鱼达到上市体重后收成。驯兽的殖民者会从旁边的岸边、甲板或桥上作业。开启后每一批都会自动收成，直到关闭为止。</DepthRim.NetCage.HarvestDesc>
   <DepthRim.NetCage.HypoxiaLetter>箱网缺氧</DepthRim.NetCage.HypoxiaLetter>
   <DepthRim.NetCage.HypoxiaLetterDesc>箱网的溶氧已经严重不足好几个小时。{1} 尾{0}窒息死亡，剩 {2} 尾。\n\n降低喂食率、让曝气机运转，或者收成。</DepthRim.NetCage.HypoxiaLetterDesc>
-  <DepthRim.NetCage.LayerLine>{0} {1} m · 水温 {2} °C · 网况 {3}</DepthRim.NetCage.LayerLine>
   <DepthRim.NetCage.NeedWater>箱网必须整个浮在海水上。</DepthRim.NetCage.NeedWater>
   <DepthRim.NetCage.NetFine>网况还好：50% 以上。</DepthRim.NetCage.NetFine>
   <DepthRim.NetCage.NoAccess>箱网旁边要有岸边、桥或甲板。</DepthRim.NetCage.NoAccess>
@@ -39,7 +34,6 @@
   <DepthRim.NetCage.NotGrowing>没有成长</DepthRim.NetCage.NotGrowing>
   <DepthRim.NetCage.NotPlatformLevel>箱网浮在水面层，不能放在平台层。</DepthRim.NetCage.NotPlatformLevel>
   <DepthRim.NetCage.OpenSeaOnly>这种网挂得太深，湾内放不下：只能放外海。</DepthRim.NetCage.OpenSeaOnly>
-  <DepthRim.NetCage.OxygenLine>溶氧 {0}</DepthRim.NetCage.OxygenLine>
   <DepthRim.NetCage.PendingStock>等待放养：{0} {1} 尾</DepthRim.NetCage.PendingStock>
   <DepthRim.NetCage.PreviewBay>湾内 {0} m · 水温 {1} °C</DepthRim.NetCage.PreviewBay>
   <DepthRim.NetCage.PreviewSea>外海，水深 {0} m · 网袋 {1} m · 水温 {2} °C</DepthRim.NetCage.PreviewSea>
@@ -53,13 +47,59 @@
   <DepthRim.NetCage.ReplaceNet>换网</DepthRim.NetCage.ReplaceNet>
   <DepthRim.NetCage.ReplaceNetDesc>整个网袋换新，耗 {0} 布，网况恢复到 100%，旧网回收一半的布。网况低于 50% 才能换。</DepthRim.NetCage.ReplaceNetDesc>
   <DepthRim.NetCage.ReplaceOrdered>已下令换网：布 {0}/{1}</DepthRim.NetCage.ReplaceOrdered>
+  <DepthRim.NetCage.AutoRestock>自动重复放养</DepthRim.NetCage.AutoRestock>
+  <DepthRim.NetCage.AutoRestockDesc>正常收成后自动再放养同一个品种。环境不允许时会提示，等条件恢复后再放养。\n\n紧急收成后不会自动放养。</DepthRim.NetCage.AutoRestockDesc>
+  <DepthRim.NetCage.RestockBlocked>{0}：目前无法重新放养{1}（{2}）。条件恢复后会自动放养。</DepthRim.NetCage.RestockBlocked>
+  <DepthRim.NetCage.RestockWaiting>等待条件恢复后放养：{0}</DepthRim.NetCage.RestockWaiting>
   <DepthRim.NetCage.Stock>放养…</DepthRim.NetCage.Stock>
   <DepthRim.NetCage.StockOption>{0} {1} 尾：{2}～{3} °C，{4} 天</DepthRim.NetCage.StockOption>
   <DepthRim.NetCage.StockDesc>选择要放养的品种。只有适合这个场地、网层与目前水温的品种可选。</DepthRim.NetCage.StockDesc>
   <DepthRim.NetCage.TooSmall>鱼还不到上市体重的 {0}。</DepthRim.NetCage.TooSmall>
-  <DepthRim.NetLayer.Shallow>表层网</DepthRim.NetLayer.Shallow>
-  <DepthRim.NetLayer.Midwater>斜温层网</DepthRim.NetLayer.Midwater>
-  <DepthRim.NetLayer.Deep>深层网</DepthRim.NetLayer.Deep>
+  <DepthRim.NetCageTab.Tab>养殖</DepthRim.NetCageTab.Tab>
+  <DepthRim.NetCageTab.Conditions>状况</DepthRim.NetCageTab.Conditions>
+  <DepthRim.NetCageTab.Problem>{0}：{1}</DepthRim.NetCageTab.Problem>
+  <DepthRim.NetCageTab.FishSummary>{0} 尾 · 每尾 {1} kg</DepthRim.NetCageTab.FishSummary>
+  <DepthRim.NetCageTab.GrowthTip>平均体重：{0} kg\n可收成体重：{1} kg\n完全成熟：{2} kg</DepthRim.NetCageTab.GrowthTip>
+  <DepthRim.NetCageTab.HarvestOrdered>已下令收成。</DepthRim.NetCageTab.HarvestOrdered>
+  <DepthRim.NetCageTab.Overripe>过熟：鱼获剩 {0}。</DepthRim.NetCageTab.Overripe>
+  <DepthRim.NetCageTab.Good>良好</DepthRim.NetCageTab.Good>
+  <DepthRim.NetCageTab.Low>偏低</DepthRim.NetCageTab.Low>
+  <DepthRim.NetCageTab.Critical>危险</DepthRim.NetCageTab.Critical>
+  <DepthRim.NetCageTab.Days>{0} 天</DepthRim.NetCageTab.Days>
+  <DepthRim.NetCageTab.Feed>饲料</DepthRim.NetCageTab.Feed>
+  <DepthRim.NetCageTab.Enough>充足</DepthRim.NetCageTab.Enough>
+  <DepthRim.NetCageTab.FeedOut>用完了</DepthRim.NetCageTab.FeedOut>
+  <DepthRim.NetCageTab.FeedPaused>停止喂食</DepthRim.NetCageTab.FeedPaused>
+  <DepthRim.NetCageTab.FeedAdvice>没有粗饲料鱼就停止成长。驯兽的殖民者会从库存搬来。</DepthRim.NetCageTab.FeedAdvice>
+  <DepthRim.NetCageTab.FeedPausedAdvice>喂食率是 0%，鱼不会成长。</DepthRim.NetCageTab.FeedPausedAdvice>
+  <DepthRim.NetCageTab.FeedTip>粗饲料：{0} / {1}\n每日消耗：{2}\n喂食率：{3}</DepthRim.NetCageTab.FeedTip>
+  <DepthRim.NetCageTab.Oxygen>溶氧</DepthRim.NetCageTab.Oxygen>
+  <DepthRim.NetCageTab.OxygenAdvice>成长变慢，再低会死鱼。降低喂食率、加装曝气机，或拉开箱网间距。</DepthRim.NetCageTab.OxygenAdvice>
+  <DepthRim.NetCageTab.OxygenTip>抢溶氧的邻近箱网：{0} 座\n范围内运转的曝气机：{1} / {2}</DepthRim.NetCageTab.OxygenTip>
+  <DepthRim.NetCageTab.OxygenBloom>藻华正在消耗溶氧。</DepthRim.NetCageTab.OxygenBloom>
+  <DepthRim.NetCageTab.Water>水温</DepthRim.NetCageTab.Water>
+  <DepthRim.NetCageTab.Suitable>适合</DepthRim.NetCageTab.Suitable>
+  <DepthRim.NetCageTab.TooWarm>太热</DepthRim.NetCageTab.TooWarm>
+  <DepthRim.NetCageTab.TooCold>太冷</DepthRim.NetCageTab.TooCold>
+  <DepthRim.NetCageTab.WaterAdvice>离适温越远长得越慢，差太多会死鱼。</DepthRim.NetCageTab.WaterAdvice>
+  <DepthRim.NetCageTab.WaterRangeTip>{0}适温：{1}～{2} °C</DepthRim.NetCageTab.WaterRangeTip>
+  <DepthRim.NetCageTab.WaterTip>网深：{0} m</DepthRim.NetCageTab.WaterTip>
+  <DepthRim.NetCageTab.Net>网况</DepthRim.NetCageTab.Net>
+  <DepthRim.NetCageTab.NetDamaged>破损</DepthRim.NetCageTab.NetDamaged>
+  <DepthRim.NetCageTab.NetFailing>快破了</DepthRim.NetCageTab.NetFailing>
+  <DepthRim.NetCageTab.NetAdvice>可能破网、鱼会逃走。建造的殖民者会用布和钢铁修补。</DepthRim.NetCageTab.NetAdvice>
+  <DepthRim.NetCageTab.NetTip>耐久：{0} / {1}</DepthRim.NetCageTab.NetTip>
+  <DepthRim.NetCageTab.Space>空间</DepthRim.NetCageTab.Space>
+  <DepthRim.NetCageTab.Roomy>宽裕</DepthRim.NetCageTab.Roomy>
+  <DepthRim.NetCageTab.Crowded>拥挤</DepthRim.NetCageTab.Crowded>
+  <DepthRim.NetCageTab.Overcrowded>过密</DepthRim.NetCageTab.Overcrowded>
+  <DepthRim.NetCageTab.SpaceAdvice>接近收成时是正常的：长得较慢，死亡稍多。</DepthRim.NetCageTab.SpaceAdvice>
+  <DepthRim.NetCageTab.SpaceTip>总重：{0} / {1} kg</DepthRim.NetCageTab.SpaceTip>
+  <DepthRim.NetCageTab.Disease>健康</DepthRim.NetCageTab.Disease>
+  <DepthRim.NetCageTab.Healthy>无病害</DepthRim.NetCageTab.Healthy>
+  <DepthRim.NetCageTab.Sick>生病</DepthRim.NetCageTab.Sick>
+  <DepthRim.NetCageTab.DiseaseAdvice>会传到附近的箱网。医生会用药品治疗，收成也能清除。</DepthRim.NetCageTab.DiseaseAdvice>
+  <DepthRim.NetCageTab.DiseaseTip>会互相传染的箱网：{0} 座（{1} 格内）</DepthRim.NetCageTab.DiseaseTip>
   <DepthRim.Settings.NetCages>箱网养殖</DepthRim.Settings.NetCages>
   <DepthRim.Settings.NetCagesTip>关闭后隐藏箱网与相关事件。已存在的箱网留在原地，但停止运作。</DepthRim.Settings.NetCagesTip>
 

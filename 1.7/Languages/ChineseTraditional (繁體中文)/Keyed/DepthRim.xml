@@ -685,6 +685,10 @@ Dive below the thermocline to break the lock. -->
   <!-- EN: off -->
   <DepthRim.SuitLamp.Mode.Off>關閉</DepthRim.SuitLamp.Mode.Off>
 
+  <!-- 預設服裝方案（.source/DepthRim/Flooding/DiverApparelPolicy.cs） -->
+  <!-- EN: Diver -->
+  <DepthRim.Outfit.Diver>潛水員</DepthRim.Outfit.Diver>
+
   <!-- 洋流發電機與水下風力發電限制（1.7/Defs/Buildings/OceanCurrentTurbine.xml、.source/DepthRim/Power） -->
   <!-- EN: Cannot generate power: this is not an underwater map. -->
   <DepthRim.CurrentTurbine.NotUnderwater>無法發電：這裡不是水下地圖。</DepthRim.CurrentTurbine.NotUnderwater>

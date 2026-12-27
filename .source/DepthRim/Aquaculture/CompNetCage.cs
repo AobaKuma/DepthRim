@@ -86,6 +86,12 @@ namespace DepthRim
         private AquacultureSpeciesDef pendingSpecies;
         private int pendingCount;
 
+        // 自動重複放養：收成後記下品種，條件允許就下放養單；不允許就等，並用訊息提示
+        private bool autoRestock = true;
+        private AquacultureSpeciesDef restockSpecies;
+        private bool restockBlocked;
+        private int lastRestockMessageTick = -9999999;
+
         // 搬進來的物料
         private int clothStored;
         private int steelStored;
@@ -96,6 +102,7 @@ namespace DepthRim
         private float oxygen = 1f;
         private float waterTemp = 10f;
         private CageEnvironment env;
+        private bool conditionsKnown;
 
         // 給測試看
         public float TotalFeedEaten { get; private set; }
@@ -138,6 +145,11 @@ namespace DepthRim
         public bool ReplaceNetOrdered => replaceNetOrdered;
         public AquacultureSpeciesDef PendingSpecies => pendingSpecies;
         public int PendingCount => pendingCount;
+        public bool AutoRestock => autoRestock;
+
+        /// <summary>收成後等條件恢復再放養的品種；沒在等就是 null。</summary>
+        public AquacultureSpeciesDef WaitingToRestock => !HasFish && pendingSpecies == null ? restockSpecies : null;
+        public int ClothStored => clothStored;
         public bool SustainedLowOxygen => lowOxygenTicks >= NetCageMath.LowOxygenTicks;
 
         public MapComponent_Aquaculture MapComp => MapComponent_Aquaculture.For(parent.Map);
@@ -169,6 +181,10 @@ namespace DepthRim
             Scribe_Values.Look(ref replaceNetOrdered, "replaceNetOrdered");
             Scribe_Defs.Look(ref pendingSpecies, "pendingSpecies");
             Scribe_Values.Look(ref pendingCount, "pendingCount");
+            Scribe_Values.Look(ref autoRestock, "autoRestock", true);
+            Scribe_Defs.Look(ref restockSpecies, "restockSpecies");
+            Scribe_Values.Look(ref restockBlocked, "restockBlocked");
+            Scribe_Values.Look(ref lastRestockMessageTick, "lastRestockMessageTick", -9999999);
             Scribe_Values.Look(ref clothStored, "clothStored");
             Scribe_Values.Look(ref steelStored, "steelStored");
             Scribe_Values.Look(ref medicineStored, "medicineStored");
@@ -193,14 +209,49 @@ namespace DepthRim
 
         public void OrderStock(AquacultureSpeciesDef def, int fishCount)
         {
+            restockSpecies = null;
             pendingSpecies = def;
             pendingCount = fishCount;
         }
 
         public void CancelStock()
         {
+            restockSpecies = null;
             pendingSpecies = null;
             pendingCount = 0;
+        }
+
+        public void SetAutoRestock(bool on)
+        {
+            autoRestock = on;
+            // 關掉時一併撤回自動下的放養單；玩家自己下的留著
+            if (!on && restockSpecies != null) { CancelStock(); }
+        }
+
+        /// <summary>自動重複放養：條件允許就下放養單，不允許就撤回並提示（同一座箱網一天最多提示一次）。</summary>
+        private void UpdateRestock()
+        {
+            if (restockSpecies == null || HasFish || !MapComponent_Aquaculture.Enabled)
+            {
+                return;
+            }
+            string reason = CannotStockReason(restockSpecies);
+            if (reason == null)
+            {
+                restockBlocked = false;
+                pendingSpecies = restockSpecies;
+                pendingCount = restockSpecies.stockCount;
+                return;
+            }
+            pendingSpecies = null;
+            pendingCount = 0;
+            int now = Find.TickManager.TicksGame;
+            if (!restockBlocked && now - lastRestockMessageTick >= GenDate.TicksPerDay)
+            {
+                lastRestockMessageTick = now;
+                Messages.Message("DepthRim.NetCage.RestockBlocked".Translate(parent.LabelCapNoCount, restockSpecies.label, reason), parent, MessageTypeDefOf.CautionInput);
+            }
+            restockBlocked = true;
         }
 
         /// <summary>直接放養（工作完成時、或測試）。</summary>
@@ -225,7 +276,8 @@ namespace DepthRim
             count = stockedCount = 0;
             avgWeight = 0f;
             diseaseSeverity = 0f;
-            harvestOrdered = emergencyHarvest = false;
+            // 收成開關留著：下一批養成後照樣收。緊急收成只管這一批
+            emergencyHarvest = false;
             ticksAtHarvestWeight = 0;
             lowOxygenTicks = lethalOxygenTicks = 0;
         }
@@ -363,7 +415,12 @@ namespace DepthRim
                     GenPlace.TryPlaceThing(item, dropAt, parent.Map, ThingPlaceMode.Near);
                 }
             }
+            // 緊急收成（還沒養成）是為了止損，不自動重來
+            AquacultureSpeciesDef again = autoRestock && Ready ? species : null;
             ClearFish();
+            restockSpecies = again;
+            restockBlocked = false;
+            UpdateRestock();
             return total;
         }
 
@@ -377,6 +434,32 @@ namespace DepthRim
             Advance(TickInterval);
         }
 
+        /// <summary>重算水溫與溶氧（不推進魚群）。</summary>
+        private void UpdateConditions(MapComponent_Aquaculture comp)
+        {
+            env = comp.EnvironmentFor(Cage, Props.netDepth, species?.Temperature ?? new FloatRange(0f, 20f));
+            waterTemp = env.waterTemp;
+            conditionsKnown = true;
+            if (!HasFish)
+            {
+                oxygen = NetCageMath.Oxygen(Props.netDepth, waterTemp, 0f, 1f, env.neighbors, env.aerators, env.bloom, env.oxygenExtra);
+                return;
+            }
+            // 降低餵食也降低溶氧需求
+            float demandScale = 0.5f + 0.5f * feedRateSetting;
+            oxygen = NetCageMath.Oxygen(Props.netDepth, waterTemp, Biomass * demandScale, species.o2Demand, env.neighbors, env.aerators, env.bloom, env.oxygenExtra);
+            if (debugOxygen.HasValue) { oxygen = debugOxygen.Value; }
+        }
+
+        /// <summary>介面用：剛蓋好或剛讀檔、第一次 rare tick 之前，先把水溫與溶氧算出來。</summary>
+        public void EnsureConditions()
+        {
+            if (!conditionsKnown && parent.Spawned && MapComp is MapComponent_Aquaculture comp)
+            {
+                UpdateConditions(comp);
+            }
+        }
+
         /// <summary>推進 <paramref name="ticks"/>（測試可直接呼叫）。</summary>
         public void Advance(int ticks)
         {
@@ -386,21 +469,15 @@ namespace DepthRim
                 return;
             }
             ticksSinceFed += ticks;
-            FloatRange temp = species?.Temperature ?? new FloatRange(0f, 20f);
-            env = comp.EnvironmentFor(Cage, Props.netDepth, temp);
-            waterTemp = env.waterTemp;
+            UpdateConditions(comp);
             if (!HasFish)
             {
-                oxygen = NetCageMath.Oxygen(Props.netDepth, waterTemp, 0f, 1f, env.neighbors, env.aerators, env.bloom, env.oxygenExtra);
+                UpdateRestock();
                 return;
             }
             float dayFrac = ticks / (float)GenDate.TicksPerDay;
             ticksSinceStocked += ticks;
             float biomass = Biomass;
-            // 降低餵食也降低溶氧需求
-            float demandScale = 0.5f + 0.5f * feedRateSetting;
-            oxygen = NetCageMath.Oxygen(Props.netDepth, waterTemp, biomass * demandScale, species.o2Demand, env.neighbors, env.aerators, env.bloom, env.oxygenExtra);
-            if (debugOxygen.HasValue) { oxygen = debugOxygen.Value; }
 
             lowOxygenTicks = oxygen < NetCageMath.OxygenLow ? lowOxygenTicks + ticks : 0;
             lethalOxygenTicks = oxygen < NetCageMath.OxygenLethal ? lethalOxygenTicks + ticks : 0;
@@ -564,42 +641,50 @@ namespace DepthRim
 
         // ── 介面 ──
 
+        /// <summary>檢視面板最多列幾個問題；其餘看分頁（<see cref="ITab_NetCage"/>）。</summary>
+        private const int MaxInspectProblems = 2;
+
+        /// <summary>「再幾天可收成」「可收成」或「停止成長」。</summary>
+        public string HarvestStatus
+        {
+            get
+            {
+                if (Ready) { return "DepthRim.NetCage.ReadyNow".Translate(); }
+                float days = DaysToHarvest();
+                return days < 0f ? "DepthRim.NetCage.NotGrowing".Translate() : "DepthRim.NetCage.ReadyIn".Translate(days.ToString(days < 10f ? "0.#" : "0"));
+            }
+        }
+
+        /// <summary>只寫養什麼、何時收成、出了什麼問題。</summary>
         public override string CompInspectStringExtra()
         {
+            if (!parent.Spawned) { return null; }
+            EnsureConditions();
             StringBuilder sb = new StringBuilder();
             if (!MapComponent_Aquaculture.Enabled)
             {
                 sb.AppendLine("DepthRim.NetCage.Disabled".Translate());
             }
-            string depth = "DepthRim.NetCage.LayerLine".Translate(("DepthRim.NetLayer." + Props.layer).Translate(), Props.netDepth.ToString("0"), waterTemp.ToString("0.0"), Integrity.ToStringPercent());
             if (HasFish)
             {
-                float daysLeft = DaysToHarvest();
-                sb.AppendLine("DepthRim.NetCage.FishLine".Translate(species.LabelCap, count, avgWeight.ToString("0.00"), WeightRatio.ToStringPercent()));
-                sb.AppendLine("DepthRim.NetCage.BiomassLine".Translate(Biomass.ToString("0"), Props.capacityKg.ToString("0"),
-                    Ready ? "DepthRim.NetCage.ReadyNow".Translate().ToString() : daysLeft < 0f ? "DepthRim.NetCage.NotGrowing".Translate().ToString() : "DepthRim.NetCage.ReadyIn".Translate(daysLeft.ToString("0.#")).ToString()));
-                float daily = NetCageMath.DailyFeed(Biomass, species.feedRate, feedRateSetting);
-                string lasts = daily > 0f ? (feedStore / daily).ToString("0.#") : "-";
-                sb.AppendLine("DepthRim.NetCage.FeedLine".Translate(feedStore.ToString("0"), Props.feedCapacity.ToString("0"), lasts, feedRateSetting.ToStringPercent()));
-                sb.AppendLine("DepthRim.NetCage.OxygenLine".Translate(oxygen.ToStringPercent()) + " · " + depth);
-                List<Building_NetCage> near = new List<Building_NetCage>();
-                MapComp?.CentersWithin(Cage, DiseaseSpread.NeighborRadius, near);
-                sb.Append("DepthRim.NetCage.DiseaseLine".Translate(diseaseSeverity.ToStringPercent(), near.Count));
+                sb.AppendLine(species.LabelCap + " · " + HarvestStatus);
+            }
+            else if (pendingSpecies != null)
+            {
+                sb.AppendLine("DepthRim.NetCage.PendingStock".Translate(pendingSpecies.LabelCap, pendingCount));
+            }
+            else if (WaitingToRestock != null)
+            {
+                sb.AppendLine("DepthRim.NetCage.RestockWaiting".Translate(restockSpecies.LabelCap));
             }
             else
             {
                 sb.AppendLine("DepthRim.NetCage.Empty".Translate());
-                if (pendingSpecies != null)
-                {
-                    sb.AppendLine("DepthRim.NetCage.PendingStock".Translate(pendingSpecies.LabelCap, pendingCount));
-                }
-                sb.AppendLine("DepthRim.NetCage.OxygenLine".Translate(oxygen.ToStringPercent()));
-                sb.Append(depth);
             }
-            if (replaceNetOrdered)
+            foreach (CageReading problem in CageReading.Problems(this).Take(MaxInspectProblems))
             {
-                sb.AppendLine();
-                sb.Append("DepthRim.NetCage.ReplaceOrdered".Translate(clothStored, ReplaceCloth));
+                string line = "DepthRim.NetCageTab.Problem".Translate(problem.label, problem.verdict);
+                sb.AppendLine(line.Colorize(problem.level == CageLevel.Bad ? ITab_Vessel.Error : ITab_Vessel.Warning));
             }
             return sb.ToString().TrimEndNewlines();
         }
@@ -628,10 +713,10 @@ namespace DepthRim
                 {
                     defaultLabel = "DepthRim.NetCage.Stock".Translate(),
                     defaultDesc = "DepthRim.NetCage.StockDesc".Translate(),
-                    icon = ContentFinder<Texture2D>.Get("Things/Item/Resource/AnimalProductRaw/Fish/Fish_Cod", false) ?? BaseContent.BadTex,
+                    icon = ContentFinder<Texture2D>.Get("UI/Commands/DR_CageStock"),
                     action = OpenStockMenu
                 };
-                if (pendingSpecies != null)
+                if (pendingSpecies != null || restockSpecies != null)
                 {
                     yield return new Command_Action
                     {
@@ -647,7 +732,7 @@ namespace DepthRim
                 {
                     defaultLabel = "DepthRim.NetCage.Harvest".Translate(),
                     defaultDesc = "DepthRim.NetCage.HarvestDesc".Translate(),
-                    icon = ContentFinder<Texture2D>.Get("UI/Designators/Harvest"),
+                    icon = ContentFinder<Texture2D>.Get("UI/Commands/DR_CageHarvest"),
                     isActive = () => harvestOrdered,
                     toggleAction = () => harvestOrdered = !harvestOrdered
                 };
@@ -655,8 +740,7 @@ namespace DepthRim
                 {
                     defaultLabel = "DepthRim.NetCage.EmergencyHarvest".Translate(),
                     defaultDesc = "DepthRim.NetCage.EmergencyHarvestDesc".Translate(),
-                    icon = ContentFinder<Texture2D>.Get("UI/Designators/Harvest"),
-                    defaultIconColor = new Color(1f, 0.5f, 0.4f),
+                    icon = ContentFinder<Texture2D>.Get("UI/Commands/DR_CageEmergencyHarvest"),
                     isActive = () => emergencyHarvest,
                     toggleAction = () => emergencyHarvest = !emergencyHarvest
                 };
@@ -677,6 +761,14 @@ namespace DepthRim
                     }
                 };
             }
+            yield return new Command_Toggle
+            {
+                defaultLabel = "DepthRim.NetCage.AutoRestock".Translate(),
+                defaultDesc = "DepthRim.NetCage.AutoRestockDesc".Translate(),
+                icon = ContentFinder<Texture2D>.Get("UI/Commands/DR_CageAutoRestock"),
+                isActive = () => autoRestock,
+                toggleAction = () => SetAutoRestock(!autoRestock)
+            };
             Command_Toggle replace = new Command_Toggle
             {
                 defaultLabel = "DepthRim.NetCage.ReplaceNet".Translate(),

@@ -57,6 +57,16 @@ namespace DepthRim_AutoTest
             MapComponent_Flooding flooding = map.Flooding();
             TickFor(MapComponent_Flooding.UpdateInterval + 1);
 
+            List<ApparelPolicy> diverPolicies = Current.Game.outfitDatabase.AllOutfits.Where(o => o.label == "DepthRim.Outfit.Diver".Translate()).ToList();
+            Check(diverPolicies.Count == 1, "There is one Diver apparel policy", diverPolicies.Count.ToString());
+            foreach (string name in new[] { "DepthRim_DiveSuit", "DepthRim_DiveRig", "DepthRim_DiveFullMask", "DepthRim_FullHelmet", "DepthRim_HeavyDiveSuit" })
+            {
+                Check(diverPolicies.Any(o => o.filter.Allows(DefDatabase<ThingDef>.GetNamed(name))), "The Diver policy allows " + name);
+            }
+            Check(!diverPolicies.Any(o => o.filter.Allows(ThingDefOf.Apparel_Parka)), "The Diver policy does not allow ordinary clothes");
+            Current.Game.GetComponent<GameComponent_DiverApparelPolicy>().FinalizeInit();
+            Check(Current.Game.outfitDatabase.AllOutfits.Count(o => o.label == "DepthRim.Outfit.Diver".Translate()) == 1, "The Diver policy is only added once per game");
+
             string[] set = { "DepthRim_DiveSuit", "DepthRim_DiveRig", "DepthRim_DiveFullMask" };
             List<Thing> aboard = map.listerThings.AllThings.Concat(map.mapPawns.FreeColonistsSpawned.SelectMany(c => c.apparel.WornApparel)).ToList();
             foreach (string name in set)

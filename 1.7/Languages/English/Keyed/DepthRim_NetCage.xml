@@ -12,25 +12,20 @@
   <DepthRim.Alert.CageDiseaseDesc>Fish in these net cages are sick, and the disease spreads to nearby cages.\n\nTreat them with medicine or harvest the cage.</DepthRim.Alert.CageDiseaseDesc>
   <DepthRim.Alert.CageReady>Net cage ready to harvest</DepthRim.Alert.CageReady>
   <DepthRim.Alert.CageReadyDesc>These net cages have been at market weight for days. Overripe fish start dying and yield less each day.\n\nSelect the cage and order a harvest.</DepthRim.Alert.CageReadyDesc>
-  <DepthRim.NetCage.BiomassLine>Biomass {0}/{1} kg · {2}</DepthRim.NetCage.BiomassLine>
   <DepthRim.NetCage.Breach>The net has torn! {0} fish escaped.</DepthRim.NetCage.Breach>
   <DepthRim.NetCage.CancelStock>Cancel stocking</DepthRim.NetCage.CancelStock>
   <DepthRim.NetCage.Disabled>Net cages are turned off in the mod settings.</DepthRim.NetCage.Disabled>
-  <DepthRim.NetCage.DiseaseLine>Disease {0}, {1} cages within 12</DepthRim.NetCage.DiseaseLine>
   <DepthRim.NetCage.DiseaseSpread>Disease has spread to more net cages: {0}.</DepthRim.NetCage.DiseaseSpread>
   <DepthRim.NetCage.EmergencyHarvest>Emergency harvest</DepthRim.NetCage.EmergencyHarvest>
   <DepthRim.NetCage.EmergencyHarvestDesc>Harvest now, before the fish reach market weight. Each fish yields less, in proportion to its weight. Use it before a storm or when the water turns bad.</DepthRim.NetCage.EmergencyHarvestDesc>
   <DepthRim.NetCage.Empty>Empty</DepthRim.NetCage.Empty>
   <DepthRim.NetCage.Failed>The {0} in a net cage have failed: too few are left. The cage has been cleared.</DepthRim.NetCage.Failed>
-  <DepthRim.NetCage.FeedLine>Feed {0}/{1} kibble, lasts {2} days · feed rate {3}</DepthRim.NetCage.FeedLine>
   <DepthRim.NetCage.FeedRate>Feed rate: {0}</DepthRim.NetCage.FeedRate>
   <DepthRim.NetCage.FeedRateDesc>Cycle the feed rate. Feeding less saves kibble and oxygen, but the fish grow more slowly.</DepthRim.NetCage.FeedRateDesc>
-  <DepthRim.NetCage.FishLine>{0} ×{1} · avg {2} kg, {3}</DepthRim.NetCage.FishLine>
   <DepthRim.NetCage.Harvest>Harvest</DepthRim.NetCage.Harvest>
-  <DepthRim.NetCage.HarvestDesc>Harvest the cage once the fish reach market weight. Animal handlers do it from the shore, deck or bridge alongside.</DepthRim.NetCage.HarvestDesc>
+  <DepthRim.NetCage.HarvestDesc>Harvest the cage once the fish reach market weight. Animal handlers do it from the shore, deck or bridge alongside. Stays on for the next batches until you turn it off.</DepthRim.NetCage.HarvestDesc>
   <DepthRim.NetCage.HypoxiaLetter>Fish suffocated</DepthRim.NetCage.HypoxiaLetter>
   <DepthRim.NetCage.HypoxiaLetterDesc>The oxygen in a net cage has been critically low for hours. {1} {0} suffocated; {2} are left.\n\nLower the feed rate, power aerators, or harvest.</DepthRim.NetCage.HypoxiaLetterDesc>
-  <DepthRim.NetCage.LayerLine>{0} net {1} m · water {2} °C · net {3}</DepthRim.NetCage.LayerLine>
   <DepthRim.NetCage.NeedWater>Net cages must float entirely on sea water.</DepthRim.NetCage.NeedWater>
   <DepthRim.NetCage.NetFine>The net is still in good condition: 50% or more.</DepthRim.NetCage.NetFine>
   <DepthRim.NetCage.NoAccess>The cage needs a shore, walkway or deck next to it.</DepthRim.NetCage.NoAccess>
@@ -39,7 +34,6 @@
   <DepthRim.NetCage.NotGrowing>not growing</DepthRim.NetCage.NotGrowing>
   <DepthRim.NetCage.NotPlatformLevel>Net cages float on the water level, not the platform level.</DepthRim.NetCage.NotPlatformLevel>
   <DepthRim.NetCage.OpenSeaOnly>This net hangs too deep for a bay: open sea only.</DepthRim.NetCage.OpenSeaOnly>
-  <DepthRim.NetCage.OxygenLine>Oxygen {0}</DepthRim.NetCage.OxygenLine>
   <DepthRim.NetCage.PendingStock>Waiting to be stocked: {0} ×{1}</DepthRim.NetCage.PendingStock>
   <DepthRim.NetCage.PreviewBay>Bay {0} m · water {1} °C</DepthRim.NetCage.PreviewBay>
   <DepthRim.NetCage.PreviewSea>Open sea, {0} m deep · net at {1} m · water {2} °C</DepthRim.NetCage.PreviewSea>
@@ -53,13 +47,59 @@
   <DepthRim.NetCage.ReplaceNet>Replace net</DepthRim.NetCage.ReplaceNet>
   <DepthRim.NetCage.ReplaceNetDesc>Replace the whole net bag for {0} cloth: the net is restored to 100%. Half the cloth of the old net is recovered. Only when the net is below 50%.</DepthRim.NetCage.ReplaceNetDesc>
   <DepthRim.NetCage.ReplaceOrdered>Net replacement ordered: {0}/{1} cloth delivered</DepthRim.NetCage.ReplaceOrdered>
+  <DepthRim.NetCage.AutoRestock>Auto restock</DepthRim.NetCage.AutoRestock>
+  <DepthRim.NetCage.AutoRestockDesc>After a normal harvest, stock the same species again. If the conditions do not allow it, you get a message and the cage is restocked once they do.\n\nAn emergency harvest is never followed by restocking.</DepthRim.NetCage.AutoRestockDesc>
+  <DepthRim.NetCage.RestockBlocked>{0}: cannot restock {1} now ({2}). It will be restocked when conditions allow.</DepthRim.NetCage.RestockBlocked>
+  <DepthRim.NetCage.RestockWaiting>Waiting to restock: {0}</DepthRim.NetCage.RestockWaiting>
   <DepthRim.NetCage.Stock>Stock…</DepthRim.NetCage.Stock>
   <DepthRim.NetCage.StockOption>{0} ×{1}: {2}~{3} °C, {4} days</DepthRim.NetCage.StockOption>
   <DepthRim.NetCage.StockDesc>Choose a species to stock. Only species suited to this place, this net and the current water temperature can be chosen.</DepthRim.NetCage.StockDesc>
   <DepthRim.NetCage.TooSmall>The fish are below {0} of market weight.</DepthRim.NetCage.TooSmall>
-  <DepthRim.NetLayer.Shallow>surface</DepthRim.NetLayer.Shallow>
-  <DepthRim.NetLayer.Midwater>thermocline</DepthRim.NetLayer.Midwater>
-  <DepthRim.NetLayer.Deep>deep</DepthRim.NetLayer.Deep>
+  <DepthRim.NetCageTab.Tab>Fish</DepthRim.NetCageTab.Tab>
+  <DepthRim.NetCageTab.Conditions>Conditions</DepthRim.NetCageTab.Conditions>
+  <DepthRim.NetCageTab.Problem>{0}: {1}</DepthRim.NetCageTab.Problem>
+  <DepthRim.NetCageTab.FishSummary>{0} fish · {1} kg each</DepthRim.NetCageTab.FishSummary>
+  <DepthRim.NetCageTab.GrowthTip>Average weight: {0} kg\nCan be harvested at: {1} kg\nFull grown: {2} kg</DepthRim.NetCageTab.GrowthTip>
+  <DepthRim.NetCageTab.HarvestOrdered>Harvest ordered.</DepthRim.NetCageTab.HarvestOrdered>
+  <DepthRim.NetCageTab.Overripe>Overripe: yield down to {0}.</DepthRim.NetCageTab.Overripe>
+  <DepthRim.NetCageTab.Good>Good</DepthRim.NetCageTab.Good>
+  <DepthRim.NetCageTab.Low>Low</DepthRim.NetCageTab.Low>
+  <DepthRim.NetCageTab.Critical>Critical</DepthRim.NetCageTab.Critical>
+  <DepthRim.NetCageTab.Days>{0} days</DepthRim.NetCageTab.Days>
+  <DepthRim.NetCageTab.Feed>Feed</DepthRim.NetCageTab.Feed>
+  <DepthRim.NetCageTab.Enough>Enough</DepthRim.NetCageTab.Enough>
+  <DepthRim.NetCageTab.FeedOut>Empty</DepthRim.NetCageTab.FeedOut>
+  <DepthRim.NetCageTab.FeedPaused>Paused</DepthRim.NetCageTab.FeedPaused>
+  <DepthRim.NetCageTab.FeedAdvice>Fish stop growing without kibble. Handlers bring it from storage.</DepthRim.NetCageTab.FeedAdvice>
+  <DepthRim.NetCageTab.FeedPausedAdvice>The feed rate is 0%, so the fish do not grow.</DepthRim.NetCageTab.FeedPausedAdvice>
+  <DepthRim.NetCageTab.FeedTip>Kibble: {0} / {1}\nEaten per day: {2}\nFeed rate: {3}</DepthRim.NetCageTab.FeedTip>
+  <DepthRim.NetCageTab.Oxygen>Oxygen</DepthRim.NetCageTab.Oxygen>
+  <DepthRim.NetCageTab.OxygenAdvice>Slows growth, then kills fish. Lower the feed rate, add aerators or space cages apart.</DepthRim.NetCageTab.OxygenAdvice>
+  <DepthRim.NetCageTab.OxygenTip>Cages close enough to use up oxygen: {0}\nWorking aerators in range: {1} / {2}</DepthRim.NetCageTab.OxygenTip>
+  <DepthRim.NetCageTab.OxygenBloom>An algal bloom is using up oxygen.</DepthRim.NetCageTab.OxygenBloom>
+  <DepthRim.NetCageTab.Water>Water</DepthRim.NetCageTab.Water>
+  <DepthRim.NetCageTab.Suitable>Suitable</DepthRim.NetCageTab.Suitable>
+  <DepthRim.NetCageTab.TooWarm>Too warm</DepthRim.NetCageTab.TooWarm>
+  <DepthRim.NetCageTab.TooCold>Too cold</DepthRim.NetCageTab.TooCold>
+  <DepthRim.NetCageTab.WaterAdvice>Fish grow slower the further the water is from their range, and die if it is far outside.</DepthRim.NetCageTab.WaterAdvice>
+  <DepthRim.NetCageTab.WaterRangeTip>{0} range: {1}~{2} °C</DepthRim.NetCageTab.WaterRangeTip>
+  <DepthRim.NetCageTab.WaterTip>Net depth: {0} m</DepthRim.NetCageTab.WaterTip>
+  <DepthRim.NetCageTab.Net>Net</DepthRim.NetCageTab.Net>
+  <DepthRim.NetCageTab.NetDamaged>Damaged</DepthRim.NetCageTab.NetDamaged>
+  <DepthRim.NetCageTab.NetFailing>Failing</DepthRim.NetCageTab.NetFailing>
+  <DepthRim.NetCageTab.NetAdvice>May tear and let fish escape. Constructors mend it with cloth and steel.</DepthRim.NetCageTab.NetAdvice>
+  <DepthRim.NetCageTab.NetTip>Hit points: {0} / {1}</DepthRim.NetCageTab.NetTip>
+  <DepthRim.NetCageTab.Space>Space</DepthRim.NetCageTab.Space>
+  <DepthRim.NetCageTab.Roomy>Roomy</DepthRim.NetCageTab.Roomy>
+  <DepthRim.NetCageTab.Crowded>Crowded</DepthRim.NetCageTab.Crowded>
+  <DepthRim.NetCageTab.Overcrowded>Overcrowded</DepthRim.NetCageTab.Overcrowded>
+  <DepthRim.NetCageTab.SpaceAdvice>Normal near harvest: slower growth and a few more deaths.</DepthRim.NetCageTab.SpaceAdvice>
+  <DepthRim.NetCageTab.SpaceTip>Total weight: {0} / {1} kg</DepthRim.NetCageTab.SpaceTip>
+  <DepthRim.NetCageTab.Disease>Health</DepthRim.NetCageTab.Disease>
+  <DepthRim.NetCageTab.Healthy>Healthy</DepthRim.NetCageTab.Healthy>
+  <DepthRim.NetCageTab.Sick>Sick</DepthRim.NetCageTab.Sick>
+  <DepthRim.NetCageTab.DiseaseAdvice>Spreads to nearby cages. Doctors treat it with medicine; harvesting also ends it.</DepthRim.NetCageTab.DiseaseAdvice>
+  <DepthRim.NetCageTab.DiseaseTip>Cages close enough to spread disease: {0} (within {1} cells)</DepthRim.NetCageTab.DiseaseTip>
   <DepthRim.Settings.NetCages>Net cage aquaculture</DepthRim.Settings.NetCages>
   <DepthRim.Settings.NetCagesTip>Turn off to hide net cages and their events. Existing cages stay where they are but stop working.</DepthRim.Settings.NetCagesTip>
 

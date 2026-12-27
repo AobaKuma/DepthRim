@@ -363,6 +363,9 @@ Hull rating: {1}</DepthRim.Nav.Desc>
   <DepthRim.SuitLamp.Mode.Dim>dim red</DepthRim.SuitLamp.Mode.Dim>
   <DepthRim.SuitLamp.Mode.Off>off</DepthRim.SuitLamp.Mode.Off>
 
+  <!-- 預設服裝方案（.source/DepthRim/Flooding/DiverApparelPolicy.cs） -->
+  <DepthRim.Outfit.Diver>Diver</DepthRim.Outfit.Diver>
+
   <!-- 洋流發電機與水下風力發電限制（1.7/Defs/Buildings/OceanCurrentTurbine.xml、.source/DepthRim/Power） -->
   <DepthRim.CurrentTurbine.NotUnderwater>Cannot generate power: this is not an underwater map.</DepthRim.CurrentTurbine.NotUnderwater>
   <DepthRim.CurrentTurbine.NotSubmerged>Cannot generate power: the turbine is not completely under water.</DepthRim.CurrentTurbine.NotSubmerged>

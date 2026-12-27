@@ -12,25 +12,20 @@
   <DepthRim.Alert.CageDiseaseDesc>一些箱網內的養殖魚生病了，病害會隨著水體擴散到附近的箱網。\n\n使用藥品治療或者盡快收成止損。</DepthRim.Alert.CageDiseaseDesc>
   <DepthRim.Alert.CageReady>箱網可收成</DepthRim.Alert.CageReady>
   <DepthRim.Alert.CageReadyDesc>這些箱網內的養殖魚已經完全成熟了。過熟的養殖魚將會開始死亡並減少收穫量。\n\n選取箱網盡快收成止損</DepthRim.Alert.CageReadyDesc>
-  <DepthRim.NetCage.BiomassLine>生物量 {0}/{1} kg · {2}</DepthRim.NetCage.BiomassLine>
   <DepthRim.NetCage.Breach>網破了！{0} 條魚逃逸。</DepthRim.NetCage.Breach>
   <DepthRim.NetCage.CancelStock>取消放養</DepthRim.NetCage.CancelStock>
   <DepthRim.NetCage.Disabled>模組設定關閉了箱網養殖。</DepthRim.NetCage.Disabled>
-  <DepthRim.NetCage.DiseaseLine>病害 {0}，12 格內 {1} 座</DepthRim.NetCage.DiseaseLine>
   <DepthRim.NetCage.DiseaseSpread>病害擴散到另外 {0} 座箱網。</DepthRim.NetCage.DiseaseSpread>
   <DepthRim.NetCage.EmergencyHarvest>緊急收成</DepthRim.NetCage.EmergencyHarvest>
   <DepthRim.NetCage.EmergencyHarvestDesc>在完全成熟前先收穫所有養殖魚。每條魚的魚獲按體重比例打折。在風暴前或水質變差時止損。</DepthRim.NetCage.EmergencyHarvestDesc>
   <DepthRim.NetCage.Empty>空箱</DepthRim.NetCage.Empty>
   <DepthRim.NetCage.Failed>箱網裡的{0}養殖失敗，箱網已淨空。</DepthRim.NetCage.Failed>
-  <DepthRim.NetCage.FeedLine>飼料 {0}/{1} 可撐 {2} 天</DepthRim.NetCage.FeedLine>
   <DepthRim.NetCage.FeedRate>餵食率：{0}</DepthRim.NetCage.FeedRate>
   <DepthRim.NetCage.FeedRateDesc>切換餵食率。減少餵食率能夠節省飼料並降低耗氧，但養殖魚的成長速度將變得緩慢。</DepthRim.NetCage.FeedRateDesc>
-  <DepthRim.NetCage.FishLine>{0} {1} 尾 · 平均 {2} kg，{3}</DepthRim.NetCage.FishLine>
   <DepthRim.NetCage.Harvest>收成</DepthRim.NetCage.Harvest>
-  <DepthRim.NetCage.HarvestDesc>在箱網內的養殖魚完全成熟後進行收穫。馴獸的殖民者會從旁邊的岸邊、甲板或橋上作業。</DepthRim.NetCage.HarvestDesc>
+  <DepthRim.NetCage.HarvestDesc>在箱網內的養殖魚完全成熟後進行收穫。馴獸的殖民者會從旁邊的岸邊、甲板或橋上作業。開啟後每一批都會自動收成，直到關閉為止。</DepthRim.NetCage.HarvestDesc>
   <DepthRim.NetCage.HypoxiaLetter>箱網缺氧</DepthRim.NetCage.HypoxiaLetter>
   <DepthRim.NetCage.HypoxiaLetterDesc>箱網的溶氧已經嚴重不足好幾個小時。{1} 尾{0}窒息死亡。\n\n降低餵食率或者安裝曝氣機，或者在開始出現更大損失之前提前收網。</DepthRim.NetCage.HypoxiaLetterDesc>
-  <DepthRim.NetCage.LayerLine>{0} {1} m · 水溫 {2} °C · 網況 {3}</DepthRim.NetCage.LayerLine>
   <DepthRim.NetCage.NeedWater>箱網必須處於水面上。</DepthRim.NetCage.NeedWater>
   <DepthRim.NetCage.NetFine>網況尚可。</DepthRim.NetCage.NetFine>
   <DepthRim.NetCage.NoAccess>箱網邊需要是堤岸、橋或甲板。</DepthRim.NetCage.NoAccess>
@@ -39,7 +34,6 @@
   <DepthRim.NetCage.NotGrowing>停止成長</DepthRim.NetCage.NotGrowing>
   <DepthRim.NetCage.NotPlatformLevel>箱網浮在水面層，不能放在平台層。</DepthRim.NetCage.NotPlatformLevel>
   <DepthRim.NetCage.OpenSeaOnly>這種網掛得太深，灣內放不下：只能放外海。</DepthRim.NetCage.OpenSeaOnly>
-  <DepthRim.NetCage.OxygenLine>溶氧 {0}</DepthRim.NetCage.OxygenLine>
   <DepthRim.NetCage.PendingStock>等待放養：{0} {1} 尾</DepthRim.NetCage.PendingStock>
   <DepthRim.NetCage.PreviewBay>灣內 {0} m · 水溫 {1} °C</DepthRim.NetCage.PreviewBay>
   <DepthRim.NetCage.PreviewSea>外海，水深 {0} m · 網袋 {1} m · 水溫 {2} °C</DepthRim.NetCage.PreviewSea>
@@ -53,13 +47,59 @@
   <DepthRim.NetCage.ReplaceNet>換網</DepthRim.NetCage.ReplaceNet>
   <DepthRim.NetCage.ReplaceNetDesc>消耗 {0} 布把整個網換掉，並將網況完全恢復，並回收部分資源。</DepthRim.NetCage.ReplaceNetDesc>
   <DepthRim.NetCage.ReplaceOrdered>已下令換網：布 {0}/{1}</DepthRim.NetCage.ReplaceOrdered>
+  <DepthRim.NetCage.AutoRestock>自動重複放養</DepthRim.NetCage.AutoRestock>
+  <DepthRim.NetCage.AutoRestockDesc>正常收成後自動再放養同一個品種。環境不允許時會提示，等條件恢復後再放養。\n\n緊急收成後不會自動放養。</DepthRim.NetCage.AutoRestockDesc>
+  <DepthRim.NetCage.RestockBlocked>{0}：目前無法重新放養{1}（{2}）。條件恢復後會自動放養。</DepthRim.NetCage.RestockBlocked>
+  <DepthRim.NetCage.RestockWaiting>等待條件恢復後放養：{0}</DepthRim.NetCage.RestockWaiting>
   <DepthRim.NetCage.Stock>放養…</DepthRim.NetCage.Stock>
   <DepthRim.NetCage.StockOption>{0} {1} 尾：{2}～{3} °C，{4} 天</DepthRim.NetCage.StockOption>
   <DepthRim.NetCage.StockDesc>選擇要養殖的品種。只有適合這個場地、網層與目前水溫的品種可選。</DepthRim.NetCage.StockDesc>
   <DepthRim.NetCage.TooSmall>魚還不到上市體重的 {0}。</DepthRim.NetCage.TooSmall>
-  <DepthRim.NetLayer.Shallow>表層網</DepthRim.NetLayer.Shallow>
-  <DepthRim.NetLayer.Midwater>斜溫層網</DepthRim.NetLayer.Midwater>
-  <DepthRim.NetLayer.Deep>深層網</DepthRim.NetLayer.Deep>
+  <DepthRim.NetCageTab.Tab>養殖</DepthRim.NetCageTab.Tab>
+  <DepthRim.NetCageTab.Conditions>狀況</DepthRim.NetCageTab.Conditions>
+  <DepthRim.NetCageTab.Problem>{0}：{1}</DepthRim.NetCageTab.Problem>
+  <DepthRim.NetCageTab.FishSummary>{0} 尾 · 每尾 {1} kg</DepthRim.NetCageTab.FishSummary>
+  <DepthRim.NetCageTab.GrowthTip>平均體重：{0} kg\n可收成體重：{1} kg\n完全成熟：{2} kg</DepthRim.NetCageTab.GrowthTip>
+  <DepthRim.NetCageTab.HarvestOrdered>已下令收成。</DepthRim.NetCageTab.HarvestOrdered>
+  <DepthRim.NetCageTab.Overripe>過熟：魚獲剩 {0}。</DepthRim.NetCageTab.Overripe>
+  <DepthRim.NetCageTab.Good>良好</DepthRim.NetCageTab.Good>
+  <DepthRim.NetCageTab.Low>偏低</DepthRim.NetCageTab.Low>
+  <DepthRim.NetCageTab.Critical>危險</DepthRim.NetCageTab.Critical>
+  <DepthRim.NetCageTab.Days>{0} 天</DepthRim.NetCageTab.Days>
+  <DepthRim.NetCageTab.Feed>飼料</DepthRim.NetCageTab.Feed>
+  <DepthRim.NetCageTab.Enough>充足</DepthRim.NetCageTab.Enough>
+  <DepthRim.NetCageTab.FeedOut>用完了</DepthRim.NetCageTab.FeedOut>
+  <DepthRim.NetCageTab.FeedPaused>停止餵食</DepthRim.NetCageTab.FeedPaused>
+  <DepthRim.NetCageTab.FeedAdvice>沒有粗飼料魚就停止成長。馴獸的殖民者會從庫存搬來。</DepthRim.NetCageTab.FeedAdvice>
+  <DepthRim.NetCageTab.FeedPausedAdvice>餵食率是 0%，魚不會成長。</DepthRim.NetCageTab.FeedPausedAdvice>
+  <DepthRim.NetCageTab.FeedTip>粗飼料：{0} / {1}\n每日消耗：{2}\n餵食率：{3}</DepthRim.NetCageTab.FeedTip>
+  <DepthRim.NetCageTab.Oxygen>溶氧</DepthRim.NetCageTab.Oxygen>
+  <DepthRim.NetCageTab.OxygenAdvice>成長變慢，再低會死魚。降低餵食率、加裝曝氣機，或拉開箱網間距。</DepthRim.NetCageTab.OxygenAdvice>
+  <DepthRim.NetCageTab.OxygenTip>搶溶氧的鄰近箱網：{0} 座\n範圍內運轉的曝氣機：{1} / {2}</DepthRim.NetCageTab.OxygenTip>
+  <DepthRim.NetCageTab.OxygenBloom>藻華正在消耗溶氧。</DepthRim.NetCageTab.OxygenBloom>
+  <DepthRim.NetCageTab.Water>水溫</DepthRim.NetCageTab.Water>
+  <DepthRim.NetCageTab.Suitable>適合</DepthRim.NetCageTab.Suitable>
+  <DepthRim.NetCageTab.TooWarm>太熱</DepthRim.NetCageTab.TooWarm>
+  <DepthRim.NetCageTab.TooCold>太冷</DepthRim.NetCageTab.TooCold>
+  <DepthRim.NetCageTab.WaterAdvice>離適溫越遠長得越慢，差太多會死魚。</DepthRim.NetCageTab.WaterAdvice>
+  <DepthRim.NetCageTab.WaterRangeTip>{0}適溫：{1}～{2} °C</DepthRim.NetCageTab.WaterRangeTip>
+  <DepthRim.NetCageTab.WaterTip>網深：{0} m</DepthRim.NetCageTab.WaterTip>
+  <DepthRim.NetCageTab.Net>網況</DepthRim.NetCageTab.Net>
+  <DepthRim.NetCageTab.NetDamaged>破損</DepthRim.NetCageTab.NetDamaged>
+  <DepthRim.NetCageTab.NetFailing>快破了</DepthRim.NetCageTab.NetFailing>
+  <DepthRim.NetCageTab.NetAdvice>可能破網、魚會逃走。建造的殖民者會用布和鋼鐵修補。</DepthRim.NetCageTab.NetAdvice>
+  <DepthRim.NetCageTab.NetTip>耐久：{0} / {1}</DepthRim.NetCageTab.NetTip>
+  <DepthRim.NetCageTab.Space>空間</DepthRim.NetCageTab.Space>
+  <DepthRim.NetCageTab.Roomy>寬裕</DepthRim.NetCageTab.Roomy>
+  <DepthRim.NetCageTab.Crowded>擁擠</DepthRim.NetCageTab.Crowded>
+  <DepthRim.NetCageTab.Overcrowded>過密</DepthRim.NetCageTab.Overcrowded>
+  <DepthRim.NetCageTab.SpaceAdvice>接近收成時是正常的：長得較慢，死亡稍多。</DepthRim.NetCageTab.SpaceAdvice>
+  <DepthRim.NetCageTab.SpaceTip>總重：{0} / {1} kg</DepthRim.NetCageTab.SpaceTip>
+  <DepthRim.NetCageTab.Disease>健康</DepthRim.NetCageTab.Disease>
+  <DepthRim.NetCageTab.Healthy>無病害</DepthRim.NetCageTab.Healthy>
+  <DepthRim.NetCageTab.Sick>生病</DepthRim.NetCageTab.Sick>
+  <DepthRim.NetCageTab.DiseaseAdvice>會傳到附近的箱網。醫生會用藥品治療，收成也能清除。</DepthRim.NetCageTab.DiseaseAdvice>
+  <DepthRim.NetCageTab.DiseaseTip>會互相傳染的箱網：{0} 座（{1} 格內）</DepthRim.NetCageTab.DiseaseTip>
   <DepthRim.Settings.NetCages>箱網養殖</DepthRim.Settings.NetCages>
   <DepthRim.Settings.NetCagesTip>關閉後隱藏箱網與相關事件。已存在的箱網留在原地，但停止運作。</DepthRim.Settings.NetCagesTip>
 

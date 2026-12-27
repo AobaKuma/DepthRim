@@ -33,6 +33,9 @@
     <designationCategory>DepthRim_Underwater</designationCategory>
     <constructEffect>ConstructMetal</constructEffect>
     <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <inspectorTabs>
+      <li>DepthRim.ITab_NetCage</li>
+    </inspectorTabs>
     <placeWorkers>
       <li>DepthRim.PlaceWorker_NetCage</li>
     </placeWorkers>

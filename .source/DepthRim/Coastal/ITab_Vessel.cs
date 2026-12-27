@@ -31,13 +31,13 @@ namespace DepthRim
         private const float Pad = 12f;
         private const float Gap = 8f;
         private const float SectionGap = 16f;
-        private const float Indent = 12f;
+        internal const float Indent = 12f;
 
-        private static readonly Color Muted = new Color(0.65f, 0.65f, 0.65f);
+        internal static readonly Color Muted = new Color(0.65f, 0.65f, 0.65f);
         private static readonly Color Faint = new Color(0.5f, 0.5f, 0.5f);
-        private static readonly Color Success = new Color(0.55f, 0.9f, 0.55f);
-        private static readonly Color Warning = new Color(1f, 0.85f, 0.35f);
-        private static readonly Color Error = ColorLibrary.RedReadable;
+        internal static readonly Color Success = new Color(0.55f, 0.9f, 0.55f);
+        internal static readonly Color Warning = new Color(1f, 0.85f, 0.35f);
+        internal static readonly Color Error = ColorLibrary.RedReadable;
 
         private Vector2 scrollPos;
         private float lastHeight;
@@ -428,7 +428,7 @@ namespace DepthRim
         }
 
         /// <summary>區塊標題：小字、淡色、底下一條細線（標題是標籤，不和船名搶）。</summary>
-        private static void SectionLabel(Listing_Standard listing, string text)
+        internal static void SectionLabel(Listing_Standard listing, string text)
         {
             GUI.color = Muted;
             listing.Label(text);
@@ -481,7 +481,7 @@ namespace DepthRim
             return Widgets.ButtonInvisible(rect);
         }
 
-        private static void Colored(Listing_Standard listing, string text, Color color, float indent = 0f)
+        internal static void Colored(Listing_Standard listing, string text, Color color, float indent = 0f)
         {
             Rect rect = listing.GetRect(Text.CalcHeight(text, listing.ColumnWidth - indent));
             GUI.color = color;

@@ -247,11 +247,15 @@
       </tags>
       <soundWear>Wear_PowerArmor</soundWear>
       <soundRemove>Remove_PowerArmor</soundRemove>
+      <defaultOutfitTags>
+        <li>DepthRim_Diver</li>
+      </defaultOutfitTags>
     </apparel>
     <costList>
-      <Steel>70</Steel>
-      <Cloth>40</Cloth>
-      <ComponentIndustrial>2</ComponentIndustrial>
+      <Steel>150</Steel>
+      <Plasteel>30</Plasteel>
+      <Cloth>60</Cloth>
+      <ComponentIndustrial>5</ComponentIndustrial>
     </costList>
     <statBases>
       <MaxHitPoints>160</MaxHitPoints>

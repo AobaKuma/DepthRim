@@ -32,6 +32,9 @@
         <li>Middle</li>
       </layers>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <defaultOutfitTags>
+        <li>DepthRim_Diver</li>
+      </defaultOutfitTags>
     </apparel>
     <colorGenerator Class="ColorGenerator_Options">
       <options>
@@ -101,6 +104,9 @@
         <li>Shell</li>
       </layers>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <defaultOutfitTags>
+        <li>DepthRim_Diver</li>
+      </defaultOutfitTags>
     </apparel>
     <colorGenerator Class="ColorGenerator_Options">
       <options>
@@ -200,6 +206,9 @@
         <li>Overhead</li>
       </layers>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <defaultOutfitTags>
+        <li>DepthRim_Diver</li>
+      </defaultOutfitTags>
     </apparel>
     <colorGenerator Class="ColorGenerator_Options">
       <options>
@@ -269,6 +278,7 @@
       </tags>
       <defaultOutfitTags>
         <li>Soldier</li>
+        <li>DepthRim_Diver</li>
       </defaultOutfitTags>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
     </apparel>

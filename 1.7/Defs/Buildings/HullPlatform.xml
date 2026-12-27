@@ -58,7 +58,7 @@
     <designationCategory>DepthRim_Underwater</designationCategory>
     <uiOrder>1010</uiOrder>
     <costList>
-      <Steel>20</Steel>
+      <Steel>14</Steel>
     </costList>
     <statBases>
       <WorkToBuild>5000</WorkToBuild>

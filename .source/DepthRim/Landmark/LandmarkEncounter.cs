@@ -199,7 +199,7 @@ namespace DepthRim
             {
                 defaultLabel = "DepthRim.Landmark.Investigate".Translate(),
                 defaultDesc = "DepthRim.Landmark.InvestigateDesc".Translate(landmark.Label),
-                icon = ContentFinder<Texture2D>.Get("UI/Commands/Explore", reportFailure: false) ?? BaseContent.BadTex,
+                icon = ContentFinder<Texture2D>.Get("UI/Commands/DR_Investigate"),
                 action = () => InvestigateFromSubmarine(sub, landmark),
             };
             if (sub.InFlight)
