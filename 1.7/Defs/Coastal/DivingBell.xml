@@ -9,7 +9,7 @@
     - 潛水鐘（DepthRim.Building_DivingBell）：2×2 載具建築，人與貨在原版 CompTransporter 容器裡（最多 2 人）。
       放在吊架旁邊 2 格內；下潛時從這張地圖消失、在正下方的海床生成同一台鐘，裡面的人與貨自動放到旁邊。
       鐘裡的人：吊架有電就有氧（潛水服回充、溺水消退）；沒電先用鐘裡的殘氣，用完再用自己的潛水服，最後窒息（同溺水）。
-    - 吊架貼圖：DR_HullRack；潛水鐘貼圖暫用突擊艇（待補內容清單）。
+    - 吊架貼圖：DR_HullRack；潛水鐘貼圖：DR_DivingBell（3×3 格，吊環在中心上方 0.9 格，纜繩從那裡畫起）。
   -->
   <ThingDef ParentName="BuildingBase">
     <defName>DepthRim_HullCrane</defName>
@@ -74,10 +74,9 @@
     <label>diving bell</label>
     <description>A small open-bottomed chamber lowered from a hull crane, carrying divers down to the seabed and back.</description>
     <graphicData>
-      <texPath>Things/Building/Misc/DR_BoardingCraft</texPath>
+      <texPath>Things/Building/Misc/DR_DivingBell</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(2.6,2.2)</drawSize>
-      <color>(210,190,140)</color>
+      <drawSize>(3,3)</drawSize>
       <shadowData>
         <volume>(1.8, 0.8, 1.6)</volume>
       </shadowData>

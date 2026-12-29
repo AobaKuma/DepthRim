@@ -51,16 +51,15 @@ namespace DepthRim_AutoTest
         }
 
         /// <summary>
-        /// 把殖民者移到另一張地圖。水下地圖放進船殼裡（其他殖民者旁、有屋頂的格子），不然會在艙外的海床上溺死；
+        /// 把殖民者移到另一張地圖。水下地圖放進船殼裡（有屋頂、乾的格子），不然會在艙外的海床上溺死；
         /// 海面地圖放在甲板上（不是開放海面、不在火裡）。
         /// </summary>
         private static void MovePawnTo(Pawn pawn, Map map)
         {
             IntVec3 cell;
-            Pawn crew = map.mapPawns.FreeColonistsSpawned.FirstOrDefault(p => p != pawn && p.Position.Roofed(map));
-            if (OceanRouting.IsOcean(map.Tile) && crew != null)
+            if (OceanRouting.IsOcean(map.Tile))
             {
-                cell = CellFinder.RandomClosewalkCellNear(crew.Position, map, 4, c => c.Roofed(map) && c.Standable(map));
+                cell = DryHullCell(map);
             }
             else
             {
@@ -72,7 +71,10 @@ namespace DepthRim_AutoTest
                 cell = map.AllCells.Where(c => c.Standable(map) && !SeaSurface.IsOpenSea(c, map) && c.GetFirstPawn(map) == null && !c.ContainsStaticFire(map))
                     .RandomElement();
             }
-            pawn.DeSpawn();
+            if (pawn.Spawned)
+            {
+                pawn.DeSpawn();
+            }
             GenSpawn.Spawn(pawn, cell, map);
         }
 
@@ -83,8 +85,6 @@ namespace DepthRim_AutoTest
             Section("Lock level at the start");
             ScenPart_OrbitalHunters part = Hunters;
             List<Pawn> colonists = Colonists;
-            startingCrew.Clear();
-            startingCrew.AddRange(colonists.Select(p => p.ThingID));
             List<LockLevel> records = colonists.Select(p => part.LockLevelOf(p)).ToList();
             Check(records.All(r => r != null), "Every colonist has a lock level", colonists.Count.ToString());
             Check(records.Select(r => r.maxTicks).Distinct().Count() == 1, "The starting crew shares one roll of the limit",
@@ -234,8 +234,9 @@ namespace DepthRim_AutoTest
             ScenPart_OrbitalHunters part = Hunters;
             Map wreck = EnsureWreckMap();
             List<Pawn> together = Colonists.Where(p => p != exposedPawn).Take(2).ToList();
-            // 之後放回原位：船殼裡沒有別人時，MovePawnTo 找不到船殼內的格子
-            Dictionary<Pawn, (Map map, IntVec3 cell)> home = together.ToDictionary(p => p, p => (p.MapHeld, p.PositionHeld));
+            // 穿著潛水裝備的人本來就可能在艙外：不放回原位，一律放進船殼裡
+            Info("Before: " + together.Select(p => p.LabelShort + " " + p.MapHeld?.Parent?.LabelCap + " " + p.PositionHeld + (p.PositionHeld.Roofed(p.MapHeld) ? " roofed" : " unroofed")
+                + ", breathes " + FloodingPawnEffects.CanBreatheUnderwater(p) + ", job " + p.CurJobDef?.defName).ToCommaList());
             foreach (Pawn p in together)
             {
                 MovePawnTo(p, wreck);
@@ -251,8 +252,7 @@ namespace DepthRim_AutoTest
             foreach (Pawn p in together)
             {
                 part.DebugSetTicksToLock(p, 3f * Day);
-                p.DeSpawn();
-                GenSpawn.Spawn(p, home[p].cell, home[p].map);
+                MovePawnTo(p, StartMap_);
             }
             Check(together.All(p => p.Map == StartMap_ && p.Position.Roofed(StartMap_)), "Both were put back inside the hull");
             part.UpdateLocks();

@@ -200,7 +200,7 @@ namespace DepthRim_AutoTest
             {
                 MovePawnTo(p, StartMap_);
             }
-            Check(Colonists.Count == 3, "All three starting colonists are alive", Colonists.Count.ToString());
+            CheckCrew("All three starting colonists are alive");
             foreach (Map m in Find.Maps)
             {
                 List<Pawn> hostile = m.mapPawns.AllPawnsSpawned.Where(p => p.HostileTo(Faction.OfPlayer)).ToList();

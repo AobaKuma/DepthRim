@@ -256,13 +256,17 @@ namespace DepthRim_AutoTest
                 p.Kill(null);
             }
             Faction faction = settlement.Faction;
+            int before = faction.GoodwillWith(Faction.OfPlayer);
+            // 原版會把「往自然好感方向」的變化放大最多 25%（Faction.CalculateAdjustedGoodwillChange），-15 可能變成 -16～-19
+            int expected = Faction.OfPlayer.CalculateAdjustedGoodwillChange(faction, HuntRefuge.GoodwillPenalty);
             TickFor(300);
             Check(settlement.Destroyed, "With every defender dead and mechanoids present, the settlement falls");
             Check(Find.WorldObjects.ObjectsAt(settlement.Tile).OfType<DestroyedSettlement>().Any(), "A destroyed settlement is left behind");
             Check(LetterSince(letters, "DepthRim.HuntedCrew.RefugeDestroyedLabel"), "The letter says the mechanoids destroyed it");
             Check(!LetterSince(letters, "LetterLabelFactionBaseDefeated"), "No vanilla 'settlement defeated' letter");
-            int change = faction.GoodwillWith(Faction.OfPlayer) - refugeGoodwill;
-            Check(change == HuntRefuge.GoodwillPenalty, "The settlement's faction loses 15 goodwill", change.ToString());
+            int change = faction.GoodwillWith(Faction.OfPlayer) - before;
+            Check(before == refugeGoodwill, "The settlement's goodwill does not change before it falls", refugeGoodwill + " -> " + before);
+            Check(change == expected, "The settlement's faction loses 15 goodwill (after the vanilla adjustment)", change + ", expected " + expected + ", natural " + faction.NaturalGoodwill);
             List<string> changed = Find.FactionManager.AllFactionsVisible.Where(f => otherGoodwill.ContainsKey(f.loadID) && otherGoodwill[f.loadID] != f.GoodwillWith(Faction.OfPlayer))
                 .Select(f => f.Name + " " + otherGoodwill[f.loadID] + " -> " + f.GoodwillWith(Faction.OfPlayer)).ToList();
             Check(changed.Count == 0, "Other factions' goodwill is unchanged (no player raid recorded)", string.Join("; ", changed));
@@ -292,7 +296,7 @@ namespace DepthRim_AutoTest
             part.UpdateLocks();
             Check(!part.Locks.Any(x => x.caravan != null || x.map?.Parent is DestroyedSettlement), "No caravan or refuge lock remains",
                 string.Join(", ", part.Locks.Select(x => x.Label)));
-            Check(Colonists.Count == 3, "All three starting colonists are untouched", Colonists.Count.ToString());
+            CheckCrew("All three starting colonists are untouched");
             ReportDeadColonists();
         }
     }

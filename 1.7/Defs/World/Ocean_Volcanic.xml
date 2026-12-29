@@ -19,7 +19,8 @@
     <renderPrecedence>330</renderPrecedence>
     <pathCost>2</pathCost>
     <scatterType>Rocky</scatterType>
-    <fertility>0</fertility>
+    <!-- 不能是 0：原版不在肥沃度 0 的格子生成野生植物（Ocean_Flora.xml）。遠低於海藻、海葡萄的 0.3，所以還是不能耕種 -->
+    <fertility>0.1</fertility>
     <statBases Inherit="False">
       <Beauty>-1</Beauty>
       <BeautyOutdoors>0</BeautyOutdoors>

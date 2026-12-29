@@ -756,6 +756,8 @@ namespace DepthRim
             if (Scribe.mode == LoadSaveMode.Saving)
             {
                 legacyGraceSave = false;
+                // 上次結算之後被銷毀的人存不了參考，讀檔時會變成 null 鍵
+                Cleanup();
             }
             else if (Scribe.mode == LoadSaveMode.LoadingVars)
             {

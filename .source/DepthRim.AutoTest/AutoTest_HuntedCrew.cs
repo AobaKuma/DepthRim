@@ -32,6 +32,10 @@ namespace DepthRim_AutoTest
 
             List<Pawn> colonists = map.mapPawns.FreeColonistsSpawned.ToList();
             Check(colonists.Count == 3, "Three colonists spawned", colonists.Count.ToString());
+            hullCell = colonists.FirstOrDefault()?.Position ?? IntVec3.Invalid;
+            crewAtStart.Clear();
+            crewAtStart.AddRange(colonists.Select(p => p.ThingID));
+            Info("Starting crew: " + colonists.Select(p => p.LabelShort + " " + p.ThingID + " " + p.ageTracker.AgeBiologicalYears + " y").ToCommaList());
             List<Pawn> outside = colonists.Where(p => !p.Position.Roofed(map)).ToList();
             Check(outside.Count == 0, "Every colonist starts under a roof (inside the hull)", outside.Select(p => p.LabelShort + "@" + p.Position).ToCommaList());
             Check(map.listerBuildings.allBuildingsColonist.Count > 0, "The submarine was spawned", map.listerBuildings.allBuildingsColonist.Count + " buildings");
@@ -140,7 +144,7 @@ namespace DepthRim_AutoTest
             Check(corpses.All(c => c.InnerPawn?.Faction == Find.FactionManager.OfAncients), "The corpses belong to the ancients faction",
                 corpses.Select(c => c.InnerPawn?.Faction?.Name ?? "none").ToCommaList());
             Check(!Find.LetterStack.LettersListForReading.Any(l => l.def == LetterDefOf.Death), "No colonist-death letter was sent");
-            Check(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists.Count() == 3, "All three colonists are alive");
+            CheckCrew("All three colonists are alive");
 
             int fires = map.listerThings.ThingsOfDef(ThingDefOf.Fire).Count;
             Info("Fires burning: " + fires + ", deck cells: " + deckCells + ", walls: " + walls.Count + ", items: " + items.Count);
@@ -188,7 +192,8 @@ namespace DepthRim_AutoTest
             Check(!Find.LetterStack.LettersListForReading.Any(l => l.Label == threatLabel), "No vanilla mechanoid threat letter");
             int mechs = Find.Maps.Sum(m => m.mapPawns.SpawnedPawnsInFaction(Faction.OfMechanoids).Count);
             Check(mechs == 0, "No mechanoids arrived on any map", mechs.ToString());
-            Check(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists.Count() == 3, "All three colonists are still alive");
+            CheckCrew("All three colonists are still alive");
+            ReportDeadColonists();
             Check(!ScenPart_OrbitalHunters.Current.HuntEnded, "The hunt is still on");
         }
     }

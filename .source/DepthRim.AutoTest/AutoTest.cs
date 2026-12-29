@@ -35,6 +35,7 @@ namespace DepthRim_AutoTest
                 prefix: new HarmonyMethod(typeof(AutoTest), nameof(AutoTest.LogWarningPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Pawn), nameof(Pawn.SetFaction)),
                 prefix: new HarmonyMethod(typeof(AutoTest), nameof(AutoTest.SetFactionPrefix)));
+            AutoTest.PatchDiagnostics(harmony);
             // 惡劣海況會隨機把海面地圖上艙外的人沖走（DepthRim 既有機制，VoyageOverboard），讓測試結果看天氣：這裡關掉，那個機制不是這裡測的
             harmony.Patch(AccessTools.Method(typeof(DepthRim.MapComponent_RoughSeaOverboard), nameof(DepthRim.MapComponent_RoughSeaOverboard.MapComponentTick)),
                 prefix: new HarmonyMethod(typeof(AutoTest), nameof(AutoTest.SkipPrefix)));
@@ -54,6 +55,23 @@ namespace DepthRim_AutoTest
             if (AutoTest.Active)
             {
                 AutoTest.Update();
+            }
+        }
+
+        /// <summary>遊戲速度不存檔，讀檔後會以正常速度跑：第一格畫面之前就暫停，存檔前後的比對才不會差幾個 tick。</summary>
+        public override void LoadedGame()
+        {
+            if (AutoTest.Active)
+            {
+                Find.TickManager.CurTimeSpeed = TimeSpeed.Paused;
+            }
+        }
+
+        public override void GameComponentTick()
+        {
+            if (AutoTest.Active && Find.TickManager.TicksGame % 250 == 0)
+            {
+                AutoTest.CalmSeaSurface();
             }
         }
     }
@@ -89,12 +107,16 @@ namespace DepthRim_AutoTest
 
         /// <summary>
         /// 所有步驟：（群組名稱, 動作）。<c>-dronly=群組</c> 只跑那一組（開局步驟一律先跑）。
-        /// All steps as (group, action). -dronly=group runs only that group (after the start checks).
+        /// All steps as (group, action). -dronly=a,b runs only those groups, -dronly=!a runs all but that one (after the start checks).
         /// </summary>
         private static readonly List<(string group, Action run)> Steps = new List<(string, Action)>
         {
             ("start", StartMap),
             ("start", HuntedScenPart),
+            // 排在最前面：其他組（netcage、emergence…）都會用 EnsureWreckMap 先把殘骸生成出來，時間一過火也燒完了
+            ("wreck", WreckSitePlaced),
+            ("wreck", WreckMapGenerate),
+            ("wreck", WreckMapChecks),
             ("infostats", InfoStats),
             ("builtin", BuiltinReplacements),
             ("netcage", NetCageTabHealthy),
@@ -111,6 +133,20 @@ namespace DepthRim_AutoTest
             ("divegear", DiveGearLower),
             ("divegear", DiveGearShotWater),
             ("divegear", DiveGearCleanup),
+            ("craftart", CraftArtPlace),
+            ("craftart", CraftArtShot),
+            ("flora", FloraPlace),
+            ("flora", FloraShot),
+            ("flora", FloraWild),
+            ("flora", FloraWildView),
+            ("flora", FloraWildShot),
+            ("flora", FloraWildView),
+            ("flora", FloraWildShot),
+            ("flora", FloraWildView),
+            ("flora", FloraWildShot),
+            ("flora", FloraWildView),
+            ("flora", FloraWildShot),
+            ("flora", FloraCleanup),
             ("emergence", EmergenceGear),
             ("emergence", EmergenceGearShot),
             ("emergence", EmergenceStart),
@@ -137,9 +173,6 @@ namespace DepthRim_AutoTest
             ("seaanimals", SeaAnimalDefs),
             ("seaanimals", SeaAnimalLive),
             ("fishmeat", FishMeat),
-            ("wreck", WreckSitePlaced),
-            ("wreck", WreckMapGenerate),
-            ("wreck", WreckMapChecks),
             ("gangway", GangwaySetup),
             ("gangway", GangwaySave),
             ("gangway", GangwayLoaded),
@@ -185,6 +218,13 @@ namespace DepthRim_AutoTest
             ("mechhive", MechhiveHuntEnd),
             ("mechhive", MechhiveLoaded),
         };
+
+        /// <summary><c>-dronly</c>：一個群組、逗號分隔的多個群組，或 <c>!群組</c>（除了它以外全部）。</summary>
+        private static bool Selected(string group)
+        {
+            string[] parts = only.Split(',');
+            return parts.All(p => p.StartsWith("!")) ? !parts.Contains("!" + group) : parts.Contains(group);
+        }
 
         public static void Init()
         {
@@ -257,7 +297,7 @@ namespace DepthRim_AutoTest
                 Find.Scenario.PreConfigure();
                 Current.Game.storyteller = new Storyteller(StorytellerDefOf.Cassandra, DifficultyDefOf.Rough);
                 Current.Game.World = WorldGenerator.GenerateWorld(0.3f, seed, OverallRainfall.Normal, OverallTemperature.Normal, OverallPopulation.Normal, LandmarkDensity.Normal);
-                Find.GameInitData.ChooseRandomStartingTile();
+                ChooseStartInOpenSea();
                 Find.GameInitData.mapSize = 250;
                 Find.GameInitData.startedFromEntry = true;
                 phase = "starting pawns";
@@ -291,12 +331,19 @@ namespace DepthRim_AutoTest
             if (waitFrames > 0)
             {
                 waitFrames--;
+                // 等畫面的時候不能讓時間前進
+                Find.TickManager.CurTimeSpeed = TimeSpeed.Paused;
                 return;
             }
             Find.TickManager.CurTimeSpeed = TimeSpeed.Paused;
-            while (step < Steps.Count && only != null && Steps[step].group != "start" && Steps[step].group != only)
+            string previous = step > 0 ? Steps[step - 1].group : null;
+            while (step < Steps.Count && only != null && Steps[step].group != "start" && !Selected(Steps[step].group))
             {
                 step++;
+            }
+            if (previous != null && (step >= Steps.Count || Steps[step].group != previous))
+            {
+                RemoveLeftoverColonists(previous);
             }
             if (step >= Steps.Count)
             {

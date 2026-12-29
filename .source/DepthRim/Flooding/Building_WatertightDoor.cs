@@ -85,6 +85,11 @@ namespace DepthRim
             {
                 return false;
             }
+            // 原版讓野生動物打開沒有陣營的門（遺跡的艙門）：游在外面的魚會把乾的氣閘打開放水
+            if (Faction == null && CompFishCatch.IsAquatic(p))
+            {
+                return false;
+            }
             if (p.Map != Map)
             {
                 return true;

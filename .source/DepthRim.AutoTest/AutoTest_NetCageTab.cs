@@ -104,8 +104,13 @@ namespace DepthRim_AutoTest
             typeof(CompNetCage).GetField("avgWeight", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).SetValue(tabCage, species.harvestWeight);
         }
 
-        private static int RestockMessages(string label) =>
-            Find.Archive.ArchivablesListForReading.OfType<Message>().Count(m => m.text.IndexOf("cannot restock " + label, StringComparison.OrdinalIgnoreCase) >= 0);
+        /// <summary>「無法重新放養」的訊息數。遊戲用玩家設定的語言跑，所以用翻譯鍵組出原因之前的文字來比對，不寫死英文。</summary>
+        private static int RestockMessages(string label)
+        {
+            const string Mark = "@@";
+            string start = "DepthRim.NetCage.RestockBlocked".Translate(tabCage.parent.LabelCapNoCount, label, Mark).ToString().Split(new[] { Mark }, StringSplitOptions.None)[0];
+            return Find.Archive.ArchivablesListForReading.OfType<Message>().Count(m => m.text.StartsWith(start, StringComparison.OrdinalIgnoreCase));
+        }
 
         private static void NetCageRestock()
         {

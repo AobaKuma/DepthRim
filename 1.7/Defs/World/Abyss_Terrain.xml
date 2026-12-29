@@ -81,7 +81,8 @@
     <renderPrecedence>320</renderPrecedence>
     <pathCost>2</pathCost>
     <scatterType>Rocky</scatterType>
-    <fertility>0</fertility>
+    <!-- 不能是 0：原版不在肥沃度 0 的格子生成野生植物（Ocean_Flora.xml）。遠低於海藻、海葡萄的 0.3，所以還是不能耕種 -->
+    <fertility>0.1</fertility>
   </TerrainDef>
 
   <TerrainDef ParentName="DepthRim_SeabedBase">
@@ -92,7 +93,8 @@
     <renderPrecedence>350</renderPrecedence>
     <pathCost>4</pathCost>
     <scatterType>SoftDry</scatterType>
-    <fertility>0</fertility>
+    <!-- 同上 -->
+    <fertility>0.15</fertility>
   </TerrainDef>
 
   <!-- 海床淤泥：海藻林與珊瑚礁的肥沃底質（海藻長在上面）。 -->

@@ -16,17 +16,15 @@ namespace DepthRim_AutoTest
     {
         private static Map lockedSurface;
 
-        private static readonly List<string> startingCrew = new List<string>();
-
         /// <summary>開局的殖民者不再算殖民者時，寫出他現在的狀態（死亡、被銷毀、換了派系、倒地、精神崩潰、在哪裡）。</summary>
         private static void ReportMissingCrew()
         {
-            if (startingCrew.Count == 0)
+            if (crewAtStart.Count == 0)
             {
                 return;
             }
             List<Pawn> all = PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead.Concat(Find.WorldPawns.AllPawnsAliveOrDead).Distinct().ToList();
-            foreach (string id in startingCrew)
+            foreach (string id in crewAtStart)
             {
                 Pawn p = all.FirstOrDefault(x => x.ThingID == id);
                 if (p != null && ExposureUtility.Counts(p))
@@ -210,7 +208,7 @@ namespace DepthRim_AutoTest
             TickFor(GenDate.TicksPerDay * 3 / 2);
             Check(MechsEverywhere() == 0, "Scheduled raids were cancelled (no mechanoids 1.5 days later)", MechsEverywhere().ToString());
             Check(!Find.LetterStack.LettersListForReading.Skip(letters).Any(x => x.def == LetterDefOf.ThreatBig), "No raid letter after the release");
-            Check(Colonists.Count == 3, "All three colonists survived the raids", Colonists.Count.ToString());
+            CheckCrew("All three colonists survived the raids");
             ReportDeadColonists();
         }
     }

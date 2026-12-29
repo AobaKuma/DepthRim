@@ -4,6 +4,7 @@ using RimWorld.Planet;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
+using Verse.AI;
 
 namespace DepthRim_AutoTest
 {
@@ -68,7 +69,8 @@ namespace DepthRim_AutoTest
             foreach (float range in new[] { 20f, 40f, 80f })
             {
                 tile = WorldComponent_OceanLandmarks.CandidateTiles(start.Tile, range)
-                    .FirstOrDefault(t => WorldObject_Submarine.SeafloorAt(t) == DepthTier.Deep || WorldObject_Submarine.SeafloorAt(t) == DepthTier.Seabed);
+                    .Where(t => WorldObject_Submarine.SeafloorAt(t) == DepthTier.Deep || WorldObject_Submarine.SeafloorAt(t) == DepthTier.Seabed)
+                    .FirstOrFallback(PlanetTile.Invalid); // default(PlanetTile) 是地表第 0 格，而且 Valid
                 if (tile.Valid)
                 {
                     break;
@@ -125,7 +127,10 @@ namespace DepthRim_AutoTest
             Check(map.listerThings.ThingsOfDef(hatchDef).Count == 4, "It has four pressure hatches (airlock in and out, two wings)", map.listerThings.ThingsOfDef(hatchDef).Count.ToString());
             Check(GenStep_AncientRuin.lastOuterHatch.GetDoor(map)?.def == hatchDef && GenStep_AncientRuin.lastInnerHatch.GetDoor(map)?.def == hatchDef, "The airlock has an outer and an inner hatch");
             MapComponent_Flooding flooding = map.GetComponent<MapComponent_Flooding>();
+            logDoors = true;
+            Info("Hatches: outer " + GenStep_AncientRuin.lastOuterHatch + ", inner " + GenStep_AncientRuin.lastInnerHatch);
             TickFor(500);
+            logDoors = false;
             float hall = flooding.LevelAt(GenStep_AncientRuin.lastHall.CenterCell);
             float vault = flooding.LevelAt(GenStep_AncientRuin.lastVault.ContractedBy(1).CenterCell);
             float airlock = flooding.LevelAt(GenStep_AncientRuin.lastAirlock.CenterCell);
@@ -133,6 +138,15 @@ namespace DepthRim_AutoTest
             Check(hall < 0.05f && vault < 0.05f, "The hall and the vault hold air", hall.ToString("0.00") + " / " + vault.ToString("0.00"));
             Check(airlock < 0.05f, "The airlock starts dry too", airlock.ToString("0.00"));
             Check(flooding.LevelAt(outside) > 0.5f, "The sea outside the outer hatch is flooded", flooding.LevelAt(outside).ToString("0.00"));
+            // 遺跡的艙門沒有陣營，原版讓動物打開這種門：游過的海中動物會把氣閘放滿水
+            Pawn squid = PawnGenerator.GeneratePawn(DefDatabase<PawnKindDef>.GetNamed("DepthRim_HumboldtSquid"));
+            GenSpawn.Spawn(squid, GenStep_AncientRuin.lastOuterHatch + IntVec3.West, map);
+            Check(!squid.CanReach(GenStep_AncientRuin.lastAirlock.CenterCell, PathEndMode.OnCell, Danger.Deadly), "A sea animal cannot open the ruin's hatch and swim into the airlock");
+            squid.jobs.StartJob(JobMaker.MakeJob(JobDefOf.Goto, GenStep_AncientRuin.lastAirlock.CenterCell), JobCondition.InterruptForced);
+            TickFor(500);
+            airlock = flooding.LevelAt(GenStep_AncientRuin.lastAirlock.CenterCell);
+            Check(airlock < 0.05f, "The airlock stays dry with a sea animal at the hatch", airlock.ToString("0.00"));
+            squid.Destroy();
             Thing core = map.listerThings.ThingsOfDef(DefDatabase<ThingDef>.GetNamed("DepthRim_RuinDataCore")).FirstOrDefault();
             Check(core != null && GenStep_AncientRuin.lastVault.Contains(core.Position), "The data core lies in the vault", core?.Position.ToString());
             Thing navCore = map.listerThings.ThingsOfDef(SeabedStarship.NavCoreDef).FirstOrDefault();
@@ -214,7 +228,7 @@ namespace DepthRim_AutoTest
             ScenPart_OrbitalHunters part = Hunters;
             Check(part.RuinDecoded && part.RuinDecodedTick > 0, "The decoded state was saved and loaded");
             Check(!RuinDef.Available, "The ruin signal stays gone after loading");
-            Check(Colonists.Count == 3, "All three starting colonists are alive", Colonists.Count.ToString());
+            CheckCrew("All three starting colonists are alive");
             ReportDeadColonists();
         }
     }

@@ -559,8 +559,13 @@ namespace DepthRim_AutoTest
             Check(site.restartWorkDone > 0f, "A diver works on the restart", site.restartWorkDone.ToString("0"));
             site.DoRestartWork(WorldObject_DrillSite.RestartWork * 0.35f - site.restartWorkDone);
             Check(site.raidDone, "Pirates come part way through at high points");
-            TickFor(900);
-            List<Pawn> raiders = map.mapPawns.AllPawnsSpawned.Where(p => p.HostileTo(Faction.OfPlayer)).ToList();
+            // 只等到襲擊者下艇：再放他們打下去，潛水員可能被打死，地點沒人就會移除、任務失敗
+            List<Pawn> raiders = new List<Pawn>();
+            for (int i = 0; i < 90 && raiders.Count == 0; i++)
+            {
+                TickFor(10);
+                raiders = map.mapPawns.AllPawnsSpawned.Where(p => p.HostileTo(Faction.OfPlayer)).ToList();
+            }
             Info("Raiders on the map: " + raiders.Count);
             Check(raiders.Count > 0 || map.listerThings.AllThings.Any(t => t is Building_BoardingCraft), "The raid arrives");
             Check(!site.CanRestart().Accepted, "The restart waits until they are driven off", site.CanRestart().Reason);

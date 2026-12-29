@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    海底的自然植物、珊瑚與固著生物。純景觀：沒有採收物、不能播種，只由生態區的 wildPlants 生成（Ocean_Biomes.xml）。
+    - 貼圖由 .source/Art/Flora/depthrim_flora.py 產生（顏色畫在圖上，不要加 color；一格一株，所以 maxMeshCount 1）。
+    - AquaticPlantExtension：只長在水下地圖的地面。
+    - 沙、礫石、岩床的肥沃度只有 0.1～0.15（原版不在肥沃度 0 的格子生成野生植物），所以 fertilityMin 0.05、生長不看肥沃度。
+    - 珊瑚與動物沒有壽命上限（lifespanDaysPerGrowDays 0）、不能當草料；海草與紅藻可以被草食動物吃。
+  -->
+
+  <ThingDef ParentName="PlantBaseNonEdible" Name="DepthRim_SessileBase" Abstract="True">
+    <statBases>
+      <Flammability>0</Flammability>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Random</graphicClass>
+    </graphicData>
+    <selectable>true</selectable>
+    <plant>
+      <fertilityMin>0.05</fertilityMin>
+      <fertilitySensitivity>0</fertilitySensitivity>
+      <growMinGlow>0</growMinGlow>
+      <growOptimalGlow>0</growOptimalGlow>
+      <lifespanDaysPerGrowDays>0</lifespanDaysPerGrowDays>
+      <neverBlightable>true</neverBlightable>
+      <maxMeshCount>1</maxMeshCount>
+      <topWindExposure>0</topWindExposure>
+      <wildOrder>1</wildOrder>
+      <minGrowthTemperature>-10</minGrowthTemperature>
+      <maxGrowthTemperature>60</maxGrowthTemperature>
+    </plant>
+    <modExtensions>
+      <li Class="DepthRim.AquaticPlantExtension" />
+    </modExtensions>
+  </ThingDef>
+
+  <!-- ================ 海藻林與淺珊瑚礁 ================ -->
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_Seagrass</defName>
+    <label>seagrass</label>
+    <description>A true flowering plant that returned to the sea, growing in thin meadows on sheltered sand. Its roots hold the sediment in place, and small animals hide among the blades.</description>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Beauty>1</Beauty>
+      <BeautyOutdoors>1</BeautyOutdoors>
+      <Nutrition>0.15</Nutrition>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/Seagrass</texPath>
+    </graphicData>
+    <pathCost>8</pathCost>
+    <ingestible>
+      <foodType>Plant</foodType>
+      <preferability>RawBad</preferability>
+    </ingestible>
+    <plant>
+      <growDays>4</growDays>
+      <lifespanDaysPerGrowDays>8</lifespanDaysPerGrowDays>
+      <topWindExposure>0.2</topWindExposure>
+      <visualSizeRange>0.7~1.0</visualSizeRange>
+      <wildClusterRadius>5</wildClusterRadius>
+      <wildClusterWeight>20</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_RedAlgae</defName>
+    <label>red algae</label>
+    <description>Flat, forked fronds of dark red seaweed. The red pigment catches the faint blue light that reaches deeper water, so it can grow in the shade of the kelp.</description>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Beauty>1</Beauty>
+      <BeautyOutdoors>1</BeautyOutdoors>
+      <Nutrition>0.15</Nutrition>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/RedAlgae</texPath>
+    </graphicData>
+    <pathCost>8</pathCost>
+    <ingestible>
+      <foodType>Plant</foodType>
+      <preferability>RawBad</preferability>
+    </ingestible>
+    <plant>
+      <growDays>4</growDays>
+      <lifespanDaysPerGrowDays>8</lifespanDaysPerGrowDays>
+      <topWindExposure>0.2</topWindExposure>
+      <visualSizeRange>0.7~1.0</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>12</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_StaghornCoral</defName>
+    <label>staghorn coral</label>
+    <description>A thicket of branching coral with pale growing tips. It is one of the fastest-growing corals, and storms spread it by snapping off branches that take root elsewhere.</description>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/StaghornCoral</texPath>
+    </graphicData>
+    <pathCost>20</pathCost>
+    <plant>
+      <growDays>20</growDays>
+      <visualSizeRange>0.9~1.3</visualSizeRange>
+      <wildClusterRadius>5</wildClusterRadius>
+      <wildClusterWeight>18</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_BrainCoral</defName>
+    <label>brain coral</label>
+    <description>A solid dome of coral covered in winding grooves. It grows only a few millimeters a year, so a large one may be centuries old.</description>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/BrainCoral</texPath>
+    </graphicData>
+    <pathCost>20</pathCost>
+    <plant>
+      <growDays>40</growDays>
+      <visualSizeRange>0.8~1.2</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_TableCoral</defName>
+    <label>table coral</label>
+    <description>A broad, flat plate of coral on a short stalk, spread wide to catch the light. Fish shelter in the shade beneath it.</description>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <Beauty>4</Beauty>
+      <BeautyOutdoors>4</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/TableCoral</texPath>
+    </graphicData>
+    <fillPercent>0.25</fillPercent>
+    <pathCost>30</pathCost>
+    <plant>
+      <growDays>30</growDays>
+      <visualSizeRange>1.4~1.9</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_SeaFan</defName>
+    <label>sea fan</label>
+    <description>A soft coral that grows as a flat, lace-like net. It stands across the current so that the water carries food straight into its polyps.</description>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Beauty>4</Beauty>
+      <BeautyOutdoors>4</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/SeaFan</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>25</growDays>
+      <visualSizeRange>1.2~1.6</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_TubeSponge</defName>
+    <label>tube sponge</label>
+    <description>A cluster of soft yellow tubes. Sponges are animals without organs or nerves: they simply pump seawater through their walls and keep whatever is edible.</description>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Beauty>2</Beauty>
+      <BeautyOutdoors>2</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/TubeSponge</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>15</growDays>
+      <visualSizeRange>0.9~1.3</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>10</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_GiantClam</defName>
+    <label>giant clam</label>
+    <description>The largest clam in the sea, big enough for a person to sit in. It spends its whole adult life fixed in one place, feeding on the sugars made by algae living in its colorful mantle.\n\nStories of divers trapped by a closing giant clam are entirely false. The clam closes far too slowly to catch anyone.</description>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Beauty>4</Beauty>
+      <BeautyOutdoors>4</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/GiantClam</texPath>
+    </graphicData>
+    <fillPercent>0.25</fillPercent>
+    <pathCost>30</pathCost>
+    <plant>
+      <growDays>60</growDays>
+      <visualSizeRange>1.1~1.4</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_SeaAnemone</defName>
+    <label>sea anemone</label>
+    <description>A soft-bodied animal that looks like a flower and hunts like a trap. Its tentacles sting small fish and pass them to the mouth in the middle. The sting is too weak to hurt a person.</description>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/SeaAnemone</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>12</growDays>
+      <visualSizeRange>0.8~1.1</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>8</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <!-- ================ 深珊瑚礁 ================ -->
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_BubblegumCoral</defName>
+    <label>bubblegum coral</label>
+    <description>A tall, bright red coral of the cold deep, with swollen knobs at the ends of its branches. It needs no sunlight and catches drifting food instead.</description>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints>
+      <Beauty>4</Beauty>
+      <BeautyOutdoors>4</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/BubblegumCoral</texPath>
+    </graphicData>
+    <pathCost>20</pathCost>
+    <plant>
+      <growDays>60</growDays>
+      <visualSizeRange>1.4~2.0</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_IvoryCoral</defName>
+    <label>ivory coral</label>
+    <description>A pale, brittle coral that grows in darkness. Over thousands of years its skeletons pile up into the great mounds of the deep reef.</description>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/IvoryCoral</texPath>
+    </graphicData>
+    <pathCost>20</pathCost>
+    <plant>
+      <growDays>50</growDays>
+      <visualSizeRange>0.9~1.3</visualSizeRange>
+      <wildClusterRadius>6</wildClusterRadius>
+      <wildClusterWeight>20</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_BambooCoral</defName>
+    <label>bamboo coral</label>
+    <description>A deep-sea coral whose pale limestone branches are divided by darker, flexible joints, like a stalk of bamboo. Some glow blue when touched.</description>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/BambooCoral</texPath>
+    </graphicData>
+    <pathCost>20</pathCost>
+    <plant>
+      <growDays>60</growDays>
+      <visualSizeRange>1.3~1.7</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <!-- ================ 冰下海域 ================ -->
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_VaseSponge</defName>
+    <label>glass sponge</label>
+    <description>A barrel-shaped sponge with a skeleton of natural glass. In the cold water under the ice it grows very slowly and can live for thousands of years.</description>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/VaseSponge</texPath>
+    </graphicData>
+    <pathCost>30</pathCost>
+    <plant>
+      <growDays>60</growDays>
+      <visualSizeRange>1.2~1.8</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_PolarSoftCoral</defName>
+    <label>polar soft coral</label>
+    <description>A fleshy pink coral of near-freezing water. When disturbed, it pulls in its polyps and shrinks to a fraction of its size.</description>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Beauty>2</Beauty>
+      <BeautyOutdoors>2</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/PolarSoftCoral</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>20</growDays>
+      <visualSizeRange>0.8~1.2</visualSizeRange>
+      <wildClusterRadius>4</wildClusterRadius>
+      <wildClusterWeight>12</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <!-- ================ 海床平原與海溝 ================ -->
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_SeaPen</defName>
+    <label>umbrella sea pen</label>
+    <description>A cluster of flower-like polyps held above the mud on a single long stalk. The base is buried in the sediment like an anchor.</description>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/SeaPen</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>40</growDays>
+      <visualSizeRange>1.2~1.7</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_SeaLily</defName>
+    <label>sea lily</label>
+    <description>A relative of the starfish that lives on a stalk, with feathery arms spread to catch falling scraps. Its kind has changed little in hundreds of millions of years.</description>
+    <statBases>
+      <MaxHitPoints>60</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/SeaLily</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>40</growDays>
+      <visualSizeRange>1.3~1.8</visualSizeRange>
+      <wildClusterRadius>4</wildClusterRadius>
+      <wildClusterWeight>8</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_Xenophyophore</defName>
+    <label>xenophyophore</label>
+    <description>A fist-sized lump of mud and shell glued together by a single living cell. It is among the largest single cells known, and it crumbles when picked up.</description>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <Beauty>1</Beauty>
+      <BeautyOutdoors>1</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/Xenophyophore</texPath>
+    </graphicData>
+    <pathCost>8</pathCost>
+    <plant>
+      <growDays>30</growDays>
+      <visualSizeRange>0.6~0.9</visualSizeRange>
+    </plant>
+  </ThingDef>
+
+  <!-- ================ 熱液噴口區與中洋脊 ================ -->
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_TubeWorm</defName>
+    <label>giant tube worm</label>
+    <description>A tall white tube with a blood-red plume, found in thickets around deep-sea hot springs. Giant tube worms have no mouth and no gut. Bacteria living inside them turn the poisonous chemicals of the vent into food.</description>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Beauty>3</Beauty>
+      <BeautyOutdoors>3</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/TubeWorm</texPath>
+    </graphicData>
+    <pathCost>30</pathCost>
+    <plant>
+      <growDays>12</growDays>
+      <visualSizeRange>1.3~1.9</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>40</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_VentMussels</defName>
+    <label>vent mussels</label>
+    <description>A dense bed of deep-sea mussels. Bacteria in their gills feed them on the chemicals seeping out of the sea floor.</description>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Beauty>1</Beauty>
+      <BeautyOutdoors>1</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/VentMussels</texPath>
+    </graphicData>
+    <pathCost>14</pathCost>
+    <plant>
+      <growDays>15</growDays>
+      <visualSizeRange>0.7~1.1</visualSizeRange>
+      <wildClusterRadius>3</wildClusterRadius>
+      <wildClusterWeight>25</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_SessileBase">
+    <defName>DepthRim_BacterialMat</defName>
+    <label>bacterial mat</label>
+    <description>A pale, slimy film of bacteria living on the sulfides that rise from the sea floor. It is the bottom of a food chain that never sees the sun.</description>
+    <statBases>
+      <MaxHitPoints>30</MaxHitPoints>
+      <Beauty>0</Beauty>
+      <BeautyOutdoors>0</BeautyOutdoors>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Plant/DepthRim/BacterialMat</texPath>
+    </graphicData>
+    <pathCost>2</pathCost>
+    <plant>
+      <growDays>3</growDays>
+      <visualSizeRange>0.8~1.3</visualSizeRange>
+      <wildClusterRadius>4</wildClusterRadius>
+      <wildClusterWeight>20</wildClusterWeight>
+    </plant>
+  </ThingDef>
+
+</Defs>

@@ -15,6 +15,24 @@ namespace DepthRim
         /// <summary>目前巢狀執行中的事件／任務到達數。</summary>
         private static int arrivalDepth;
 
+        /// <summary>目前巢狀執行中的任務送人（<see cref="QuestPart_PawnsArrive"/>）數。</summary>
+        private static int questArrivalDepth;
+
+        /// <summary>正在執行任務的「送人到地圖」。</summary>
+        public static bool QuestArrival => questArrivalDepth > 0;
+
+        public static void BeginQuestArrival()
+        {
+            questArrivalDepth++;
+            BeginArrival();
+        }
+
+        public static void EndQuestArrival()
+        {
+            questArrivalDepth--;
+            EndArrival();
+        }
+
         public static void BeginArrival()
         {
             arrivalDepth++;
@@ -99,7 +117,7 @@ namespace DepthRim
     {
         public static void Prefix(out bool __state)
         {
-            ArrivalDivingGear.BeginArrival();
+            ArrivalDivingGear.BeginQuestArrival();
             __state = true;
         }
 
@@ -107,7 +125,7 @@ namespace DepthRim
         {
             if (__state)
             {
-                ArrivalDivingGear.EndArrival();
+                ArrivalDivingGear.EndQuestArrival();
             }
         }
     }

@@ -201,7 +201,7 @@ namespace DepthRim_AutoTest
             Check(Find.LetterStack.LettersListForReading.Skip(letters).Any(x => x.Label == "DepthRim.HuntedCrew.GunMissedLabel".Translate()), "A miss letter was sent at once");
             TickFor(6 * Hour + 100);
             Check(BeamsEverywhere() == 0, "No beam anywhere after the countdown", BeamsEverywhere().ToString());
-            Check(Colonists.Count == 3, "All three colonists are alive", Colonists.Count.ToString());
+            CheckCrew("All three colonists are alive");
         }
 
         private static void GunSave()
@@ -256,7 +256,7 @@ namespace DepthRim_AutoTest
             RestoreStartLevels();
             ClearMechs();
             Check(part.Locks.Count == 0, "Everything is released at the end", part.Locks.Count.ToString());
-            Check(Colonists.Count == 3, "All three colonists are alive", Colonists.Count.ToString());
+            CheckCrew("All three colonists are alive");
             ReportDeadColonists();
         }
     }

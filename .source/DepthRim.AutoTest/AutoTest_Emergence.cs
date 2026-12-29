@@ -164,6 +164,16 @@ namespace DepthRim_AutoTest
             waitFrames = 20;
         }
 
+        /// <summary>襲擊要有人可以打，海面地點沒有人時也會連地圖一起移除：用另外生成的殖民者，開局船員不上去挨槍。這組結束時會清掉。</summary>
+        private static void EnsureSeaTarget(Map map)
+        {
+            if (map.mapPawns.FreeColonistsSpawned.Any(p => !p.Downed))
+            {
+                return;
+            }
+            MovePawnTo(PawnGenerator.GeneratePawn(new PawnGenerationRequest(PawnKindDefOf.Colonist, Faction.OfPlayer, forceGenerateNewPawn: true, fixedBiologicalAge: 30f)), map);
+        }
+
         private static void EmergenceStart()
         {
             foreach (Pawn p in models)
@@ -179,11 +189,7 @@ namespace DepthRim_AutoTest
             Map map = EnsureWreckMap();
             Check(map.Parent.IncidentTargetTags().Any(t => t.defName == "DepthRim_SeaSurfaceMap"), "The sea-surface site carries the incident tag");
             Check(!StartMap_.Parent.IncidentTargetTags().Any(t => t.defName == "DepthRim_SeaSurfaceMap"), "The underwater start map does not");
-            Pawn colonist = Colonists.First();
-            if (colonist.Map != map)
-            {
-                MovePawnTo(colonist, map);
-            }
+            EnsureSeaTarget(map);
             IncidentParms under = StorytellerUtility.DefaultParmsNow(IncidentCategoryDefOf.ThreatBig, StartMap_);
             under.forced = true;
             Check(!SeaEmergenceDefOf.DepthRim_SeaEmergenceRaid.Worker.CanFireNow(under), "Cannot fire underwater");
@@ -310,6 +316,7 @@ namespace DepthRim_AutoTest
         {
             Section("Raid from the sea: platform level");
             Map sea = EnsureWreckMap();
+            EnsureSeaTarget(sea);
             IntVec3 pillarCell = sea.AllCells.First(c => c.DistanceToEdge(sea) > 30 && CellRect.CenteredOn(c, 8).Cells.All(x => SeaEmergence.IsClearSea(x, sea)));
             Thing foot = ThingMaker.MakeThing(DepthRimDefOf.DepthRim_PlatformPillar);
             foot.SetFaction(Faction.OfPlayer);

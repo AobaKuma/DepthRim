@@ -2,7 +2,7 @@
 <Defs>
 
   <!--
-    跳幫突擊艇（設計稿 §6.2、§6.3、§11 M6）。貼圖暫時直接複製 DMS 的軌道運輸艇（Things/Skyfaller/HeavyTransportLifter）。
+    跳幫突擊艇（設計稿 §6.2、§6.3、§11 M6）。貼圖 DR_BoardingCraft 由 .source/Art/krita_divingbell_boardingcraft.py 繪製，艇首朝右。
     降落不破壞屋頂（hitRoof false），所以穿入艙室不會打破密閉；有主動聲納時 DMSE 的地圖層 BVR 會接手攔截
     （DepthRim.Patch_BoardingCraftPawns 讓它認得艇上的人）。
   -->

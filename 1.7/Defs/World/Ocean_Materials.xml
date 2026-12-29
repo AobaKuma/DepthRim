@@ -177,7 +177,7 @@
   </RecipeDef>
 
   <!-- ================ 海藻 ================ -->
-  <!-- 原型借用原版草的貼圖並上色；TODO：專用海藻貼圖。光照下限 0：水下沒有天光也能長。 -->
+  <!-- 光照下限 0：水下沒有天光也能長。貼圖由 .source/Art/Flora/depthrim_flora.py 產生（顏色畫在圖上，不要再加 color）；一格一株大的，所以 maxMeshCount 1。 -->
 
   <ThingDef ParentName="PlantBase">
     <defName>DepthRim_Kelp</defName>
@@ -191,9 +191,8 @@
       <BeautyOutdoors>2</BeautyOutdoors>
     </statBases>
     <graphicData>
-      <texPath>Things/Plant/Grass</texPath>
+      <texPath>Things/Plant/DepthRim/Kelp</texPath>
       <graphicClass>Graphic_Random</graphicClass>
-      <color>(96,140,82)</color>
     </graphicData>
     <pathCost>14</pathCost>
     <ingestible />
@@ -208,8 +207,8 @@
       <harvestYield>8</harvestYield>
       <harvestTag>Standard</harvestTag>
       <harvestedThingDef>DepthRim_RawKelp</harvestedThingDef>
-      <maxMeshCount>4</maxMeshCount>
-      <visualSizeRange>0.9~1.4</visualSizeRange>
+      <maxMeshCount>1</maxMeshCount>
+      <visualSizeRange>1.3~2.0</visualSizeRange>
       <topWindExposure>0.3</topWindExposure>
       <wildOrder>1</wildOrder>
       <wildClusterRadius>4</wildClusterRadius>
@@ -236,9 +235,8 @@
       <Nutrition>0.2</Nutrition>
     </statBases>
     <graphicData>
-      <texPath>Things/Plant/Grass</texPath>
+      <texPath>Things/Plant/DepthRim/SeaGrapes</texPath>
       <graphicClass>Graphic_Random</graphicClass>
-      <color>(70,150,110)</color>
     </graphicData>
     <pathCost>14</pathCost>
     <ingestible />

@@ -214,6 +214,15 @@ namespace DepthRim
     {
         public const int PawnsPerCraft = 6;
 
+        /// <summary>
+        /// 任務送來的人（流浪者、難民……）不搭突擊艇：那是一艘沒有陣營的襲擊用艇，會被當成不明目標擊落，人也要等它降落後才出來。原版在步行進入不能用時會隨機挑一種能用的到達方式，
+        /// 海床地圖上會輪到這裡，所以任務到達時說不能用，讓它挑沉降艙。航行地圖沒有海床可落，仍然用突擊艇。
+        /// </summary>
+        public override bool CanUseOnMap(Map map)
+        {
+            return base.CanUseOnMap(map) && (!ArrivalDivingGear.QuestArrival || VoyageView.IsVoyageMap(map));
+        }
+
         public override void Arrive(List<Pawn> pawns, IncidentParms parms)
         {
             Map map = (Map)parms.target;

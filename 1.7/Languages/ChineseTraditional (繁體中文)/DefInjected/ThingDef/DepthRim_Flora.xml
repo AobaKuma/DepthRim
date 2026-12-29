@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DepthRim_Seagrass.label>海草</DepthRim_Seagrass.label>
+  <DepthRim_Seagrass.description>重新回到海裡生活的開花植物，在平靜的沙地上長成稀疏的草床。根部能固定泥沙，葉片之間則躲著許多小動物。</DepthRim_Seagrass.description>
+  <DepthRim_RedAlgae.label>紅藻</DepthRim_RedAlgae.label>
+  <DepthRim_RedAlgae.description>葉片扁平分岔的暗紅色海藻。紅色的色素能吸收照進深水的微弱藍光，所以它能長在大型海藻的陰影底下。</DepthRim_RedAlgae.description>
+  <DepthRim_StaghornCoral.label>鹿角珊瑚</DepthRim_StaghornCoral.label>
+  <DepthRim_StaghornCoral.description>枝條分岔成叢的珊瑚，正在生長的尖端顏色較淺。它是長得最快的珊瑚之一，暴風雨折斷的枝條還會在別處重新長起來。</DepthRim_StaghornCoral.description>
+  <DepthRim_BrainCoral.label>腦珊瑚</DepthRim_BrainCoral.label>
+  <DepthRim_BrainCoral.description>表面布滿彎曲溝紋的半球形珊瑚。它每年只長幾公釐，大型的個體可能已經活了好幾百年。</DepthRim_BrainCoral.description>
+  <DepthRim_TableCoral.label>桌形珊瑚</DepthRim_TableCoral.label>
+  <DepthRim_TableCoral.description>由短柄撐起的寬大珊瑚平臺，向四周攤開來接收光線。魚群常躲在它底下的陰影裡。</DepthRim_TableCoral.description>
+  <DepthRim_SeaFan.label>海扇</DepthRim_SeaFan.label>
+  <DepthRim_SeaFan.description>長成一片蕾絲狀平面網子的軟珊瑚。它會迎著海流展開，讓水流直接把食物送到珊瑚蟲嘴邊。</DepthRim_SeaFan.description>
+  <DepthRim_TubeSponge.label>管狀海綿</DepthRim_TubeSponge.label>
+  <DepthRim_TubeSponge.description>一叢柔軟的黃色管子。海綿是沒有器官也沒有神經的動物，只是不停讓海水流過身體，留下能吃的東西。</DepthRim_TubeSponge.description>
+  <DepthRim_GiantClam.label>巨蚌</DepthRim_GiantClam.label>
+  <DepthRim_GiantClam.description>海洋中最大的蚌，大到能讓一個人坐進去。牠成年後一輩子都固定在同一個地方，靠著住在牠色彩鮮豔的外套膜裡的藻類所製造的糖分維生。\n\n潛水員被閉合的巨蚌夾住的故事完全是假的。巨蚌閉殼的速度太慢了，根本抓不到任何人。</DepthRim_GiantClam.description>
+  <DepthRim_SeaAnemone.label>海葵</DepthRim_SeaAnemone.label>
+  <DepthRim_SeaAnemone.description>外表像花，實際上像陷阱一樣捕食的軟體動物。觸手會螫昏小魚，再送進中央的嘴裡。這種刺太弱，傷不了人。</DepthRim_SeaAnemone.description>
+  <DepthRim_BubblegumCoral.label>泡泡糖珊瑚</DepthRim_BubblegumCoral.label>
+  <DepthRim_BubblegumCoral.description>生長在寒冷深水中的高大鮮紅珊瑚，枝條末端長著膨起的圓球。它不需要陽光，靠捕捉漂過的食物維生。</DepthRim_BubblegumCoral.description>
+  <DepthRim_IvoryCoral.label>象牙珊瑚</DepthRim_IvoryCoral.label>
+  <DepthRim_IvoryCoral.description>在黑暗中生長的蒼白珊瑚，質地很脆。經過數千年，它的骨骼會層層堆積，形成深海珊瑚礁的巨大丘塊。</DepthRim_IvoryCoral.description>
+  <DepthRim_BambooCoral.label>竹珊瑚</DepthRim_BambooCoral.label>
+  <DepthRim_BambooCoral.description>蒼白的石灰質枝條之間夾著顏色較深、可以彎曲的節，看起來像竹子的深海珊瑚。有些種類被碰到時會發出藍光。</DepthRim_BambooCoral.description>
+  <DepthRim_VaseSponge.label>玻璃海綿</DepthRim_VaseSponge.label>
+  <DepthRim_VaseSponge.description>骨架由天然玻璃構成的桶狀海綿。在冰層下的冷水裡，它長得極慢，卻能活上數千年。</DepthRim_VaseSponge.description>
+  <DepthRim_PolarSoftCoral.label>極地軟珊瑚</DepthRim_PolarSoftCoral.label>
+  <DepthRim_PolarSoftCoral.description>生活在接近冰點海水中的粉紅色肉質珊瑚。受到驚擾時會收起珊瑚蟲，縮成原本的一小部分大小。</DepthRim_PolarSoftCoral.description>
+  <DepthRim_SeaPen.label>傘花海筆</DepthRim_SeaPen.label>
+  <DepthRim_SeaPen.description>由一根長柄撐在泥地上方、像花朵一樣的一簇珊瑚蟲。柄的基部埋在沉積物裡，像錨一樣固定住身體。</DepthRim_SeaPen.description>
+  <DepthRim_SeaLily.label>海百合</DepthRim_SeaLily.label>
+  <DepthRim_SeaLily.description>長在柄上的海星近親，張開羽毛般的腕接住從上方落下的碎屑。牠的同類幾億年來幾乎沒有改變。</DepthRim_SeaLily.description>
+  <DepthRim_Xenophyophore.label>異形蟲</DepthRim_Xenophyophore.label>
+  <DepthRim_Xenophyophore.description>由單獨一個活細胞把泥沙和碎殼黏成的拳頭大團塊。它是已知最大的單細胞生物之一，拿起來就會碎掉。</DepthRim_Xenophyophore.description>
+  <DepthRim_TubeWorm.label>巨型管蟲</DepthRim_TubeWorm.label>
+  <DepthRim_TubeWorm.description>一種頂端長著血紅色羽冠的白色長管，成叢生長在深海熱泉周圍。巨型管蟲沒有嘴也沒有腸道，住在牠體內的細菌會把熱泉噴出的有毒化學物質轉化成食物。</DepthRim_TubeWorm.description>
+  <DepthRim_VentMussels.label>噴口貽貝</DepthRim_VentMussels.label>
+  <DepthRim_VentMussels.description>密集成群的深海貽貝。牠們鰓裡的細菌會利用海床滲出的化學物質製造養分。</DepthRim_VentMussels.description>
+  <DepthRim_BacterialMat.label>菌毯</DepthRim_BacterialMat.label>
+  <DepthRim_BacterialMat.description>一層蒼白黏滑的細菌，靠海床冒出的硫化物維生。它是一條從未見過陽光的食物鏈的最底層。</DepthRim_BacterialMat.description>
+
+</LanguageData>

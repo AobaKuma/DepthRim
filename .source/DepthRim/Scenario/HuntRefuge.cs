@@ -21,7 +21,7 @@ namespace DepthRim
     /// </summary>
     public static class HuntRefuge
     {
-        /// <summary>據點派系對玩家扣的好感（§3.6.1：「你把追兵帶來了」）。</summary>
+        /// <summary>據點派系對玩家扣的好感（§3.6.1：「你把追兵帶來了」）。原版會依自然好感調整，實際變化可能到 -19；信件寫實際的變化。</summary>
         public const int GoodwillPenalty = -15;
 
         /// <summary>旅隊停著的、可以躲進去的 NPC 據點（派系不是玩家、對玩家不敵對）。</summary>
@@ -135,9 +135,10 @@ namespace DepthRim
             ruin.SetFaction(faction);
             Find.WorldObjects.Add(ruin);
             part.RemoveRefuge(settlement);
+            int goodwill = faction.GoodwillWith(Faction.OfPlayer);
             Faction.OfPlayer.TryAffectGoodwillWith(faction, GoodwillPenalty, canSendMessage: true, canSendHostilityLetter: true, DepthRimDefOf.DepthRim_BroughtHuntersToSettlement);
             Find.LetterStack.ReceiveLetter("DepthRim.HuntedCrew.RefugeDestroyedLabel".Translate(),
-                "DepthRim.HuntedCrew.RefugeDestroyedText".Translate(settlement.LabelCap, faction.NameColored, GoodwillPenalty.ToStringWithSign()),
+                "DepthRim.HuntedCrew.RefugeDestroyedText".Translate(settlement.LabelCap, faction.NameColored, (faction.GoodwillWith(Faction.OfPlayer) - goodwill).ToStringWithSign()),
                 LetterDefOf.NegativeEvent, new GlobalTargetInfo(settlement.Tile), faction);
             if (map != null)
             {

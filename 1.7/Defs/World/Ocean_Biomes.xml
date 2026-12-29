@@ -42,7 +42,11 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_GiantOctopus>0.05</DepthRim_GiantOctopus>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.4</plantDensity>
+    <wildPlants>
+      <DepthRim_PolarSoftCoral>1</DepthRim_PolarSoftCoral>
+      <DepthRim_VaseSponge>0.4</DepthRim_VaseSponge>
+    </wildPlants>
     <baseWeatherCommonalities Inherit="False">
       <DepthRim_UnderIce>1</DepthRim_UnderIce>
     </baseWeatherCommonalities>
@@ -96,7 +100,11 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_HumboldtSquid>0.08</DepthRim_HumboldtSquid>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.35</plantDensity>
+    <wildPlants>
+      <DepthRim_PolarSoftCoral>1</DepthRim_PolarSoftCoral>
+      <DepthRim_VaseSponge>0.6</DepthRim_VaseSponge>
+    </wildPlants>
     <baseWeatherCommonalities Inherit="False">
       <DepthRim_UnderIce>1</DepthRim_UnderIce>
     </baseWeatherCommonalities>
@@ -150,7 +158,12 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_HumboldtSquid>0.05</DepthRim_HumboldtSquid>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.2</plantDensity>
+    <wildPlants>
+      <DepthRim_VaseSponge>1</DepthRim_VaseSponge>
+      <DepthRim_SeaPen>0.6</DepthRim_SeaPen>
+      <DepthRim_SeaLily>0.5</DepthRim_SeaLily>
+    </wildPlants>
     <baseWeatherCommonalities Inherit="False">
       <DepthRim_UnderIce>1</DepthRim_UnderIce>
     </baseWeatherCommonalities>
@@ -194,7 +207,11 @@
       <DepthRim_Fish_Medium>0.6</DepthRim_Fish_Medium>
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.15</plantDensity>
+    <wildPlants>
+      <DepthRim_Xenophyophore>1</DepthRim_Xenophyophore>
+      <DepthRim_SeaPen>0.4</DepthRim_SeaPen>
+    </wildPlants>
     <baseWeatherCommonalities Inherit="False">
       <DepthRim_UnderIce>1</DepthRim_UnderIce>
     </baseWeatherCommonalities>
@@ -242,6 +259,8 @@
     <plantDensity>0.55</plantDensity>
     <wildPlants>
       <DepthRim_Kelp>1</DepthRim_Kelp>
+      <DepthRim_Seagrass>0.45</DepthRim_Seagrass>
+      <DepthRim_RedAlgae>0.35</DepthRim_RedAlgae>
     </wildPlants>
     <forceRockTypes>
       <li>Sandstone</li>
@@ -291,8 +310,16 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_HorseshoeCrab>0.12</DepthRim_HorseshoeCrab>
     </wildAnimals>
-    <plantDensity>0.12</plantDensity>
+    <plantDensity>0.4</plantDensity>
     <wildPlants>
+      <DepthRim_StaghornCoral>1</DepthRim_StaghornCoral>
+      <DepthRim_BrainCoral>0.6</DepthRim_BrainCoral>
+      <DepthRim_TableCoral>0.45</DepthRim_TableCoral>
+      <DepthRim_SeaFan>0.45</DepthRim_SeaFan>
+      <DepthRim_TubeSponge>0.6</DepthRim_TubeSponge>
+      <DepthRim_SeaAnemone>0.5</DepthRim_SeaAnemone>
+      <DepthRim_GiantClam>0.12</DepthRim_GiantClam>
+      <DepthRim_Seagrass>0.4</DepthRim_Seagrass>
       <DepthRim_Kelp>0.3</DepthRim_Kelp>
     </wildPlants>
     <forceRockTypes>
@@ -342,7 +369,13 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_HumboldtSquid>0.12</DepthRim_HumboldtSquid>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.35</plantDensity>
+    <wildPlants>
+      <DepthRim_IvoryCoral>1</DepthRim_IvoryCoral>
+      <DepthRim_BubblegumCoral>0.6</DepthRim_BubblegumCoral>
+      <DepthRim_BambooCoral>0.5</DepthRim_BambooCoral>
+      <DepthRim_SeaLily>0.25</DepthRim_SeaLily>
+    </wildPlants>
     <forceRockTypes>
       <li>DepthRim_DarkCoralRock</li>
     </forceRockTypes>
@@ -390,7 +423,12 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_HorseshoeCrab>0.08</DepthRim_HorseshoeCrab>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.2</plantDensity>
+    <wildPlants>
+      <DepthRim_Xenophyophore>1</DepthRim_Xenophyophore>
+      <DepthRim_SeaPen>0.5</DepthRim_SeaPen>
+      <DepthRim_SeaLily>0.35</DepthRim_SeaLily>
+    </wildPlants>
     <forceRockTypes>
       <li>Marble</li>
       <li>Slate</li>
@@ -432,7 +470,12 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_AbyssalVentWorm>0.15</DepthRim_AbyssalVentWorm>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.6</plantDensity>
+    <wildPlants>
+      <DepthRim_TubeWorm>1</DepthRim_TubeWorm>
+      <DepthRim_BacterialMat>0.9</DepthRim_BacterialMat>
+      <DepthRim_VentMussels>0.8</DepthRim_VentMussels>
+    </wildPlants>
     <forceRockTypes>
       <li>Slate</li>
       <li>Granite</li>
@@ -488,7 +531,11 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_AbyssalVentWorm>0.06</DepthRim_AbyssalVentWorm>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.15</plantDensity>
+    <wildPlants>
+      <DepthRim_Xenophyophore>1</DepthRim_Xenophyophore>
+      <DepthRim_SeaPen>0.4</DepthRim_SeaPen>
+    </wildPlants>
     <forceRockTypes>
       <li>Slate</li>
       <li>Granite</li>
@@ -534,7 +581,11 @@
       <DepthRim_Fish_Large>0.3</DepthRim_Fish_Large>
       <DepthRim_AbyssalVentWorm>0.1</DepthRim_AbyssalVentWorm>
     </wildAnimals>
-    <plantDensity>0</plantDensity>
+    <plantDensity>0.25</plantDensity>
+    <wildPlants>
+      <DepthRim_BacterialMat>1</DepthRim_BacterialMat>
+      <DepthRim_TubeWorm>0.5</DepthRim_TubeWorm>
+    </wildPlants>
     <forceRockTypes>
       <li>Slate</li>
     </forceRockTypes>
