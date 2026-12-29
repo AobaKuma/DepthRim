@@ -553,17 +553,26 @@ def fan(a, x, y, depth, w, h, lean=0):
     a.tree([ribbon(stem, 18 * u)] + ribs, W, 0, depth=depth)
 
 
+def column(a, x, y, depth, w, h, angle=90, bend=0, rim=5, grooves=False):
+    """One coral pillar that grows out of the rock: the foot flares into an uneven crust instead of standing on a plate."""
+    R = a.R
+    line = curve(x, y, angle, h, bend, 12)
+    flare = lambda q: .8 * max(0, 1 - q * h / (w * .9)) ** 2
+    toes = [blob(R, x + dx * w, y + dy * w, kx * w, .2 * w, .16, 5) for dx, dy, kx in ((R.uniform(-.62, -.4), R.uniform(-.02, .1), .4), (R.uniform(.4, .62), R.uniform(-.02, .1), .4), (R.uniform(-.15, .15), .1, .5))]
+    a.tree(toes + [ribbon(line, lambda q: w * (.86 + .16 * sin(pi * q) + flare(q)))], W, rim, depth=depth)
+    a.part(ribbon(line[2:], lambda q: w * (.8 + .16 * sin(pi * (.15 + .85 * q)))), W, 0, depth=depth, light=1.08, dark=.86)
+    if grooves:
+        for off in (-.19, .19): a.line([(px + off * w, py) for px, py in line[4:-2]], tone('#c0c0c0', depth), 7)
+
+
 def pillars(a, x, y, depth, w, h):
     """Pillar coral: a clump of fat fingers of different height."""
     R, u = a.R, a.u
-    crust(a, x, y, depth, w * .55, h * .16)
     n = max(4, round(w / (34 * u)))
-    order = sorted(range(n), key=lambda i: (i % 2, i))
-    for i in order:
+    for i in sorted(range(n), key=lambda i: (i % 2, i)):
         t = 2 * i / (n - 1) - 1
         front = i % 2
-        line = curve(x + t * w * .36, y - (0 if front else h * .1), 90 - t * 16 + R.uniform(-4, 4), h * (.62 if front else .92) * (1 - .22 * abs(t)) * R.uniform(.9, 1.08), R.uniform(-8, 8), 7)
-        a.part(ribbon(line, lambda q: (34 + 5 * sin(pi * q)) * u), W, 5 * u, depth=depth * (1 if front else .84), light=1.08, dark=.8)
+        column(a, x + t * w * .36, y - (0 if front else h * .12) - abs(t) * h * .08, depth * (1 if front else .84), 36 * u, h * (.62 if front else .92) * (1 - .22 * abs(t)) * R.uniform(.9, 1.08), 90 - t * 16 + R.uniform(-4, 4), R.uniform(-8, 8), 5 * u)
 
 
 def bush(a, x, y, depth, w, h):
@@ -601,6 +610,109 @@ def gumtree(a, x, y, depth, h, lean=0):
         for e in ends: limbs.append(blob(R, e[0], e[1], 16 * u, 15 * u, .1)); bulbs.append((k in (0, 2), (oval(e[0] - 2 * u, e[1] - 3 * u, 9 * u, 8 * u), '#ffffff')))
     a.tree(back, W, 6 * u, [b for far, b in bulbs if far], depth * .76)
     a.tree(front, W, 6 * u, [b for far, b in bulbs if not far], depth)
+
+
+# The giants: one of them carries a 3 x 3 reef, the small corals above only fill in around its foot. Their details are few and large too.
+def great_table(a, x, y, depth, plates):
+    """Giant table coral: plates (dx, dy, rx, ry) wider than the rock, lowest first, on a buttressed foot; radial ridges on top."""
+    R = a.R
+    top = min(p[1] for p in plates)
+    a.tree([ribbon(curve(x + dx * .5, y, 90 + dx * .12, -top * .9, 0, 6), lambda q: 92 - 34 * q) for dx in (-90, 0, 90)], tone(W, .6), 7, depth=depth)
+    for i, (dx, dy, rx, ry) in enumerate(plates):
+        d1 = depth * (.76 + .24 * (i + 1) / len(plates))
+        cx, cy = x + dx, y + dy
+        edge = ruffle(R, cx, cy, rx, ry)
+        shrink = lambda k, down=0: [(cx + (px - cx) * k, cy + down + (py - cy) * k) for px, py in edge]
+        a.part(shrink(.88, ry * .5), tone(W, .42), 6, depth=d1, light=1)
+        a.part(shrink(1, 16), tone(W, .68), 6, depth=d1, light=1)
+        a.part(edge, W, 0, depth=d1, light=1.04, dark=.95)
+        a.part(shrink(.84, -ry * .02), tone(W, .86), 0, depth=d1, light=1.06, dark=.92)
+        n = round(rx / 11)
+        for j in range(n):
+            t = 2 * pi * (j + R.uniform(-.2, .2)) / n
+            k0, k1 = R.uniform(.3, .46), R.uniform(.68, .76)
+            a.line([(cx + rx * k * cos(t), cy + ry * k * sin(t)) for k in (k0, (k0 + k1) / 2, k1)], tone('#b4b4b4', d1), 8)
+
+
+def great_dome(a, x, y, depth, rx, ry):
+    """Giant brain coral: one dome as big as a boulder, its foot spreading over the rock, with long winding valleys."""
+    R = a.R
+    lobes = [(-.66, -.02, .46, .44, .8), (.7, -.04, .44, .46, .8), (0, -.42, .84, .84, 1), (-.4, .2, .4, .28, .92), (.28, .24, .5, .3, .96)]
+    a.tree([blob(R, x + dx * rx, y + dy * ry, kx * rx, ky * ry, .04, 6) for dx, dy, kx, ky, _ in lobes], W, 7, depth=depth * .7)
+    for dx, dy, kx, ky, dim in lobes:
+        cx, cy, bx, by = x + dx * rx, y + dy * ry, kx * rx, ky * ry
+        a.part([(px, py if py < cy else cy + (py - cy) * .8) for px, py in blob(R, cx, cy, bx, by, .04, 6)], W, 5, depth=depth * dim, light=1.1, dark=.7, rim_color=tone(W, .5 * depth))
+        inside = lambda px, py: ((px - cx) / (bx * .88)) ** 2 + ((py - cy + by * .08) / (by * (.86 if py < cy else .66))) ** 2 < 1
+        for run in maze(R, inside, 25, 7, 46, 1500, 4): a.line(run, tone('#b0b0b0', depth * dim), 9)
+
+
+def great_rose(a, x, y, depth, rx, ry):
+    """Giant leaf coral: upright ruffled leaves one inside the other, like an open rose."""
+    R = a.R
+    for i, k in enumerate((1, .77, .55, .34)):
+        cx, cy = x + (-1) ** i * rx * .035, y - ry * (.62 + .07 * i)
+        edge = ruffle(R, cx, cy, rx * k, ry * .8 * k)
+        d1 = depth * (.84 + .16 * i / 3)
+        inner = [(cx + (px - cx) * .88, cy + ry * .05 * k + (py - cy) * .84) for px, py in edge]
+        wall = [(cx + (px - cx) * (.9 if py > cy else 1), py + (ry * .3 * k if py > cy else 0)) for px, py in edge]
+        a.part(wall, tone(W, .78), 7, depth=d1, light=1.08, dark=.66)      # outside of the leaves, seen in front
+        a.part(edge, W, 0, depth=d1, light=1.02, dark=.98)                  # pale lip
+        a.part(inner, tone(W, .5), 0, depth=d1, light=1.05, dark=.8)        # hollow behind the next leaf
+
+
+def great_pillars(a, x, y, depth, w, h):
+    """Cathedral coral: columns as thick as tree trunks, the tallest in the middle, each rooted at its own height on the rock,
+    with a few young stubs around them. No common plate below: it would look like a pot."""
+    R = a.R
+    # (place across, foot above y, height, thickness, brightness), far ones first
+    for t, up, tall, thick, dim in ((-.25, .2, .84, .165, .7), (.27, .22, .8, .16, .7), (.02, .19, 1, .18, .74), (-.43, .1, .52, .15, .84), (.44, .13, .5, .15, .82),
+                                    (-.13, .08, .74, .175, .87), (.18, .1, .68, .17, .87), (-.3, -.01, .4, .155, .97), (.33, .01, .36, .15, .97), (.04, -.04, .5, .165, 1),
+                                    (-.5, -.02, .1, .1, .92), (.19, -.07, .13, .11, 1), (-.14, -.08, .09, .095, 1)):
+        column(a, x + t * w, y - up * h, depth * dim, thick * w, h * tall * R.uniform(.94, 1.05), 90 - t * 22 + R.uniform(-3, 3), R.uniform(-6, 6), 6, tall > .3)
+
+
+def great_tree(a, x, y, depth, h, lean=0):
+    """Giant bubblegum coral: an old trunk on buttress roots with a broad, flat crown of heavy arms and swollen ends."""
+    R = a.R
+    side = 1 if lean >= 0 else -1
+    roots = [ribbon(curve(x, y - h * .05, 90 + s * 104, h * .2, s * 14, 5), lambda q: h * (.12 - .07 * q)) for s in (-1, -.8, .8, 1)]
+    trunk = curve(x, y, 90 - lean * .3, h * .5, -lean, 10, 8, R.uniform(0, 6))
+    limbs = {0: [], 1: roots + [ribbon(trunk, lambda q: h * (.23 - .08 * q))]}
+    bulbs = {0: [], 1: []}
+    for k, (at, off, size, row) in enumerate(((5, 78, .5, 0), (6, -76, .5, 0), (4, -84, .5, 1), (6, 74, .54, 1), (9, -48, .5, 1), (10, 2, .38, 0), (10, 36, .46, 1))):
+        off = off * side + R.uniform(-6, 6)
+        arm = curve(trunk[at][0], trunk[at][1], heading(trunk, at) + off, h * size * R.uniform(.92, 1.06), -off * .62, 9, 9, R.uniform(0, 6))
+        limbs[row].append(ribbon(arm, lambda q: h * (.105 - .035 * q)))
+        ends = [arm[-1]]
+        for j, turn in ((4, 46), (6, -44)):
+            twig = curve(arm[j][0], arm[j][1], heading(arm, j) + turn, h * R.uniform(.13, .17), -turn * .5, 5)
+            limbs[row].append(ribbon(twig, lambda q: h * (.07 - .015 * q))); ends.append(twig[-1])
+        for ex, ey in ends:
+            limbs[row].append(blob(R, ex, ey, h * .055, h * .052, .1))
+            bulbs[row].append((oval(ex - 3, ey - 4, h * .03, h * .027), '#ffffff'))
+    a.tree(limbs[0], W, 7, bulbs[0], depth * .72)
+    a.tree(limbs[1], W, 7, bulbs[1], depth)
+
+
+def great_thicket(a, x, y, depth, w, h):
+    """Giant ivory coral: a dome of thick forked branches on a dark core; long at the outline, short and open towards the viewer."""
+    R = a.R
+    cy = y - h * .3
+    a.part(blob(R, x, cy, w * .4, h * .38, .08, 6), tone(W, .44), 7, depth=depth, light=1)
+    for start, reach, n, lo, hi, dim in ((.24, .46, 9, -14, 194, .72), (.17, .36, 7, -8, 188, .86), (.1, .22, 6, -14, 194, 1)):
+        limbs, cups = [], []
+        for i in range(n):
+            t = lo + (hi - lo) * i / (n - 1) + R.uniform(-5, 5)
+            sx, sy = x + cos(t * pi / 180) * w * start, cy + h * (.24 if dim == 1 else .1 if dim > .8 else 0) - sin(t * pi / 180) * h * start
+            line = curve(sx, sy, t, (w * .5 * abs(cos(t * pi / 180)) + h * abs(sin(t * pi / 180))) * reach * R.uniform(.9, 1.1), R.uniform(-10, 10), 6)
+            limbs.append(ribbon(line, lambda q: w * (.085 + .03 * q)))
+            cups.append((oval(line[-1][0], line[-1][1], w * .037, w * .026, heading(line, 6) - 90), '#a8a8a8'))
+            if dim < 1:
+                turn = R.choice((-48, 48))
+                fork = curve(line[3][0], line[3][1], heading(line, 3) + turn, w * .12, 0, 3)
+                limbs.append(ribbon(fork, lambda q: w * (.066 + .028 * q)))
+                cups.append((oval(fork[-1][0], fork[-1][1], w * .031, w * .022, heading(fork, 3) - 90), '#a8a8a8'))
+        a.tree(limbs, W, 6, cups, depth * dim)
 
 
 def reef(a, rock, lumps, holes, corals):
@@ -641,26 +753,26 @@ REEFS = dict(
          [(bush, 256, 260, 'r', 210, 160), (bush, 150, 400, 'r', 230, 180), (gumtree, 376, 390, 'g', 250, 10)])]),
     # 3 x 3
     ReefTable=(LIMESTONE, [
-        ([(320, 200, 130, 80), (150, 260, 110, 90), (390, 320, 90, 90), (240, 370, 180, 90)], [(340, 424, 32, 16), (92, 346, 22, 13)],
-         [(terraces, 310, 230, 'r', [(70, 26, 96, 36), (0, -34, 130, 48)]), (pillars, 150, 270, 'g', 120, 110), (terraces, 160, 390, 'r', [(-46, 34, 74, 28), (30, 8, 100, 38), (-20, -30, 92, 36)]), (thicket, 330, 340, 'g', 110, 90), (terraces, 390, 400, 'r', [(-30, 14, 66, 25), (14, -22, 86, 34)])]),
-        ([(190, 190, 120, 80), (360, 250, 110, 90), (130, 330, 100, 90), (300, 380, 170, 80)], [(206, 432, 32, 16)],
-         [(terraces, 180, 220, 'r', [(-50, 34, 82, 31), (10, -20, 124, 46)]), (thicket, 330, 240, 'g', 130, 110), (terraces, 350, 340, 'r', [(-40, 44, 82, 31), (56, 16, 92, 35), (0, -26, 104, 40)]), (pillars, 230, 380, 'g', 110, 90), (terraces, 120, 380, 'r', [(26, 26, 62, 24), (-10, -6, 82, 32)])]),
-        ([(256, 180, 150, 70), (130, 290, 90, 90), (380, 290, 100, 100), (250, 380, 150, 84)], [(330, 436, 32, 15)],
-         [(pillars, 340, 200, 'g', 130, 110), (terraces, 200, 230, 'r', [(-70, 40, 80, 31), (0, -10, 118, 44)]), (terraces, 370, 330, 'r', [(-36, 46, 74, 28), (30, 20, 92, 36), (0, -28, 98, 38)]), (thicket, 140, 380, 'g', 130, 110), (terraces, 240, 420, 'r', [(0, -14, 84, 32)])])]),
+        ([(256, 250, 190, 110), (150, 350, 130, 100), (360, 360, 130, 96)], [(256, 436, 34, 16)],
+         [(great_table, 256, 370, 'r', [(-84, -60, 150, 54), (90, -110, 146, 52), (-6, -196, 206, 74)]), (thicket, 390, 420, 'g', 130, 100), (pillars, 130, 430, 'g', 100, 84)]),
+        ([(270, 250, 180, 110), (370, 350, 120, 100), (160, 370, 130, 90)], [(300, 440, 34, 16)],
+         [(great_table, 266, 370, 'r', [(100, -56, 136, 48), (-60, -130, 170, 62), (50, -214, 176, 64)]), (thicket, 130, 420, 'g', 150, 110), (pillars, 330, 436, 'g', 90, 74)]),
+        ([(240, 260, 190, 110), (370, 340, 110, 100), (190, 380, 160, 84)], [(120, 430, 30, 15)],
+         [(great_table, 250, 366, 'r', [(-100, -44, 126, 44), (104, -84, 130, 46), (-50, -140, 160, 58), (30, -222, 160, 58)]), (pillars, 390, 424, 'g', 120, 100), (thicket, 220, 440, 'g', 110, 84)])]),
     ReefGarden=(LIMESTONE, [
-        ([(200, 190, 130, 80), (370, 260, 100, 100), (120, 320, 90, 90), (280, 370, 180, 90)], [(170, 414, 32, 16), (448, 330, 18, 13)],
-         [(fan, 180, 200, 'r', 160, 160, -10), (pillars, 340, 230, 'g', 160, 140), (knolls, 140, 330, 'r', [(-8, -40, 62, 46), (30, 0, 66, 48)]), (thicket, 390, 390, 'g', 150, 130), (terraces, 270, 340, 'g', [(20, 20, 60, 23), (-6, -12, 72, 28)]), (knolls, 270, 420, 'r', [(-32, 0, 48, 34), (26, 6, 46, 32)])]),
-        ([(330, 190, 130, 80), (150, 250, 110, 90), (400, 340, 80, 90), (230, 380, 180, 80)], [(326, 432, 32, 16)],
-         [(thicket, 200, 220, 'g', 170, 140), (fan, 370, 220, 'r', 160, 160, 12), (knolls, 260, 310, 'r', [(-34, -24, 62, 46), (34, -10, 70, 52)]), (terraces, 400, 360, 'g', [(-20, 26, 62, 24), (6, -10, 78, 30)]), (pillars, 130, 390, 'g', 130, 110), (knolls, 230, 420, 'r', [(0, 0, 58, 38)])]),
-        ([(256, 190, 170, 80), (130, 300, 90, 100), (380, 320, 110, 100), (240, 390, 140, 74)], [(300, 440, 30, 15)],
-         [(knolls, 160, 220, 'r', [(-10, -26, 66, 48), (50, 4, 56, 42)]), (pillars, 300, 230, 'g', 150, 130), (fan, 420, 300, 'r', 150, 150, 14), (thicket, 130, 370, 'g', 150, 130), (knolls, 370, 390, 'r', [(26, -30, 60, 46), (-26, 4, 72, 52)]), (terraces, 226, 410, 'g', [(0, -10, 74, 28)])])]),
+        ([(256, 230, 190, 110), (140, 350, 120, 100), (370, 350, 120, 100)], [(256, 444, 34, 15)],
+         [(great_dome, 250, 370, 'r', 200, 190), (thicket, 410, 400, 'g', 140, 130), (terraces, 120, 420, 'g', [(-20, 12, 70, 27), (14, -16, 78, 30)])]),
+        ([(256, 240, 190, 110), (130, 340, 110, 100), (360, 360, 140, 90)], [(170, 436, 32, 15)],
+         [(fan, 110, 270, 'r', 150, 160, -16), (great_rose, 280, 370, 'g', 176, 170), (knolls, 120, 410, 'r', [(-14, -30, 62, 46), (30, 4, 66, 46)]), (knolls, 390, 436, 'r', [(0, 0, 60, 38)])]),
+        ([(256, 250, 180, 110), (370, 340, 110, 100), (150, 360, 120, 90)], [(300, 444, 32, 15)],
+         [(great_pillars, 244, 350, 'g', 290, 290), (fan, 420, 330, 'r', 140, 150, 14), (knolls, 370, 420, 'r', [(26, -26, 58, 44), (-24, 4, 70, 48)]), (knolls, 120, 420, 'r', [(0, 0, 66, 44)])])]),
     ReefMound=(DARK_ROCK, [
-        ([(280, 190, 150, 80), (130, 280, 100, 90), (400, 310, 90, 100), (250, 370, 170, 90)], [(300, 430, 34, 17), (84, 340, 20, 13)],
-         [(gumtree, 280, 230, 'r', 250, 10), (bush, 400, 340, 'g', 160, 130), (gumtree, 150, 380, 'r', 210, -14), (bush, 270, 390, 'g', 140, 110)]),
-        ([(200, 190, 130, 80), (370, 240, 110, 90), (130, 340, 90, 90), (300, 370, 160, 90)], [(210, 430, 34, 17)],
-         [(bush, 180, 230, 'g', 170, 140), (gumtree, 360, 290, 'r', 260, 12), (bush, 256, 340, 'g', 130, 100), (gumtree, 130, 400, 'r', 190, -10), (bush, 360, 420, 'g', 160, 120)]),
-        ([(256, 180, 130, 70), (140, 270, 110, 90), (380, 290, 110, 90), (256, 380, 180, 80)], [(320, 432, 32, 16), (440, 370, 20, 13)],
-         [(bush, 320, 210, 'g', 150, 120), (gumtree, 170, 270, 'r', 250, -8), (gumtree, 380, 370, 'r', 220, 12), (bush, 190, 410, 'g', 180, 140)])]),
+        ([(256, 290, 190, 100), (140, 370, 110, 80), (370, 370, 120, 84)], [(270, 446, 34, 15)],
+         [(great_tree, 246, 370, 'r', 350, 8), (bush, 400, 420, 'g', 170, 130), (bush, 110, 420, 'g', 140, 110)]),
+        ([(256, 260, 190, 110), (150, 360, 120, 90), (360, 360, 130, 90)], [(120, 436, 30, 15)],
+         [(gumtree, 410, 270, 'r', 220, 14), (great_thicket, 240, 390, 'g', 330, 270), (gumtree, 400, 430, 'r', 170, 8)]),
+        ([(250, 290, 190, 100), (370, 360, 120, 90), (150, 380, 130, 76)], [(330, 446, 32, 15)],
+         [(great_tree, 290, 370, 'r', 340, -10), (bush, 120, 420, 'g', 180, 140), (bush, 400, 434, 'g', 140, 104)])]),
 )
 
 

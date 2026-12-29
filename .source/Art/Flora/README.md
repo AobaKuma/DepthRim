@@ -47,7 +47,7 @@ python $HOME\.claude\skills\rimworld-flora-art\scripts\flora_run.py .source\Art\
 python $HOME\.claude\skills\rimworld-flora-art\scripts\flora_run.py .source\Art\Flora\depthrim_flora.py --out Textures\Things\Building\Natural\DR_Reef --kra .source\Art\Flora --only ReefStaghorn,ReefBrain,ReefIvory,ReefTable,ReefGarden,ReefMound
 ```
 
-上面的「全部重畫」指令只會畫植物，不含複合珊瑚礁。礁上的珊瑚是為礁體單獨畫的造型（`thicket`、`knolls`、`terraces`、`fan`、`pillars`、`bush`、`gumtree`、`crust`），不是縮小的單株圖。礁岩用 `sink` 淡入地面，單獨輸出到 `DR_Reef/Rock/<名稱>/`，遊戲內用 `Transparent` 畫在珊瑚下面。遮罩由腳本產生，不在 `.kra` 裡。
+上面的「全部重畫」指令只會畫植物，不含複合珊瑚礁。礁上的珊瑚是為礁體單獨畫的造型（`thicket`、`knolls`、`terraces`、`fan`、`pillars`、`bush`、`gumtree`、`crust`），不是縮小的單株圖。3×3 的礁另有專屬的大型珊瑚當主體（`great_table`、`great_dome`、`great_rose`、`great_pillars`、`great_tree`、`great_thicket`），每張一株，小珊瑚只在腳邊陪襯。礁岩用 `sink` 淡入地面，單獨輸出到 `DR_Reef/Rock/<名稱>/`，遊戲內用 `Transparent` 畫在珊瑚下面。遮罩由腳本產生，不在 `.kra` 裡。
 
 總覽：`overview.png`（植物，珊瑚為白底）、`overview_reefs.png`（每種礁三個變體，左白底、右上色示意）。
 
@@ -56,9 +56,9 @@ python $HOME\.claude\skills\rimworld-flora-art\scripts\flora_run.py .source\Art\
 | ReefStaghorn | 2×2 | 鹿角／腦 | `DR_ReefStaghorn` |
 | ReefBrain | 2×2 | 腦／海扇 | `DR_ReefBrain` |
 | ReefIvory | 2×2 | 象牙／泡泡糖 | `DR_ReefIvory` |
-| ReefTable | 3×3 | 層板／鹿角 | `DR_ReefTable` |
-| ReefGarden | 3×3 | 腦、海扇／鹿角、層板 | `DR_ReefGarden` |
-| ReefMound | 3×3 | 泡泡糖／象牙 | `DR_ReefMound` |
+| ReefTable | 3×3 | 巨型層板／鹿角、柱狀 | `DR_ReefTable` |
+| ReefGarden | 3×3 | A 巨型腦珊瑚、B 玫瑰葉片、C 巨柱群（腦、海扇／其他） | `DR_ReefGarden` |
+| ReefMound | 3×3 | A、C 巨型泡泡糖樹，B 象牙巨叢 | `DR_ReefMound` |
 
 水色濾鏡會把紅、橘色壓成紫灰，這是既有的設計決定，所以物種靠**輪廓**區分，不靠顏色。
 

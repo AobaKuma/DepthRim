@@ -104,7 +104,9 @@ namespace DepthRim_AutoTest
                     GenSpawn.Spawn(dry, dryCell, map);
                 }
             }
-            Check(dry != null, "found a dry cell inside the hull for the octopus");
+            Check(dry != null, "found a dry cell inside the hull for the octopus", mate == null ? "nobody under a roof" : mate.LabelShort + " " + mate.Position + " water " + flooding.LevelAt(mate.Position).ToString("0.00")
+                + " room " + mate.GetRoom()?.CellCount + ", " + mate.CurJobDef?.defName + "; crew " + string.Join(" ", crew.Select(p => p.LabelShort + p.Position + (p.Position.Roofed(map) ? "" : " unroofed")))
+                + "; nearest dry " + DryHullCell(map) + ", hull cell " + hullCell + " water " + (hullCell.IsValid ? flooding.LevelAt(hullCell) : -1f).ToString("0.00"));
 
             TickFor(250 * (FishHabitat.UpdatesToDeath + 1) + 10);
 

@@ -5,6 +5,7 @@ using RimWorld.Planet;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
+using Verse.AI;
 using Verse.AI.Group;
 
 namespace DepthRim_AutoTest
@@ -22,6 +23,39 @@ namespace DepthRim_AutoTest
             harmony.Patch(AccessTools.Method(typeof(SeaDisturbance), "Withdraw"), prefix: new HarmonyMethod(typeof(AutoTest), nameof(WithdrawPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Pawn), nameof(Pawn.Kill)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(KillPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Building_Door), "DoorOpen"), postfix: new HarmonyMethod(typeof(AutoTest), nameof(DoorOpenPostfix)));
+            harmony.Patch(AccessTools.Method(typeof(MentalStateHandler), nameof(MentalStateHandler.TryStartMentalState)), postfix: new HarmonyMethod(typeof(AutoTest), nameof(MentalStatePostfix)));
+            harmony.Patch(AccessTools.Method(typeof(Building), nameof(Building.Kill)) is System.Reflection.MethodInfo m && m.DeclaringType == typeof(Building) ? m : AccessTools.Method(typeof(Thing), nameof(Thing.Kill)),
+                prefix: new HarmonyMethod(typeof(AutoTest), nameof(ThingKillPrefix)));
+            harmony.Patch(AccessTools.PropertySetter(typeof(Pawn_DraftController), nameof(Pawn_DraftController.Drafted)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(DraftedPrefix)));
+        }
+
+        /// <summary>開局船員精神崩潰：他會丟下測試安排的位置亂走，後面的失敗都是從這裡開始的。</summary>
+        private static void MentalStatePostfix(bool __result, Pawn ___pawn, MentalStateDef stateDef, string reason, bool causedByMood)
+        {
+            if (__result && Active && crewAtStart.Contains(___pawn.ThingID))
+            {
+                Info("Mental state " + stateDef.defName + ": " + ___pawn.LabelShort + " " + ___pawn.PositionHeld + " on " + ___pawn.MapHeld?.Parent?.def.defName + ", tick " + Find.TickManager.TicksGame
+                    + ", by mood " + causedByMood + ", mood " + (___pawn.needs.mood?.CurLevel ?? -1f).ToString("0.00") + ", food " + (___pawn.needs.food?.CurLevel ?? -1f).ToString("0.00")
+                    + ", rest " + (___pawn.needs.rest?.CurLevel ?? -1f).ToString("0.00") + ", reason " + (reason ?? "none").Replace("\n", " | "));
+            }
+        }
+
+        /// <summary>測試以外的東西解除了徵召：寫出是誰呼叫的。</summary>
+        private static void DraftedPrefix(Pawn_DraftController __instance, bool value)
+        {
+            if (!value && __instance.Drafted && Active && crewAtStart.Contains(__instance.pawn.ThingID))
+            {
+                string from = string.Join(" < ", new System.Diagnostics.StackTrace(2).GetFrames().Take(6).Select(x => x.GetMethod()?.DeclaringType?.Name + "." + x.GetMethod()?.Name));
+                Info("Undrafted: " + __instance.pawn.LabelShort + " " + __instance.pawn.PositionHeld + ", tick " + Find.TickManager.TicksGame + ", by " + from);
+            }
+        }
+
+        public static void ThingKillPrefix(Thing __instance, DamageInfo? dinfo)
+        {
+            if (__instance is Building b)
+            {
+                BuildingKillPrefix(b, dinfo);
+            }
         }
 
         public static void KillPrefix(Pawn __instance, DamageInfo? dinfo, Hediff exactCulprit)
@@ -67,6 +101,26 @@ namespace DepthRim_AutoTest
                 {
                     trail.RemoveAt(0);
                 }
+                // 在有屋頂的地方泡到水：船殼進水了，或是他跑到不該去的地方。每人隔 5000 tick 最多寫一次
+                if (p.Position.Roofed(p.Map) && (flooding?.LevelAt(p.Position) ?? 0f) >= 0.25f && !FloodingPawnEffects.CanBreatheUnderwater(p)
+                    && (!lastSoaked.TryGetValue(p.ThingID, out int soaked) || Find.TickManager.TicksGame - soaked > 5000 || Find.TickManager.TicksGame < soaked))
+                {
+                    lastSoaked[p.ThingID] = Find.TickManager.TicksGame;
+                    Info("Crew in water under a roof: " + p.LabelShort + " on " + p.Map.Parent?.def.defName + ", hull cell " + hullCell + " water " + (hullCell.IsValid && hullCell.InBounds(p.Map) ? flooding.LevelAt(hullCell) : -1f).ToString("0.00"));
+                    trail.Skip(trail.Count - 25).ToList().ForEach(line => Info("  trail " + line));
+                }
+            }
+        }
+
+        private static readonly Dictionary<string, int> lastSoaked = new Dictionary<string, int>();
+
+        /// <summary>艙門、耐壓牆被打掉（不含測試自己的 Destroy）。</summary>
+        public static void BuildingKillPrefix(Building __instance, DamageInfo? dinfo)
+        {
+            if (Active && __instance.Spawned && __instance.Faction == Faction.OfPlayer && (__instance is Building_WatertightDoor || __instance.def.defName.Contains("PressureHull")))
+            {
+                Info("Hull broken: " + __instance.def.defName + " " + __instance.Position + " on " + __instance.Map.Parent?.def.defName + ", tick " + Find.TickManager.TicksGame
+                    + ", by " + (dinfo?.Def?.defName ?? "no damage") + " from " + (dinfo?.Instigator?.LabelShort ?? "nobody"));
             }
         }
 
