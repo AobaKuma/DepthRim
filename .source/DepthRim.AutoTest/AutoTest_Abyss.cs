@@ -555,6 +555,15 @@ namespace DepthRim_AutoTest
             Check(giver.workType == WorkTypeDefOf.Research && ((WorkGiver_Scanner)giver.Worker).HasJobOnThing(diver, station), "Restarting is research work");
             Job restart = ((WorkGiver_Scanner)giver.Worker).JobOnThing(diver, station);
             diver.jobs.StartJob(restart, JobCondition.InterruptForced);
+            // 重裝潛水服走得慢，修理時又可能站在控制站的另一側：先等走到操作位置，再算工作
+            IntVec3 from = diver.Position;
+            int walk = 0;
+            for (; walk < 3000 && diver.Position != station.InteractionCell && diver.CurJobDef == restart.def; walk++)
+            {
+                TickFor(1);
+            }
+            Info("Restart: walked " + walk + " ticks from " + from + " to " + diver.Position + ", station " + station.InteractionCell + ", " + diver.GetStatValue(StatDefOf.MoveSpeed).ToString("0.00") + " cells/s, job "
+                + diver.CurJobDef?.defName + (diver.MentalStateDef != null ? ", " + diver.MentalStateDef.defName : "") + (diver.Downed ? ", downed" : ""));
             TickFor(300);
             Check(site.restartWorkDone > 0f, "A diver works on the restart", site.restartWorkDone.ToString("0"));
             site.DoRestartWork(WorldObject_DrillSite.RestartWork * 0.35f - site.restartWorkDone);

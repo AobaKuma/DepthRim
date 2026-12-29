@@ -26,6 +26,13 @@ namespace DepthRim_AutoTest
         };
 
         private static IntVec3 floraCenter;
+        private static int floraHullWalls;
+
+        /// <summary>展示場：兩段展示（單株、複合礁）共用，會清空。選地時外面再留 <see cref="ShowMargin"/> 格，才不會拆到緊鄰的船殼。</summary>
+        private static CellRect ShowArea(IntVec3 c) => new CellRect(c.x - 14, c.z - 9, 29, 19);
+        private const int ShowMargin = 3;
+
+        private static int HullWalls(Map map) => map.listerThings.ThingsOfDef(DefDatabase<ThingDef>.GetNamed("DepthRim_PressureHullWall")).Count;
 
         /// <summary>真的 Def，只把展示大小固定住（複製一份，不動遊戲裡的 Def）。</summary>
         private static ThingDef FloraDef(string name, float size)
@@ -52,7 +59,8 @@ namespace DepthRim_AutoTest
 
             Map map = StartMap_;
             IntVec3 near = map.mapPawns.FreeColonistsSpawned.First().Position;
-            CellRect Area(IntVec3 c) => new CellRect(c.x - 12, c.z - 7, 25, 15);
+            floraHullWalls = HullWalls(map);
+            CellRect Area(IntVec3 c) => ShowArea(c).ExpandedBy(ShowMargin);
             floraCenter = map.AllCells.Where(c => Area(c).InBounds(map) && Area(c).Cells.All(x => !x.Roofed(map) && x.GetEdifice(map) == null && x.GetTerrain(map).passability != Traversability.Impassable))
                 .OrderBy(c => c.DistanceToSquared(near)).FirstOrFallback(IntVec3.Invalid);
             Check(floraCenter.IsValid, "found open seabed for the display");
@@ -60,11 +68,11 @@ namespace DepthRim_AutoTest
             {
                 return;
             }
-            foreach (Thing old in Area(floraCenter).Cells.SelectMany(c => c.GetThingList(map)).Where(t => t.def.destroyable && !(t is Pawn)).Distinct().ToList())
+            foreach (Thing old in ShowArea(floraCenter).Cells.SelectMany(c => c.GetThingList(map)).Where(t => t.def.destroyable && !(t is Pawn)).Distinct().ToList())
             {
                 old.Destroy();
             }
-            foreach (IntVec3 c in Area(floraCenter))
+            foreach (IntVec3 c in ShowArea(floraCenter))
             {
                 map.fogGrid.Unfog(c);
             }
@@ -103,7 +111,7 @@ namespace DepthRim_AutoTest
         {
             Section("Compound coral reefs and coral colours");
             Map map = StartMap_;
-            reefArea = new CellRect(floraCenter.x - 14, floraCenter.z - 9, 29, 19).ClipInsideMap(map);
+            reefArea = ShowArea(floraCenter);
             foreach (Thing old in reefArea.Cells.SelectMany(c => c.GetThingList(map)).Where(t => t.def.destroyable && !(t is Pawn)).Distinct().ToList())
             {
                 old.Destroy();
@@ -168,6 +176,7 @@ namespace DepthRim_AutoTest
             comp.Extract(GenDate.TicksPerHour);
             Check(comp.HasResearchTarget && comp.SourceRemaining < before, "and draws research from it", before + " -> " + comp.SourceRemaining + (comp.HasResearchTarget ? "" : " (no project available)"));
             Info("Sampler: " + comp.CompInspectStringExtra());
+            Check(HullWalls(map) == floraHullWalls, "The displays leave the hull alone", floraHullWalls + " -> " + HullWalls(map) + " hull walls");
 
             Find.WindowStack.TryRemove(typeof(Dialog_NodeTree), doCloseSound: false);
             Current.Game.CurrentMap = map;

@@ -6,13 +6,15 @@
   the scenario by itself, runs the checks, writes the report and quits.
 
   Report: .source\DepthRim.AutoTest\bin\run\DepthRim_AutoTest_Report.txt
-  Usage:  powershell -ExecutionPolicy Bypass -File .source\DepthRim.AutoTest\run_autotest.ps1 [-Seed abc] [-TimeoutMinutes 15] [-Only wreck] [-CE]
+  Usage:  powershell -ExecutionPolicy Bypass -File .source\DepthRim.AutoTest\run_autotest.ps1 [-Seed abc] [-TimeoutMinutes 15] [-Only wreck] [-StartTile 92820] [-CE]
+  -StartTile starts at that surface tile (the report of every run names its own) to reproduce a map.
   -CE also loads Combat Extended, to check the 1.7/CE patches.
 #>
 param(
     [string]$Seed = "depthrimautotest",
     [int]$TimeoutMinutes = 15,
     [string]$Only = "",
+    [string]$StartTile = "",
     [switch]$NoModBuild,
     [switch]$CE
 )
@@ -70,6 +72,7 @@ $xml += @('  </knownExpansions>', '</ModsConfigData>')
 Write-Host "Starting RimWorld (timeout $TimeoutMinutes min)..."
 $arguments = @('-quicktest', '-depthrimautotest', "-savedatafolder=$data", "-drreport=$report", "-drseed=$Seed", "-drtimeout=$TimeoutMinutes")
 if ($Only) { $arguments += "-dronly=$Only" }
+if ($StartTile) { $arguments += "-drstart=$StartTile" }
 $process = Start-Process -FilePath $exe -WorkingDirectory $game -ArgumentList $arguments -PassThru
 if (-not $process.WaitForExit(($TimeoutMinutes + 2) * 60 * 1000)) {
     Write-Warning 'RimWorld did not quit in time; stopping it.'

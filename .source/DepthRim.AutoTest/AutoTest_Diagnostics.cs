@@ -23,11 +23,32 @@ namespace DepthRim_AutoTest
             harmony.Patch(AccessTools.Method(typeof(SeaDisturbance), "Withdraw"), prefix: new HarmonyMethod(typeof(AutoTest), nameof(WithdrawPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Pawn), nameof(Pawn.Kill)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(KillPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Building_Door), "DoorOpen"), postfix: new HarmonyMethod(typeof(AutoTest), nameof(DoorOpenPostfix)));
-            harmony.Patch(AccessTools.Method(typeof(MentalStateHandler), nameof(MentalStateHandler.TryStartMentalState)), postfix: new HarmonyMethod(typeof(AutoTest), nameof(MentalStatePostfix)));
+            harmony.Patch(AccessTools.Method(typeof(MentalStateHandler), nameof(MentalStateHandler.TryStartMentalState)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(MentalStatePrefix)), postfix: new HarmonyMethod(typeof(AutoTest), nameof(MentalStatePostfix)));
             harmony.Patch(AccessTools.Method(typeof(Building), nameof(Building.Kill)) is System.Reflection.MethodInfo m && m.DeclaringType == typeof(Building) ? m : AccessTools.Method(typeof(Thing), nameof(Thing.Kill)),
                 prefix: new HarmonyMethod(typeof(AutoTest), nameof(ThingKillPrefix)));
+            harmony.Patch(AccessTools.Method(typeof(Building), nameof(Building.DeSpawn)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(BuildingDeSpawnPrefix)));
             harmony.Patch(AccessTools.PropertySetter(typeof(Pawn_DraftController), nameof(Pawn_DraftController.Drafted)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(DraftedPrefix)));
         }
+
+        /// <summary>
+        /// 船員和潛水員不會隨機精神崩潰：心情不是這裡測的，崩潰的人會離開測試安排的位置（遺跡裡看守的人走出資料庫，吵醒機械）。
+        /// 擋下的都寫進報告；測試或模組強制（forced）的照常發生。
+        /// </summary>
+        private static bool MentalStatePrefix(ref bool __result, Pawn ___pawn, MentalStateDef stateDef, bool forced)
+        {
+            if (!Active || forced || !___pawn.IsColonist)
+            {
+                return true;
+            }
+            if (withheldBreaks.Add(___pawn.ThingID + stateDef.defName))
+            {
+                Info("Mental break withheld: " + stateDef.defName + ", " + ___pawn.LabelShort + ", mood " + (___pawn.needs.mood?.CurLevel ?? -1f).ToString("0.00") + ", tick " + Find.TickManager.TicksGame);
+            }
+            __result = false;
+            return false;
+        }
+
+        private static readonly HashSet<string> withheldBreaks = new HashSet<string>();
 
         /// <summary>開局船員精神崩潰：他會丟下測試安排的位置亂走，後面的失敗都是從這裡開始的。</summary>
         private static void MentalStatePostfix(bool __result, Pawn ___pawn, MentalStateDef stateDef, string reason, bool causedByMood)
@@ -85,6 +106,7 @@ namespace DepthRim_AutoTest
 
         public static void RecordCrewTrail()
         {
+            CheckHullOpen();
             foreach (Pawn p in Find.Maps.SelectMany(m => m.mapPawns.FreeColonistsSpawned).Where(p => crewAtStart.Contains(p.ThingID)))
             {
                 if (!crewTrail.TryGetValue(p.ThingID, out List<string> trail))
@@ -109,6 +131,69 @@ namespace DepthRim_AutoTest
                     Info("Crew in water under a roof: " + p.LabelShort + " on " + p.Map.Parent?.def.defName + ", hull cell " + hullCell + " water " + (hullCell.IsValid && hullCell.InBounds(p.Map) ? flooding.LevelAt(hullCell) : -1f).ToString("0.00"));
                     trail.Skip(trail.Count - 25).ToList().ForEach(line => Info("  trail " + line));
                 }
+            }
+        }
+
+        private static readonly List<string> removedWalls = new List<string>();
+
+        private static bool hullOpen;
+
+        /// <summary>起始地圖上有牆或門被移除：先記著，船艙真的通到海裡時才寫出來。</summary>
+        private static void BuildingDeSpawnPrefix(Building __instance)
+        {
+            if (Active && __instance.Spawned && __instance.Map == StartMap_ && (__instance is Building_Door || __instance.def.passability == Traversability.Impassable)
+                && GenAdj.CellsAdjacent8Way(__instance).Any(c => c.InBounds(__instance.Map) && c.Roofed(__instance.Map)))
+            {
+                removedWalls.Add("t" + Find.TickManager.TicksGame + " " + __instance.def.defName + " " + __instance.Position + " in phase \"" + phase + "\" by "
+                    + string.Join(" < ", new System.Diagnostics.StackTrace(2).GetFrames().Take(8).Select(x => x.GetMethod()?.DeclaringType?.Name + "." + x.GetMethod()?.Name)));
+            }
+        }
+
+        /// <summary>船艙（地圖中央）和外海相通時，寫出最短通路上的每一格與最近移除的牆。</summary>
+        private static void CheckHullOpen()
+        {
+            Map map = StartMap_;
+            if (map == null || !map.Center.Roofed(map))
+            {
+                return;
+            }
+            bool open = (map.Center.GetRoom(map)?.CellCount ?? 0) > 2000;
+            if (open == hullOpen)
+            {
+                return;
+            }
+            hullOpen = open;
+            Info("Hull at " + map.Center + (open ? " open to the sea" : " closed again") + ", tick " + Find.TickManager.TicksGame + ", phase \"" + phase + "\"");
+            if (open)
+            {
+                Dictionary<IntVec3, IntVec3> from = new Dictionary<IntVec3, IntVec3> { [map.Center] = map.Center };
+                Queue<IntVec3> queue = new Queue<IntVec3>(new[] { map.Center });
+                IntVec3 end = IntVec3.Invalid;
+                while (queue.Count > 0 && !end.IsValid)
+                {
+                    IntVec3 c = queue.Dequeue();
+                    foreach (IntVec3 d in GenAdj.CardinalDirections)
+                    {
+                        IntVec3 n = c + d;
+                        if (!n.InBounds(map) || from.ContainsKey(n) || n.Impassable(map) || n.GetDoor(map) != null)
+                        {
+                            continue;
+                        }
+                        from[n] = c;
+                        if (!n.Roofed(map))
+                        {
+                            end = n;
+                            break;
+                        }
+                        queue.Enqueue(n);
+                    }
+                }
+                for (IntVec3 c = end; c.IsValid && c != map.Center; c = from[c])
+                {
+                    Info("  path " + c + " " + c.GetTerrain(map).defName + (c.Roofed(map) ? "" : " unroofed") + " " + string.Join("+", c.GetThingList(map).Select(t => t.def.defName))
+                        + " | sides " + string.Join(" ", GenAdj.CardinalDirections.Select(d => (c + d).GetEdifice(map)?.def.defName ?? "-")));
+                }
+                removedWalls.Skip(removedWalls.Count - 15).ToList().ForEach(line => Info("  removed " + line));
             }
         }
 
@@ -168,6 +253,12 @@ namespace DepthRim_AutoTest
         /// </summary>
         private static void ChooseStartInOpenSea()
         {
+            if (GenCommandLine.TryGetCommandLineArg("drstart", out string forced) && int.TryParse(forced, out int startTile))
+            {
+                Find.GameInitData.startingTile = new PlanetTile(startTile, Find.WorldGrid.Surface);
+                Info("Start " + Find.GameInitData.startingTile + " (given)");
+                return;
+            }
             for (int i = 1; i <= 200; i++)
             {
                 Find.GameInitData.ChooseRandomStartingTile();
