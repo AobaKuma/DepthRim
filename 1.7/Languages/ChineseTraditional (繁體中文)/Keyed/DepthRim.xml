@@ -615,7 +615,7 @@ Dive below the thermocline to break the lock. -->
   <!-- EN: Must be built on the sea floor. -->
   <DepthRim.Sampler.MustBeOcean>只能蓋在海底。</DepthRim.Sampler.MustBeOcean>
   <!-- EN: Must be placed right next to a cold seep, an underwater volcano or a hydrothermal vent. -->
-  <DepthRim.Sampler.MustBeAdjacent>必須緊貼冷泉、海底火山或熱液泉。</DepthRim.Sampler.MustBeAdjacent>
+  <DepthRim.Sampler.MustBeAdjacent>必須緊貼珊瑚礁、冷泉、海底火山或熱液泉。</DepthRim.Sampler.MustBeAdjacent>
   <!-- EN: Cannot be built on top of the site it samples. -->
   <DepthRim.Sampler.OnSource>不能蓋在要採樣的地標上。</DepthRim.Sampler.OnSource>
   <!-- EN: {0}: {1} seabed research left -->
@@ -623,7 +623,7 @@ Dive below the thermocline to break the lock. -->
   <!-- EN: Not on the sea floor: nothing to sample. -->
   <DepthRim.Sampler.NotOcean>不在海底，沒有東西可以採樣。</DepthRim.Sampler.NotOcean>
   <!-- EN: No cold seep, underwater volcano or hydrothermal vent next to it. -->
-  <DepthRim.Sampler.NoSource>旁邊沒有冷泉、海底火山或熱液泉。</DepthRim.Sampler.NoSource>
+  <DepthRim.Sampler.NoSource>旁邊沒有珊瑚礁、冷泉、海底火山或熱液泉。</DepthRim.Sampler.NoSource>
   <!-- EN: {0} has been fully sampled. -->
   <DepthRim.Sampler.SourceExhausted>{0}已經採樣完畢。</DepthRim.Sampler.SourceExhausted>
   <!-- EN: Sampling {0}: {1} seabed research left -->
@@ -633,7 +633,7 @@ Dive below the thermocline to break the lock. -->
   <!-- EN: Seabed research: {0} per day -->
   <DepthRim.Sampler.Rate>海底研究：每天 {0} 點</DepthRim.Sampler.Rate>
   <!-- EN: {0} has been fully sampled. Find another cold seep, underwater volcano or hydrothermal vent to keep the seafloor sampler working. -->
-  <DepthRim.Sampler.Exhausted>{0}已經採樣完畢。找另一處冷泉、海底火山或熱液泉，海底採樣器才能繼續運作。</DepthRim.Sampler.Exhausted>
+  <DepthRim.Sampler.Exhausted>{0}已經採樣完畢。找另一處珊瑚礁、冷泉、海底火山或熱液泉，海底採樣器才能繼續運作。</DepthRim.Sampler.Exhausted>
 
   <!-- 舷梯 -->
   <!-- EN: Can only be built at the water level of the sea. -->

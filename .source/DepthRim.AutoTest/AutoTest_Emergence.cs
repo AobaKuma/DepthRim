@@ -190,6 +190,17 @@ namespace DepthRim_AutoTest
             Check(map.Parent.IncidentTargetTags().Any(t => t.defName == "DepthRim_SeaSurfaceMap"), "The sea-surface site carries the incident tag");
             Check(!StartMap_.Parent.IncidentTargetTags().Any(t => t.defName == "DepthRim_SeaSurfaceMap"), "The underwater start map does not");
             EnsureSeaTarget(map);
+
+            // 唯一的殖民者站在一格大的甲板碎片上：沒有地方跳上來，襲擊不能發生（以前會發信件，然後整隊消失）
+            Pawn alone = map.mapPawns.FreeColonistsSpawned.Single();
+            IntVec3 fragment = map.AllCells.First(c => c.DistanceToEdge(map) > 12 && CellRect.CenteredOn(c, 8).Cells.All(x => SeaEmergence.IsClearSea(x, map)));
+            map.terrainGrid.SetFoundation(fragment, DefDatabase<TerrainDef>.GetNamed("HeavyBridge"));
+            alone.DeSpawn();
+            GenSpawn.Spawn(alone, fragment, map);
+            Check(map.reachability.CanReachColony(fragment) && !SeaEmergence.CanRaid(map), "No raid when the only colonist stands on a fragment nobody can land on");
+            MovePawnTo(alone, map);
+            map.terrainGrid.RemoveFoundation(fragment, doLeavings: false);
+            Check(SeaEmergence.CanRaid(map), "Back on the deck a raid can come again");
             IncidentParms under = StorytellerUtility.DefaultParmsNow(IncidentCategoryDefOf.ThreatBig, StartMap_);
             under.forced = true;
             Check(!SeaEmergenceDefOf.DepthRim_SeaEmergenceRaid.Worker.CanFireNow(under), "Cannot fire underwater");

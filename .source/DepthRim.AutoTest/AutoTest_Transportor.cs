@@ -37,6 +37,22 @@ namespace DepthRim_AutoTest
             Check(DepthRimDefOf.DR_Skyfaller_Transportor_down?.skyfaller.hitRoof == false && DepthRimDefOf.DR_Skyfaller_Transportor_up?.skyfaller.hitRoof == false, "capsules don't punch roofs");
         }
 
+        /// <summary>送去的貨：def → 數量。</summary>
+        private static Dictionary<ThingDef, int> TransportSent => new Dictionary<ThingDef, int>
+        {
+            { ThingDefOf.Steel, 50 }, { ThingDefOf.Silver, 30 }, { ThingDefOf.Gold, 5 }, { ThingDefOf.Plasteel, 7 },
+        };
+
+        /// <summary>送貨前地圖上各有多少：貨物可能被搬去和既有的一疊合併，原本的物件就不在了。</summary>
+        private static Dictionary<ThingDef, int> transportBefore;
+
+        /// <summary>地上和被人拿著的總數（還在艙裡的不算）。</summary>
+        private static int CountOnMap(Map map, ThingDef def)
+        {
+            return map.listerThings.ThingsOfDef(def).Sum(t => t.stackCount)
+                + map.mapPawns.AllPawnsSpawned.Select(p => p.carryTracker?.CarriedThing).Where(t => t?.def == def).Sum(t => t.stackCount);
+        }
+
         private static void TransportorDeliver()
         {
             Section("Underwater drop pods become transport capsules");
@@ -55,10 +71,11 @@ namespace DepthRim_AutoTest
             Check(transportSpot.IsValid && transportSpot.InBounds(map) && transportSpot.Standable(map), "trade drop spot is a valid standable cell", transportSpot.ToString());
 
             transportCargo.Clear();
+            transportBefore = TransportSent.Keys.ToDictionary(d => d, d => CountOnMap(map, d));
             Thing steel = ThingMaker.MakeThing(ThingDefOf.Steel);
-            steel.stackCount = 50;
+            steel.stackCount = TransportSent[steel.def];
             Thing silver = ThingMaker.MakeThing(ThingDefOf.Silver);
-            silver.stackCount = 30;
+            silver.stackCount = TransportSent[silver.def];
             transportCargo.Add(steel);
             transportCargo.Add(silver);
             // 原版任務獎勵的呼叫方式（QuestPart_DropPods，useTradeDropSpot）
@@ -74,7 +91,7 @@ namespace DepthRim_AutoTest
 
             // 其他直接生成空投艙的路徑
             Thing gold = ThingMaker.MakeThing(ThingDefOf.Gold);
-            gold.stackCount = 5;
+            gold.stackCount = TransportSent[gold.def];
             transportCargo.Add(gold);
             ActiveTransporterInfo info = new ActiveTransporterInfo();
             info.innerContainer.TryAdd(gold);
@@ -85,7 +102,7 @@ namespace DepthRim_AutoTest
             // 開局地圖是海床（下沉）；上浮的艙直接生成一個，確認也能抵達、開艙
             ThingDef other = rising ? DepthRimDefOf.DR_Skyfaller_Transportor_down : DepthRimDefOf.DR_Skyfaller_Transportor_up;
             Thing plasteel = ThingMaker.MakeThing(ThingDefOf.Plasteel);
-            plasteel.stackCount = 7;
+            plasteel.stackCount = TransportSent[plasteel.def];
             transportCargo.Add(plasteel);
             ActiveTransporter otherCapsule = (ActiveTransporter)ThingMaker.MakeThing(DepthRimDefOf.DR_ActiveTransportor);
             otherCapsule.Contents = new ActiveTransporterInfo { openDelay = 110 };
@@ -110,7 +127,9 @@ namespace DepthRim_AutoTest
             Check(!map.listerThings.ThingsOfDef(DepthRimDefOf.DR_ActiveTransportor).Any(), "landed capsules opened and are gone");
             foreach (Thing t in transportCargo)
             {
-                Check(t.Spawned && t.Map == map, t.def.defName + " delivered onto the map", t.Spawned ? t.Position.ToString() : "not spawned, holder " + t.ParentHolder?.GetType().Name);
+                int gained = CountOnMap(map, t.def) - transportBefore[t.def];
+                int sent = TransportSent[t.def];
+                Check(gained == sent, t.def.defName + " delivered onto the map", gained + " of " + sent + (t.Spawned ? " at " + t.Position : ", original stack: destroyed " + t.Destroyed + ", holder " + t.ParentHolder?.GetType().Name));
                 if (t.Spawned)
                 {
                     Check(t.Position.DistanceTo(transportSpot) <= 15f, t.def.defName + " landed near the delivery spot", t.Position.DistanceTo(transportSpot).ToString("F1"));

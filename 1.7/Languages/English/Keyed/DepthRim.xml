@@ -325,16 +325,16 @@ Hull rating: {1}</DepthRim.Nav.Desc>
 
   <!-- 海底採樣器 -->
   <DepthRim.Sampler.MustBeOcean>Must be built on the sea floor.</DepthRim.Sampler.MustBeOcean>
-  <DepthRim.Sampler.MustBeAdjacent>Must be placed right next to a cold seep, an underwater volcano or a hydrothermal vent.</DepthRim.Sampler.MustBeAdjacent>
+  <DepthRim.Sampler.MustBeAdjacent>Must be placed right next to a coral reef, a cold seep, an underwater volcano or a hydrothermal vent.</DepthRim.Sampler.MustBeAdjacent>
   <DepthRim.Sampler.OnSource>Cannot be built on top of the site it samples.</DepthRim.Sampler.OnSource>
   <DepthRim.Sampler.GhostRemaining>{0}: {1} seabed research left</DepthRim.Sampler.GhostRemaining>
   <DepthRim.Sampler.NotOcean>Not on the sea floor: nothing to sample.</DepthRim.Sampler.NotOcean>
-  <DepthRim.Sampler.NoSource>No cold seep, underwater volcano or hydrothermal vent next to it.</DepthRim.Sampler.NoSource>
+  <DepthRim.Sampler.NoSource>No coral reef, cold seep, underwater volcano or hydrothermal vent next to it.</DepthRim.Sampler.NoSource>
   <DepthRim.Sampler.SourceExhausted>{0} has been fully sampled.</DepthRim.Sampler.SourceExhausted>
   <DepthRim.Sampler.Sampling>Sampling {0}: {1} seabed research left</DepthRim.Sampler.Sampling>
   <DepthRim.Sampler.NoProject>No seabed research project to work on.</DepthRim.Sampler.NoProject>
   <DepthRim.Sampler.Rate>Seabed research: {0} per day</DepthRim.Sampler.Rate>
-  <DepthRim.Sampler.Exhausted>{0} has been fully sampled. Find another cold seep, underwater volcano or hydrothermal vent to keep the seafloor sampler working.</DepthRim.Sampler.Exhausted>
+  <DepthRim.Sampler.Exhausted>{0} has been fully sampled. Find another coral reef, cold seep, underwater volcano or hydrothermal vent to keep the seafloor sampler working.</DepthRim.Sampler.Exhausted>
 
   <!-- 舷梯 -->
   <DepthRim.Gangway.SeaLevelOnly>Can only be built at the water level of the sea.</DepthRim.Gangway.SeaLevelOnly>

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    裝飾用的遺跡建築（2026-12-29）：沒有功能，做法比照原版的古代建築（Buildings_Ancient_Outdoors.xml 的 AncientMegaCannonTripod）。
+    - 分類 FFF_DevCategory（FFF 的「建築(開發者)」）：只有開發模式且 FFF 設定允許時才看得到，用來擺設地圖與結構。
+    - 貼圖：Graphic_Random 二到三個變體。洋流發電機由 .source/Art/turbine_wrecks.py 產生，其他由 .source/Art/building_wrecks.py 產生。
+    - 共用同一張貼圖的建築只做一種殘骸；用佔位圖或原版貼圖的建築，等有自己的貼圖再做。箱網不做殘骸。捕蟹籠只有殘骸，沒有完好版。
+  -->
+  <ThingDef Name="DR_AncientBuildingBase" ParentName="NonDeconstructibleAncientBuildingBase" Abstract="True">
+    <rotatable>false</rotatable>
+    <graphicData>
+      <graphicClass>Graphic_Random</graphicClass>
+    </graphicData>
+    <fillPercent>0.35</fillPercent>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <statBases>
+      <WorkToBuild>200</WorkToBuild>
+    </statBases>
+    <designationCategory>FFF_DevCategory</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientOceanCurrentTurbine</defName>
+    <label>ancient ocean current turbine</label>
+    <description>An ancient turbine that once drew power from the ocean current. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_CurrentTurbineWreck</texPath>
+      <drawSize>(3,3)</drawSize>
+      <shadowData>
+        <volume>(1.2, 0.6, 1)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientCrabPot</defName>
+    <label>ancient crab pot</label>
+    <description>An ancient cage that once caught crabs on the seabed. It has been broken for many years and nothing useful is left in it.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_CrabPotWreck</texPath>
+      <drawSize>(2.5,2.5)</drawSize>
+      <shadowData>
+        <volume>(1.5, 0.4, 1.4)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,2)</size>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>1</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientPump</defName>
+    <label>ancient pump</label>
+    <description>An ancient pump that once moved water or air. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_PumpWreck</texPath>
+      <drawSize>(2.3125,2.3125)</drawSize>
+      <shadowData>
+        <volume>(0.8, 0.4, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>1</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientPressurizer</defName>
+    <label>ancient pressurizer</label>
+    <description>An ancient machine that once kept a hull under pressure. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_PressurizerWreck</texPath>
+      <drawSize>(2.469,2.469)</drawSize>
+      <shadowData>
+        <volume>(0.8, 0.5, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>1</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientRopeAnchor</defName>
+    <label>ancient rope anchor</label>
+    <description>An ancient anchor that once held divers' safety ropes. It has been broken for many years and nothing useful is left in it.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_RopeAnchorWreck</texPath>
+      <drawSize>(2.3125,2.3125)</drawSize>
+      <shadowData>
+        <volume>(0.8, 0.3, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>1</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientKeelSmall</defName>
+    <label>ancient small keel frame</label>
+    <description>An ancient frame that once held up part of a small hull. It has been broken for many years and nothing useful is left in it.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_SmallKeelWreck</texPath>
+      <drawSize>(2.3125,2.3125)</drawSize>
+      <shadowData>
+        <volume>(0.8, 0.3, 0.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(1,1)</size>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>1</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientKeel</defName>
+    <label>ancient keel frame</label>
+    <description>An ancient frame that once held up a ship's hull. It has been broken for many years and nothing useful is left in it.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_KeelWreck</texPath>
+      <drawSize>(5,5)</drawSize>
+      <shadowData>
+        <volume>(2.6, 0.5, 2.6)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientBoardingCraft</defName>
+    <label>ancient boarding craft</label>
+    <description>An ancient craft that once carried boarding parties. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_BoardingCraftWreck</texPath>
+      <drawSize>(4.575,3.375)</drawSize>
+      <shadowData>
+        <volume>(2.6, 0.6, 1.2)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,2)</size>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>3</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientShuttleBoat</defName>
+    <label>ancient shuttle boat</label>
+    <description>An ancient boat that once carried people between ships and the shore. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_ShuttleBoatWreck</texPath>
+      <drawSize>(3.4125,4.7125)</drawSize>
+      <shadowData>
+        <volume>(1.4, 0.5, 2.4)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,3)</size>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientDivingBell</defName>
+    <label>ancient diving bell</label>
+    <description>An ancient bell that once carried divers down to the seabed. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_DivingBellWreck</texPath>
+      <drawSize>(3,3)</drawSize>
+      <shadowData>
+        <volume>(1.6, 0.7, 1.6)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,2)</size>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientSurfaceThruster</defName>
+    <label>ancient surface thruster</label>
+    <description>An ancient thruster that once pushed a ship across the sea. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_SurfaceThrusterWreck</texPath>
+      <drawSize>(3.3125,4.3125)</drawSize>
+      <shadowData>
+        <volume>(1.6, 0.6, 2.6)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,3)</size>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>3</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientHullCrane</defName>
+    <label>ancient hull crane</label>
+    <description>An ancient crane that once lowered boats and diving bells. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_HullCraneWreck</texPath>
+      <drawSize>(5,3)</drawSize>
+      <shadowData>
+        <volume>(2.6, 0.5, 0.6)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,1)</size>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientActiveSonar</defName>
+    <label>ancient active sonar</label>
+    <description>An ancient sonar that once searched the water with sound. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_ActiveSonarWreck</texPath>
+      <drawSize>(3.5,3.5)</drawSize>
+      <shadowData>
+        <volume>(1.7, 0.8, 1.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientPassiveSonar</defName>
+    <label>ancient passive sonar</label>
+    <description>An ancient sonar that once listened for sounds in the water. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_PassiveSonarWreck</texPath>
+      <drawSize>(2.969,2.969)</drawSize>
+      <shadowData>
+        <volume>(1.4, 0.8, 1.4)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(2,2)</size>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientHelm</defName>
+    <label>ancient ship control console</label>
+    <description>An ancient console that once steered a ship. It has been broken for many years and every useful component was looted long ago.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_HelmWreck</texPath>
+      <drawSize>(4,3)</drawSize>
+      <shadowData>
+        <volume>(2.8, 0.4, 1.8)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,2)</size>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>2</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+  <ThingDef ParentName="DR_AncientBuildingBase">
+    <defName>DR_AncientPlatformPillar</defName>
+    <label>ancient platform pillar</label>
+    <description>An ancient pillar that once held a platform above the sea. It has been broken for many years and nothing useful is left in it.</description>
+    <graphicData>
+      <texPath>Things/Building/Ruins/DR_PlatformPillarWreck</texPath>
+      <drawSize>(5,5)</drawSize>
+      <shadowData>
+        <volume>(2.6, 0.6, 2.6)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+    </statBases>
+    <killedLeavings>
+      <ChunkSlagSteel>3</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+
+</Defs>

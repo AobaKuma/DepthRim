@@ -141,12 +141,14 @@ namespace DepthRim
 
         public float RollMaxTicks() => lockDaysRange.RandomInRange * GenDate.TicksPerDay;
 
-        /// <summary>開局：船員剛從平台逃下來，鎖定等級離上限只差 1～2 天（§6）。整隊共用一次擲骰。</summary>
+        /// <summary>開局：船員剛從平台逃下來，鎖定等級離上限只差 2～3 天、但一定大於 0（§6）。整隊共用一次擲骰。</summary>
         private void StartLevels()
         {
             levelsStarted = true;
-            float max = RollMaxTicks();
-            float left = Mathf.Min(max, startDaysToLockRange.RandomInRange * GenDate.TicksPerDay);
+            float left = startDaysToLockRange.RandomInRange * GenDate.TicksPerDay;
+            // 上限擲得比剩下的天數還短時，開局鎖定等級會是 0（像沒暴露過一樣）：上限至少比剩下的多一天，不超過擲骰範圍
+            float max = Mathf.Max(RollMaxTicks(), Mathf.Min(left + GenDate.TicksPerDay, lockDaysRange.max * GenDate.TicksPerDay));
+            left = Mathf.Min(max, left);
             foreach (Pawn pawn in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists)
             {
                 if (ExposureUtility.Counts(pawn) && !lockLevels.ContainsKey(pawn))

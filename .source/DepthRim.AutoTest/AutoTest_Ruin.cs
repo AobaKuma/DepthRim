@@ -126,6 +126,8 @@ namespace DepthRim_AutoTest
             Check(walls.Count > 60, "The ruin is walled with pressure hull walls", walls.Count.ToString());
             Check(map.listerThings.ThingsOfDef(hatchDef).Count == 4, "It has four pressure hatches (airlock in and out, two wings)", map.listerThings.ThingsOfDef(hatchDef).Count.ToString());
             Check(GenStep_AncientRuin.lastOuterHatch.GetDoor(map)?.def == hatchDef && GenStep_AncientRuin.lastInnerHatch.GetDoor(map)?.def == hatchDef, "The airlock has an outer and an inner hatch");
+            Check(map.listerThings.ThingsOfDef(hatchDef).All(h => h is Building_Door d && !d.Open && !d.BlockedOpenMomentary), "Nothing wedges a hatch open",
+                string.Join(" ", map.listerThings.ThingsOfDef(hatchDef).Select(h => h.Position + ": " + string.Join("+", h.Position.GetThingList(map).Select(t => t.def.defName)))));
             MapComponent_Flooding flooding = map.GetComponent<MapComponent_Flooding>();
             logDoors = true;
             Info("Hatches: outer " + GenStep_AncientRuin.lastOuterHatch + ", inner " + GenStep_AncientRuin.lastInnerHatch);

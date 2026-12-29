@@ -92,6 +92,95 @@ namespace DepthRim_AutoTest
             waitFrames = 20;
         }
 
+        // ================ 複合珊瑚礁與上色 ================
+
+        private static readonly string[] ReefNames = { "DR_ReefStaghorn", "DR_ReefBrain", "DR_ReefIvory", "DR_ReefTable", "DR_ReefGarden", "DR_ReefMound" };
+        private static readonly List<Thing> reefThings = new List<Thing>();
+        private static CellRect reefArea;
+
+        /// <summary>每種礁三座排開，下面兩列是單株珊瑚；檢查遮罩、兩色上色與採樣器。</summary>
+        private static void ReefPlace()
+        {
+            Section("Compound coral reefs and coral colours");
+            Map map = StartMap_;
+            reefArea = new CellRect(floraCenter.x - 14, floraCenter.z - 9, 29, 19).ClipInsideMap(map);
+            foreach (Thing old in reefArea.Cells.SelectMany(c => c.GetThingList(map)).Where(t => t.def.destroyable && !(t is Pawn)).Distinct().ToList())
+            {
+                old.Destroy();
+            }
+            foreach (IntVec3 c in reefArea)
+            {
+                map.fogGrid.Unfog(c);
+            }
+            CompProperties_SeafloorSampler sampler = DefDatabase<ThingDef>.GetNamed("DR_SeafloorSampler").GetCompProperties<CompProperties_SeafloorSampler>();
+            for (int i = 0; i < ReefNames.Length; i++)
+            {
+                ThingDef def = DefDatabase<ThingDef>.GetNamed(ReefNames[i], false);
+                Check(def != null && def.label.Any(ch => ch > 0x2E80), ReefNames[i] + " exists and is translated", def?.label);
+                if (def == null)
+                {
+                    continue;
+                }
+                Graphic_Random graphic = def.graphicData.Graphic as Graphic_Random;
+                Check(graphic != null && graphic.SubGraphicsCount == 3, def.defName + " has 3 pictures");
+                Check(graphic != null && Enumerable.Range(0, 3).All(k => graphic.SubGraphicAtIndex(k).MatSingle.GetMaskTexture() != null), def.defName + " pictures have masks");
+                Graphic_Random rock = def.GetModExtension<CoralColorExtension>()?.rock?.Graphic as Graphic_Random;
+                Check(rock != null && rock.SubGraphicsCount == 3 && rock.Shader == ShaderDatabase.Transparent, def.defName + " has a rock that fades into the ground");
+                Check(sampler.SourceFor(def)?.totalPoints > 0f, def.defName + " is a research source", sampler.SourceFor(def)?.totalPoints.ToString());
+                for (int k = 0; k < 3; k++)
+                {
+                    IntVec3 c = floraCenter + new IntVec3(-12 + (i % 3) * 9 + k * 3 + (i % 3 == 0 ? 0 : 1), 0, i < 3 ? 6 : 1);
+                    Thing reef = GenSpawn.Spawn(def, c, map, WipeMode.Vanish);
+                    reef.overrideGraphicIndex = k;
+                    reefThings.Add(reef);
+                }
+            }
+            List<Thing> made = Enumerable.Range(0, 30).Select(k => ThingMaker.MakeThing(DefDatabase<ThingDef>.GetNamed("DR_ReefGarden"))).ToList();
+            Check(made.Select(t => t.DrawColor.ToString() + t.DrawColorTwo).Distinct().Count() == 3, "Reefs of one kind come in 3 colour pairs");
+            Check(made.All(t => t.Graphic.Color.IndistinguishableFrom(t.DrawColor) && t.Graphic.ColorTwo.IndistinguishableFrom(t.DrawColorTwo)), "Both colours reach the picture");
+
+            string[] corals = { "StaghornCoral", "BrainCoral", "TableCoral", "SeaFan", "BubblegumCoral", "IvoryCoral", "BambooCoral", "PolarSoftCoral" };
+            for (int i = 0; i < corals.Length; i++)
+            {
+                ThingDef def = FloraReal(corals[i]);
+                List<Thing> some = Enumerable.Range(0, 30).Select(k => ThingMaker.MakeThing(def)).ToList();
+                Check(some.All(t => t is Plant_Coral) && some.Select(t => t.DrawColor).Distinct().Count() == 3 && some.All(t => t.Graphic.Color.IndistinguishableFrom(t.DrawColor)) && def.graphicData.Graphic.Shader == ShaderDatabase.Cutout, corals[i] + " is coloured in game, 3 shades");
+                for (int k = 0; k < 3; k++)
+                {
+                    Plant plant = (Plant)some.Where(t => !t.Spawned).DistinctBy(t => t.DrawColor).ElementAt(k);
+                    plant.Growth = 1f;
+                    GenSpawn.Spawn(plant, floraCenter + new IntVec3(-13 + i % 4 * 7 + k * 2, 0, i < 4 ? -4 : -7), map, WipeMode.Vanish);
+                }
+            }
+
+            // 採樣器：貼著一座礁能找到來源、會扣點，存檔識別用 thingIDNumber
+            Thing target = reefThings.Last();
+            IntVec3 beside = new IntVec3(target.OccupiedRect().maxX + 1, 0, target.Position.z);
+            CompSeafloorSampler comp = GenSpawn.Spawn(DefDatabase<ThingDef>.GetNamed("DR_SeafloorSampler"), beside, map, Rot4.North, WipeMode.Vanish).TryGetComp<CompSeafloorSampler>();
+            Check(comp.Source == target, "The sampler beside a reef samples it", comp.Source?.def.defName);
+            // 有 Anomaly 時分頁要選了專案才會推進
+            ResearchProjectDef project = DefDatabase<ResearchProjectDef>.AllDefs.FirstOrDefault(p => p.knowledgeCategory == comp.Props.knowledgeCategory && !p.IsFinished && p.PrerequisitesCompleted);
+            if (project != null && !comp.HasResearchTarget)
+            {
+                Find.ResearchManager.SetCurrentProject(project);
+            }
+            float before = comp.SourceRemaining;
+            comp.Extract(GenDate.TicksPerHour);
+            Check(comp.HasResearchTarget && comp.SourceRemaining < before, "and draws research from it", before + " -> " + comp.SourceRemaining + (comp.HasResearchTarget ? "" : " (no project available)"));
+            Info("Sampler: " + comp.CompInspectStringExtra());
+
+            Find.WindowStack.TryRemove(typeof(Dialog_NodeTree), doCloseSound: false);
+            Current.Game.CurrentMap = map;
+            Find.CameraDriver.SetRootPosAndSize(floraCenter.ToVector3Shifted(), 10.5f);
+            waitFrames = 60;
+        }
+
+        private static void ReefShot()
+        {
+            ScreenshotTaker.TakeNonSteamShot("DepthRim_Reefs_all");
+            waitFrames = 20;
+        }
+
         // ================ 自然生成 ================
 
         private static readonly string[] FloraViews = { "DepthRim_ShallowReef", "DepthRim_KelpForest", "DepthRim_DeepReef", "DepthRim_HydrothermalField" };
@@ -125,6 +214,10 @@ namespace DepthRim_AutoTest
                 Check(plants.All(p => p.GrowthRate > 0f || p.LifeStage == PlantLifeStage.Mature || !p.def.defName.StartsWith("DepthRim_")), biome.defName + ": all of them can grow here",
                     plants.Where(p => p.GrowthRate <= 0f && p.LifeStage != PlantLifeStage.Mature).Select(p => p.def.defName).Distinct().ToCommaList());
                 everywhere.AddRange(plants.Select(p => p.def));
+                List<Thing> reefs = ReefNames.SelectMany(n => map.listerThings.ThingsOfDef(DefDatabase<ThingDef>.GetNamed(n))).ToList();
+                bool reefBiome = biome.defName == "DepthRim_ShallowReef" || biome.defName == "DepthRim_DeepReef";
+                Check(reefBiome ? reefs.Count >= 3 : reefs.Count == 0, biome.defName + (reefBiome ? " has compound reefs" : " has no compound reefs"), reefs.GroupBy(t => t.def.defName).Select(g => g.Key + " " + g.Count()).ToCommaList());
+                Check(!reefs.Any(t => t.OccupiedRect().Cells.Any(c => c.GetPlant(map) != null)), biome.defName + ": no plants inside reefs");
                 if (FloraViews.Contains(biome.defName))
                 {
                     floraMaps.Add(map);
@@ -152,6 +245,11 @@ namespace DepthRim_AutoTest
             List<Thing> plants = map.listerThings.ThingsInGroup(ThingRequestGroup.Plant).ToList();
             IntVec3 best = plants.Where(p => p.Position.DistanceToEdge(map) > 14).DefaultIfEmpty(plants[0])
                 .MaxBy(p => plants.Where(q => q.Position.InHorDistOf(p.Position, 9f)).Select(q => q.def).Distinct().Count() * 100 + plants.Count(q => q.Position.InHorDistOf(p.Position, 9f))).Position;
+            Thing reef = map.listerThings.AllThings.Where(t => t is Building_CoralReef && t.Position.DistanceToEdge(map) > 14).OrderByDescending(t => t.def.size.x).FirstOrDefault();
+            if (reef != null)
+            {
+                best = reef.Position;      // 有複合珊瑚礁就拍它
+            }
             Find.WindowStack.TryRemove(typeof(Dialog_NodeTree), doCloseSound: false);
             Current.Game.CurrentMap = map;
             // 海底沒有天光：放幾個會發光的東西，截圖才看得清楚

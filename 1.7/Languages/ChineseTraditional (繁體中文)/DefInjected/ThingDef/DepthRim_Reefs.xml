@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DR_ReefStaghorn.label>鹿角珊瑚礁</DR_ReefStaghorn.label>
+  <DR_ReefStaghorn.description>死去的珊瑚堆成矮礁，上面長滿鹿角珊瑚叢與幾顆腦珊瑚。每一層都記錄著當時海水的溫度與成分。在旁邊架設海底採樣器就能研究。</DR_ReefStaghorn.description>
+  <DR_ReefBrain.label>腦珊瑚礁</DR_ReefBrain.label>
+  <DR_ReefBrain.description>幾顆腦珊瑚長成一整塊，頂上紮著一株海扇。內部的生長紋可以回溯好幾個世紀。在旁邊架設海底採樣器就能研究。</DR_ReefBrain.description>
+  <DR_ReefIvory.label>象牙珊瑚礁</DR_ReefIvory.label>
+  <DR_ReefIvory.description>淺色的冷水珊瑚在黑色岩石上堆出自己的小丘，遠在陽光照不到的深處，靠海流帶來的食物維生。在旁邊架設海底採樣器就能研究。</DR_ReefIvory.description>
+  <DR_ReefTable.label>層板珊瑚礁</DR_ReefTable.label>
+  <DR_ReefTable.description>寬大的珊瑚板從石灰岩丘上一層層長出，縫隙裡長滿鹿角珊瑚。每片板子底下都躲著小動物。在旁邊架設海底採樣器就能研究。</DR_ReefTable.description>
+  <DR_ReefGarden.label>珊瑚花園</DR_ReefGarden.label>
+  <DR_ReefGarden.description>古老的大型珊瑚礁，許多種珊瑚在同一塊岩石上爭奪空間。海底很少有地方能在這麼小的範圍裡容納這麼多生命。在旁邊架設海底採樣器就能研究。</DR_ReefGarden.description>
+  <DR_ReefMound.label>深海珊瑚丘</DR_ReefMound.label>
+  <DR_ReefMound.description>一代代冷水珊瑚在黑色岩石上堆成的小丘。高大的泡泡糖珊瑚像樹一樣立在上面。在旁邊架設海底採樣器就能研究。</DR_ReefMound.description>
+
+</LanguageData>

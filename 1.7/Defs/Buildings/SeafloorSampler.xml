@@ -4,7 +4,7 @@
   <!--
     海底採樣器（2026-11-17）：2×1，緊貼（含斜角）海底地標蓋，通電時自動把地標的海底研究點數（FFF 知識類別 DepthRim_Seabed）
     灌進「海底研究」分頁（DepthRim.CompSeafloorSampler → Fortified.KnowledgeUtility.AddKnowledge）。初始科技「水下生存」解鎖。
-    - 來源：冷泉 DR_ColdSeep（淺海、變溫層，升降井到得了）、海底火山 DR_UnderwaterVolcano、
+    - 來源：複合珊瑚礁 DR_Reef*（2×2 每座 300、3×3 每座 700，只在珊瑚礁）、冷泉 DR_ColdSeep（淺海、變溫層，升降井到得了）、海底火山 DR_UnderwaterVolcano、
       熱液泉（暫用原版 SteamGeyser，只在海洋地圖上算）。
     - 每個地標有總量上限（MapComponent_SeafloorResearch 記帳），採完就沒了，鼓勵潛艇去找新的地點；同一地標旁多台共用同一份。
     - 點數會乘上難度的研究速度倍率；分頁裡沒有可推進的專案（FFF KnowledgeUtility.HasResearchTarget）或沒東西可採時只吃待機電力。
@@ -13,7 +13,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>DR_SeafloorSampler</defName>
     <label>seafloor sampler</label>
-    <description>A drilling and sensor rig set beside a cold seep, an underwater volcano or a hydrothermal vent. While powered, it gathers seabed research until the site is exhausted.</description>
+    <description>A drilling and sensor rig set beside a coral reef, a cold seep, an underwater volcano or a hydrothermal vent. While powered, it gathers seabed research until the site is exhausted.</description>
     <graphicData>
       <texPath>Things/Building/Ruins/LargeEngineBlock</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -61,6 +61,30 @@
         <knowledgeCategory>DepthRim_Seabed</knowledgeCategory>
         <pointsPerDay>360</pointsPerDay>
         <sources>
+          <li>
+            <thing>DR_ReefStaghorn</thing>
+            <totalPoints>300</totalPoints>
+          </li>
+          <li>
+            <thing>DR_ReefBrain</thing>
+            <totalPoints>300</totalPoints>
+          </li>
+          <li>
+            <thing>DR_ReefIvory</thing>
+            <totalPoints>300</totalPoints>
+          </li>
+          <li>
+            <thing>DR_ReefTable</thing>
+            <totalPoints>700</totalPoints>
+          </li>
+          <li>
+            <thing>DR_ReefGarden</thing>
+            <totalPoints>700</totalPoints>
+          </li>
+          <li>
+            <thing>DR_ReefMound</thing>
+            <totalPoints>700</totalPoints>
+          </li>
           <li>
             <thing>DR_ColdSeep</thing>
             <totalPoints>1200</totalPoints>

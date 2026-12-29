@@ -120,7 +120,22 @@ namespace DepthRim_AutoTest
             Job job = JobMaker.MakeJob(StarshipDefOf.DepthRim_InstallNavCore, core, nav);
             job.count = 1;
             pawn.jobs.TryTakeOrderedJob(job, JobTag.Misc);
-            TickFor(JobDriver_InstallNavCore.InstallTicks + 900);
+            int limit = JobDriver_InstallNavCore.InstallTicks + 900;
+            int used = 0;
+            string State() => used + " ticks: " + pawn.LabelShort + " " + pawn.Position + ", core " + core.Position + ", nav core " + (nav.Destroyed ? "used" : nav.PositionHeld.ToString())
+                + ", job " + pawn.CurJobDef?.defName + " toil " + pawn.jobs.curDriver?.CurToilIndex + ", moving " + pawn.pather.Moving + ", capacity " + pawn.health.capacities.GetLevel(PawnCapacityDefOf.Moving).ToString("0.00")
+                + ", " + pawn.GetStatValue(StatDefOf.MoveSpeed).ToString("0.00") + " cells/s, water " + map.Flooding().LevelAt(pawn.Position).ToString("0.00")
+                + ", hediffs " + pawn.health.hediffSet.hediffs.Select(h => h.def.defName + " " + h.Severity.ToString("0.00")).ToCommaList();
+            // 時限內沒裝完就先記下狀態，再多等一段：分得出是走得慢還是卡住
+            for (; used < limit * 5 && !site.navCoreInstalled; used++)
+            {
+                if (used % limit == 0)
+                {
+                    Info("Installing, " + State());
+                }
+                TickFor(1);
+            }
+            Info("Done after " + State());
             Check(site.navCoreInstalled, "The colonist installed the navigation core", pawn.CurJobDef?.defName);
             Check(nav.Destroyed && map.listerThings.ThingsOfDef(SeabedStarship.NavCoreDef).Count == 0, "The navigation core was used up");
             startup = ShipUtility.ShipStartupGizmos(reactor).OfType<Command>().FirstOrDefault();

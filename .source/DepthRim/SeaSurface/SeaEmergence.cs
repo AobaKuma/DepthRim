@@ -70,13 +70,14 @@ namespace DepthRim
         }
 
         /// <summary>
-        /// 找一處浮現點：<paramref name="water"/> 是海面上的格子，<paramref name="edge"/> 是對應的甲板邊緣（走得到玩家的人或建築）。
+        /// 找一處浮現點：<paramref name="water"/> 是海面上的格子，<paramref name="edge"/> 是對應的甲板邊緣（走得到玩家的人或建築，而且旁邊有空格可以落腳：
+        /// 只有一個人站在一格大的甲板碎片上時沒有，不檢查的話襲擊信件發了、人卻全部消失）。
         /// </summary>
         public static bool TryFindSpot(Map map, out IntVec3 water, out IntVec3 edge)
         {
             foreach (IntVec3 c in map.AllCells.Where(c => IsDeckEdge(c, map)).InRandomOrder())
             {
-                if (TryFindWater(c, map, out water) && map.reachability.CanReachColony(c))
+                if (TryFindWater(c, map, out water) && map.reachability.CanReachColony(c) && TryFindLanding(c, map, out _))
                 {
                     edge = c;
                     return true;

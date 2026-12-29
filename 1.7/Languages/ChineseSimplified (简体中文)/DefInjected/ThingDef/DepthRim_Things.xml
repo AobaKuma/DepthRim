@@ -113,13 +113,46 @@
   <DR_ColdSeep.description>海床上的裂缝，甲烷与硫化氢从沉积物里慢慢渗出。以这些气体维生的细菌在周围长成灰白色的菌垫，奇特的生物聚集在菌垫上。在旁边架设海底采样器就能研究它。</DR_ColdSeep.description>
 
   <DR_SeafloorSampler.label>海底采样器</DR_SeafloorSampler.label>
-  <DR_SeafloorSampler.description>架在冷泉、海底火山或热泉旁的钻探传感平台。通电时会采集海床研究，直到该地点采尽。</DR_SeafloorSampler.description>
+  <DR_SeafloorSampler.description>架在珊瑚礁、冷泉、海底火山或热泉旁的钻探传感平台。通电时会采集海床研究，直到该地点采尽。</DR_SeafloorSampler.description>
 
   <DepthRim_Gangway.label>可收放舷梯</DepthRim_Gangway.label>
   <DepthRim_Gangway.description>装在浮船甲板边上的折叠钢制步道。伸出时可以跨过开放海面，接到前方的甲板。</DepthRim_Gangway.description>
 
   <DR_OceanCurrentTurbine.label>洋流发电机</DR_OceanCurrentTurbine.label>
   <DR_OceanCurrentTurbine.description>固定在海床上、由洋流推动的导管涡轮机。必须完全没入水中，水流路径也要畅通。浅海的洋流最强。</DR_OceanCurrentTurbine.description>
+
+  <DR_AncientOceanCurrentTurbine.label>远古洋流发电机</DR_AncientOceanCurrentTurbine.label>
+  <DR_AncientOceanCurrentTurbine.description>远古的洋流发电机。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientOceanCurrentTurbine.description>
+  <DR_AncientCrabPot.label>远古捕蟹笼</DR_AncientCrabPot.label>
+  <DR_AncientCrabPot.description>远古的捕蟹笼。早已损坏多年，没有留下任何有用的东西。</DR_AncientCrabPot.description>
+  <DR_AncientPump.label>远古水泵</DR_AncientPump.label>
+  <DR_AncientPump.description>远古的水泵。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientPump.description>
+  <DR_AncientPressurizer.label>远古加压机</DR_AncientPressurizer.label>
+  <DR_AncientPressurizer.description>远古的加压机。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientPressurizer.description>
+  <DR_AncientRopeAnchor.label>远古安全绳锚点</DR_AncientRopeAnchor.label>
+  <DR_AncientRopeAnchor.description>远古的安全绳锚点。早已损坏多年，没有留下任何有用的东西。</DR_AncientRopeAnchor.description>
+  <DR_AncientKeelSmall.label>远古小型龙骨框架</DR_AncientKeelSmall.label>
+  <DR_AncientKeelSmall.description>远古的小型龙骨框架。早已损坏多年，没有留下任何有用的东西。</DR_AncientKeelSmall.description>
+  <DR_AncientKeel.label>远古龙骨框架</DR_AncientKeel.label>
+  <DR_AncientKeel.description>远古的龙骨框架。早已损坏多年，没有留下任何有用的东西。</DR_AncientKeel.description>
+  <DR_AncientBoardingCraft.label>远古突击艇</DR_AncientBoardingCraft.label>
+  <DR_AncientBoardingCraft.description>远古的突击艇。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientBoardingCraft.description>
+  <DR_AncientShuttleBoat.label>远古交通艇</DR_AncientShuttleBoat.label>
+  <DR_AncientShuttleBoat.description>远古的交通艇。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientShuttleBoat.description>
+  <DR_AncientDivingBell.label>远古潜水钟</DR_AncientDivingBell.label>
+  <DR_AncientDivingBell.description>远古的潜水钟。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientDivingBell.description>
+  <DR_AncientSurfaceThruster.label>远古水面推进器</DR_AncientSurfaceThruster.label>
+  <DR_AncientSurfaceThruster.description>远古的水面推进器。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientSurfaceThruster.description>
+  <DR_AncientHullCrane.label>远古船体吊架</DR_AncientHullCrane.label>
+  <DR_AncientHullCrane.description>远古的船体吊架。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientHullCrane.description>
+  <DR_AncientActiveSonar.label>远古主动声呐</DR_AncientActiveSonar.label>
+  <DR_AncientActiveSonar.description>远古的主动声呐。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientActiveSonar.description>
+  <DR_AncientPassiveSonar.label>远古被动声呐</DR_AncientPassiveSonar.label>
+  <DR_AncientPassiveSonar.description>远古的被动声呐。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientPassiveSonar.description>
+  <DR_AncientHelm.label>远古船舶控制台</DR_AncientHelm.label>
+  <DR_AncientHelm.description>远古的船舶控制台。早已损坏多年，所有有用的零件都已被洗劫一空。</DR_AncientHelm.description>
+  <DR_AncientPlatformPillar.label>远古平台支柱</DR_AncientPlatformPillar.label>
+  <DR_AncientPlatformPillar.description>远古的平台支柱。早已损坏多年，没有留下任何有用的东西。</DR_AncientPlatformPillar.description>
 
   <DepthRim_ShuttleBoat.label>交通艇</DepthRim_ShuttleBoat.label>
   <DepthRim_ShuttleBoat.description>一种用于往返船舰、平台与岸边或紧急逃生的小型封闭式船只。以化学燃料驱动；在水下释放时能靠浮力自行浮上海面。</DepthRim_ShuttleBoat.description>

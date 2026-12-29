@@ -69,7 +69,10 @@ namespace DepthRim
             {
                 foreach (Thing t in c.GetThingList(map).ToList())
                 {
-                    if (t.def.destroyable && (t.def.category == ThingCategory.Building || t.def.category == ThingCategory.Plant))
+                    // 岩石碎塊（Item）與野生動物先於設施生成：留在艙門那一格會把門卡在打開的位置，氣閘就進水；魚會被蓋進牆裡或乾艙
+                    if (t.def.destroyable && (t.def.category == ThingCategory.Building || t.def.category == ThingCategory.Plant
+                        || t.def.category == ThingCategory.Item || t.def.category == ThingCategory.Filth
+                        || (t is Pawn animal && animal.Faction == null)))
                     {
                         t.Destroy();
                     }

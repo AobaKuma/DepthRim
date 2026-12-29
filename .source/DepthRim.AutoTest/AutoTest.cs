@@ -69,9 +69,17 @@ namespace DepthRim_AutoTest
 
         public override void GameComponentTick()
         {
-            if (AutoTest.Active && Find.TickManager.TicksGame % 250 == 0)
+            if (!AutoTest.Active)
+            {
+                return;
+            }
+            if (Find.TickManager.TicksGame % 250 == 0)
             {
                 AutoTest.CalmSeaSurface();
+            }
+            if (Find.TickManager.TicksGame % 60 == 0)
+            {
+                AutoTest.RecordCrewTrail();
             }
         }
     }
@@ -135,8 +143,20 @@ namespace DepthRim_AutoTest
             ("divegear", DiveGearCleanup),
             ("craftart", CraftArtPlace),
             ("craftart", CraftArtShot),
+            ("turbineart", TurbineArtPlace),
+            ("turbineart", TurbineArtShot),
+            ("turbineart", TurbineWreckPlace),
+            ("turbineart", TurbineWreckShot),
+            ("ruins", () => RuinsPlace(0)),
+            ("ruins", () => RuinsShot(0)),
+            ("ruins", () => RuinsPlace(1)),
+            ("ruins", () => RuinsShot(1)),
+            ("ruins", () => RuinsPlace(2)),
+            ("ruins", () => RuinsShot(2)),
             ("flora", FloraPlace),
             ("flora", FloraShot),
+            ("flora", ReefPlace),
+            ("flora", ReefShot),
             ("flora", FloraWild),
             ("flora", FloraWildView),
             ("flora", FloraWildShot),

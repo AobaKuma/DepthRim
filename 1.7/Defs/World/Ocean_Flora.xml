@@ -3,7 +3,8 @@
 
   <!--
     海底的自然植物、珊瑚與固著生物。純景觀：沒有採收物、不能播種，只由生態區的 wildPlants 生成（Ocean_Biomes.xml）。
-    - 貼圖由 .source/Art/Flora/depthrim_flora.py 產生（顏色畫在圖上，不要加 color；一格一株，所以 maxMeshCount 1）。
+    - 貼圖由 .source/Art/Flora/depthrim_flora.py 產生（一格一株，所以 maxMeshCount 1）。
+      八種珊瑚是白底，由 CoralColorExtension 每株挑一色（Plant_Coral；原版的 CutoutPlant 不能上色，所以用 Cutout）；其他物種的顏色畫在圖上，不要加 color。
     - AquaticPlantExtension：只長在水下地圖的地面。
     - 沙、礫石、岩床的肥沃度只有 0.1～0.15（原版不在肥沃度 0 的格子生成野生植物），所以 fertilityMin 0.05、生長不看肥沃度。
     - 珊瑚與動物沒有壽命上限（lifespanDaysPerGrowDays 0）、不能當草料；海草與紅藻可以被草食動物吃。
@@ -97,6 +98,7 @@
     <defName>DepthRim_StaghornCoral</defName>
     <label>staghorn coral</label>
     <description>A thicket of branching coral with pale growing tips. It is one of the fastest-growing corals, and storms spread it by snapping off branches that take root elsewhere.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>120</MaxHitPoints>
       <Beauty>3</Beauty>
@@ -104,6 +106,8 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/StaghornCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(225,155,96)</color>
     </graphicData>
     <pathCost>20</pathCost>
     <plant>
@@ -112,12 +116,22 @@
       <wildClusterRadius>5</wildClusterRadius>
       <wildClusterWeight>18</wildClusterWeight>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(225,155,96)</color></li>
+          <li><color>(217,181,105)</color></li>
+          <li><color>(201,135,111)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="DepthRim_SessileBase">
     <defName>DepthRim_BrainCoral</defName>
     <label>brain coral</label>
     <description>A solid dome of coral covered in winding grooves. It grows only a few millimeters a year, so a large one may be centuries old.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>200</MaxHitPoints>
       <Beauty>3</Beauty>
@@ -125,18 +139,30 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/BrainCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(211,180,90)</color>
     </graphicData>
     <pathCost>20</pathCost>
     <plant>
       <growDays>40</growDays>
       <visualSizeRange>0.8~1.2</visualSizeRange>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(211,180,90)</color></li>
+          <li><color>(169,179,104)</color></li>
+          <li><color>(201,154,94)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="DepthRim_SessileBase">
     <defName>DepthRim_TableCoral</defName>
     <label>table coral</label>
     <description>A broad, flat plate of coral on a short stalk, spread wide to catch the light. Fish shelter in the shade beneath it.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>160</MaxHitPoints>
       <Beauty>4</Beauty>
@@ -144,6 +170,8 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/TableCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(138,146,200)</color>
     </graphicData>
     <fillPercent>0.25</fillPercent>
     <pathCost>30</pathCost>
@@ -151,12 +179,22 @@
       <growDays>30</growDays>
       <visualSizeRange>1.4~1.9</visualSizeRange>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(138,146,200)</color></li>
+          <li><color>(127,169,184)</color></li>
+          <li><color>(165,143,192)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="DepthRim_SessileBase">
     <defName>DepthRim_SeaFan</defName>
     <label>sea fan</label>
     <description>A soft coral that grows as a flat, lace-like net. It stands across the current so that the water carries food straight into its polyps.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>80</MaxHitPoints>
       <Beauty>4</Beauty>
@@ -164,12 +202,23 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/SeaFan</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(188,100,161)</color>
     </graphicData>
     <pathCost>14</pathCost>
     <plant>
       <growDays>25</growDays>
       <visualSizeRange>1.2~1.6</visualSizeRange>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(188,100,161)</color></li>
+          <li><color>(154,107,189)</color></li>
+          <li><color>(207,122,94)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="DepthRim_SessileBase">
@@ -240,6 +289,7 @@
     <defName>DepthRim_BubblegumCoral</defName>
     <label>bubblegum coral</label>
     <description>A tall, bright red coral of the cold deep, with swollen knobs at the ends of its branches. It needs no sunlight and catches drifting food instead.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>140</MaxHitPoints>
       <Beauty>4</Beauty>
@@ -247,18 +297,30 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/BubblegumCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(213,77,98)</color>
     </graphicData>
     <pathCost>20</pathCost>
     <plant>
       <growDays>60</growDays>
       <visualSizeRange>1.4~2.0</visualSizeRange>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(213,77,98)</color></li>
+          <li><color>(221,122,134)</color></li>
+          <li><color>(216,112,74)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="DepthRim_SessileBase">
     <defName>DepthRim_IvoryCoral</defName>
     <label>ivory coral</label>
     <description>A pale, brittle coral that grows in darkness. Over thousands of years its skeletons pile up into the great mounds of the deep reef.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>120</MaxHitPoints>
       <Beauty>3</Beauty>
@@ -266,6 +328,8 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/IvoryCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(240,229,209)</color>
     </graphicData>
     <pathCost>20</pathCost>
     <plant>
@@ -274,12 +338,22 @@
       <wildClusterRadius>6</wildClusterRadius>
       <wildClusterWeight>20</wildClusterWeight>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(240,229,209)</color></li>
+          <li><color>(236,208,180)</color></li>
+          <li><color>(223,227,220)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <ThingDef ParentName="DepthRim_SessileBase">
     <defName>DepthRim_BambooCoral</defName>
     <label>bamboo coral</label>
     <description>A deep-sea coral whose pale limestone branches are divided by darker, flexible joints, like a stalk of bamboo. Some glow blue when touched.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>100</MaxHitPoints>
       <Beauty>3</Beauty>
@@ -287,12 +361,23 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/BambooCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(229,213,180)</color>
     </graphicData>
     <pathCost>20</pathCost>
     <plant>
       <growDays>60</growDays>
       <visualSizeRange>1.3~1.7</visualSizeRange>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(229,213,180)</color></li>
+          <li><color>(220,185,154)</color></li>
+          <li><color>(207,210,180)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <!-- ================ 冰下海域 ================ -->
@@ -320,6 +405,7 @@
     <defName>DepthRim_PolarSoftCoral</defName>
     <label>polar soft coral</label>
     <description>A fleshy pink coral of near-freezing water. When disturbed, it pulls in its polyps and shrinks to a fraction of its size.</description>
+    <thingClass>DepthRim.Plant_Coral</thingClass>
     <statBases>
       <MaxHitPoints>60</MaxHitPoints>
       <Beauty>2</Beauty>
@@ -327,6 +413,8 @@
     </statBases>
     <graphicData>
       <texPath>Things/Plant/DepthRim/PolarSoftCoral</texPath>
+      <shaderType>Cutout</shaderType>
+      <color>(235,155,159)</color>
     </graphicData>
     <pathCost>14</pathCost>
     <plant>
@@ -335,6 +423,15 @@
       <wildClusterRadius>4</wildClusterRadius>
       <wildClusterWeight>12</wildClusterWeight>
     </plant>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <options>
+          <li><color>(235,155,159)</color></li>
+          <li><color>(232,185,143)</color></li>
+          <li><color>(214,163,203)</color></li>
+        </options>
+      </li>
+    </modExtensions>
   </ThingDef>
 
   <!-- ================ 海床平原與海溝 ================ -->

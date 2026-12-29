@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    複合珊瑚礁（2026-12-29）：淺珊瑚礁與深珊瑚礁的大型地標，海底研究點數的來源（海底採樣器，SeafloorSampler.xml）。
+    - 2×2 三種、3×3 三種，每種三個不規則變體。貼圖由 .source/Art/Flora/depthrim_flora.py 產生。
+    - 珊瑚是白底，用遮罩在遊戲內上色：紅色區域 = color、綠色區域 = colorTwo；每座礁從 options 挑一組。
+    - 礁岩是另一張圖（DR_Reef/Rock，CoralColorExtension.rock），用 Transparent 著色器，下緣淡入地面，畫在珊瑚下面。
+    - 數量在生態區的 WaterMapExtension.seafloorFeatures（Ocean_Biomes.xml），大的寫前面。
+    - 可以走過去（很慢）、能當掩體、可以打掉；打掉就失去剩下的研究點數。
+  -->
+
+  <ThingDef ParentName="BuildingNaturalBase" Name="DepthRim_ReefBase" Abstract="True">
+    <thingClass>DepthRim.Building_CoralReef</thingClass>
+    <graphicData>
+      <graphicClass>DepthRim.Graphic_RandomTwoColor</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <!-- 和植物同層：放在 Building 層時，水體會在佔地的方格上多蓋一層水，超出佔地的枝條反而沒蓋到（SectionLayer_WaterVolume） -->
+    <altitudeLayer>LowPlant</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <blockPlants>true</blockPlants>
+    <canOverlapZones>false</canOverlapZones>
+    <fertility>0</fertility>
+    <statBases>
+      <Flammability>0</Flammability>
+    </statBases>
+    <building>
+      <isInert>true</isInert>
+      <claimable>false</claimable>
+      <deconstructible>false</deconstructible>
+      <repairable>false</repairable>
+      <expandHomeArea>false</expandHomeArea>
+      <destroyShakeAmount>0</destroyShakeAmount>
+      <relatedBuildCommands>
+        <li>DR_SeafloorSampler</li>
+      </relatedBuildCommands>
+      <alwaysShowRelatedBuildCommands>true</alwaysShowRelatedBuildCommands>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefBase" Name="DepthRim_ReefSmallBase" Abstract="True">
+    <graphicData>
+      <drawSize>(2.4,2.4)</drawSize>
+    </graphicData>
+    <size>(2,2)</size>
+    <pathCost>40</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Beauty>8</Beauty>
+      <BeautyOutdoors>8</BeautyOutdoors>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefBase" Name="DepthRim_ReefLargeBase" Abstract="True">
+    <graphicData>
+      <drawSize>(3.5,3.5)</drawSize>
+    </graphicData>
+    <size>(3,3)</size>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <uiIconScale>0.8</uiIconScale>
+    <statBases>
+      <MaxHitPoints>1200</MaxHitPoints>
+      <Beauty>12</Beauty>
+      <BeautyOutdoors>12</BeautyOutdoors>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefSmallBase">
+    <defName>DR_ReefStaghorn</defName>
+    <label>staghorn reef</label>
+    <description>A low boulder of dead coral overgrown with staghorn thickets and a few brain corals. Every layer records the temperature and chemistry of the water it grew in. A seafloor sampler set beside it can study it.</description>
+    <graphicData>
+      <texPath>Things/Building/Natural/DR_Reef/ReefStaghorn</texPath>
+      <color>(225,155,96)</color>
+      <colorTwo>(169,179,104)</colorTwo>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <rock>
+          <texPath>Things/Building/Natural/DR_Reef/Rock/ReefStaghorn</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <drawSize>(2.4,2.4)</drawSize>
+          <drawOffset>(0,-0.01,0)</drawOffset>
+        </rock>
+        <options>
+          <li><color>(225,155,96)</color><colorTwo>(169,179,104)</colorTwo></li>
+          <li><color>(217,181,105)</color><colorTwo>(127,169,184)</colorTwo></li>
+          <li><color>(201,135,111)</color><colorTwo>(211,180,90)</colorTwo></li>
+        </options>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefSmallBase">
+    <defName>DR_ReefBrain</defName>
+    <label>brain coral reef</label>
+    <description>Domes of brain coral fused into one mass, with a sea fan rooted on top. The growth bands inside reach back for centuries. A seafloor sampler set beside it can study it.</description>
+    <graphicData>
+      <texPath>Things/Building/Natural/DR_Reef/ReefBrain</texPath>
+      <color>(211,180,90)</color>
+      <colorTwo>(188,100,161)</colorTwo>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <rock>
+          <texPath>Things/Building/Natural/DR_Reef/Rock/ReefBrain</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <drawSize>(2.4,2.4)</drawSize>
+          <drawOffset>(0,-0.01,0)</drawOffset>
+        </rock>
+        <options>
+          <li><color>(211,180,90)</color><colorTwo>(188,100,161)</colorTwo></li>
+          <li><color>(169,179,104)</color><colorTwo>(154,107,189)</colorTwo></li>
+          <li><color>(201,154,94)</color><colorTwo>(207,122,94)</colorTwo></li>
+        </options>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefSmallBase">
+    <defName>DR_ReefIvory</defName>
+    <label>ivory coral reef</label>
+    <description>Pale, cold-water coral that has built its own hill on dark rock, far below the sunlight. It feeds on whatever the current carries past. A seafloor sampler set beside it can study it.</description>
+    <graphicData>
+      <texPath>Things/Building/Natural/DR_Reef/ReefIvory</texPath>
+      <color>(240,229,209)</color>
+      <colorTwo>(213,77,98)</colorTwo>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <rock>
+          <texPath>Things/Building/Natural/DR_Reef/Rock/ReefIvory</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <drawSize>(2.4,2.4)</drawSize>
+          <drawOffset>(0,-0.01,0)</drawOffset>
+        </rock>
+        <options>
+          <li><color>(240,229,209)</color><colorTwo>(213,77,98)</colorTwo></li>
+          <li><color>(236,208,180)</color><colorTwo>(216,112,74)</colorTwo></li>
+          <li><color>(223,227,220)</color><colorTwo>(221,122,134)</colorTwo></li>
+        </options>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefLargeBase">
+    <defName>DR_ReefTable</defName>
+    <label>terraced reef</label>
+    <description>Wide coral plates growing one above another out of a limestone mound, with staghorn coral filling the gaps. Small animals shelter under every ledge. A seafloor sampler set beside it can study it.</description>
+    <graphicData>
+      <texPath>Things/Building/Natural/DR_Reef/ReefTable</texPath>
+      <color>(138,146,200)</color>
+      <colorTwo>(225,155,96)</colorTwo>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <rock>
+          <texPath>Things/Building/Natural/DR_Reef/Rock/ReefTable</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <drawSize>(3.5,3.5)</drawSize>
+          <drawOffset>(0,-0.01,0)</drawOffset>
+        </rock>
+        <options>
+          <li><color>(138,146,200)</color><colorTwo>(225,155,96)</colorTwo></li>
+          <li><color>(127,169,184)</color><colorTwo>(211,180,90)</colorTwo></li>
+          <li><color>(165,143,192)</color><colorTwo>(201,135,111)</colorTwo></li>
+        </options>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefLargeBase">
+    <defName>DR_ReefGarden</defName>
+    <label>coral garden</label>
+    <description>A large, old reef where many kinds of coral compete for the same rock. Few places on the sea floor hold so much life in so little space. A seafloor sampler set beside it can study it.</description>
+    <graphicData>
+      <texPath>Things/Building/Natural/DR_Reef/ReefGarden</texPath>
+      <color>(213,120,140)</color>
+      <colorTwo>(111,174,159)</colorTwo>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <rock>
+          <texPath>Things/Building/Natural/DR_Reef/Rock/ReefGarden</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <drawSize>(3.5,3.5)</drawSize>
+          <drawOffset>(0,-0.01,0)</drawOffset>
+        </rock>
+        <options>
+          <li><color>(213,120,140)</color><colorTwo>(111,174,159)</colorTwo></li>
+          <li><color>(211,180,90)</color><colorTwo>(154,107,189)</colorTwo></li>
+          <li><color>(225,155,96)</color><colorTwo>(127,169,184)</colorTwo></li>
+        </options>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="DepthRim_ReefLargeBase">
+    <defName>DR_ReefMound</defName>
+    <label>deep coral mound</label>
+    <description>A mound of dark rock built up by generations of cold-water coral. Tall bubblegum corals stand on it like trees. A seafloor sampler set beside it can study it.</description>
+    <graphicData>
+      <texPath>Things/Building/Natural/DR_Reef/ReefMound</texPath>
+      <color>(213,77,98)</color>
+      <colorTwo>(240,229,209)</colorTwo>
+    </graphicData>
+    <modExtensions>
+      <li Class="DepthRim.CoralColorExtension">
+        <rock>
+          <texPath>Things/Building/Natural/DR_Reef/Rock/ReefMound</texPath>
+          <graphicClass>Graphic_Random</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <drawSize>(3.5,3.5)</drawSize>
+          <drawOffset>(0,-0.01,0)</drawOffset>
+        </rock>
+        <options>
+          <li><color>(213,77,98)</color><colorTwo>(240,229,209)</colorTwo></li>
+          <li><color>(221,122,134)</color><colorTwo>(229,213,180)</colorTwo></li>
+          <li><color>(216,112,74)</color><colorTwo>(223,227,220)</colorTwo></li>
+        </options>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

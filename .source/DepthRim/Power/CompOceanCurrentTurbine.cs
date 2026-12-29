@@ -235,10 +235,11 @@ namespace DepthRim
         public override void PostDraw()
         {
             base.PostDraw();
-            Vector2 barSize = new Vector2(parent.def.size.z - 0.95f, 0.14f);
+            // 對齊貼圖上管頂外殼的凹槽（.source/Art/krita_current_turbine.py 的 housing，四個方向的中心相同）
+            Vector2 barSize = new Vector2(1.2f, 0.14f);
             GenDraw.FillableBarRequest request = new GenDraw.FillableBarRequest
             {
-                center = parent.DrawPos + Vector3.up * 0.1f,
+                center = parent.DrawPos + Vector3.up * 0.1f + Vector3.forward * 0.285f,
                 size = barSize,
                 fillPercent = PowerPercent,
                 filledMat = BarFilledMat,

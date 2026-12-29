@@ -102,20 +102,22 @@ def sea_grapes(a):
 @species('StaghornCoral', variants=3)
 def staghorn(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #e19b60
     for dx, depth in ((-92, .78), (88, .78), (-44, .9), (48, .92), (0, 1)):
         tips = []
         limbs = branches(R, 256 + dx * .85, root(R, dx, GROUND - 6, .42), 90 - dx * .22, R.uniform(140, 160), 40, 2, 21, .8, .8, 12, 2, tips)
         for x, y, h, w in tips[::2]: limbs.append(ribbon(curve(x, y, h + R.choice((-50, 50)), 40, 0, 4), lambda t: 18 - 4 * t))
-        a.tree(limbs, '#cf8f58', 9, [(oval(x, y, w * .5, w * .5), mute('#e6cfa8')) for x, y, h, w in tips], depth)
+        a.tree(limbs, '#ebebeb', 9, [(oval(x, y, w * .5, w * .5), mute('#ffffff')) for x, y, h, w in tips], depth)
 
 
 @species('BrainCoral', variants=3)
 def brain(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #d3b45a
     rx, ry = R.uniform(196, 210), R.uniform(150, 166)
     cy = GROUND - ry * .6
     dome = [(x, y if y < cy else cy + (y - cy) * .6) for x, y in blob(R, 256, cy, rx, ry, .035)]      # flatter below, never straight
-    a.part(dome, '#c2a653', 13, light=1.14, dark=.74)
+    a.part(dome, '#ebebeb', 13, light=1.14, dark=.74)
     a.layer('grooves')
     # The maze is laid out flat and wrapped on the dome, so that it gets denser towards the edge.
     def wrap(p):
@@ -128,37 +130,41 @@ def brain(a):
         return ((x - 256) / (rx * .9)) ** 2 + ((y - cy) / (ry * (.86 if y < cy else .46))) ** 2 < 1
     for run in maze(R, lambda x, y: hypot(x - 256, y - 256) < 232 and on_dome((x, y)), 46, 9, 34):
         run = [wrap(p) for p in run]
-        a.line(run, mute('#8a7236'), 13)
+        a.line(run, mute('#a3a3a3'), 13)
+
+
+def plate(a, R, cx, cy, rx, ry, depth):
+    c = '#ebebeb'
+    n = int(rx * .3)
+    rim = []                                     # short branch tips all around the edge
+    for i in range(n):
+        t = 2 * pi * (i + R.uniform(-.25, .25)) / n
+        k = R.uniform(1.0, 1.07)
+        rim.append(oval(cx + rx * k * cos(t), cy + ry * k * sin(t), 11, 9))
+    top = blob(R, cx, cy, rx, ry, .045, 9)
+    a.tree([[(x, y + 15) for x, y in top]] + [[(x, y + 9) for x, y in p] for p in rim], tone(c, .72), 8, None, depth)
+    a.part(top, c, 0, depth=depth, light=1.1, dark=.9)
+    for p in rim: a.spot(p, tone(c, depth))
+    for i in range(int(rx / 13)):                # a few plain patches of branch tips
+        u, r = 2.4 * i + R.uniform(-.3, .3), ((i + .5) / int(rx / 13)) ** .5 * .82
+        a.spot(blob(R, cx + rx * r * cos(u), cy + ry * r * sin(u), 21, 10, .16, 5), mute('#ffffff', depth))
 
 
 @species('TableCoral', variants=3, px=256)
 def table(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #8a92c8
     side = R.choice((-1, 1))
-    def plate(cx, cy, rx, ry, depth):
-        c = '#7f86b8'
-        n = int(rx * .3)
-        rim = []                                     # short branch tips all around the edge
-        for i in range(n):
-            t = 2 * pi * (i + R.uniform(-.25, .25)) / n
-            k = R.uniform(1.0, 1.07)
-            rim.append(oval(cx + rx * k * cos(t), cy + ry * k * sin(t), 11, 9))
-        top = blob(R, cx, cy, rx, ry, .045, 9)
-        a.tree([[(x, y + 15) for x, y in top]] + [[(x, y + 9) for x, y in p] for p in rim], tone(c, .72), 8, None, depth)
-        a.part(top, c, 0, depth=depth, light=1.1, dark=.9)
-        for p in rim: a.spot(p, tone(c, depth))
-        for i in range(int(rx / 13)):                # a few plain patches of branch tips
-            u, r = 2.4 * i + R.uniform(-.3, .3), ((i + .5) / int(rx / 13)) ** .5 * .82
-            a.spot(blob(R, cx + rx * r * cos(u), cy + ry * r * sin(u), 21, 10, .16, 5), mute('#a3a9d2', depth))
-    a.part(ribbon(curve(256 + side * 64, GROUND - 34, 90 - side * 34, 90, 0, 6), 44), '#6a6f94', 8, depth=.8)
-    plate(256 + side * 112, 376, 104, 38, .82)
-    a.part(ribbon(curve(256 - side * 14, GROUND - 4, 90, 200, -side * 10, 8), lambda t: 92 - 46 * sin(pi * min(1, t * 1.1)) + 36 * t), '#6a6f94', 9, dark=.7)
-    plate(256 - side * 12, 252, 200, 78, 1)
+    a.part(ribbon(curve(256 + side * 64, GROUND - 34, 90 - side * 34, 90, 0, 6), 44), '#c2c2c2', 8, depth=.8)
+    plate(a, R, 256 + side * 112, 376, 104, 38, .82)
+    a.part(ribbon(curve(256 - side * 14, GROUND - 4, 90, 200, -side * 10, 8), lambda t: 92 - 46 * sin(pi * min(1, t * 1.1)) + 36 * t), '#c2c2c2', 9, dark=.7)
+    plate(a, R, 256 - side * 12, 252, 200, 78, 1)
 
 
 @species('SeaFan', variants=3, px=256)
 def sea_fan(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #bc64a1
     limbs, nets = [], []
     limbs.append(ribbon(curve(256, GROUND - 4, 90, 74, R.uniform(-8, 8), 6), lambda t: 46 - 26 * min(1, t * 1.6)))
     top, n, lines = GROUND - 74, 11, []
@@ -171,7 +177,7 @@ def sea_fan(a):
         for j in range(3, 12):
             k = min(12, j + R.choice((0, 1)))
             if R.random() < .9: nets.append(ribbon([lines[i][j], ((lines[i][j][0] + lines[i + 1][k][0]) / 2, (lines[i][j][1] + lines[i + 1][k][1]) / 2 - 4), lines[i + 1][k]], 7, False))
-    a.tree(nets + limbs, '#ad5c94', 5)
+    a.tree(nets + limbs, '#ebebeb', 5)
 
 
 @species('TubeSponge', variants=3)
@@ -234,6 +240,7 @@ def anemone(a):
 @species('BubblegumCoral', variants=3, px=256)
 def bubblegum(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #d54d62
     for lean, depth in ((-24, .8), (24, .82), (0, 1)):
         tips = []
         limbs = branches(R, 256 + lean * 1.1, root(R, lean, GROUND - 6, .7), 90 - lean, 122 if lean else 138, 42 if lean else 50, 3, 25, .8, .72, 20, 2, tips)
@@ -242,29 +249,31 @@ def bubblegum(a):
         for limb in limbs[3:]:
             x, y = limb[R.randrange(len(limb))]
             nodes.append(blob(R, x, y, 13, 12, .12))
-        a.tree(limbs + nodes + ends, '#c4475a', 8, [(blob(R, x - 1, y - 2, w * .7, w * .66, .1), mute('#e08f92')) for x, y, h, w in tips], depth)
+        a.tree(limbs + nodes + ends, '#ebebeb', 8, [(blob(R, x - 1, y - 2, w * .7, w * .66, .1), mute('#ffffff')) for x, y, h, w in tips], depth)
 
 
 @species('IvoryCoral', variants=3)
 def ivory(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #f0e5d1
     for dx, y, depth in ((-88, 400, .72), (90, 404, .72), (4, 392, .76), (-96, 440, .86), (98, 442, .86), (-46, 470, .95), (54, 472, 1)):
         tips = []
         limbs = branches(R, 256 + dx, y, 90 - dx * .16 + R.uniform(-8, 8), R.uniform(92, 110), 25, 2, 30, .8, .86, 26, 2, tips)
         cups = [ribbon(curve(x, q, h, 19, 0, 3), lambda t: 20 + 15 * t, False) for x, q, h, w in tips]
-        a.tree(limbs + cups, '#ddd3c0', 7, None, depth)
+        a.tree(limbs + cups, '#ebebeb', 7, None, depth)
         for x, q, h, w in tips:
             px, py = curve(x, q, h, 19, 0, 1)[-1]
-            a.spot(oval(px, py, 16, 8, h - 90), tone('#b3a591', depth))
+            a.spot(oval(px, py, 16, 8, h - 90), tone('#b9b9b9', depth))
 
 
 @species('BambooCoral', variants=3, px=256)
 def bamboo(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #e5d5b4
     # thick limbs with a few wide, pale joints: thin dark rings and rows of polyps turn into noise at game size
-    base = '#d3c4a6'
+    base = '#ebebeb'
     def joints(line, w, depth, at):
-        for i in at: a.spot(ribbon([line[i], line[i + 1]], w, False, 0), tone('#ab9a84', depth))
+        for i in at: a.spot(ribbon([line[i], line[i + 1]], w, False, 0), tone('#bababa', depth))
     trunk = curve(256, GROUND - 4, 90, 150, R.uniform(-8, 8), 8)
     arms = []
     for k, off in enumerate((-138, 138, R.choice((-14, 14)))):
@@ -311,14 +320,15 @@ def vase(a):
 @species('PolarSoftCoral', variants=3)
 def soft_coral(a):
     R = a.R
+    a.neutral()                                  # white: coloured in game, tint #eb9b9f
     a.rimless(1.5)
-    a.tree([ribbon(curve(256 + dx * .66, y, 90 - dx * .2, 190, dx * .1, 8), lambda t: 44 - 12 * t) for dx, y in ((-108, 428 + R.uniform(-8, 8)), (104, 416 + R.uniform(-8, 8)), (44, 470), (-32, GROUND))], '#c98a88', 8)
+    a.tree([ribbon(curve(256 + dx * .66, y, 90 - dx * .2, 190, dx * .1, 8), lambda t: 44 - 12 * t) for dx, y in ((-108, 428 + R.uniform(-8, 8)), (104, 416 + R.uniform(-8, 8)), (44, 470), (-32, GROUND))], '#dedede', 8)
     for dx, y, depth in ((-54, 236, .8), (52, 228, .82), (-124, 306, .88), (126, 300, .9), (-46, 336, .96), (50, 342, 1)):
         k0 = R.uniform(.82, 1)
         lobes = [(256 + dx + 46 * k0 * cos(t), y + 36 * k0 * sin(t)) for t in (2 * pi * i / 6 + R.uniform(-.3, .3) for i in range(6))] + [(256 + dx, y - 6)]
         for x, q in sorted(lobes, key=lambda v: v[1]):
-            a.part(blob(R, x, q, 32, 29, .1), '#d88f92', 5, depth=depth, light=1.14, dark=.72, rim_color=tone('#d88f92', .62 * depth, 1.1))
-            a.spot(oval(x - 4, q - 6, 13, 10), tone('#dcaaa8', depth))
+            a.part(blob(R, x, q, 32, 29, .1), '#ebebeb', 5, depth=depth, light=1.14, dark=.72, rim_color=tone('#ebebeb', .62 * depth, 1.1))
+            a.spot(oval(x - 4, q - 6, 13, 10), tone('#ffffff', depth))
 
 
 # ---------------- abyssal plain and trench
@@ -435,3 +445,231 @@ def mat(a):
         patches.append(blob(R, 256 + 208 * cos(t), 310 + 140 * sin(t), R.uniform(16, 26), R.uniform(11, 18), .2, 5))
     a.tree(patches, '#c3bd9f', 5)
     for i in range(4): a.spot(blob(R, 190 + 46 * i, 286 + 46 * (i % 2) + R.uniform(-12, 12), R.uniform(34, 46), R.uniform(17, 24), .2), '#c2ad83')
+
+
+# ---------------- compound reefs: 2 x 2 and 3 x 3 cells, research sources (Defs/World/Ocean_Reefs.xml)
+# Red and green parts of the mask are coloured in game (first and second colour); the rock keeps its own colour.
+
+
+def boulders(a, lumps, c, holes=()):
+    """The dead limestone the corals grow on: lumps (x, y, rx, ry), far ones first. Half buried: no line at the foot, the lower edge
+    fades into the ground, with sediment drifted over it and some rubble around."""
+    R = a.R
+    a.region = None
+    rubble = []
+    for i in range(5):
+        x, y, rx, ry = lumps[R.randrange(len(lumps))]
+        t = R.uniform(.12, .88) * pi
+        r = R.uniform(13, 24)
+        rubble.append((min(490, max(22, x + cos(t) * rx * 1.1)), min(486, y + sin(t) * ry * 1.08), r * 1.3, r))
+    shapes = [blob(R, x, y, rx, ry, .09, 5) for x, y, rx, ry in lumps]
+    pebbles = [blob(R, x, y, rx, ry, .12, 4) for x, y, rx, ry in rubble]
+    a.tree(shapes + pebbles, tone(c, .68), 6)
+    for i, ((x, y, rx, ry), s) in enumerate(zip(lumps, shapes)):
+        a.part(s, c, 0, depth=.84 + .16 * i / max(1, len(lumps) - 1), light=1.12, dark=.78)
+    for s in pebbles: a.part(s, c, 0, light=1.1, dark=.8)
+    for x, y, rx, ry in holes: a.spot(blob(R, x, y, rx, ry, .12, 5), tone(c, .5))
+    low = [l for l in lumps if l[1] > 300]
+    a.sink(lumps + rubble, [(x + R.uniform(-.8, .8) * rx, y + ry * R.uniform(.72, .95), R.uniform(20, 38)) for x, y, rx, ry in low for _ in range(3)])
+
+
+# The corals of the reefs are drawn for the reefs: broad colonies that spread over the rock, with few and thick parts. They are not the
+# single corals from above made smaller. Every one takes (a, x, y of the foot, depth, ...); a.u is the size of a detail (larger on 2 x 2).
+W = '#ebebeb'
+
+
+def crust(a, x, y, depth, rx, ry):
+    """Living skin on the rock."""
+    a.part(blob(a.R, x, y, rx, ry, .16, 5), W, 4 * a.u, depth=.8 * depth, light=1.06, dark=.86)
+
+
+def thicket(a, x, y, depth, w, h):
+    """Staghorn field: thick forked antlers rising from all over a low mound, the middle ones upright, the outer ones leaning out."""
+    R, u = a.R, a.u
+    a.tree([blob(R, x, y - h * .1, w * .4, h * .2, .13, 5)], W, 5 * u, depth=depth * .62)
+    n = max(3, round(w / (46 * u)))
+    for row, (up, tall, dim) in enumerate(((.24, .78, .74), (.1, .66, .87), (-.04, .5, 1))):
+        limbs, tips, m = [], [], n - (row == 1)
+        for i in range(m):
+            t = 2 * i / (m - 1) - 1 + R.uniform(-.1, .1)
+            line = curve(x + t * w * (.27 + .05 * row), y - h * up - t * t * h * .1, 90 - t * 44 + R.uniform(-8, 8), h * tall * (1 - .16 * t * t) * R.uniform(.86, 1.1), t * 16, 8)
+            limbs.append(ribbon(line, lambda q: (23 - 6 * q) * u))
+            ends = [line[-1]]
+            for k, side in ((3, R.choice((-1, 1))), (5, 0)):
+                if not side and (row == 2 or i % 2): continue
+                side = side or (1 if t < 0 else -1)
+                fork = curve(line[k][0], line[k][1], heading(line, k) + side * 46, h * R.uniform(.2, .27), -side * 30, 5)
+                limbs.append(ribbon(fork, lambda q: (18 - 4 * q) * u)); ends.append(fork[-1])
+            tips += [(oval(e[0], e[1], 6.5 * u, 6.5 * u), '#ffffff') for e in ends]
+        a.tree(limbs, W, 5 * u, tips, depth * dim)
+
+
+def knolls(a, x, y, depth, lobes):
+    """Brain coral grown into one lumpy mass: lobes (dx, dy, rx, ry), far ones first, a few broad grooves each."""
+    R, u = a.R, a.u
+    a.tree([blob(R, x + dx, y + dy, rx, ry, .05) for dx, dy, rx, ry in lobes], W, 7 * u, depth=depth * .7)
+    for dx, dy, rx, ry in lobes:
+        cx, cy = x + dx, y + dy
+        a.part([(px, py if py < cy else cy + (py - cy) * .8) for px, py in blob(R, cx, cy, rx, ry, .05)], W, 4 * u, depth=depth, light=1.1, dark=.74, rim_color=tone(W, .56 * depth))
+        inside = lambda px, py: ((px - cx) / (rx * .86)) ** 2 + ((py - cy + ry * .07) / (ry * .76)) ** 2 < 1
+        for run in maze(R, inside, 21 * u, 6, 34, 600, 4): a.line(run, tone('#bcbcbc', depth), 7.5 * u)
+
+
+def ruffle(R, cx, cy, rx, ry):
+    """The edge of a coral plate: an oval with rounded scallops of uneven size."""
+    p, q, k = R.uniform(0, 6), R.uniform(0, 6), R.choice((8, 9, 10))
+    f = lambda t: 1 + .06 * sin(2 * t + p) + .075 * abs(sin(k * t / 2 + q + .5 * sin(t + p)))
+    return [(cx + rx * f(t) * cos(t), cy + ry * f(t) * sin(t)) for t in (2 * pi * i / 90 for i in range(90))]
+
+
+def terraces(a, x, y, depth, plates):
+    """Table coral as brackets on the rock: plates (dx, dy, rx, ry), the lowest first; a scalloped pale edge around a darker middle."""
+    R, u = a.R, a.u
+    for i, (dx, dy, rx, ry) in enumerate(plates):
+        d1 = depth * (.86 + .14 * (i + 1) / len(plates))
+        cx, cy = x + dx, y + dy
+        edge = ruffle(R, cx, cy, rx, ry)
+        shrink = lambda k, down: [(cx + (px - cx) * k, cy + down + (py - cy) * k) for px, py in edge]
+        a.part(shrink(.84, ry * .42), tone(W, .48), 5 * u, depth=d1, light=1)      # the shaded underside
+        a.part(shrink(1, 9 * u), tone(W, .72), 5 * u, depth=d1, light=1)           # thickness of the plate
+        a.part(edge, W, 0, depth=d1, light=1.04, dark=.96)
+        a.part(shrink(.76, -ry * .02), tone(W, .84), 0, depth=d1, light=1.06, dark=.94)
+
+
+def fan(a, x, y, depth, w, h, lean=0):
+    """Sea fan: flat forked branches on one plane with a darker web between them. A net of thin lines would only be noise at this size."""
+    R, u = a.R, a.u
+    ribs, webs = [], []
+    stem = [(x, y), (x + lean * .1, y - h * .16)]
+    for i in range(5):
+        t = i / 2 - 1
+        rib = curve(stem[1][0], stem[1][1], 90 - lean - t * 62, h * (.74 - .14 * t * t) * R.uniform(.94, 1.06), t * 30, 9)
+        ribs.append(ribbon(rib, lambda q: (13 - 4 * q) * u))
+        webs.append(ribbon(rib[:-1], lambda q: w * (.05 + .2 * q)))
+        for k, side in ((3, -1), (4, 1), (6, -1), (7, 1)):
+            twig = curve(rib[k][0], rib[k][1], heading(rib, k) + side * 32, h * .19 * R.uniform(.85, 1.15), -side * 20, 5)
+            ribs.append(ribbon(twig, lambda q: (10 - 2 * q) * u))
+    a.tree([ribbon(stem, 22 * u)] + webs + ribs, tone(W, .66), 4 * u, depth=depth)
+    a.tree([ribbon(stem, 18 * u)] + ribs, W, 0, depth=depth)
+
+
+def pillars(a, x, y, depth, w, h):
+    """Pillar coral: a clump of fat fingers of different height."""
+    R, u = a.R, a.u
+    crust(a, x, y, depth, w * .55, h * .16)
+    n = max(4, round(w / (34 * u)))
+    order = sorted(range(n), key=lambda i: (i % 2, i))
+    for i in order:
+        t = 2 * i / (n - 1) - 1
+        front = i % 2
+        line = curve(x + t * w * .36, y - (0 if front else h * .1), 90 - t * 16 + R.uniform(-4, 4), h * (.62 if front else .92) * (1 - .22 * abs(t)) * R.uniform(.9, 1.08), R.uniform(-8, 8), 7)
+        a.part(ribbon(line, lambda q: (34 + 5 * sin(pi * q)) * u), W, 5 * u, depth=depth * (1 if front else .84), light=1.08, dark=.8)
+
+
+def bush(a, x, y, depth, w, h):
+    """Cold-water ivory coral: a rounded heap of short, stubby branches with open cups, on a dark core instead of gaps."""
+    R, u = a.R, a.u
+    a.part(blob(R, x, y - h * .34, w * .44, h * .4, .1, 6), tone(W, .52), 5 * u, depth=depth, light=1)
+    for row, n in ((0, 5), (1, 4)):
+        limbs, cups = [], []
+        for i in range(n):
+            t = 2 * i / (n - 1) - 1
+            line = curve(x + t * w * .24, y - h * (.36 if row == 0 else .06), 90 - t * (62 if row == 0 else 48) + R.uniform(-6, 6), h * (.52 if row == 0 else .5) * R.uniform(.9, 1.1), -t * 12, 6)
+            limbs.append(ribbon(line, lambda q: (20 + 9 * q) * u))
+            cups.append((oval(line[-1][0], line[-1][1], 9 * u, 6 * u, heading(line, 6) - 90), '#b4b4b4'))
+            if i % 2 == row:
+                f = curve(line[3][0], line[3][1], heading(line, 3) + R.choice((-52, 52)), h * .2, 0, 3)
+                limbs.append(ribbon(f, lambda q: (17 + 8 * q) * u))
+        a.tree(limbs, W, 5 * u, cups, depth * (1 if row else .84))
+
+
+def gumtree(a, x, y, depth, h, lean=0):
+    """Bubblegum coral as an old, gnarled tree: a heavy trunk, few crooked arms, swollen ends."""
+    R, u = a.R, a.u
+    crust(a, x, y, depth, h * .2, h * .07)
+    trunk = curve(x, y, 90 - lean * .4, h * .62, -lean, 10, 9, R.uniform(0, 6))
+    back, front, bulbs = [], [ribbon(trunk, lambda q: (40 - 14 * q) * u)], []
+    for k, (at, off, size) in enumerate(((3, 58, .46), (5, -54, .5), (7, 40, .42), (10, -30, .36), (10, 24, .38))):
+        off = off * (1 if a.variant % 2 else -1) + R.uniform(-8, 8)
+        arm = curve(trunk[at][0], trunk[at][1], heading(trunk, at) + off, h * size * R.uniform(.9, 1.08), -off * .7, 8, 10, R.uniform(0, 6))
+        limbs = back if k in (0, 2) else front
+        limbs.append(ribbon(arm, lambda q: (24 - 6 * q) * u))
+        ends = [arm[-1]]
+        if k in (0, 1, 3):
+            twig = curve(arm[4][0], arm[4][1], heading(arm, 4) + (40 if off < 0 else -40), h * .17, 0, 4)
+            limbs.append(ribbon(twig, lambda q: (18 - 3 * q) * u)); ends.append(twig[-1])
+        for e in ends: limbs.append(blob(R, e[0], e[1], 16 * u, 15 * u, .1)); bulbs.append((k in (0, 2), (oval(e[0] - 2 * u, e[1] - 3 * u, 9 * u, 8 * u), '#ffffff')))
+    a.tree(back, W, 6 * u, [b for far, b in bulbs if far], depth * .76)
+    a.tree(front, W, 6 * u, [b for far, b in bulbs if not far], depth)
+
+
+def reef(a, rock, lumps, holes, corals):
+    """corals: (function, x, y of the foot, region, its own numbers...); drawn from back to front."""
+    a.neutral()
+    a.low = .2
+    boulders(a, lumps, rock, holes)
+    a.layer('corals')
+    far, near = min(c[2] for c in corals), max(c[2] for c in corals)
+    for f, x, y, region, *more in sorted(corals, key=lambda c: (c[0] is not crust, c[2])):
+        a.region = region
+        f(a, x, y, .82 + .18 * (y - far) / max(1, near - far), *more)
+
+
+LIMESTONE, DARK_ROCK = '#9a917f', '#6d6a6c'
+REEFS = dict(
+    # 2 x 2
+    ReefStaghorn=(LIMESTONE, [
+        ([(320, 250, 140, 90), (170, 310, 130, 100), (300, 380, 180, 90)], [(150, 424, 34, 18)],
+         [(crust, 400, 330, 'g', 74, 40), (thicket, 290, 280, 'r', 290, 200), (thicket, 200, 390, 'r', 210, 150), (knolls, 370, 410, 'g', [(24, -22, 46, 36), (-22, 0, 48, 34)])]),
+        ([(190, 250, 130, 90), (340, 310, 140, 110), (210, 390, 160, 80)], [(330, 420, 34, 18)],
+         [(crust, 130, 330, 'g', 60, 44), (thicket, 330, 340, 'r', 310, 230), (knolls, 160, 400, 'g', [(-20, -34, 50, 38), (34, -6, 52, 38)])]),
+        ([(256, 230, 120, 80), (140, 340, 110, 90), (370, 350, 120, 90), (256, 410, 130, 66)], [(330, 440, 30, 15)],
+         [(thicket, 160, 300, 'r', 220, 180), (crust, 262, 300, 'g', 70, 36), (thicket, 376, 370, 'r', 230, 190), (knolls, 200, 420, 'g', [(-40, -14, 44, 34), (22, -4, 50, 36)])])]),
+    ReefBrain=(LIMESTONE, [
+        ([(300, 260, 150, 90), (180, 350, 140, 90), (330, 380, 140, 84)], [(120, 414, 28, 16)],
+         [(fan, 380, 250, 'g', 190, 200, 14), (knolls, 250, 330, 'r', [(-10, -80, 96, 72), (-84, -6, 82, 62), (54, 6, 104, 76)]), (crust, 226, 430, 'g', 56, 22)]),
+        ([(200, 260, 150, 100), (350, 340, 130, 100), (190, 390, 140, 76)], [(300, 432, 32, 16)],
+         [(fan, 130, 270, 'g', 190, 200, -16), (knolls, 290, 320, 'r', [(-10, -70, 88, 66), (86, -8, 88, 72), (-40, 26, 98, 70)]), (crust, 400, 420, 'g', 50, 22)]),
+        ([(256, 250, 170, 90), (150, 370, 100, 80), (340, 370, 150, 90)], [(238, 440, 32, 15)],
+         [(knolls, 160, 340, 'r', [(10, -80, 84, 64), (-34, 20, 80, 64)]), (fan, 300, 280, 'g', 180, 200, 4), (knolls, 350, 370, 'r', [(46, -44, 74, 58), (-20, 6, 98, 68)])])]),
+    ReefIvory=(DARK_ROCK, [
+        ([(280, 260, 150, 90), (160, 350, 120, 90), (340, 380, 140, 80)], [(140, 416, 30, 16)],
+         [(gumtree, 380, 270, 'g', 240, 14), (bush, 200, 340, 'r', 270, 210), (bush, 350, 420, 'r', 200, 150)]),
+        ([(200, 250, 130, 80), (350, 320, 120, 90), (220, 390, 170, 76)], [(400, 380, 28, 16)],
+         [(gumtree, 160, 280, 'g', 230, -16), (bush, 330, 340, 'r', 260, 210), (bush, 176, 428, 'r', 190, 140)]),
+        ([(256, 240, 140, 80), (370, 360, 110, 90), (170, 370, 130, 90)], [(278, 430, 30, 18)],
+         [(bush, 256, 260, 'r', 210, 160), (bush, 150, 400, 'r', 230, 180), (gumtree, 376, 390, 'g', 250, 10)])]),
+    # 3 x 3
+    ReefTable=(LIMESTONE, [
+        ([(320, 200, 130, 80), (150, 260, 110, 90), (390, 320, 90, 90), (240, 370, 180, 90)], [(340, 424, 32, 16), (92, 346, 22, 13)],
+         [(terraces, 310, 230, 'r', [(70, 26, 96, 36), (0, -34, 130, 48)]), (pillars, 150, 270, 'g', 120, 110), (terraces, 160, 390, 'r', [(-46, 34, 74, 28), (30, 8, 100, 38), (-20, -30, 92, 36)]), (thicket, 330, 340, 'g', 110, 90), (terraces, 390, 400, 'r', [(-30, 14, 66, 25), (14, -22, 86, 34)])]),
+        ([(190, 190, 120, 80), (360, 250, 110, 90), (130, 330, 100, 90), (300, 380, 170, 80)], [(206, 432, 32, 16)],
+         [(terraces, 180, 220, 'r', [(-50, 34, 82, 31), (10, -20, 124, 46)]), (thicket, 330, 240, 'g', 130, 110), (terraces, 350, 340, 'r', [(-40, 44, 82, 31), (56, 16, 92, 35), (0, -26, 104, 40)]), (pillars, 230, 380, 'g', 110, 90), (terraces, 120, 380, 'r', [(26, 26, 62, 24), (-10, -6, 82, 32)])]),
+        ([(256, 180, 150, 70), (130, 290, 90, 90), (380, 290, 100, 100), (250, 380, 150, 84)], [(330, 436, 32, 15)],
+         [(pillars, 340, 200, 'g', 130, 110), (terraces, 200, 230, 'r', [(-70, 40, 80, 31), (0, -10, 118, 44)]), (terraces, 370, 330, 'r', [(-36, 46, 74, 28), (30, 20, 92, 36), (0, -28, 98, 38)]), (thicket, 140, 380, 'g', 130, 110), (terraces, 240, 420, 'r', [(0, -14, 84, 32)])])]),
+    ReefGarden=(LIMESTONE, [
+        ([(200, 190, 130, 80), (370, 260, 100, 100), (120, 320, 90, 90), (280, 370, 180, 90)], [(170, 414, 32, 16), (448, 330, 18, 13)],
+         [(fan, 180, 200, 'r', 160, 160, -10), (pillars, 340, 230, 'g', 160, 140), (knolls, 140, 330, 'r', [(-8, -40, 62, 46), (30, 0, 66, 48)]), (thicket, 390, 390, 'g', 150, 130), (terraces, 270, 340, 'g', [(20, 20, 60, 23), (-6, -12, 72, 28)]), (knolls, 270, 420, 'r', [(-32, 0, 48, 34), (26, 6, 46, 32)])]),
+        ([(330, 190, 130, 80), (150, 250, 110, 90), (400, 340, 80, 90), (230, 380, 180, 80)], [(326, 432, 32, 16)],
+         [(thicket, 200, 220, 'g', 170, 140), (fan, 370, 220, 'r', 160, 160, 12), (knolls, 260, 310, 'r', [(-34, -24, 62, 46), (34, -10, 70, 52)]), (terraces, 400, 360, 'g', [(-20, 26, 62, 24), (6, -10, 78, 30)]), (pillars, 130, 390, 'g', 130, 110), (knolls, 230, 420, 'r', [(0, 0, 58, 38)])]),
+        ([(256, 190, 170, 80), (130, 300, 90, 100), (380, 320, 110, 100), (240, 390, 140, 74)], [(300, 440, 30, 15)],
+         [(knolls, 160, 220, 'r', [(-10, -26, 66, 48), (50, 4, 56, 42)]), (pillars, 300, 230, 'g', 150, 130), (fan, 420, 300, 'r', 150, 150, 14), (thicket, 130, 370, 'g', 150, 130), (knolls, 370, 390, 'r', [(26, -30, 60, 46), (-26, 4, 72, 52)]), (terraces, 226, 410, 'g', [(0, -10, 74, 28)])])]),
+    ReefMound=(DARK_ROCK, [
+        ([(280, 190, 150, 80), (130, 280, 100, 90), (400, 310, 90, 100), (250, 370, 170, 90)], [(300, 430, 34, 17), (84, 340, 20, 13)],
+         [(gumtree, 280, 230, 'r', 250, 10), (bush, 400, 340, 'g', 160, 130), (gumtree, 150, 380, 'r', 210, -14), (bush, 270, 390, 'g', 140, 110)]),
+        ([(200, 190, 130, 80), (370, 240, 110, 90), (130, 340, 90, 90), (300, 370, 160, 90)], [(210, 430, 34, 17)],
+         [(bush, 180, 230, 'g', 170, 140), (gumtree, 360, 290, 'r', 260, 12), (bush, 256, 340, 'g', 130, 100), (gumtree, 130, 400, 'r', 190, -10), (bush, 360, 420, 'g', 160, 120)]),
+        ([(256, 180, 130, 70), (140, 270, 110, 90), (380, 290, 110, 90), (256, 380, 180, 80)], [(320, 432, 32, 16), (440, 370, 20, 13)],
+         [(bush, 320, 210, 'g', 150, 120), (gumtree, 170, 270, 'r', 250, -8), (gumtree, 380, 370, 'r', 220, 12), (bush, 190, 410, 'g', 180, 140)])]),
+)
+
+
+def reef_species(name, rock, layouts, px):
+    def draw(a):
+        a.R.seed('%s-%d' % (name, a.variant))
+        a.u = 1 if px > 256 else 1.25
+        reef(a, rock, *layouts[a.variant])
+    species(name, variants=len(layouts), px=px, mask=True)(draw)
+
+
+for _name in REEFS: reef_species(_name, *REEFS[_name], px=256 if _name in ('ReefStaghorn', 'ReefBrain', 'ReefIvory') else 512)

@@ -1,34 +1,7 @@
-# Diving bell and boarding craft. Run inside Krita with the rimworld-texture-art skill's krita_run.py (start, then texture_flush).
+# Diving bell and boarding craft. Run inside Krita after krita_depthrim.py, see there.
 # References (looked at, not traced): the open "wet" bell of the Diving Museum in Gosport and the SWCS swimmer delivery vehicle,
 # both on Wikimedia Commons. The drawing language is the mod's own: DR_Lifeboat (pale painted hull seen from above, soft chine shadow,
 # navy windows, rails on short posts), DR_Keel and DR_HullRack (sand tubes fading down, slate deck, navy front edge), DR_PumpSmall (blue steel).
-W1, W2, W3, W4, W5 = '#f0f0f0', '#e0e0e0', '#c6c6c6', '#a9a9a9', '#868686'   # paint, light to dark
-RAIL, POST, GROOVE = '#9b9b9b', '#5f5f5f', '#7b7b7b'
-NAVY, NAVYL = '#363c55', '#47506e'
-ST, STL, STD, STX = '#5a6872', '#74848e', '#47535c', '#333c44'              # blue steel
-SL, SLL, EDGE, DARK = '#4f535f', '#626774', '#37384b', '#25262e'            # slate deck, its rim, front edge, openings
-Y, YD, YX = '#b8a772', '#978757', '#6b6045'                                 # sand tubes
-OUT = .04                                                                   # outline in cells, as on the lifeboat and the hull rack
-HERE = 'translate(0 0)'
-
-
-def grad(p, stops, x=0, y=1):
-    """A polygon with a linear gradient over its bounding box: stops are (0-1, colour); x, y is the direction."""
-    GRADIENTS[0] += 1
-    g = 'grad%d' % GRADIENTS[0]
-    s = ''.join('<stop offset="%g" stop-color="%s"/>' % q for q in stops)
-    return '<defs><linearGradient id="%s" x1="0" y1="0" x2="%g" y2="%g">%s</linearGradient></defs><polygon points="%s" fill="url(#%s)"/>' % (g, x, y, s, pts(p), g)
-def veil(p, color, alpha): return '<polygon points="%s" fill="%s" fill-opacity="%g"/>' % (pts(p), color, alpha)
-def soft(shape, color, steps=9, alpha=.16):
-    """A shadow with a soft edge: shape(t) gives the polygon for t from 0 (widest) to 1 (core)."""
-    return ''.join(veil(shape(i / (steps - 1)), color, alpha) for i in range(steps))
-def rounded(x0, y0, x1, y1, r):
-    return [(cx + r * cos(a + k * pi / 12), cy + r * sin(a + k * pi / 12)) for cx, cy, a in ((x1 - r, y1 - r, 0), (x0 + r, y1 - r, pi / 2), (x0 + r, y0 + r, pi), (x1 - r, y0 + r, 3 * pi / 2)) for k in range(7)]
-def dot(x, y, r, c): return poly(ellipse(x, y, r, r, 20), c)
-def bezier(p0, p1, p2, p3, n=14):
-    return [tuple((1 - t) ** 3 * p0[j] + 3 * (1 - t) ** 2 * t * p1[j] + 3 * (1 - t) * t * t * p2[j] + t ** 3 * p3[j] for j in (0, 1)) for t in (k / n for k in range(n + 1))]
-
-
 # ================================================================ diving bell: 768 px = 3 x 3 cells, the 2 x 2 footprint is 128..640.
 # The cable is drawn from 0.9 cell above the centre (DivingBell.cs), which is y = 154 here: the eye of the lifting yoke.
 # Orthographic view, as on DR_Pressurizer (its round top is .95 as high as wide): every level circle is flattened by the same K, uprights
@@ -51,8 +24,6 @@ skirt = level(C, CAP + DROP + 10, RIM + 6, 0, 180) + level(C, CAP + DROP - 4, RI
 # The stand is a steel frame in two levels: the bright upper bars carry the bell, and between them the lower level shows, the same steel
 # in shade (floor grating, bearers, the rear row of braces). The front face has no highlights, each bar is one plain colour.
 # Nothing is see-through; keep the lower level dim so the upper bars read first.
-DIM, DIML, DEEP = '#3a3f4a', '#474d59', '#23262e'
-IRON, IRONL, IROND = '#5d636e', '#7a818d', '#424752'
 flip = lambda p: [(2 * C - x, y) for x, y in p]
 pair = lambda p: [p, flip(p)]
 back_rail, front_rail = corners(136, 152, 632, 172), corners(136, 528, 632, 550)

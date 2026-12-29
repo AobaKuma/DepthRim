@@ -5,6 +5,7 @@ using RimWorld.Planet;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
+using Verse.AI.Group;
 
 namespace DepthRim_AutoTest
 {
@@ -18,6 +19,7 @@ namespace DepthRim_AutoTest
 
         public static void PatchDiagnostics(Harmony harmony)
         {
+            harmony.Patch(AccessTools.Method(typeof(SeaDisturbance), "Withdraw"), prefix: new HarmonyMethod(typeof(AutoTest), nameof(WithdrawPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Pawn), nameof(Pawn.Kill)), prefix: new HarmonyMethod(typeof(AutoTest), nameof(KillPrefix)));
             harmony.Patch(AccessTools.Method(typeof(Building_Door), "DoorOpen"), postfix: new HarmonyMethod(typeof(AutoTest), nameof(DoorOpenPostfix)));
         }
@@ -33,6 +35,10 @@ namespace DepthRim_AutoTest
             string where = map == null ? "no map" : map.Parent?.LabelCap + " " + p.PositionHeld + " " + p.PositionHeld.GetTerrain(map)?.defName + (p.PositionHeld.Roofed(map) ? " roofed" : " unroofed")
                 + ", " + p.AmbientTemperature.ToString("0") + " C, " + map.weatherManager.curWeather?.defName + ", " + map.listerThings.ThingsOfDef(ThingDefOf.Fire).Count + " fires"
                 + ", " + map.mapPawns.AllPawnsSpawned.Count(x => x.HostileTo(Faction.OfPlayer)) + " hostiles";
+            if (crewTrail.TryGetValue(p.ThingID, out List<string> trail))
+            {
+                trail.ForEach(line => Info("  trail " + line));
+            }
             Info("DEATH in phase \"" + phase + "\", tick " + Find.TickManager.TicksGame + ": " + p.LabelShort + " " + p.ThingID + (crewAtStart.Contains(p.ThingID) ? " (starting crew)" : "")
                 + ", " + p.ageTracker.AgeBiologicalYears + " y, at " + where + "; job " + p.CurJobDef?.defName + ", drafted " + p.Drafted
                 + "; damage " + dinfo?.Def?.defName + " from " + dinfo?.Instigator?.def.defName + ", culprit " + exactCulprit?.def.defName
@@ -40,14 +46,58 @@ namespace DepthRim_AutoTest
                 + "; hediffs " + p.health.hediffSet.hediffs.GroupBy(h => h.def.defName).Select(g => g.Key + " x" + g.Count() + " " + g.Sum(h => h.Severity).ToString("0.00")).ToCommaList());
         }
 
+        /// <summary>開局船員最近的行蹤（每 60 tick 一筆，留最後 60 筆），死亡時才寫進報告：只看死亡當下，分不出水是從哪裡來的。</summary>
+        private static readonly Dictionary<string, List<string>> crewTrail = new Dictionary<string, List<string>>();
+
+        public static void RecordCrewTrail()
+        {
+            foreach (Pawn p in Find.Maps.SelectMany(m => m.mapPawns.FreeColonistsSpawned).Where(p => crewAtStart.Contains(p.ThingID)))
+            {
+                if (!crewTrail.TryGetValue(p.ThingID, out List<string> trail))
+                {
+                    crewTrail[p.ThingID] = trail = new List<string>();
+                }
+                MapComponent_Flooding flooding = p.Map.Flooding();
+                Room room = p.GetRoom();
+                trail.Add("t" + Find.TickManager.TicksGame + " " + p.Position + (p.Position.Roofed(p.Map) ? "" : " unroofed") + " water " + (flooding?.LevelAt(p.Position) ?? 0f).ToString("0.00")
+                    + " room " + (room == null ? "none" : room.CellCount + " cells" + (room.IsDoorway ? " doorway" : "")) + ", " + p.CurJobDef?.defName + (p.pather.Moving ? " to " + p.pather.Destination.Cell : "")
+                    + (p.Downed ? ", downed" : "") + (p.MentalStateDef != null ? ", " + p.MentalStateDef.defName : "") + ", breathes " + FloodingPawnEffects.CanBreatheUnderwater(p)
+                    + (lastDoor != null ? "; last hatch " + lastDoor : ""));
+                if (trail.Count > 60)
+                {
+                    trail.RemoveAt(0);
+                }
+            }
+        }
+
+        private static string lastDoor;
+
         public static void DoorOpenPostfix(Building_Door __instance)
         {
+            if (__instance is Building_WatertightDoor hatch && hatch.Spawned && hatch.FloodedSide)
+            {
+                lastDoor = hatch.Position + " at t" + Find.TickManager.TicksGame + " by " + GenRadial.RadialDistinctThingsAround(hatch.Position, hatch.Map, 1.9f, true).OfType<Pawn>()
+                    .Select(p => p.LabelShort + "@" + p.Position + " " + p.CurJobDef?.defName + (p.pather.Moving ? " to " + p.pather.Destination.Cell : "")).ToCommaList();
+            }
             if (logDoors && __instance.Spawned)
             {
                 IEnumerable<string> near = GenRadial.RadialDistinctThingsAround(__instance.Position, __instance.Map, 2.9f, true).OfType<Pawn>()
                     .Select(p => p.def.defName + "@" + p.Position + " " + p.CurJobDef?.defName + (p.pather.Moving ? " to " + p.pather.Destination.Cell : ""));
                 Info("Door " + __instance.Position + " opened at tick " + Find.TickManager.TicksGame + " by " + near.ToCommaList());
             }
+        }
+
+        /// <summary>還在水裡的襲擊者被收回（不跳上來）：寫出理由，正常只發生在撤退時。</summary>
+        private static void WithdrawPrefix(SeaDisturbance __instance, Pawn pawn, IntVec3 ___edge)
+        {
+            Map map = __instance.Map;
+            Lord lord = pawn.GetLord();
+            Info("Raider withdrawn, tick " + Find.TickManager.TicksGame + ": hostile " + pawn.HostileTo(Faction.OfPlayer) + ", lord " + (lord?.CurLordToil?.GetType().Name ?? "none")
+                + " for " + (lord?.ticksInToil ?? -1) + " ticks, lost violently " + (lord?.numPawnsLostViolently ?? -1) + "/" + (lord?.numPawnsEverGained ?? -1)
+                + ", damage " + map.damageWatcher.DamageTakenEver + " of colony " + (lord?.initialColonyHealthTotal ?? -1f)
+                + ", edge " + ___edge + " deck " + SeaEmergence.IsDeckEdge(___edge, map) + " landing " + SeaEmergence.TryFindLanding(___edge, map, out _)
+                + " reaches colony " + map.reachability.CanReachColony(___edge) + ", player buildings " + map.listerBuildings.allBuildingsColonist.Count
+                + ", colonists " + map.mapPawns.FreeColonistsSpawned.Select(p => p.LabelShort + (p.Downed ? " downed" : "") + " " + p.Position + " " + p.CurJobDef?.defName).ToCommaList());
         }
 
         // ---------------------------------------------------------------- isolation between groups

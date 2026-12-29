@@ -68,8 +68,9 @@ namespace DepthRim_AutoTest
                 {
                     fire.Destroy();
                 }
+                // 只挑最大的一片甲板：殘骸周圍有孤立的碎片，站在上面走不到別處
                 cell = map.AllCells.Where(c => c.Standable(map) && !SeaSurface.IsOpenSea(c, map) && c.GetFirstPawn(map) == null && !c.ContainsStaticFire(map))
-                    .RandomElement();
+                    .GroupBy(c => c.GetDistrict(map)).Where(g => g.Key != null).MaxBy(g => g.Count()).RandomElement();
             }
             if (pawn.Spawned)
             {

@@ -342,6 +342,23 @@
         <depthTier>Shallow</depthTier>
         <!-- 冷泉：升降井到得了的海域裡，海底研究點數的前期來源（Ocean_ColdSeep.xml） -->
         <seafloorFeatures>
+          <!-- 複合珊瑚礁（Ocean_Reefs.xml）：大的先放 -->
+          <li>
+            <thing>DR_ReefTable</thing>
+            <count>1</count>
+          </li>
+          <li>
+            <thing>DR_ReefGarden</thing>
+            <count>1</count>
+          </li>
+          <li>
+            <thing>DR_ReefStaghorn</thing>
+            <count>1~2</count>
+          </li>
+          <li>
+            <thing>DR_ReefBrain</thing>
+            <count>1~2</count>
+          </li>
           <li>
             <thing>DR_ColdSeep</thing>
             <count>2~3</count>
@@ -396,6 +413,15 @@
         <depthTier>Thermocline</depthTier>
         <!-- 冷泉：升降井到得了的海域裡，海底研究點數的前期來源（Ocean_ColdSeep.xml） -->
         <seafloorFeatures>
+          <!-- 複合珊瑚礁（Ocean_Reefs.xml）：大的先放 -->
+          <li>
+            <thing>DR_ReefMound</thing>
+            <count>1~2</count>
+          </li>
+          <li>
+            <thing>DR_ReefIvory</thing>
+            <count>2~3</count>
+          </li>
           <li>
             <thing>DR_ColdSeep</thing>
             <count>2~3</count>
